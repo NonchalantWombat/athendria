@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Search — Athendria Wiki</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">A</span>
+      <span>Athendria</span>
+    </a>
+    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <form id="globalSearchForm" class="search-form" action="search.html" method="get" role="search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="globalSearchInput" class="search-input" type="search" name="q" placeholder="Search Athendria…" autocomplete="off" aria-label="Search Athendria wiki">
+          <span class="search-kbd" aria-hidden="true">/</span>
+        </form>
+        <div id="searchDropdown" class="search-dropdown" role="listbox" aria-label="Search suggestions"></div>
+      </div>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+    </div>
+  </div>
+</header>
+<div class="page-shell no-sidebar">
+  
+  <main class="main-content">
+    
+    <section class="page-hero">
+      <div class="page-kicker">Full-Site Keyword Search</div>
+      <h1>Search Athendria</h1>
+      <p id="searchPageSummary" class="page-subtitle">Enter a keyword below to search across every continent, deity, guild, race, dragon, history entry, and campaign log.</p>
+      <form id="searchPageForm" class="search-hero-form" action="search.html" method="get" role="search">
+        <input id="searchPageInput" class="search-hero-input" type="search" name="q" placeholder="Try: Baharda, Crystallia, Reznor, Syvleth, Janos, Velkian…" autofocus>
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+    </section>
+    <div id="searchPageFilters" class="search-filters" aria-label="Filter results by page"></div>
+    <div id="searchPageResults" aria-live="polite"></div>
+    
+  </main>
+</div>
+
+<div id="imageLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <div class="lightbox-inner">
+    <img id="lightboxImg" src="" alt="">
+    <div id="lightboxCaption" class="lightbox-caption"></div>
+  </div>
+</div>
+
+<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+
+<footer class="site-footer">
+  <div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference &middot; <a href="search.html">Full-Site Search</a> &middot; <a href="index.html">Home</a></div>
+</footer>
+
+<script src="assets/search-index.js"></script>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

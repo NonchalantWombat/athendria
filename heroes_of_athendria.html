@@ -1,115 +1,97 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dragons</title>
-    <style>
-        .navButton {
-            background-color: #555555;
-            border: none;
-            color: white;
-            padding: 10px 20px;
-            text-align: center;
-            text-decoration: none;
-            display: inline-block;
-            font-size: 16px;
-            margin: 4px 2px;
-            cursor: pointer;
-            border-radius: 5px;
-            font-family: 'Cambria', sans-serif;
-            font-weight: bold;
-        }
-        .navButton:hover {
-            background-color: #45a049;
-        }
-        nav ul {
-            list-style-type: none;
-            padding: 0;
-        }
-        nav ul li {
-            display: inline;
-            margin-right: 10px;
-        }
-        body {
-            font-family: 'Cambria', sans-serif; /* Example: Arial font */
-            background-image: url('https://i.postimg.cc/zvgswYv7/Background-Scrolling.jpg'); /* Replace with your image path */
-            background-repeat: repeat; /* This will tile your image across the background */
-            background-attachment: scroll; /* This keeps the image stationary while the content scrolls */
-            background-size: 100% auto; /* This will ensure the image covers the entire background */
-        }
-        img {
-            max-width: 100%;
-            height: auto;
-        }
-        #locationList img {
-            width: 100vw; /* Full viewport width */
-            position: relative; /* Relative positioning */
-            left: -20px; /* Move to the right by 50% of its own width */
-            margin-top: 10px; /* Optional: add some space above the image */
-            margin-bottom: 10px; /* Optional: add some space below the image */
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Heroes — Athendria Wiki</title>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-
-<script>
-function sortList() {
-  var list = document.getElementById('locationList');
-  var items = list.getElementsByTagName('li');
-  var itemsArr = [];
-  for (var i in items) {
-    if (items[i].nodeType == 1) {
-      itemsArr.push(items[i]);
-    }
-  }
-  itemsArr.sort(function(a, b) {
-    return a.innerHTML == b.innerHTML
-            ? 0
-            : (a.innerHTML > b.innerHTML ? 1 : -1);
-  });
-  for (i = 0; i < itemsArr.length; ++i) {
-    list.appendChild(itemsArr[i]);
-  }
-}
-</script>
-
 <body>
-
-<header>
-    <nav>
-        <ul>
-            <li><button class="navButton" onclick="location.href='ikesh.html'" style="background-color: #49507F">Ikesh</button></li>
-            <li><button class="navButton" onclick="location.href='kamuin.html'" style="background-color: #A3393B">Kamuin</button></li>
-            <li><button class="navButton" onclick="location.href='ebrea.html'" style="background-color: #449A41">Ebrea</button></li>
-            <li><button class="navButton" onclick="location.href='races_of_athendria.html'">Races and Ancestries</button></li>
-            <li><button class="navButton" onclick="location.href='history_of_athendria.html'">Recorded History</button></li>
-            <li><button class="navButton" onclick="location.href='gods_of_athendria.html'">Gods and Deities</button></li>
-            <li><button class="navButton" onclick="location.href='guilds_of_athendria.html'">Guilds and Kingdoms</button></li>
-            <li><button class="navButton" onclick="location.href='dragons_of_athendria.html'">Dragons</button></li>
-        </ul>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">A</span>
+      <span>Athendria</span>
+    </a>
+    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
+      <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link active" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a>
     </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <form id="globalSearchForm" class="search-form" action="search.html" method="get" role="search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="globalSearchInput" class="search-input" type="search" name="q" placeholder="Search Athendria…" autocomplete="off" aria-label="Search Athendria wiki">
+          <span class="search-kbd" aria-hidden="true">/</span>
+        </form>
+        <div id="searchDropdown" class="search-dropdown" role="listbox" aria-label="Search suggestions"></div>
+      </div>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+    </div>
+  </div>
 </header>
+<div class="page-shell">
+  <aside class="toc-sidebar" aria-label="On this page">
+  <div class="toc-title">On This Page</div>
+  <ul class="toc-list">
+    <li><a href="#the-capable-crew">The Capable Crew</a></li><li><a class="toc-sub" href="#duke-janos-dragonslayer">Duke Janos Dragonslayer</a></li><li><a href="#the-gateholders-the-heroes-of-harmstead">The Gateholders (The Heroes of Harmstead)</a></li><li><a class="toc-sub" href="#lady-galaxea-elsinor-the-stormherald">Lady Galaxea Elsinor, The Stormherald</a></li><li><a href="#the-greymoore-gang">The Greymoore Gang</a></li><li><a class="toc-sub" href="#dhamiria-kubiri-goldfeather-arbiter-of-the-veil">Dhamiria Kubiri Goldfeather, Arbiter of the Veil</a></li>
+  </ul>
+</aside>
+  <main class="main-content">
+    
+    <section class="page-hero">
+      <div class="page-kicker">Champions of the Realm</div>
+      <h1>The Heroes of Athendria</h1>
+      <p class="page-subtitle">Notable adventurers and party champions across Athendria&#x27;s campaigns.</p>
+    </section>
+    
+        <section id="the-capable-crew">
+          <div class="section-heading-bar">
+            <h2>The Capable Crew</h2>
+          </div>
+          <div class="entry-list">
+            <article class="entry-card"><h3 id="duke-janos-dragonslayer">Duke Janos Dragonslayer</h3><img alt="Hemdorak" loading="lazy" src="https://i.postimg.cc/4dV1WGWX/Hemdorak.webp"/><p>Originally a poor man performing scams on the streets of Lutetia, Janos...</p></article>
+          </div>
+        </section>
+        
 
-<h1><strong>The Heroes of Athendria</strong></h1>
+        <section id="the-gateholders-the-heroes-of-harmstead">
+          <div class="section-heading-bar">
+            <h2>The Gateholders (The Heroes of Harmstead)</h2>
+          </div>
+          <div class="entry-list">
+            <article class="entry-card"><h3 id="lady-galaxea-elsinor-the-stormherald">Lady Galaxea Elsinor, The Stormherald</h3><img alt="Gellureth" loading="lazy" src="https://i.postimg.cc/0j7HKmTd/Gellureth-2.webp"/><p>An elven noblewoman from Uthroim...</p></article>
+          </div>
+        </section>
+        
 
-<h2>The Capable Crew</h2>
+        <section id="the-greymoore-gang">
+          <div class="section-heading-bar">
+            <h2>The Greymoore Gang</h2>
+          </div>
+          <div class="entry-list">
+            <article class="entry-card"><h3 id="dhamiria-kubiri-goldfeather-arbiter-of-the-veil">Dhamiria Kubiri Goldfeather, Arbiter of the Veil</h3><img alt="Byvorus" loading="lazy" src="https://i.postimg.cc/pr5FXJnk/Byvorus.webp"/><p>A skilled warrior from the reclusive drow tribe of the Kubiri, hidden deep in the Darkspire mountains...</p></article>
+          </div>
+        </section>
+        
+  </main>
+</div>
 
-<h3>Duke Janos Dragonslayer</h3>
-<img src='https://i.postimg.cc/4dV1WGWX/Hemdorak.webp' alt='Hemdorak' style='width:800px;'>
-<p>Originally a poor man performing scams on the streets of Lutetia, Janos...</p>
+<div id="imageLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <div class="lightbox-inner">
+    <img id="lightboxImg" src="" alt="">
+    <div id="lightboxCaption" class="lightbox-caption"></div>
+  </div>
+</div>
 
-<h2>The  Gateholders (The Heroes of Harmstead)</h2>
+<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 
-<h3>Lady Galaxea Elsinor, The Stormherald</h3>
-<img src='https://i.postimg.cc/0j7HKmTd/Gellureth-2.webp' alt='Gellureth' style='width:600px;'>
-<p>An elven noblewoman from Uthroim...</p>
+<footer class="site-footer">
+  <div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference &middot; <a href="search.html">Full-Site Search</a> &middot; <a href="index.html">Home</a></div>
+</footer>
 
-<h2>The  Greymoore Gang</h2>
+<script src="assets/search-index.js"></script>
 
-<h3>Dhamiria Kubiri Goldfeather, Arbiter of the Veil</h3>
-<img src='https://i.postimg.cc/pr5FXJnk/Byvorus.webp' alt='Byvorus' style='width:800px;'>
-<p>A skilled warrior from the reclusive drow tribe of the Kubiri, hidden deep in the Darkspire mountains...</p>
-
+<script src="assets/app.js"></script>
 </body>
 </html>

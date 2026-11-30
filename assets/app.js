@@ -1,0 +1,509 @@
+/* ==========================================================================
+   Athendria Wiki — Navigation, Search, Interactive Maps & Utilities
+   ========================================================================== */
+
+(function () {
+  "use strict";
+
+  /* ---------- Theme Toggle ---------- */
+  const THEME_KEY = "athendria-theme";
+  const rootEl = document.documentElement;
+  const savedTheme = localStorage.getItem(THEME_KEY);
+  if (savedTheme === "dark") {
+    rootEl.setAttribute("data-theme", "dark");
+  }
+
+  function initThemeToggle() {
+    const btn = document.getElementById("themeToggle");
+    if (!btn) return;
+    const syncIcon = () => {
+      const isDark = rootEl.getAttribute("data-theme") === "dark";
+      btn.textContent = isDark ? "☀" : "☾";
+      btn.title = isDark ? "Switch to light theme" : "Switch to dark theme";
+    };
+    syncIcon();
+    btn.addEventListener("click", () => {
+      const isDark = rootEl.getAttribute("data-theme") === "dark";
+      if (isDark) {
+        rootEl.removeAttribute("data-theme");
+        localStorage.setItem(THEME_KEY, "light");
+      } else {
+        rootEl.setAttribute("data-theme", "dark");
+        localStorage.setItem(THEME_KEY, "dark");
+      }
+      syncIcon();
+    });
+  }
+
+  /* ---------- Mobile Nav ---------- */
+  function initMobileNav() {
+    const toggle = document.getElementById("navToggle");
+    const nav = document.getElementById("siteNav");
+    if (!toggle || !nav) return;
+    toggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+  }
+
+  /* ---------- Search Helpers ---------- */
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function escapeRegex(str) {
+    return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }
+
+  function highlightTerms(text, terms) {
+    if (!terms.length) return escapeHtml(text);
+    const pattern = new RegExp("(" + terms.map(escapeRegex).join("|") + ")", "gi");
+    return escapeHtml(text).replace(pattern, "<mark>$1</mark>");
+  }
+
+  function buildSnippet(text, terms, maxLen) {
+    maxLen = maxLen || 190;
+    const clean = (text || "").replace(/\s+/g, " ").trim();
+    if (!clean) return "";
+    const lower = clean.toLowerCase();
+    let bestIdx = -1;
+    for (const t of terms) {
+      const idx = lower.indexOf(t);
+      if (idx !== -1 && (bestIdx === -1 || idx < bestIdx)) {
+        bestIdx = idx;
+      }
+    }
+    if (bestIdx === -1) {
+      return clean.length > maxLen ? clean.slice(0, maxLen) + "…" : clean;
+    }
+    const start = Math.max(0, bestIdx - 55);
+    const end = Math.min(clean.length, start + maxLen);
+    let slice = clean.slice(start, end);
+    if (start > 0) slice = "…" + slice;
+    if (end < clean.length) slice = slice + "…";
+    return slice;
+  }
+
+  function runSearch(rawQuery, pageFilter) {
+    const index = window.ATHENDRIA_SEARCH_INDEX || [];
+    const query = (rawQuery || "").trim().toLowerCase();
+    if (!query) return [];
+    const terms = query.split(/\s+/).filter(Boolean);
+
+    const scored = [];
+    for (const entry of index) {
+      if (pageFilter && entry.page !== pageFilter) continue;
+      const titleLow = (entry.title || "").toLowerCase();
+      const pageTitleLow = (entry.pageTitle || "").toLowerCase();
+      const contentLow = (entry.content || "").toLowerCase();
+      const haystack = titleLow + " " + pageTitleLow + " " + contentLow;
+
+      let matchedTerms = 0;
+      let score = 0;
+
+      if (titleLow === query) score += 120;
+      else if (titleLow.includes(query)) score += 60;
+      if (contentLow.includes(query)) score += 25;
+
+      for (const t of terms) {
+        if (haystack.includes(t)) {
+          matchedTerms++;
+          if (titleLow.includes(t)) score += 30;
+          if (pageTitleLow.includes(t)) score += 8;
+          // Count up to 5 occurrences in body
+          let pos = 0;
+          let hits = 0;
+          while (hits < 5 && (pos = contentLow.indexOf(t, pos)) !== -1) {
+            hits++;
+            pos += t.length;
+          }
+          score += hits * 4;
+        }
+      }
+
+      if (matchedTerms === terms.length && score > 0) {
+        scored.push({ entry, score, terms });
+      }
+    }
+
+    scored.sort((a, b) => b.score - a.score);
+    return scored;
+  }
+
+  /* ---------- Header Live Search ---------- */
+  function initHeaderSearch() {
+    const form = document.getElementById("globalSearchForm");
+    const input = document.getElementById("globalSearchInput");
+    const dropdown = document.getElementById("searchDropdown");
+    if (!form || !input || !dropdown) return;
+
+    let activeIndex = -1;
+
+    function closeDropdown() {
+      dropdown.classList.remove("open");
+      activeIndex = -1;
+    }
+
+    function renderDropdown(query) {
+      const q = query.trim();
+      if (q.length < 2) {
+        closeDropdown();
+        return;
+      }
+      const results = runSearch(q);
+      if (!results.length) {
+        dropdown.innerHTML = `<div class="search-empty">No matches for <strong>${escapeHtml(q)}</strong>.</div>`;
+        dropdown.classList.add("open");
+        return;
+      }
+      const top = results.slice(0, 8);
+      const html = top
+        .map(({ entry, terms }) => {
+          const url = entry.anchor ? `${entry.page}#${entry.anchor}` : entry.page;
+          const snippet = buildSnippet(entry.content, terms, 140);
+          return `
+            <a class="search-dropdown-item" href="${url}">
+              <div class="search-item-meta">
+                <span class="search-item-title">${highlightTerms(entry.title, terms)}</span>
+                <span class="search-page-badge">${escapeHtml(entry.pageTitle)}</span>
+              </div>
+              ${snippet ? `<div class="search-item-snippet">${highlightTerms(snippet, terms)}</div>` : ""}
+            </a>
+          `;
+        })
+        .join("");
+      const footer = `<a class="search-dropdown-footer" href="search.html?q=${encodeURIComponent(q)}">View all ${results.length} result${results.length === 1 ? "" : "s"} across Athendria →</a>`;
+      dropdown.innerHTML = html + footer;
+      dropdown.classList.add("open");
+      activeIndex = -1;
+    }
+
+    input.addEventListener("input", () => renderDropdown(input.value));
+    input.addEventListener("focus", () => {
+      if (input.value.trim().length >= 2) renderDropdown(input.value);
+    });
+
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const q = input.value.trim();
+      if (q) {
+        window.location.href = `search.html?q=${encodeURIComponent(q)}`;
+      }
+    });
+
+    input.addEventListener("keydown", (e) => {
+      const items = dropdown.querySelectorAll("a");
+      if (!dropdown.classList.contains("open") || !items.length) return;
+      if (e.key === "ArrowDown") {
+        e.preventDefault();
+        activeIndex = (activeIndex + 1) % items.length;
+      } else if (e.key === "ArrowUp") {
+        e.preventDefault();
+        activeIndex = (activeIndex - 1 + items.length) % items.length;
+      } else if (e.key === "Enter" && activeIndex >= 0) {
+        e.preventDefault();
+        items[activeIndex].click();
+        return;
+      } else if (e.key === "Escape") {
+        closeDropdown();
+        input.blur();
+        return;
+      }
+      items.forEach((el, idx) => el.classList.toggle("selected", idx === activeIndex));
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!form.contains(e.target) && !dropdown.contains(e.target)) {
+        closeDropdown();
+      }
+    });
+
+    document.addEventListener("keydown", (e) => {
+      const tag = (document.activeElement && document.activeElement.tagName) || "";
+      const typing = tag === "INPUT" || tag === "TEXTAREA";
+      if ((e.key === "/" && !typing) || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k")) {
+        e.preventDefault();
+        input.focus();
+        input.select();
+      }
+    });
+  }
+
+  /* ---------- Dedicated search.html Page ---------- */
+  function initSearchPage() {
+    const container = document.getElementById("searchPageResults");
+    const pageForm = document.getElementById("searchPageForm");
+    const pageInput = document.getElementById("searchPageInput");
+    const filtersEl = document.getElementById("searchPageFilters");
+    const summaryEl = document.getElementById("searchPageSummary");
+    if (!container || !pageForm || !pageInput) return;
+
+    const params = new URLSearchParams(window.location.search);
+    let currentQuery = params.get("q") || "";
+    let currentFilter = params.get("page") || "";
+    pageInput.value = currentQuery;
+
+    function render() {
+      const q = currentQuery.trim();
+      if (!q) {
+        summaryEl.textContent = "Enter a keyword above to search across all continents, deities, guilds, races, dragons, history, and campaign logs.";
+        filtersEl.innerHTML = "";
+        container.innerHTML = "";
+        return;
+      }
+
+      const allResults = runSearch(q, "");
+      const countsByPage = {};
+      for (const r of allResults) {
+        const key = r.entry.page;
+        if (!countsByPage[key]) {
+          countsByPage[key] = { title: r.entry.pageTitle, count: 0 };
+        }
+        countsByPage[key].count++;
+      }
+
+      const filtered = currentFilter
+        ? allResults.filter((r) => r.entry.page === currentFilter)
+        : allResults;
+
+      summaryEl.innerHTML = `Found <strong>${filtered.length}</strong> match${filtered.length === 1 ? "" : "es"} for <strong>"${escapeHtml(q)}"</strong>${currentFilter && countsByPage[currentFilter] ? ` in ${escapeHtml(countsByPage[currentFilter].title)}` : " across all pages"}.`;
+
+      // Render page filter chips
+      const chips = [
+        `<button type="button" class="filter-chip ${!currentFilter ? "active" : ""}" data-page="">All (${allResults.length})</button>`
+      ];
+      Object.entries(countsByPage)
+        .sort((a, b) => b[1].count - a[1].count)
+        .forEach(([page, info]) => {
+          chips.push(
+            `<button type="button" class="filter-chip ${currentFilter === page ? "active" : ""}" data-page="${page}">${escapeHtml(info.title)} (${info.count})</button>`
+          );
+        });
+      filtersEl.innerHTML = allResults.length ? chips.join("") : "";
+      filtersEl.querySelectorAll(".filter-chip").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          currentFilter = btn.getAttribute("data-page") || "";
+          render();
+        });
+      });
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="content-card"><p>No entries matched <strong>${escapeHtml(q)}</strong>. Try a shorter or broader keyword (e.g., <em>Baharda</em>, <em>Crystallia</em>, <em>Reznor</em>, <em>Syvleth</em>, <em>Janos</em>).</p></div>`;
+        return;
+      }
+
+      container.innerHTML = filtered
+        .map(({ entry, terms }) => {
+          const url = entry.anchor ? `${entry.page}#${entry.anchor}` : entry.page;
+          const snippet = buildSnippet(entry.content, terms, 240);
+          return `
+            <a class="search-result-card" href="${url}">
+              <div class="search-item-meta">
+                <h3>${highlightTerms(entry.title, terms)}</h3>
+                <span class="search-page-badge">${escapeHtml(entry.pageTitle)}</span>
+              </div>
+              ${snippet ? `<p>${highlightTerms(snippet, terms)}</p>` : ""}
+            </a>
+          `;
+        })
+        .join("");
+    }
+
+    pageForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      currentQuery = pageInput.value;
+      currentFilter = "";
+      const newUrl = `search.html?q=${encodeURIComponent(currentQuery.trim())}`;
+      window.history.replaceState(null, "", newUrl);
+      render();
+    });
+
+    pageInput.addEventListener("input", () => {
+      currentQuery = pageInput.value;
+      render();
+    });
+
+    render();
+  }
+
+  /* ---------- Interactive Continent Maps ---------- */
+  function initInteractiveMap() {
+    const mapStage = document.querySelector(".map-stage");
+    if (!mapStage || !window.ATHENDRIA_MAP_DATA) return;
+
+    const { infoText, sectionMap } = window.ATHENDRIA_MAP_DATA;
+    const tooltip = document.getElementById("mapTooltip");
+    const statusEl = document.getElementById("mapStatus");
+
+    function slugify(s) {
+      return String(s || "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "");
+    }
+
+    function findTargetElement(pathId) {
+      const mapped = sectionMap && sectionMap[pathId];
+      if (mapped) {
+        const direct = document.getElementById(mapped);
+        if (direct) return direct;
+        const lower = document.getElementById(mapped.toLowerCase());
+        if (lower) return lower;
+      }
+      // Fallback: match against all headings with IDs by slug
+      const label = (infoText && infoText[pathId]) || pathId;
+      const candidates = [
+        "section-" + slugify(pathId),
+        "section-" + slugify(label),
+        slugify(pathId),
+        slugify(label)
+      ];
+      for (const c of candidates) {
+        const el = document.getElementById(c);
+        if (el) return el;
+      }
+      // Fuzzy substring match on heading text
+      const cleanLabel = label.toLowerCase().trim();
+      const headings = document.querySelectorAll(".main-content h2[id], .main-content h3[id]");
+      for (const h of headings) {
+        const hText = h.textContent.toLowerCase();
+        if (hText.includes(cleanLabel) || cleanLabel.includes(hText.split("(")[0].trim())) {
+          return h;
+        }
+      }
+      return null;
+    }
+
+    mapStage.querySelectorAll("svg path").forEach((path) => {
+      const label = (infoText && infoText[path.id]) || path.id.replace(/[-_]/g, " ");
+      path.addEventListener("mousemove", (e) => {
+        if (!tooltip) return;
+        tooltip.textContent = label;
+        tooltip.style.display = "block";
+        tooltip.style.left = e.clientX + 14 + "px";
+        tooltip.style.top = e.clientY + 14 + "px";
+      });
+      path.addEventListener("mouseleave", () => {
+        if (tooltip) tooltip.style.display = "none";
+      });
+      path.addEventListener("click", () => {
+        const target = findTargetElement(path.id);
+        if (target) {
+          const card = target.closest(".entry-card") || target;
+          card.scrollIntoView({ behavior: "smooth", block: "start" });
+          card.classList.remove("search-target-highlight");
+          void card.offsetWidth;
+          card.classList.add("search-target-highlight");
+          if (statusEl) statusEl.textContent = `Jumped to: ${label}`;
+        } else {
+          if (statusEl) statusEl.textContent = `${label} — no detailed locale entry written yet.`;
+        }
+      });
+    });
+  }
+
+  /* ---------- List Sort & Filter Controls ---------- */
+  function initListControls() {
+    document.querySelectorAll("[data-sort-target]").forEach((btn) => {
+      const targetId = btn.getAttribute("data-sort-target");
+      const list = document.getElementById(targetId);
+      if (!list) return;
+      const originalOrder = Array.from(list.children);
+      let sorted = false;
+
+      btn.addEventListener("click", () => {
+        sorted = !sorted;
+        const items = sorted
+          ? Array.from(list.children).sort((a, b) => {
+              const ha = (a.querySelector("h2, h3") || a).textContent.trim();
+              const hb = (b.querySelector("h2, h3") || b).textContent.trim();
+              return ha.localeCompare(hb);
+            })
+          : originalOrder;
+        items.forEach((item) => list.appendChild(item));
+        btn.textContent = sorted ? "Restore Default Order" : "Sort A–Z";
+      });
+    });
+
+    document.querySelectorAll("[data-filter-target]").forEach((input) => {
+      const targetIds = input.getAttribute("data-filter-target").split(",");
+      input.addEventListener("input", () => {
+        const q = input.value.trim().toLowerCase();
+        targetIds.forEach((id) => {
+          const list = document.getElementById(id.trim());
+          if (!list) return;
+          Array.from(list.children).forEach((item) => {
+            const match = !q || item.textContent.toLowerCase().includes(q);
+            item.style.display = match ? "" : "none";
+          });
+        });
+      });
+    });
+  }
+
+  /* ---------- Image Lightbox ---------- */
+  function initLightbox() {
+    const lb = document.getElementById("imageLightbox");
+    const lbImg = document.getElementById("lightboxImg");
+    const lbCap = document.getElementById("lightboxCaption");
+    if (!lb || !lbImg) return;
+
+    document.querySelectorAll(".entry-card img, .content-card img").forEach((img) => {
+      img.addEventListener("click", () => {
+        lbImg.src = img.src;
+        lbImg.alt = img.alt || "";
+        if (lbCap) lbCap.textContent = img.alt || "";
+        lb.classList.add("open");
+      });
+    });
+
+    lb.addEventListener("click", () => lb.classList.remove("open"));
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") lb.classList.remove("open");
+    });
+  }
+
+  /* ---------- Hash Arrival Highlight ---------- */
+  function initHashHighlight() {
+    function highlightCurrentHash() {
+      if (!window.location.hash) return;
+      const id = decodeURIComponent(window.location.hash.slice(1));
+      const el = document.getElementById(id);
+      if (!el) return;
+      const card = el.closest(".entry-card") || el;
+      card.classList.remove("search-target-highlight");
+      void card.offsetWidth;
+      card.classList.add("search-target-highlight");
+    }
+    window.addEventListener("hashchange", highlightCurrentHash);
+    setTimeout(highlightCurrentHash, 120);
+  }
+
+  /* ---------- Back to Top ---------- */
+  function initBackToTop() {
+    const btn = document.getElementById("backToTop");
+    if (!btn) return;
+    window.addEventListener("scroll", () => {
+      btn.classList.toggle("visible", window.scrollY > 400);
+    }, { passive: true });
+    btn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+
+  document.addEventListener("DOMContentLoaded", () => {
+    initThemeToggle();
+    initMobileNav();
+    initHeaderSearch();
+    initSearchPage();
+    initInteractiveMap();
+    initListControls();
+    initLightbox();
+    initHashHighlight();
+    initBackToTop();
+  });
+})();
