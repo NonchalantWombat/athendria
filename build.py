@@ -247,7 +247,7 @@ def convert_gmbinder_markdown(raw_text: str) -> str:
         alt_m = re.search(r"alt\s*=\s*['\"]([^'\"]*)['\"]", tag_str, flags=re.I)
         src_val = src_m.group(1).strip()
         alt_val = alt_m.group(1).strip() if alt_m else "Campaign illustration"
-        return f'\n<img src="{html.escape(src_val, quote=True)}" alt="{html.escape(alt_val, quote=True)}" loading="lazy" />\n'
+        return f'\n<img class="illustration" src="{html.escape(src_val, quote=True)}" alt="{html.escape(alt_val, quote=True)}" loading="lazy" />\n'
 
     text = re.sub(r"<img\b[^>]*?>", _clean_img, text, flags=re.S | re.I)
 
@@ -506,6 +506,23 @@ def sync_navigation_and_crosslinks():
                         a_tag.string = label
                         bar.append(a_tag)
                         break
+
+        if filename in (
+            "capable_crew_summary.html",
+            "heroes_of_harmstead_summary.html",
+            "greymoore_gang_summary.html",
+        ):
+            main_el = soup.find("main", class_="main-content")
+            if main_el:
+                for img in main_el.find_all("img"):
+                    classes = img.get("class") or []
+                    if "illustration" not in classes:
+                        classes.append("illustration")
+                        img["class"] = classes
+                    if img.has_attr("style"):
+                        del img["style"]
+                    if not img.has_attr("loading"):
+                        img["loading"] = "lazy"
 
         html_path.write_text(str(soup), encoding="utf-8")
 
