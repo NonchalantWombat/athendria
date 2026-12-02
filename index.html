@@ -1,95 +1,91 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Home — Athendria Wiki</title>
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Home — Athendria Wiki</title>
+<link href="assets/style.css" rel="stylesheet"/>
 </head>
 <body>
 <header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">A</span>
-      <span>Athendria</span>
-    </a>
-    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
-      <a class="nav-link active" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a>
-    </nav>
-    <div class="header-actions">
-      <div class="search-box">
-        <form id="globalSearchForm" class="search-form" action="search.html" method="get" role="search">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="globalSearchInput" class="search-input" type="search" name="q" placeholder="Search Athendria…" autocomplete="off" aria-label="Search Athendria wiki">
-          <span class="search-kbd" aria-hidden="true">/</span>
-        </form>
-        <div id="searchDropdown" class="search-dropdown" role="listbox" aria-label="Search suggestions"></div>
-      </div>
-      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
-    </div>
-  </div>
+<div class="header-inner">
+<a class="brand" href="index.html">
+<span class="brand-mark">A</span>
+<span>Athendria</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" id="navToggle">☰</button>
+<nav aria-label="Primary navigation" class="site-nav" id="siteNav"><a class="nav-link active" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a><a class="nav-link" href="heroes_of_harmstead_summary.html">Harmstead</a><a class="nav-link" href="greymoore_gang_summary.html">Greymoore Gang</a></nav>
+<div class="header-actions">
+<div class="search-box">
+<form action="search.html" class="search-form" id="globalSearchForm" method="get" role="search">
+<span aria-hidden="true" class="search-icon">⌕</span>
+<input aria-label="Search Athendria wiki" autocomplete="off" class="search-input" id="globalSearchInput" name="q" placeholder="Search Athendria…" type="search"/>
+<span aria-hidden="true" class="search-kbd">/</span>
+</form>
+<div aria-label="Search suggestions" class="search-dropdown" id="searchDropdown" role="listbox"></div>
+</div>
+<button aria-label="Toggle dark mode" class="theme-toggle" id="themeToggle" type="button">☾</button>
+</div>
+</div>
 </header>
 <div class="page-shell">
-  <aside class="toc-sidebar" aria-label="On this page">
-  <div class="toc-title">On This Page</div>
-  <ul class="toc-list">
-    <li><a href="#the-multiverse">The Multiverse</a></li><li><a href="#festivals">Festivals</a></li>
-  </ul>
+<aside aria-label="On this page" class="toc-sidebar">
+<div class="toc-title">On This Page</div>
+<ul class="toc-list">
+<li><a href="#the-multiverse">The Multiverse</a></li><li><a href="#festivals">Festivals</a></li>
+</ul>
 </aside>
-  <main class="main-content">
-    
-    <section class="page-hero">
-      <div class="page-kicker">Homebrew D&amp;D Setting Compendium</div>
-      <h1>Welcome to Athendria</h1>
-      <p class="page-subtitle">Welcome to the mythic realm of Athendria , where heroes and villains clash, ancient powers awaken, and monsters roam the wilderness…</p>
-      <p style="margin-top:10px;margin-bottom:0;color:var(--text-muted);">This website serves as a reference document, providing descriptions for all relevant locations, places, lore and otherwise for future writing and storytelling endeavors. Read on, and enjoy my labors!</p>
-    </section>
-    
-    <section class="quick-grid" aria-label="Explore Athendria">
-      <a class="quick-card kamuin" href="kamuin.html">
-        <h3>Kamuin (The East)</h3>
-        <p>Well-explored temperate kingdoms, cities, and starting adventures.</p>
-      </a>
-      <a class="quick-card ebrea" href="ebrea.html">
-        <h3>Ebrea (The West)</h3>
-        <p>Wild jungles, volcanic calderas, floating islands, and untamed frontiers.</p>
-      </a>
-      <a class="quick-card ikesh" href="ikesh.html">
-        <h3>Ikesh (The South)</h3>
-        <p>Dreary southern seas, the Reznor Dominion, and ancient Underdark strongholds.</p>
-      </a>
-      <a class="quick-card" href="races_of_athendria.html">
-        <h3>Races &amp; Ancestries</h3>
-        <p>Playable peoples and magical lineages across the realm.</p>
-      </a>
-      <a class="quick-card" href="history_of_athendria.html">
-        <h3>Recorded History</h3>
-        <p>From the Primogenitor and the First Age to the campaigns of the Fourth Age.</p>
-      </a>
-      <a class="quick-card" href="gods_of_athendria.html">
-        <h3>Gods &amp; Deities</h3>
-        <p>The Seven, Neutral, Evil, and Outsider deities of Athendria.</p>
-      </a>
-      <a class="quick-card" href="guilds_of_athendria.html">
-        <h3>Guilds &amp; Kingdoms</h3>
-        <p>Factions, orders, empires, and trading syndicates.</p>
-      </a>
-      <a class="quick-card" href="dragons_of_athendria.html">
-        <h3>Dragons</h3>
-        <p>Legendary wyrms and draconic threats across the three campaigns.</p>
-      </a>
-      <a class="quick-card" href="heroes_of_athendria.html">
-        <h3>Heroes &amp; Campaigns</h3>
-        <p>The Capable Crew, the Gateholders, and the Greymoore Gang.</p>
-      </a>
-      <a class="quick-card" href="capable_crew_summary.html">
-        <h3>Capable Crew Chronicle</h3>
-        <p>Complete travel log, party profiles, and campaign summary.</p>
-      </a>
-    </section>
-    
-    <div class="content-card"><h2 id="the-multiverse">The Multiverse</h2><p>In this D&amp;D-inspired fantasy setting, Athendria is but one planet in a sea of stars, situated in the sweet spot for life between the yellow sun Du and the third planet from its light, Yoria. It has a primary moon, Onia, which circulates Athendria and completes a full lunar cycle once precisely every 44 days (resulting in 7 lunar cycles per year). The secondary moon, Marius, is dim, reddish, and less visible in the night sky, but also completes a similar cycle. In the night sky, the blue gas giant Yoria is visible around half of the year, with its immense size becoming visibly larger than Onia during peak periapsis with Athendria. When this occurs, the tides and weather patterns grow more intense, and as such some denizens of Athendria associate Yoria with the gods of storms and oceans.</p><p>Xophus is too far to be seen by the naked eye, and usually resembles a distant dot in the sky, not unlike a star. Niri is similarly difficult to see in the night sky, due to its diminutive size, and is generally ignored by Athendrians. Du is the source of heat and light in this solar system, and is associated with the Gods of heat, light, growth, and life.</p><p>The Galaxy has been spinning long before sentient life came to dwell upon Athendria, but since it has, the world has exploded in a myriad of waxing and waning civilizations, technologies, eras and cultures. Currently, the calendar year in Athendria is at 1095 Post Cataclysm, and is in the midst of a relatively calm and prosperous era...</p><p>Upon Athendria lie three main continents: Kamuin in the east, Ebrea in the west, and Ikesh to the south. Both the poles have ice caps, but few adventurers ever venture that far into the reaches of the world.</p><p>Kamuin is a well-explored and civilized continent, containing many kingdoms, cities, and villages. It is mostly temperate, with unique and beautiful regions, and represents an excellent starting point for any adventure.</p><p>Ebrea is mostly unexplored, a wild and untamed continent containing dense and dangerous jungles, volcanoes, frozen tundras and blistering deserts. A few bastions of civilization exsist, taking advantage of Ebrea's abundant resources, but they are few and far between.</p><p>Ikesh is a dark and dreary continent in the southern seas, home to several powerful and domineering forces. A dominant civilization of Dark Elves, known as the Reznor Dominion, has often sought to expand its borders, and regularly engages in wars with other, smaller civilizations on the borders of the continent.</p><p>Beyond the Big Three Continents, there are various smaller islands and landmasses which give home to other countries, hidden locales, secret paradises, and more. If you wander in this world, you are certain to find something of interest, be it at the subzero temperatures of the ice caps, the crushing depths of the Vanjan Sea, the bubbling magma pools of Godsgate Mountain, the towering pine tree forests of the Killifyn Wilds, or in the depths of the mines in Grozmirlun, the capitol of the Dwarven Kingdom of Groz.</p><p>The Velkian Calendar: Each Month has 28 days, and there are eleven months in the year, depicted in the following table:</p><div class="table-wrap"><table>
+<main class="main-content">
+<section class="page-hero">
+<div class="page-kicker">Homebrew D&amp;D Setting Compendium</div>
+<h1>Welcome to Athendria</h1>
+<p class="page-subtitle">Welcome to the mythic realm of Athendria , where heroes and villains clash, ancient powers awaken, and monsters roam the wilderness…</p>
+<p style="margin-top:10px;margin-bottom:0;color:var(--text-muted);">This website serves as a reference document, providing descriptions for all relevant locations, places, lore and otherwise for future writing and storytelling endeavors. Read on, and enjoy my labors!</p>
+</section>
+<section aria-label="Explore Athendria" class="quick-grid">
+<a class="quick-card kamuin" href="kamuin.html">
+<h3>Kamuin (The East)</h3>
+<p>Well-explored temperate kingdoms, cities, and starting adventures.</p>
+</a>
+<a class="quick-card ebrea" href="ebrea.html">
+<h3>Ebrea (The West)</h3>
+<p>Wild jungles, volcanic calderas, floating islands, and untamed frontiers.</p>
+</a>
+<a class="quick-card ikesh" href="ikesh.html">
+<h3>Ikesh (The South)</h3>
+<p>Dreary southern seas, the Reznor Dominion, and ancient Underdark strongholds.</p>
+</a>
+<a class="quick-card" href="races_of_athendria.html">
+<h3>Races &amp; Ancestries</h3>
+<p>Playable peoples and magical lineages across the realm.</p>
+</a>
+<a class="quick-card" href="history_of_athendria.html">
+<h3>Recorded History</h3>
+<p>From the Primogenitor and the First Age to the campaigns of the Fourth Age.</p>
+</a>
+<a class="quick-card" href="gods_of_athendria.html">
+<h3>Gods &amp; Deities</h3>
+<p>The Seven, Neutral, Evil, and Outsider deities of Athendria.</p>
+</a>
+<a class="quick-card" href="guilds_of_athendria.html">
+<h3>Guilds &amp; Kingdoms</h3>
+<p>Factions, orders, empires, and trading syndicates.</p>
+</a>
+<a class="quick-card" href="dragons_of_athendria.html">
+<h3>Dragons</h3>
+<p>Legendary wyrms and draconic threats across the three campaigns.</p>
+</a>
+<a class="quick-card" href="heroes_of_athendria.html">
+<h3>Heroes &amp; Campaigns</h3>
+<p>The Capable Crew, the Gateholders, and the Greymoore Gang.</p>
+</a>
+<a class="quick-card" href="capable_crew_summary.html">
+<h3>Capable Crew Chronicle</h3>
+<p>Complete travel log, party profiles, and campaign summary.</p>
+</a>
+<a class="quick-card" href="heroes_of_harmstead_summary.html"><h3>Heroes of Harmstead Chronicle</h3><p>Annals of Adventure for the Gateholders, from Brooksburg to Yoria.</p></a><a class="quick-card" href="greymoore_gang_summary.html"><h3>Greymoore Gang Chronicle</h3><p>The galavanting adventures across Ikesh, the Underdark, and beyond.</p></a></section>
+<div class="content-card"><h2 id="the-multiverse">The Multiverse</h2><p>In this D&amp;D-inspired fantasy setting, Athendria is but one planet in a sea of stars, situated in the sweet spot for life between the yellow sun Du and the third planet from its light, Yoria. It has a primary moon, Onia, which circulates Athendria and completes a full lunar cycle once precisely every 44 days (resulting in 7 lunar cycles per year). The secondary moon, Marius, is dim, reddish, and less visible in the night sky, but also completes a similar cycle. In the night sky, the blue gas giant Yoria is visible around half of the year, with its immense size becoming visibly larger than Onia during peak periapsis with Athendria. When this occurs, the tides and weather patterns grow more intense, and as such some denizens of Athendria associate Yoria with the gods of storms and oceans.</p><p>Xophus is too far to be seen by the naked eye, and usually resembles a distant dot in the sky, not unlike a star. Niri is similarly difficult to see in the night sky, due to its diminutive size, and is generally ignored by Athendrians. Du is the source of heat and light in this solar system, and is associated with the Gods of heat, light, growth, and life.</p><p>The Galaxy has been spinning long before sentient life came to dwell upon Athendria, but since it has, the world has exploded in a myriad of waxing and waning civilizations, technologies, eras and cultures. Currently, the calendar year in Athendria is at 1095 Post Cataclysm, and is in the midst of a relatively calm and prosperous era...</p><p>Upon Athendria lie three main continents: Kamuin in the east, Ebrea in the west, and Ikesh to the south. Both the poles have ice caps, but few adventurers ever venture that far into the reaches of the world.</p><p>Kamuin is a well-explored and civilized continent, containing many kingdoms, cities, and villages. It is mostly temperate, with unique and beautiful regions, and represents an excellent starting point for any adventure.</p><p>Ebrea is mostly unexplored, a wild and untamed continent containing dense and dangerous jungles, volcanoes, frozen tundras and blistering deserts. A few bastions of civilization exsist, taking advantage of Ebrea's abundant resources, but they are few and far between.</p><p>Ikesh is a dark and dreary continent in the southern seas, home to several powerful and domineering forces. A dominant civilization of Dark Elves, known as the Reznor Dominion, has often sought to expand its borders, and regularly engages in wars with other, smaller civilizations on the borders of the continent.</p><p>Beyond the Big Three Continents, there are various smaller islands and landmasses which give home to other countries, hidden locales, secret paradises, and more. If you wander in this world, you are certain to find something of interest, be it at the subzero temperatures of the ice caps, the crushing depths of the Vanjan Sea, the bubbling magma pools of Godsgate Mountain, the towering pine tree forests of the Killifyn Wilds, or in the depths of the mines in Grozmirlun, the capitol of the Dwarven Kingdom of Groz.</p><p>The Velkian Calendar: Each Month has 28 days, and there are eleven months in the year, depicted in the following table:</p><div class="table-wrap"><table>
 <tr>
 <th>Month</th>
 <th>Days</th>
@@ -164,24 +160,19 @@
 </tr>
 </table></div></div>
 <div class="content-card"><h2 id="festivals">Festivals</h2><p>Growth: As the snow and ice begins to melt, celebrants spend the mornings working hard to plant and till the earth. Evenings are spent wearing lavish colors, decorating, and creating flamboyant costumes. Each partier attempts to draws attention to their own appearance, and casks of wine and ale, now aged through the winter, and opened as hedonism reigns supreme.</p><p>Warmth: To evade the summer heat, most activities focus on the outdoors and water-related activities. Across the continent, participants use bodies of water to generate exciting competitions. Many competitive events, focused on endurance, dexterity, and strength take advantage of water to cool the heat, including swimming races, log rolling, and basket weaving. Many early crops and summer harvests are devoured in the process.</p><p>Harvest: A celebration of the coming of fall, and the end of the warm months. This week of festivities is marked by autumnal decorations, bountiful feasting, and traveling troupes of circus performers. It is custom for these entertainers to visit erous cities during the week, sharing their curiosities and performances with the more rural towns. In the larger cities, whole regions are cordoned off to establish permanent fairgrounds where anyone may partake in the festivities.</p><p>Night: An acknowledgement of the closing of the year and the longest nights of the season. Each sunset marks the beginning of celebrations as each person does their part to contribute to bright lights, magical or mundane, to illuminate the long darkness. Festive meals, dependent on the regions, tap into the now brimming stores of food before the long winter settles in. Gift giving is a common tradition, as are acts of charity to help those less fortunate before the winter severity settles.</p></div>
-  </main>
+</main>
 </div>
-
-<div id="imageLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
-  <div class="lightbox-inner">
-    <img id="lightboxImg" src="" alt="">
-    <div id="lightboxCaption" class="lightbox-caption"></div>
-  </div>
+<div aria-label="Image preview" aria-modal="true" class="lightbox" id="imageLightbox" role="dialog">
+<div class="lightbox-inner">
+<img alt="" id="lightboxImg" src=""/>
+<div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
-
-<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
-
+</div>
+<button aria-label="Back to top" class="back-to-top" id="backToTop" title="Back to top" type="button">↑</button>
 <footer class="site-footer">
-  <div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference &middot; <a href="search.html">Full-Site Search</a> &middot; <a href="index.html">Home</a></div>
+<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="search.html">Full-Site Search</a> · <a href="index.html">Home</a></div>
 </footer>
-
 <script src="assets/search-index.js"></script>
-
 <script src="assets/app.js"></script>
 </body>
 </html>

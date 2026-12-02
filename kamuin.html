@@ -1,57 +1,54 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kamuin — Athendria Wiki</title>
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kamuin — Athendria Wiki</title>
+<link href="assets/style.css" rel="stylesheet"/>
 </head>
 <body>
 <header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">A</span>
-      <span>Athendria</span>
-    </a>
-    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
-      <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link active" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a>
-    </nav>
-    <div class="header-actions">
-      <div class="search-box">
-        <form id="globalSearchForm" class="search-form" action="search.html" method="get" role="search">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="globalSearchInput" class="search-input" type="search" name="q" placeholder="Search Athendria…" autocomplete="off" aria-label="Search Athendria wiki">
-          <span class="search-kbd" aria-hidden="true">/</span>
-        </form>
-        <div id="searchDropdown" class="search-dropdown" role="listbox" aria-label="Search suggestions"></div>
-      </div>
-      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
-    </div>
-  </div>
+<div class="header-inner">
+<a class="brand" href="index.html">
+<span class="brand-mark">A</span>
+<span>Athendria</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" id="navToggle">☰</button>
+<nav aria-label="Primary navigation" class="site-nav" id="siteNav"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link active" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a><a class="nav-link" href="heroes_of_harmstead_summary.html">Harmstead</a><a class="nav-link" href="greymoore_gang_summary.html">Greymoore Gang</a></nav>
+<div class="header-actions">
+<div class="search-box">
+<form action="search.html" class="search-form" id="globalSearchForm" method="get" role="search">
+<span aria-hidden="true" class="search-icon">⌕</span>
+<input aria-label="Search Athendria wiki" autocomplete="off" class="search-input" id="globalSearchInput" name="q" placeholder="Search Athendria…" type="search"/>
+<span aria-hidden="true" class="search-kbd">/</span>
+</form>
+<div aria-label="Search suggestions" class="search-dropdown" id="searchDropdown" role="listbox"></div>
+</div>
+<button aria-label="Toggle dark mode" class="theme-toggle" id="themeToggle" type="button">☾</button>
+</div>
+</div>
 </header>
 <div class="page-shell">
-  <aside class="toc-sidebar" aria-label="On this page">
-  <div class="toc-title">On This Page</div>
-  <ul class="toc-list">
-    <li><a href="#interactive-map">Interactive Map</a></li><li><a href="#notable-locales">Notable Locales (43)</a></li><li><a class="toc-sub" href="#section-brightshore">Brightshore (The Glittering City)</a></li><li><a class="toc-sub" href="#section-lutetia">Lutetia</a></li><li><a class="toc-sub" href="#section-frostford">Frostford</a></li><li><a class="toc-sub" href="#section-khenwood">Khenwood</a></li><li><a class="toc-sub" href="#section-urk">Urk</a></li><li><a class="toc-sub" href="#section-avaricity">Avaricity</a></li><li><a class="toc-sub" href="#section-burnsley">Burnsley</a></li><li><a class="toc-sub" href="#section-tortoise-bay">Tortoise Bay</a></li><li><a class="toc-sub" href="#section-flotsam">Flotsam</a></li><li><a class="toc-sub" href="#section-brooksburg">Brooksburg</a></li><li><a class="toc-sub" href="#section-uthorim">Uthorim (Capitol City of the Plutocracy of Uthor)</a></li><li><a class="toc-sub" href="#section-crooked-rock">Crooked Rock</a></li><li><a class="toc-sub" href="#section-grozmirlun">Grozmirlun (Capitol City of the Kingdom of Groz)</a></li><li><a class="toc-sub" href="#section-oakdale">Oakdale</a></li><li><a class="toc-sub" href="#section-freeport">Freeport</a></li><li><a class="toc-sub" href="#section-golden-crossroads">The Golden Crossroads</a></li><li><a class="toc-sub" href="#section-skulldura">Skulldura</a></li><li><a class="toc-sub" href="#section-ruins-of-thamdural">Ruins of Thaumdural</a></li><li><a class="toc-sub" href="#section-shifters-respite">Shifter&#x27;s Respite</a></li><li><a class="toc-sub" href="#section-swarthmore">Swarthmore</a></li><li><a class="toc-sub" href="#section-lubdin">Lubdin</a></li><li><a class="toc-sub" href="#section-modouli">Modouli</a></li><li><a class="toc-sub" href="#section-haunted-expanse">The Haunted Expanse</a></li><li><a class="toc-sub" href="#section-gnomeopolis">Gnomeopolis</a></li><li><a class="toc-sub" href="#section-rimehold">Rimehold</a></li><li><a class="toc-sub" href="#section-killifyn-wilds">Killifyn Wilds</a></li><li><a class="toc-sub" href="#section-lanbour-tundra">Lanbour Tundra</a></li><li><a class="toc-sub" href="#section-the-basalt-sprawl">The Basalt Sprawl</a></li><li><a class="toc-sub" href="#section-the-balmere-plateau">The Balmere Plateau</a></li><li><a class="toc-sub" href="#section-clifftop-castle">Clifftop Castle</a></li><li><a class="toc-sub" href="#section-kelinor-run">Kelinor Run</a></li><li><a class="toc-sub" href="#section-annam-s-spine-mountains">Annam&#x27;s Spine Mountains</a></li><li><a class="toc-sub" href="#section-ironwood-grove">Ironwood Grove</a></li><li><a class="toc-sub" href="#section-attiwich-loch">Attiwich Loch</a></li><li><a class="toc-sub" href="#section-harmstead">Harmstead</a></li><li><a class="toc-sub" href="#section-linmell">Linmell</a></li><li><a class="toc-sub" href="#section-mirstone">Mirstone</a></li><li><a class="toc-sub" href="#section-cuvel-s-slough">Cuvel&#x27;s Slough</a></li><li><a class="toc-sub" href="#section-the-rushing-channel">The Rushing Channel</a></li><li><a class="toc-sub" href="#section-dun-thurim">Dun Thurim</a></li><li><a class="toc-sub" href="#section-the-citadel-of-1000-pearls">The Citadel of 1000 Pearls</a></li><li><a class="toc-sub" href="#section-stillwood">Stillwood Arboretum</a></li><li><a class="toc-sub" href="#section-dworroubo">Dworroubo</a></li>
-  </ul>
+<aside aria-label="On this page" class="toc-sidebar">
+<div class="toc-title">On This Page</div>
+<ul class="toc-list">
+<li><a href="#interactive-map">Interactive Map</a></li><li><a href="#notable-locales">Notable Locales (43)</a></li><li><a class="toc-sub" href="#section-brightshore">Brightshore (The Glittering City)</a></li><li><a class="toc-sub" href="#section-lutetia">Lutetia</a></li><li><a class="toc-sub" href="#section-frostford">Frostford</a></li><li><a class="toc-sub" href="#section-khenwood">Khenwood</a></li><li><a class="toc-sub" href="#section-urk">Urk</a></li><li><a class="toc-sub" href="#section-avaricity">Avaricity</a></li><li><a class="toc-sub" href="#section-burnsley">Burnsley</a></li><li><a class="toc-sub" href="#section-tortoise-bay">Tortoise Bay</a></li><li><a class="toc-sub" href="#section-flotsam">Flotsam</a></li><li><a class="toc-sub" href="#section-brooksburg">Brooksburg</a></li><li><a class="toc-sub" href="#section-uthorim">Uthorim (Capitol City of the Plutocracy of Uthor)</a></li><li><a class="toc-sub" href="#section-crooked-rock">Crooked Rock</a></li><li><a class="toc-sub" href="#section-grozmirlun">Grozmirlun (Capitol City of the Kingdom of Groz)</a></li><li><a class="toc-sub" href="#section-oakdale">Oakdale</a></li><li><a class="toc-sub" href="#section-freeport">Freeport</a></li><li><a class="toc-sub" href="#section-golden-crossroads">The Golden Crossroads</a></li><li><a class="toc-sub" href="#section-skulldura">Skulldura</a></li><li><a class="toc-sub" href="#section-ruins-of-thamdural">Ruins of Thaumdural</a></li><li><a class="toc-sub" href="#section-shifters-respite">Shifter's Respite</a></li><li><a class="toc-sub" href="#section-swarthmore">Swarthmore</a></li><li><a class="toc-sub" href="#section-lubdin">Lubdin</a></li><li><a class="toc-sub" href="#section-modouli">Modouli</a></li><li><a class="toc-sub" href="#section-haunted-expanse">The Haunted Expanse</a></li><li><a class="toc-sub" href="#section-gnomeopolis">Gnomeopolis</a></li><li><a class="toc-sub" href="#section-rimehold">Rimehold</a></li><li><a class="toc-sub" href="#section-killifyn-wilds">Killifyn Wilds</a></li><li><a class="toc-sub" href="#section-lanbour-tundra">Lanbour Tundra</a></li><li><a class="toc-sub" href="#section-the-basalt-sprawl">The Basalt Sprawl</a></li><li><a class="toc-sub" href="#section-the-balmere-plateau">The Balmere Plateau</a></li><li><a class="toc-sub" href="#section-clifftop-castle">Clifftop Castle</a></li><li><a class="toc-sub" href="#section-kelinor-run">Kelinor Run</a></li><li><a class="toc-sub" href="#section-annam-s-spine-mountains">Annam's Spine Mountains</a></li><li><a class="toc-sub" href="#section-ironwood-grove">Ironwood Grove</a></li><li><a class="toc-sub" href="#section-attiwich-loch">Attiwich Loch</a></li><li><a class="toc-sub" href="#section-harmstead">Harmstead</a></li><li><a class="toc-sub" href="#section-linmell">Linmell</a></li><li><a class="toc-sub" href="#section-mirstone">Mirstone</a></li><li><a class="toc-sub" href="#section-cuvel-s-slough">Cuvel's Slough</a></li><li><a class="toc-sub" href="#section-the-rushing-channel">The Rushing Channel</a></li><li><a class="toc-sub" href="#section-dun-thurim">Dun Thurim</a></li><li><a class="toc-sub" href="#section-the-citadel-of-1000-pearls">The Citadel of 1000 Pearls</a></li><li><a class="toc-sub" href="#section-stillwood">Stillwood Arboretum</a></li><li><a class="toc-sub" href="#section-dworroubo">Dworroubo</a></li>
+</ul>
 </aside>
-  <main class="main-content">
-    
-    <section class="page-hero theme-kamuin">
-      <div class="page-kicker">The Eastern Continent</div>
-      <h1>The Continent of Kamuin (The East)</h1>
-    </section>
-    
-        <section id="interactive-map" class="map-card">
-          <div class="map-toolbar">
-            <span>Hover over any highlighted region to preview its name; click to jump to its lore entry.</span>
-            <span id="mapStatus" class="map-status"></span>
-          </div>
-          <div class="map-stage">
-            <img alt="Background Image" height="900" src="https://i.postimg.cc/hvYmb8HT/Kamuin-No-Text.jpg" width="900"/>
-            <svg height="900" id="svg2" inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20)" sodipodi:docname="Kamuin No Text.svg" version="1.1" viewbox="0 0 1000 1000" width="900" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg">
+<main class="main-content">
+<section class="page-hero theme-kamuin">
+<div class="page-kicker">The Eastern Continent</div>
+<h1>The Continent of Kamuin (The East)</h1>
+</section>
+<section class="map-card" id="interactive-map">
+<div class="map-toolbar">
+<span>Hover over any highlighted region to preview its name; click to jump to its lore entry.</span>
+<span class="map-status" id="mapStatus"></span>
+</div>
+<div class="map-stage">
+<img alt="Background Image" height="900" src="https://i.postimg.cc/hvYmb8HT/Kamuin-No-Text.jpg" width="900"/>
+<svg height="900" id="svg2" inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20)" sodipodi:docname="Kamuin No Text.svg" version="1.1" viewbox="0 0 1000 1000" width="900" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg">
 <defs id="defs6"></defs>
 <sodipodi:namedview bordercolor="#eeeeee" borderopacity="1" id="namedview4" inkscape:current-layer="g8" inkscape:cx="401.89152" inkscape:cy="512.26704" inkscape:pagecheckerboard="0" inkscape:pageopacity="0" inkscape:pageshadow="0" inkscape:window-height="1369" inkscape:window-maximized="1" inkscape:window-width="3440" inkscape:window-x="-8" inkscape:window-y="-8" inkscape:zoom="1.1234375" pagecolor="#505050" showgrid="false"></sodipodi:namedview>
 <g id="g8" inkscape:groupmode="layer" inkscape:label="Image">
@@ -98,20 +95,19 @@
 <path d="m 691.86383,410.13813 28.22551,-0.0529 0.37563,-18.71139 -8.21008,-14.6414 -6.65392,11.20569 -6.38563,-11.15283 -7.94178,14.58854 z" id="ilmanthyr" sodipodi:nodetypes="cccccccc" style="stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"></path>
 </g>
 </svg>
-          </div>
-          <div id="mapTooltip" class="map-tooltip"></div>
-        </section>
-        
-    <section id="notable-locales">
-      <div class="section-heading-bar">
-        <h2>Notable Locales of Kamuin</h2>
-      </div>
-      <div class="list-controls">
-        <input class="filter-input" type="search" placeholder="Filter Kamuin locales…" data-filter-target="locationList" aria-label="Filter locales">
-        <button class="btn" type="button" data-sort-target="locationList">Sort A–Z</button>
-      </div>
-      <ul id="locationList" class="entry-list">
-        <li class="entry-card">
+</div>
+<div class="map-tooltip" id="mapTooltip"></div>
+</section>
+<section id="notable-locales">
+<div class="section-heading-bar">
+<h2>Notable Locales of Kamuin</h2>
+</div>
+<div class="list-controls">
+<input aria-label="Filter locales" class="filter-input" data-filter-target="locationList" placeholder="Filter Kamuin locales…" type="search"/>
+<button class="btn" data-sort-target="locationList" type="button">Sort A–Z</button>
+</div>
+<ul class="entry-list" id="locationList">
+<li class="entry-card">
 <h2 id="section-brightshore">Brightshore (The Glittering City)</h2>
 <img alt="Brightshore" loading="lazy" src="https://i.postimg.cc/HxC5HS7s/Brightshore.png"/>
 <p> West of Lutetia, this trading hub is the continent’s main point for intercontinental trade across the Vanjan Sea. It is so named because of its glittering rivers, flow of wealth, and erous lighthouses. Most of the region’s goods flow through this port, or come up from Modouli. Second only to Lutetia in prosperity, the various islands of Brightshore are separated by the Frostfall river as it turns into a delta and meets the ocean. There are beautiful villas in the wealthy district, home to many of the trade barons who oversee sea and river trade routes. The southern regions are a picture of abject poverty, as many of the poor sailors and their families struggle to get by. The small island Ladentree sports a discount inn called the Happy Hag. The docks are always bustling, any time of day, as trade deals and passage to distant lands are a must.</p>
@@ -413,25 +409,20 @@
 <img alt="Attiwich Loch" loading="lazy" src="https://i.postimg.cc/mZYjc9b5/Attiwich-Loch.png"/>
 <p>This massive inland freshwater lake breaks the monotony of the rolling Crast Hills, and provides a source of sustenance to most of the inhabitants of the region. Much of the wildlife ecology is based around this body of water. There are rumors of creatures that live in its depths, and many fisherman in the region love to share tales of the Beast, a nameless, amorphous creature that seems to have lived in the Loch for hundreds of years. Most of the wildlife in the Crast Hills has developed asynchronously with the rest of the region, and is generally more aggressive and dangerous to travelers. Orcs have made many of the cave systems their home here, and do not hesitate to slaughter passerby or rival groups of orcs. The easternmost groups bother Swarthmore regularly.</p>
 </li><li class="entry-card"><h2 id="section-harmstead">Harmstead</h2></li><li class="entry-card"><h2 id="section-linmell">Linmell</h2></li><li class="entry-card"><h2 id="section-mirstone">Mirstone</h2></li><li class="entry-card"><h2 id="section-cuvel-s-slough">Cuvel's Slough</h2><img alt="Cuvel" loading="lazy" s="" slough'="" src="https://i.postimg.cc/rp50hSY6/Cuvel-s-Slough.png"/></li><li class="entry-card"><h2 id="section-the-rushing-channel">The Rushing Channel</h2></li><li class="entry-card"><h2 id="section-dun-thurim">Dun Thurim</h2><img alt="Dun Thurim" loading="lazy" src="https://i.postimg.cc/Zn5WKXYZ/Dun-Thurim.webp"/></li><li class="entry-card"><h2 id="section-the-citadel-of-1000-pearls">The Citadel of 1000 Pearls</h2></li><li class="entry-card"><h2 id="section-stillwood">Stillwood Arboretum</h2><img alt="Stillwood Arboretum" loading="lazy" src="https://i.postimg.cc/4yjWTDV2/Stillwood-Arboretum.png"/></li><li class="entry-card"><h2 id="section-dworroubo">Dworroubo</h2><img alt="Dworroubo" loading="lazy" src="https://i.postimg.cc/mZpDyX2z/Dworroubo.png"/></li>
-      </ul>
-    </section>
-    
-  </main>
+</ul>
+</section>
+</main>
 </div>
-
-<div id="imageLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
-  <div class="lightbox-inner">
-    <img id="lightboxImg" src="" alt="">
-    <div id="lightboxCaption" class="lightbox-caption"></div>
-  </div>
+<div aria-label="Image preview" aria-modal="true" class="lightbox" id="imageLightbox" role="dialog">
+<div class="lightbox-inner">
+<img alt="" id="lightboxImg" src=""/>
+<div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
-
-<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
-
+</div>
+<button aria-label="Back to top" class="back-to-top" id="backToTop" title="Back to top" type="button">↑</button>
 <footer class="site-footer">
-  <div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference &middot; <a href="search.html">Full-Site Search</a> &middot; <a href="index.html">Home</a></div>
+<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="search.html">Full-Site Search</a> · <a href="index.html">Home</a></div>
 </footer>
-
 <script src="assets/search-index.js"></script>
 <script>
 window.ATHENDRIA_MAP_DATA = {

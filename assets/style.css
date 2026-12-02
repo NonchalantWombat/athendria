@@ -762,6 +762,68 @@ mark {
   margin-bottom: 0.4em;
 }
 
+.content-card blockquote,
+.descriptive-box {
+  margin: 16px 0;
+  padding: 14px 18px;
+  border-left: 4px solid var(--accent);
+  background: var(--surface-alt);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  color: var(--text);
+}
+
+.content-card blockquote p:last-child,
+.descriptive-box p:last-child {
+  margin-bottom: 0;
+}
+
+.chapter-subtitle {
+  font-style: italic;
+  color: var(--text-muted);
+  margin-top: -0.25em;
+  margin-bottom: 1.2em;
+  font-size: 1.02rem;
+}
+
+.level-up-banner {
+  text-align: center;
+  margin: 22px 0;
+  padding: 10px 16px;
+  border: 1px solid var(--accent);
+  background: var(--accent-soft);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--heading);
+  letter-spacing: 0.04em;
+}
+
+.page-anchor {
+  display: block;
+  height: 0;
+  overflow: hidden;
+}
+
+.chronicle-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  background: var(--accent-soft);
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.chronicle-link:hover {
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+}
+
 .section-heading-bar {
   display: flex;
   align-items: center;

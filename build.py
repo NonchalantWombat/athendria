@@ -1,18 +1,17 @@
 """
-Athendria.info Fresh Implementation Generator
-Reads the original HTML pages from ../Athendria.info and generates a clean,
-modern, searchable, static HTML wiki with preserved links, maps, and lore.
+Athendria Wiki Standalone Updater & Chronicle Builder
+Builds GM Binder campaign chronicles from sources/, syncs site-wide navigation
+and cross-links across all HTML pages, and regenerates assets/search-index.js.
 """
 
 import html
 import json
 import re
-import shutil
 from pathlib import Path
-from bs4 import BeautifulSoup, NavigableString, Tag
+from bs4 import BeautifulSoup, Tag
 
-SRC_DIR = Path(r"C:\Users\nbira\Documents\Antigravity_Projects\Athendria.info")
-OUT_DIR = Path(r"C:\Users\nbira\Documents\Antigravity_Projects\Athendria_Rebuilt")
+OUT_DIR = Path(__file__).resolve().parent
+SOURCES_DIR = OUT_DIR / "sources"
 
 NAV_ITEMS = [
     ("index.html", "Home", ""),
@@ -26,9 +25,25 @@ NAV_ITEMS = [
     ("dragons_of_athendria.html", "Dragons", ""),
     ("heroes_of_athendria.html", "Heroes", ""),
     ("capable_crew_summary.html", "Capable Crew", ""),
+    ("heroes_of_harmstead_summary.html", "Harmstead", ""),
+    ("greymoore_gang_summary.html", "Greymoore Gang", ""),
 ]
 
-SEARCH_INDEX = []
+PAGE_TITLES = {
+    "index.html": "Home",
+    "ikesh.html": "Ikesh",
+    "kamuin.html": "Kamuin",
+    "ebrea.html": "Ebrea",
+    "races_of_athendria.html": "Races & Ancestries",
+    "history_of_athendria.html": "Recorded History",
+    "gods_of_athendria.html": "Gods & Deities",
+    "guilds_of_athendria.html": "Guilds & Kingdoms",
+    "dragons_of_athendria.html": "Dragons",
+    "heroes_of_athendria.html": "Heroes",
+    "capable_crew_summary.html": "Capable Crew Summary",
+    "heroes_of_harmstead_summary.html": "Heroes of Harmstead Summary",
+    "greymoore_gang_summary.html": "Greymoore Gang Summary",
+}
 
 
 def slugify(text: str) -> str:
@@ -50,21 +65,7 @@ def clean_whitespace(text: str) -> str:
     return re.sub(r"\s+", " ", text or "").strip()
 
 
-def add_search_entry(page: str, page_title: str, title: str, anchor: str, content: str):
-    clean_title = clean_whitespace(title)
-    clean_content = clean_whitespace(content)
-    if not clean_title and not clean_content:
-        return
-    SEARCH_INDEX.append({
-        "page": page,
-        "pageTitle": page_title,
-        "title": clean_title or page_title,
-        "anchor": anchor or "",
-        "content": clean_content[:3000],
-    })
-
-
-def render_header(active_page: str) -> str:
+def render_nav_links(active_page: str) -> str:
     links_html = []
     for href, label, dot_cls in NAV_ITEMS:
         active = " active" if href == active_page else ""
@@ -72,6 +73,10 @@ def render_header(active_page: str) -> str:
         links_html.append(
             f'<a class="nav-link{active}" href="{href}">{dot}{html.escape(label)}</a>'
         )
+    return "".join(links_html)
+
+
+def render_header(active_page: str) -> str:
     return f"""<header class="site-header">
   <div class="header-inner">
     <a class="brand" href="index.html">
@@ -80,7 +85,7 @@ def render_header(active_page: str) -> str:
     </a>
     <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
     <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
-      {''.join(links_html)}
+      {render_nav_links(active_page)}
     </nav>
     <div class="header-actions">
       <div class="search-box">
@@ -167,49 +172,6 @@ def strip_inline_image_widths(soup_fragment: Tag):
             img["loading"] = "lazy"
 
 
-def extract_heading_and_hoist_images(li: Tag, used_ids: set, fallback_prefix: str = "section"):
-    """
-    Many original <li> items put <img ...> inside <h2>Name<br><img ...></h2>.
-    Cleanly extract the heading text, keep its id (fixing typos like '='),
-    and move any nested <img> elements right after the <h2>.
-    """
-    h = li.find(["h2", "h3"], recursive=False)
-    if not h:
-        return None, None
-
-    nested_imgs = h.find_all("img")
-    for img in nested_imgs:
-        img.extract()
-    for br in h.find_all("br"):
-        br.decompose()
-
-    heading_text = clean_whitespace(h.get_text(" ", strip=True))
-    existing_id = h.get("id", "")
-    if existing_id:
-        # Fix known typo in ebrea.html
-        if existing_id == "section-iowanas=oasis":
-            existing_id = "section-iouns-oasis"
-        hid = existing_id
-        used_ids.add(hid)
-    else:
-        hid = unique_id(f"{fallback_prefix}-{slugify(heading_text)}", used_ids)
-
-    h["id"] = hid
-    h.clear()
-    h.append(heading_text)
-
-    # Re-insert extracted images right after h
-    insert_after = h
-    for img in nested_imgs:
-        if img.has_attr("style"):
-            del img["style"]
-        img["loading"] = "lazy"
-        insert_after.insert_after(img)
-        insert_after = img
-
-    return hid, heading_text
-
-
 def wrap_tables(container: Tag, soup: BeautifulSoup):
     for tbl in container.find_all("table"):
         if tbl.parent and "table-wrap" in (tbl.parent.get("class") or []):
@@ -218,538 +180,245 @@ def wrap_tables(container: Tag, soup: BeautifulSoup):
         tbl.wrap(wrapper)
 
 
-def build_index():
-    src = (SRC_DIR / "index.html").read_text(encoding="utf-8", errors="replace")
-    soup = BeautifulSoup(src, "html.parser")
-    body = soup.body
-    if body.header:
-        body.header.decompose()
+def format_inline_markdown(text: str) -> str:
+    """Convert inline markdown (links, bold, italic, code) while preserving safe inline HTML."""
+    text = re.sub(r"\s*</?br\s*/?>\s*", " ", text, flags=re.I)
 
-    h1s = body.find_all("h1")
-    lead_1 = clean_whitespace(h1s[0].get_text(" ")) if len(h1s) > 0 else "Welcome to Athendria"
-    lead_2 = clean_whitespace(h1s[1].get_text(" ")) if len(h1s) > 1 else ""
-    for h1 in h1s:
-        h1.decompose()
+    placeholders = []
 
-    used_ids = set()
-    toc = []
+    def _stash(match):
+        placeholders.append(match.group(0))
+        return f"\x00TAG{len(placeholders) - 1}\x00"
 
-    # Group remaining body children into sections by <h2>
-    sections = []
-    current_title = "Overview"
-    current_nodes = []
-    for child in list(body.children):
-        if isinstance(child, NavigableString) and not str(child).strip():
+    text = re.sub(r"<[^>]+>", _stash, text)
+
+    def _link(m):
+        label = m.group(1)
+        href = m.group(2).strip()
+        target = ' target="_blank" rel="noopener"' if href.startswith(("http://", "https://")) else ""
+        return f'<a href="{html.escape(href, quote=True)}"{target}>{label}</a>'
+
+    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", _link, text)
+
+    text = re.sub(r"\*\*\*(.+?)\*\*\*", r"<strong><em>\1</em></strong>", text)
+    text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
+    text = re.sub(r"(?<!\*)\*(?!\s)(.+?)(?<!\s)\*(?!\*)", r"<em>\1</em>", text)
+    text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
+
+    for idx, tag_html in enumerate(placeholders):
+        text = text.replace(f"\x00TAG{idx}\x00", tag_html)
+
+    return text
+
+
+def convert_gmbinder_markdown(raw_text: str) -> str:
+    """Convert a GM Binder Markdown document into clean semantic HTML."""
+    text = raw_text.replace("\r\n", "\n").replace("\r", "\n")
+
+    # Strip <style> blocks and markdown comments
+    text = re.sub(r"<style[^>]*>.*?</style>", "", text, flags=re.S | re.I)
+    text = re.sub(r"^\s*\[//\]:\s*<>.*$", "", text, flags=re.M)
+
+    # Remove GM Binder footnotes, cover diamonds, and empty spacer divs
+    text = re.sub(r"<div\s+class=['\"]footnote['\"][^>]*>.*?</div>", "", text, flags=re.S | re.I)
+    text = re.sub(r"<div\s+class=['\"]cover-diamond['\"][^>]*>\s*</div>", "", text, flags=re.S | re.I)
+    text = re.sub(r"<div\s+style=['\"]margin-top:[^'\"]*['\"][^>]*>\s*</div>", "", text, flags=re.S | re.I)
+    text = re.sub(r"<div>\s*&nbsp;\s*</div>", "", text, flags=re.S | re.I)
+
+    # Convert cover-header and cover-footer divs
+    def _cover_header(m):
+        inner = re.sub(r"\s*</?br\s*/?>\s*", " ", m.group(1), flags=re.I)
+        return f"\n# {clean_whitespace(inner)}\n"
+
+    text = re.sub(r"<div\s+class=['\"]cover-header['\"][^>]*>(.*?)</div>", _cover_header, text, flags=re.S | re.I)
+
+    def _cover_footer(m):
+        inner = clean_whitespace(re.sub(r"\s*</?br\s*/?>\s*", " ", m.group(1), flags=re.I))
+        return f'\n<p class="chapter-subtitle">{inner}</p>\n'
+
+    text = re.sub(r"<div\s+class=['\"]cover-footer['\"][^>]*>(.*?)</div>", _cover_footer, text, flags=re.S | re.I)
+
+    # Collapse multi-line <img ...> tags and strip absolute positioning styles
+    def _clean_img(m):
+        tag_str = m.group(0)
+        src_m = re.search(r"src\s*=\s*['\"]([^'\"]+)['\"]", tag_str, flags=re.I)
+        if not src_m:
+            return ""
+        alt_m = re.search(r"alt\s*=\s*['\"]([^'\"]*)['\"]", tag_str, flags=re.I)
+        src_val = src_m.group(1).strip()
+        alt_val = alt_m.group(1).strip() if alt_m else "Campaign illustration"
+        return f'\n<img src="{html.escape(src_val, quote=True)}" alt="{html.escape(alt_val, quote=True)}" loading="lazy" />\n'
+
+    text = re.sub(r"<img\b[^>]*?>", _clean_img, text, flags=re.S | re.I)
+
+    # Mark descriptive boxes; strip layout wrapper divs
+    text = re.sub(r"<div\s+class=['\"]descriptive['\"][^>]*>", "\n@@DESC_OPEN@@\n", text, flags=re.I)
+    text = re.sub(r"<div\b[^>]*>", "\n", text, flags=re.I)
+    text = re.sub(r"</div>", "\n@@DIV_CLOSE@@\n", text, flags=re.I)
+
+    # Remove column breaks
+    text = re.sub(r"^\s*\\columnbreak\s*$", "", text, flags=re.M)
+
+    lines = text.split("\n")
+    out = []
+    page_num = 1
+    out.append('<span id="p1" class="page-anchor"></span>')
+
+    in_ul = False
+    in_ol = False
+    in_quote = False
+    in_desc = False
+    para_buf = []
+
+    def flush_para():
+        nonlocal para_buf
+        if para_buf:
+            joined = " ".join(para_buf).strip()
+            if joined:
+                out.append(f"<p>{format_inline_markdown(joined)}</p>")
+            para_buf = []
+
+    def close_lists():
+        nonlocal in_ul, in_ol
+        if in_ul:
+            out.append("</ul>")
+            in_ul = False
+        if in_ol:
+            out.append("</ol>")
+            in_ol = False
+
+    def close_quote():
+        nonlocal in_quote
+        if in_quote:
+            out.append("</blockquote>")
+            in_quote = False
+
+    for raw_line in lines:
+        line = raw_line.strip()
+
+        if not line:
+            flush_para()
+            close_lists()
+            close_quote()
             continue
-        if isinstance(child, Tag) and child.name == "h2":
-            if current_nodes:
-                sections.append((current_title, current_nodes))
-            current_title = clean_whitespace(child.get_text(" ")).rstrip(":")
-            current_nodes = []
+
+        if re.match(r"^\\pagebreak(Num)?$", line):
+            flush_para()
+            close_lists()
+            close_quote()
+            page_num += 1
+            out.append(f'<span id="p{page_num}" class="page-anchor"></span>')
+            continue
+
+        if line == "@@DESC_OPEN@@":
+            flush_para()
+            close_lists()
+            close_quote()
+            if not in_desc:
+                out.append('<div class="descriptive-box">')
+                in_desc = True
+            continue
+
+        if line == "@@DIV_CLOSE@@":
+            flush_para()
+            close_lists()
+            close_quote()
+            if in_desc:
+                out.append("</div>")
+                in_desc = False
+            continue
+
+        if line.startswith(("<img ", '<p class="chapter-subtitle">')):
+            flush_para()
+            close_lists()
+            close_quote()
+            out.append(line)
+            continue
+
+        if re.match(r"^([-*_])\1{2,}$", line):
+            flush_para()
+            close_lists()
+            close_quote()
+            out.append("<hr>")
+            continue
+
+        h_m = re.match(r"^(#{1,6})\s+(.+)$", line)
+        if h_m:
+            flush_para()
+            close_lists()
+            close_quote()
+            level = len(h_m.group(1))
+            content = h_m.group(2).strip()
+            plain = re.sub(r"[*_`]", "", content).strip()
+            if re.match(r"^LEVEL(ED)?\s+UP\b", plain, flags=re.I):
+                out.append(f'<div class="level-up-banner">{html.escape(plain)}</div>')
+            else:
+                out.append(f"<h{level}>{format_inline_markdown(content)}</h{level}>")
+            continue
+
+        if line.startswith(">"):
+            flush_para()
+            close_lists()
+            if not in_quote:
+                out.append("<blockquote>")
+                in_quote = True
+            q_text = line.lstrip(">").strip()
+            if q_text:
+                out.append(f"<p>{format_inline_markdown(q_text)}</p>")
+            continue
         else:
-            current_nodes.append(child)
-    if current_nodes:
-        sections.append((current_title, current_nodes))
+            close_quote()
 
-    quick_cards = """
-    <section class="quick-grid" aria-label="Explore Athendria">
-      <a class="quick-card kamuin" href="kamuin.html">
-        <h3>Kamuin (The East)</h3>
-        <p>Well-explored temperate kingdoms, cities, and starting adventures.</p>
-      </a>
-      <a class="quick-card ebrea" href="ebrea.html">
-        <h3>Ebrea (The West)</h3>
-        <p>Wild jungles, volcanic calderas, floating islands, and untamed frontiers.</p>
-      </a>
-      <a class="quick-card ikesh" href="ikesh.html">
-        <h3>Ikesh (The South)</h3>
-        <p>Dreary southern seas, the Reznor Dominion, and ancient Underdark strongholds.</p>
-      </a>
-      <a class="quick-card" href="races_of_athendria.html">
-        <h3>Races &amp; Ancestries</h3>
-        <p>Playable peoples and magical lineages across the realm.</p>
-      </a>
-      <a class="quick-card" href="history_of_athendria.html">
-        <h3>Recorded History</h3>
-        <p>From the Primogenitor and the First Age to the campaigns of the Fourth Age.</p>
-      </a>
-      <a class="quick-card" href="gods_of_athendria.html">
-        <h3>Gods &amp; Deities</h3>
-        <p>The Seven, Neutral, Evil, and Outsider deities of Athendria.</p>
-      </a>
-      <a class="quick-card" href="guilds_of_athendria.html">
-        <h3>Guilds &amp; Kingdoms</h3>
-        <p>Factions, orders, empires, and trading syndicates.</p>
-      </a>
-      <a class="quick-card" href="dragons_of_athendria.html">
-        <h3>Dragons</h3>
-        <p>Legendary wyrms and draconic threats across the three campaigns.</p>
-      </a>
-      <a class="quick-card" href="heroes_of_athendria.html">
-        <h3>Heroes &amp; Campaigns</h3>
-        <p>The Capable Crew, the Gateholders, and the Greymoore Gang.</p>
-      </a>
-      <a class="quick-card" href="capable_crew_summary.html">
-        <h3>Capable Crew Chronicle</h3>
-        <p>Complete travel log, party profiles, and campaign summary.</p>
-      </a>
-    </section>
-    """
-
-    cards_html = []
-    for sec_title, nodes in sections:
-        sec_id = unique_id(slugify(sec_title), used_ids)
-        toc.append((sec_id, sec_title, False))
-        frag = BeautifulSoup('<div class="content-card"></div>', "html.parser").div
-        h2 = soup.new_tag("h2", id=sec_id)
-        h2.string = sec_title
-        frag.append(h2)
-        for n in nodes:
-            frag.append(n)
-        wrap_tables(frag, soup)
-        strip_inline_image_widths(frag)
-        cards_html.append(str(frag))
-        add_search_entry("index.html", "Home", sec_title, sec_id, frag.get_text(" ", strip=True))
-
-    hero = f"""
-    <section class="page-hero">
-      <div class="page-kicker">Homebrew D&amp;D Setting Compendium</div>
-      <h1>Welcome to Athendria</h1>
-      <p class="page-subtitle">{html.escape(lead_1)}</p>
-      {f'<p style="margin-top:10px;margin-bottom:0;color:var(--text-muted);">{html.escape(lead_2)}</p>' if lead_2 else ''}
-    </section>
-    {quick_cards}
-    """
-
-    out = render_page("index.html", "Home", hero + "\n".join(cards_html), toc)
-    (OUT_DIR / "index.html").write_text(out, encoding="utf-8")
-
-
-def build_continent_page(filename: str, page_title: str, theme_cls: str, kicker: str):
-    raw = (SRC_DIR / filename).read_text(encoding="utf-8", errors="replace")
-    soup = BeautifulSoup(raw, "html.parser")
-    body = soup.body
-
-    # Extract infoText and sectionMap JS objects before stripping scripts
-    m_info = re.search(r"const infoText\s*=\s*(\{.*?\});", raw, re.S)
-    m_sec = re.search(r"const sectionMap\s*=\s*(\{.*?\});", raw, re.S)
-    info_js = m_info.group(1) if m_info else "{}"
-    sec_js = m_sec.group(1) if m_sec else "{}"
-
-    # Extract interactive map container (img + svg)
-    img_container = body.find("div", class_="image-container")
-    map_img_html = ""
-    map_svg_html = ""
-    if img_container:
-        m_img = img_container.find("img")
-        m_svg = img_container.find("svg")
-        if m_img:
-            map_img_html = str(m_img)
-        if m_svg:
-            map_svg_html = str(m_svg)
-
-    # Extract page H1
-    h1 = body.find("h1")
-    hero_title = clean_whitespace(h1.get_text(" ")) if h1 else page_title
-
-    # Extract intro paragraphs between script/map and Notable Locales heading
-    intro_ps = []
-    loc_list = body.find("ul", id="locationList")
-    if loc_list:
-        for sib in loc_list.find_all_previous("p"):
-            if sib.find_parent("ul") or sib.find_parent("header"):
-                continue
-            intro_ps.insert(0, str(sib))
-
-    used_ids = set()
-    toc = []
-
-    map_section_html = ""
-    if map_img_html and map_svg_html:
-        toc.append(("interactive-map", "Interactive Map", False))
-        map_section_html = f"""
-        <section id="interactive-map" class="map-card">
-          <div class="map-toolbar">
-            <span>Hover over any highlighted region to preview its name; click to jump to its lore entry.</span>
-            <span id="mapStatus" class="map-status"></span>
-          </div>
-          <div class="map-stage">
-            {map_img_html}
-            {map_svg_html}
-          </div>
-          <div id="mapTooltip" class="map-tooltip"></div>
-        </section>
-        """
-
-    intro_html = ""
-    if intro_ps:
-        toc.append(("continent-overview", "Overview", False))
-        intro_html = f"""
-        <section id="continent-overview" class="content-card">
-          <h2>Overview</h2>
-          {''.join(intro_ps)}
-        </section>
-        """
-        intro_text = BeautifulSoup("".join(intro_ps), "html.parser").get_text(" ", strip=True)
-        add_search_entry(filename, page_title, f"{page_title} Overview", "continent-overview", intro_text)
-
-    entries_html = []
-    if loc_list:
-        toc.append(("notable-locales", f"Notable Locales ({len(loc_list.find_all('li', recursive=False))})", False))
-        for li in loc_list.find_all("li", recursive=False):
-            hid, htext = extract_heading_and_hoist_images(li, used_ids, fallback_prefix="section")
-            strip_inline_image_widths(li)
-            li["class"] = "entry-card"
-            entries_html.append(str(li))
-            if hid and htext:
-                toc.append((hid, htext, True))
-                add_search_entry(filename, page_title, htext, hid, li.get_text(" ", strip=True))
-
-    hero = f"""
-    <section class="page-hero {theme_cls}">
-      <div class="page-kicker">{html.escape(kicker)}</div>
-      <h1>{html.escape(hero_title)}</h1>
-    </section>
-    """
-
-    locales_section = f"""
-    <section id="notable-locales">
-      <div class="section-heading-bar">
-        <h2>Notable Locales of {html.escape(page_title)}</h2>
-      </div>
-      <div class="list-controls">
-        <input class="filter-input" type="search" placeholder="Filter {html.escape(page_title)} locales…" data-filter-target="locationList" aria-label="Filter locales">
-        <button class="btn" type="button" data-sort-target="locationList">Sort A–Z</button>
-      </div>
-      <ul id="locationList" class="entry-list">
-        {''.join(entries_html)}
-      </ul>
-    </section>
-    """
-
-    map_script = f"""<script>
-window.ATHENDRIA_MAP_DATA = {{
-  infoText: {info_js},
-  sectionMap: {sec_js}
-}};
-</script>"""
-
-    out = render_page(
-        filename,
-        page_title,
-        hero + map_section_html + intro_html + locales_section,
-        toc,
-        extra_scripts=map_script,
-    )
-    (OUT_DIR / filename).write_text(out, encoding="utf-8")
-
-
-def build_races_page():
-    filename = "races_of_athendria.html"
-    page_title = "Races & Ancestries"
-    raw = (SRC_DIR / filename).read_text(encoding="utf-8", errors="replace")
-    soup = BeautifulSoup(raw, "html.parser")
-    body = soup.body
-
-    race_list = body.find("ul", id="raceList")
-    used_ids = set()
-    toc = []
-    entries_html = []
-
-    if race_list:
-        for li in race_list.find_all("li", recursive=False):
-            hid, htext = extract_heading_and_hoist_images(li, used_ids, fallback_prefix="race")
-            strip_inline_image_widths(li)
-            li["class"] = "entry-card"
-            entries_html.append(str(li))
-            if hid and htext:
-                toc.append((hid, htext, False))
-                add_search_entry(filename, page_title, htext, hid, li.get_text(" ", strip=True))
-
-    hero = """
-    <section class="page-hero">
-      <div class="page-kicker">Peoples of the Realm</div>
-      <h1>Athendria's Magical Races</h1>
-      <p class="page-subtitle">Ancestries, subraces, and cultures found across Kamuin, Ebrea, and Ikesh.</p>
-    </section>
-    """
-
-    controls = """
-    <div class="list-controls">
-      <input class="filter-input" type="search" placeholder="Filter races and ancestries…" data-filter-target="raceList" aria-label="Filter races">
-      <button class="btn" type="button" data-sort-target="raceList">Sort A–Z</button>
-    </div>
-    """
-
-    list_html = f'<ul id="raceList" class="entry-list">{"".join(entries_html)}</ul>'
-    out = render_page(filename, page_title, hero + controls + list_html, toc)
-    (OUT_DIR / filename).write_text(out, encoding="utf-8")
-
-
-def build_gods_page():
-    filename = "gods_of_athendria.html"
-    page_title = "Gods & Deities"
-    raw = (SRC_DIR / filename).read_text(encoding="utf-8", errors="replace")
-    soup = BeautifulSoup(raw, "html.parser")
-    body = soup.body
-    if body.header:
-        body.header.decompose()
-
-    used_ids = set()
-    toc = []
-
-    # Intro paragraph & banner image
-    intro_p = body.find("p", recursive=False)
-    banner_img = body.find("img", recursive=False)
-    banner_html = ""
-    if banner_img:
-        if banner_img.has_attr("style"):
-            del banner_img["style"]
-        banner_html = f'<div class="content-card">{str(banner_img)}</div>'
-
-    intro_text = clean_whitespace(intro_p.get_text(" ")) if intro_p else ""
-    if intro_text:
-        add_search_entry(filename, page_title, "Pantheon Overview", "pantheon-overview", intro_text)
-
-    hero = f"""
-    <section id="pantheon-overview" class="page-hero">
-      <div class="page-kicker">Divine Pantheon</div>
-      <h1>The Gods of Athendria</h1>
-      {f'<p class="page-subtitle">{html.escape(intro_text)}</p>' if intro_text else ''}
-    </section>
-    {banner_html}
-    <div class="list-controls">
-      <input class="filter-input" type="search" placeholder="Filter deities by name or domain…" data-filter-target="godListA,godListB,godListC,godListD" aria-label="Filter deities">
-    </div>
-    """
-
-    # Find each pantheon group (h1 followed by ul#godList*)
-    sections_html = []
-    for ul in body.find_all("ul", id=re.compile(r"^godList")):
-        ul_id = ul["id"]
-        prev_h1 = ul.find_previous("h1")
-        group_title = clean_whitespace(prev_h1.get_text(" ")) if prev_h1 else ul_id
-        group_id = unique_id(slugify(group_title), used_ids)
-        toc.append((group_id, group_title, False))
-
-        items = []
-        for li in ul.find_all("li", recursive=False):
-            hid, htext = extract_heading_and_hoist_images(li, used_ids, fallback_prefix="god")
-            strip_inline_image_widths(li)
-            li["class"] = "entry-card"
-            items.append(str(li))
-            if hid and htext:
-                toc.append((hid, htext, True))
-                add_search_entry(filename, page_title, htext, hid, li.get_text(" ", strip=True))
-
-        sections_html.append(f"""
-        <section id="{group_id}">
-          <div class="section-heading-bar">
-            <h2>{html.escape(group_title)}</h2>
-            <button class="btn" type="button" data-sort-target="{ul_id}">Sort A–Z</button>
-          </div>
-          <ul id="{ul_id}" class="entry-list">
-            {''.join(items)}
-          </ul>
-        </section>
-        """)
-
-    out = render_page(filename, page_title, hero + "\n".join(sections_html), toc)
-    (OUT_DIR / filename).write_text(out, encoding="utf-8")
-
-
-def build_guilds_page():
-    filename = "guilds_of_athendria.html"
-    page_title = "Guilds & Kingdoms"
-    raw = (SRC_DIR / filename).read_text(encoding="utf-8", errors="replace")
-    soup = BeautifulSoup(raw, "html.parser")
-    body = soup.body
-
-    loc_list = body.find("ul", id="locationList")
-    used_ids = set()
-    toc = []
-    entries_html = []
-
-    if loc_list:
-        # Fold any stray non-<li> siblings (e.g. h3/ul after Order of the Grasping Fist) into the preceding <li>
-        grouped_lis = []
-        for child in list(loc_list.children):
-            if isinstance(child, NavigableString) and not str(child).strip():
-                continue
-            if isinstance(child, Tag) and child.name == "li":
-                grouped_lis.append(child)
-            elif grouped_lis:
-                grouped_lis[-1].append(child)
-
-        for li in grouped_lis:
-            hid, htext = extract_heading_and_hoist_images(li, used_ids, fallback_prefix="guild")
-            strip_inline_image_widths(li)
-            li["class"] = "entry-card"
-            entries_html.append(str(li))
-            if hid and htext:
-                toc.append((hid, htext, False))
-                add_search_entry(filename, page_title, htext, hid, li.get_text(" ", strip=True))
-
-    hero = """
-    <section class="page-hero">
-      <div class="page-kicker">Factions &amp; Powers</div>
-      <h1>Notable Guilds and Kingdoms</h1>
-      <p class="page-subtitle">Orders, nations, syndicates, and realms across Athendria.</p>
-    </section>
-    <div class="list-controls">
-      <input class="filter-input" type="search" placeholder="Filter guilds and kingdoms…" data-filter-target="locationList" aria-label="Filter guilds">
-      <button class="btn" type="button" data-sort-target="locationList">Sort A–Z</button>
-    </div>
-    """
-
-    list_html = f'<ul id="locationList" class="entry-list">{"".join(entries_html)}</ul>'
-    out = render_page(filename, page_title, hero + list_html, toc)
-    (OUT_DIR / filename).write_text(out, encoding="utf-8")
-
-
-def build_grouped_articles_page(filename: str, page_title: str, kicker: str, subtitle: str):
-    """Used for dragons_of_athendria.html and heroes_of_athendria.html."""
-    raw = (SRC_DIR / filename).read_text(encoding="utf-8", errors="replace")
-    soup = BeautifulSoup(raw, "html.parser")
-    body = soup.body
-    if body.header:
-        body.header.decompose()
-    h1 = body.find("h1")
-    hero_title = clean_whitespace(h1.get_text(" ")) if h1 else page_title
-    if h1:
-        h1.decompose()
-
-    used_ids = set()
-    toc = []
-    sections = []
-    current_group = None
-    current_card = None
-
-    for child in list(body.children):
-        if isinstance(child, NavigableString) and not str(child).strip():
+        ul_m = re.match(r"^[-*+]\s+(.+)$", line)
+        if ul_m:
+            flush_para()
+            if in_ol:
+                out.append("</ol>")
+                in_ol = False
+            if not in_ul:
+                out.append("<ul>")
+                in_ul = True
+            out.append(f"<li>{format_inline_markdown(ul_m.group(1))}</li>")
             continue
-        if isinstance(child, Tag) and child.name == "h2":
-            g_title = clean_whitespace(child.get_text(" "))
-            g_id = unique_id(slugify(g_title), used_ids)
-            current_group = {"id": g_id, "title": g_title, "cards": []}
-            sections.append(current_group)
-            current_card = None
-            toc.append((g_id, g_title, False))
-        elif isinstance(child, Tag) and child.name == "h3":
-            if current_group is None:
-                current_group = {"id": "entries", "title": page_title, "cards": []}
-                sections.append(current_group)
-            c_title = clean_whitespace(child.get_text(" ")).rstrip(":")
-            c_id = unique_id(slugify(c_title), used_ids)
-            current_card = {"id": c_id, "title": c_title, "nodes": []}
-            current_group["cards"].append(current_card)
-            toc.append((c_id, c_title, True))
-        else:
-            if current_card is not None:
-                current_card["nodes"].append(child)
 
-    sections_html = []
-    for g in sections:
-        cards_html = []
-        for c in g["cards"]:
-            card_div = soup.new_tag("article", attrs={"class": "entry-card"})
-            h3 = soup.new_tag("h3", id=c["id"])
-            h3.string = c["title"]
-            card_div.append(h3)
-            for n in c["nodes"]:
-                card_div.append(n)
-            strip_inline_image_widths(card_div)
-            cards_html.append(str(card_div))
-            add_search_entry(filename, page_title, c["title"], c["id"], card_div.get_text(" ", strip=True))
-        sections_html.append(f"""
-        <section id="{g['id']}">
-          <div class="section-heading-bar">
-            <h2>{html.escape(g['title'])}</h2>
-          </div>
-          <div class="entry-list">
-            {''.join(cards_html)}
-          </div>
-        </section>
-        """)
-
-    hero = f"""
-    <section class="page-hero">
-      <div class="page-kicker">{html.escape(kicker)}</div>
-      <h1>{html.escape(hero_title)}</h1>
-      <p class="page-subtitle">{html.escape(subtitle)}</p>
-    </section>
-    """
-
-    out = render_page(filename, page_title, hero + "\n".join(sections_html), toc)
-    (OUT_DIR / filename).write_text(out, encoding="utf-8")
-
-
-def build_history_page():
-    filename = "history_of_athendria.html"
-    page_title = "Recorded History"
-    raw = (SRC_DIR / filename).read_text(encoding="utf-8", errors="replace")
-    soup = BeautifulSoup(raw, "html.parser")
-    body = soup.body
-    if body.header:
-        body.header.decompose()
-
-    used_ids = set()
-    toc = []
-    eras = []
-    current = None
-
-    for child in list(body.children):
-        if isinstance(child, NavigableString) and not str(child).strip():
+        ol_m = re.match(r"^\d+\.\s+(.+)$", line)
+        if ol_m:
+            flush_para()
+            if in_ul:
+                out.append("</ul>")
+                in_ul = False
+            if not in_ol:
+                out.append("<ol>")
+                in_ol = True
+            out.append(f"<li>{format_inline_markdown(ol_m.group(1))}</li>")
             continue
-        if isinstance(child, Tag) and child.name == "h2":
-            title = clean_whitespace(child.get_text(" ")).rstrip(":")
-            eid = unique_id(slugify(title), used_ids)
-            current = {"id": eid, "title": title, "nodes": []}
-            eras.append(current)
-            toc.append((eid, title, False))
-        elif current is not None:
-            current["nodes"].append(child)
 
-    cards_html = []
-    for era in eras:
-        sec = soup.new_tag("section", id=era["id"], attrs={"class": "content-card"})
-        h2 = soup.new_tag("h2")
-        h2.string = era["title"]
-        sec.append(h2)
-        for n in era["nodes"]:
-            if isinstance(n, Tag) and n.name == "h5":
-                sub_title = clean_whitespace(n.get_text(" "))
-                sub_id = unique_id(slugify(sub_title), used_ids)
-                n["id"] = sub_id
-                toc.append((sub_id, sub_title, True))
-            sec.append(n)
-        cards_html.append(str(sec))
-        add_search_entry(filename, page_title, era["title"], era["id"], sec.get_text(" ", strip=True))
+        close_lists()
+        para_buf.append(line)
 
-    hero = """
-    <section class="page-hero">
-      <div class="page-kicker">Chronicles &amp; Timeline</div>
-      <h1>Recorded History of Athendria</h1>
-      <p class="page-subtitle">Major ages, cataclysms, and campaign chronicles from the First Age to the present era.</p>
-    </section>
-    """
+    flush_para()
+    close_lists()
+    close_quote()
+    if in_desc:
+        out.append("</div>")
 
-    out = render_page(filename, page_title, hero + "\n".join(cards_html), toc)
-    (OUT_DIR / filename).write_text(out, encoding="utf-8")
+    return "\n".join(out)
 
 
-def build_capable_crew_page():
-    filename = "capable_crew_summary.html"
-    page_title = "Capable Crew Summary"
-    raw = (SRC_DIR / filename).read_text(encoding="utf-8", errors="replace")
-    soup = BeautifulSoup(raw, "html.parser")
+def build_gmbinder_chronicle_page(
+    source_path: Path,
+    filename: str,
+    page_title: str,
+    hero_heading: str,
+    hero_subtitle: str,
+):
+    raw = source_path.read_text(encoding="utf-8", errors="replace")
+    converted_html = convert_gmbinder_markdown(raw)
+    soup = BeautifulSoup(converted_html, "html.parser")
 
-    used_ids = set()
-    for el in soup.find_all(id=True):
-        used_ids.add(el["id"])
-
+    used_ids = {el["id"] for el in soup.find_all(id=True)}
     toc = []
-    # Index headings and ensure they have IDs while preserving all existing anchors
+
     headings = soup.find_all(["h1", "h2", "h3", "h4"])
     for h in headings:
         htext = clean_whitespace(h.get_text(" "))
@@ -763,67 +432,17 @@ def build_capable_crew_page():
         if h.name in ("h1", "h2"):
             toc.append((hid, htext, h.name == "h2"))
 
-    # Repair GM Binder #p<num> TOC links by matching them to actual headings
-    for a in soup.find_all("a", href=True):
-        href = a["href"]
-        if re.match(r"^#p\d+$", href):
-            label = clean_whitespace(a.get_text(" "))
-            cleaned = re.sub(r"^\d+(?:\.\d+)?:\s*", "", label).replace("???", "").strip().lower()
-            matched_id = None
-            for h in headings:
-                ht = clean_whitespace(h.get_text(" ")).lower()
-                if cleaned and (cleaned in ht or ht in cleaned):
-                    matched_id = h.get("id")
-                    break
-            if matched_id:
-                a["href"] = f"#{matched_id}"
-            elif cleaned == "heroes of the realm":
-                first_hero = soup.find(id="knight-of-the-realm-duchess-spinel-the-compassionate-and-wise")
-                if first_hero:
-                    a["href"] = f"#{first_hero['id']}"
-            elif "travel log" in cleaned:
-                a["href"] = "#18th-of-sevana-1075-pc-"
-            elif "notrick" in cleaned:
-                a["href"] = "#notrick-"
-            elif "nameless" in cleaned:
-                a["href"] = "#nameless-"
-            elif "janos" in cleaned:
-                a["href"] = "#janos-"
-            elif "spinel" in cleaned:
-                a["href"] = "#spinel-"
-            elif "epilog" in cleaned:
-                for h in headings:
-                    if "epilog" in h.get_text(" ").lower():
-                        a["href"] = f"#{h['id']}"
-                        break
-
-    # Build search entries by walking h1/h2 sections
-    all_nodes = list(soup.children)
     container = BeautifulSoup('<article class="content-card"></article>', "html.parser").article
-    for n in all_nodes:
+    for n in list(soup.children):
         container.append(n)
     wrap_tables(container, soup)
     strip_inline_image_widths(container)
 
-    # Index each H1/H2/H3 chunk for search
-    for h in container.find_all(["h1", "h2", "h3"]):
-        htext = clean_whitespace(h.get_text(" "))
-        if not htext:
-            continue
-        hid = h.get("id", "")
-        chunk_parts = []
-        sib = h.find_next_sibling()
-        while sib and not (isinstance(sib, Tag) and sib.name in ("h1", "h2", "h3")):
-            if isinstance(sib, Tag):
-                chunk_parts.append(sib.get_text(" ", strip=True))
-            sib = sib.find_next_sibling()
-        add_search_entry(filename, page_title, htext, hid, " ".join(chunk_parts))
-
-    hero = """
+    hero = f"""
     <section class="page-hero">
       <div class="page-kicker">Campaign Chronicle</div>
-      <h1>The Capable Crew — Campaign Summary</h1>
-      <p class="page-subtitle">Heroes of the Realm, travel log, character profiles, and campaign milestones.</p>
+      <h1>{html.escape(hero_heading)}</h1>
+      <p class="page-subtitle">{html.escape(hero_subtitle)}</p>
     </section>
     """
 
@@ -831,73 +450,159 @@ def build_capable_crew_page():
     (OUT_DIR / filename).write_text(out, encoding="utf-8")
 
 
-def build_search_page():
-    body = """
-    <section class="page-hero">
-      <div class="page-kicker">Full-Site Keyword Search</div>
-      <h1>Search Athendria</h1>
-      <p id="searchPageSummary" class="page-subtitle">Enter a keyword below to search across every continent, deity, guild, race, dragon, history entry, and campaign log.</p>
-      <form id="searchPageForm" class="search-hero-form" action="search.html" method="get" role="search">
-        <input id="searchPageInput" class="search-hero-input" type="search" name="q" placeholder="Try: Baharda, Crystallia, Reznor, Syvleth, Janos, Velkian…" autofocus>
-        <button class="btn btn-primary" type="submit">Search</button>
-      </form>
-    </section>
-    <div id="searchPageFilters" class="search-filters" aria-label="Filter results by page"></div>
-    <div id="searchPageResults" aria-live="polite"></div>
-    """
-    out = render_page("search.html", "Search", body, [], no_sidebar=True)
-    (OUT_DIR / "search.html").write_text(out, encoding="utf-8")
+def sync_navigation_and_crosslinks():
+    """Update header nav across all pages, plus quick-cards on index.html and chronicle links on heroes_of_athendria.html."""
+    for html_path in sorted(OUT_DIR.glob("*.html")):
+        filename = html_path.name
+        text = html_path.read_text(encoding="utf-8", errors="replace")
+        soup = BeautifulSoup(text, "html.parser")
+
+        nav = soup.find("nav", id="siteNav")
+        if nav:
+            nav.clear()
+            nav_frag = BeautifulSoup(render_nav_links(filename), "html.parser")
+            for child in list(nav_frag.children):
+                nav.append(child)
+
+        if filename == "index.html":
+            grid = soup.find("section", class_="quick-grid")
+            if grid:
+                existing_hrefs = {a.get("href") for a in grid.find_all("a")}
+                additions = [
+                    (
+                        "heroes_of_harmstead_summary.html",
+                        "Heroes of Harmstead Chronicle",
+                        "Annals of Adventure for the Gateholders, from Brooksburg to Yoria.",
+                    ),
+                    (
+                        "greymoore_gang_summary.html",
+                        "Greymoore Gang Chronicle",
+                        "The galavanting adventures across Ikesh, the Underdark, and beyond.",
+                    ),
+                ]
+                for href, title, desc in additions:
+                    if href not in existing_hrefs:
+                        card_html = f'<a class="quick-card" href="{href}"><h3>{html.escape(title)}</h3><p>{html.escape(desc)}</p></a>'
+                        grid.append(BeautifulSoup(card_html, "html.parser").a)
+
+        if filename == "heroes_of_athendria.html":
+            link_map = {
+                "capable": ("capable_crew_summary.html", "Read Capable Crew Chronicle →"),
+                "gateholders": ("heroes_of_harmstead_summary.html", "Read Heroes of Harmstead Chronicle →"),
+                "harmstead": ("heroes_of_harmstead_summary.html", "Read Heroes of Harmstead Chronicle →"),
+                "greymoore": ("greymoore_gang_summary.html", "Read Greymoore Gang Chronicle →"),
+                "graymoore": ("greymoore_gang_summary.html", "Read Greymoore Gang Chronicle →"),
+            }
+            for bar in soup.find_all("div", class_="section-heading-bar"):
+                if bar.find("a", class_="chronicle-link"):
+                    continue
+                h2 = bar.find("h2")
+                if not h2:
+                    continue
+                low = h2.get_text(" ").lower()
+                for key, (href, label) in link_map.items():
+                    if key in low:
+                        a_tag = soup.new_tag("a", href=href, attrs={"class": "chronicle-link"})
+                        a_tag.string = label
+                        bar.append(a_tag)
+                        break
+
+        html_path.write_text(str(soup), encoding="utf-8")
 
 
-def copy_supporting_files():
-    # Copy Images/ and LICENSE if present
-    src_images = SRC_DIR / "Images"
-    dst_images = OUT_DIR / "Images"
-    if src_images.exists():
-        if dst_images.exists():
-            shutil.rmtree(dst_images)
-        shutil.copytree(src_images, dst_images)
-    src_license = SRC_DIR / "LICENSE"
-    if src_license.exists():
-        shutil.copy2(src_license, OUT_DIR / "LICENSE")
+def rebuild_search_index():
+    """Index all HTML pages in OUT_DIR (excluding search.html) into assets/search-index.js."""
+    entries = []
+    for html_path in sorted(OUT_DIR.glob("*.html")):
+        filename = html_path.name
+        if filename == "search.html":
+            continue
+        page_title = PAGE_TITLES.get(filename, filename.replace(".html", "").replace("_", " ").title())
+        soup = BeautifulSoup(html_path.read_text(encoding="utf-8", errors="replace"), "html.parser")
+        main_el = soup.find("main", class_="main-content")
+        if not main_el:
+            continue
 
+        # 1) Index .entry-card items (continents, gods, guilds, races, dragons, heroes)
+        cards = main_el.find_all(class_="entry-card")
+        if cards:
+            # Also capture overview card if present
+            overview = main_el.find(id="continent-overview") or main_el.find(id="pantheon-overview")
+            if overview:
+                ov_text = clean_whitespace(overview.get_text(" ", strip=True))
+                if ov_text:
+                    entries.append({
+                        "page": filename,
+                        "pageTitle": page_title,
+                        "title": f"{page_title} Overview",
+                        "anchor": overview.get("id", ""),
+                        "content": ov_text[:3000],
+                    })
+            for card in cards:
+                h = card.find(["h2", "h3"])
+                if not h:
+                    continue
+                htext = clean_whitespace(h.get_text(" ", strip=True))
+                hid = h.get("id", "")
+                ctext = clean_whitespace(card.get_text(" ", strip=True))
+                entries.append({
+                    "page": filename,
+                    "pageTitle": page_title,
+                    "title": htext,
+                    "anchor": hid,
+                    "content": ctext[:3000],
+                })
+        else:
+            # 2) Index heading-based content pages (index, history, campaign chronicles)
+            headings = main_el.find_all(["h1", "h2", "h3"])
+            for h in headings:
+                if h.find_parent(class_="page-hero") or h.find_parent(class_="quick-grid"):
+                    continue
+                htext = clean_whitespace(h.get_text(" ", strip=True))
+                if not htext:
+                    continue
+                hid = h.get("id", "")
+                if not hid and h.parent and h.parent.get("id"):
+                    hid = h.parent.get("id")
+                chunk_parts = []
+                sib = h.find_next_sibling()
+                while sib and not (isinstance(sib, Tag) and sib.name in ("h1", "h2", "h3")):
+                    if isinstance(sib, Tag):
+                        chunk_parts.append(sib.get_text(" ", strip=True))
+                    sib = sib.find_next_sibling()
+                ctext = clean_whitespace(" ".join(chunk_parts))
+                entries.append({
+                    "page": filename,
+                    "pageTitle": page_title,
+                    "title": htext,
+                    "anchor": hid,
+                    "content": ctext[:3000],
+                })
 
-def write_search_index():
     js_path = OUT_DIR / "assets" / "search-index.js"
-    payload = json.dumps(SEARCH_INDEX, ensure_ascii=False)
+    payload = json.dumps(entries, ensure_ascii=False)
     js_path.write_text(f"window.ATHENDRIA_SEARCH_INDEX = {payload};\n", encoding="utf-8")
+    return len(entries)
 
 
 def main():
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    (OUT_DIR / "assets").mkdir(parents=True, exist_ok=True)
-
-    build_index()
-    build_continent_page("ikesh.html", "Ikesh", "theme-ikesh", "The Southern Continent")
-    build_continent_page("kamuin.html", "Kamuin", "theme-kamuin", "The Eastern Continent")
-    build_continent_page("ebrea.html", "Ebrea", "theme-ebrea", "The Western Continent")
-    build_races_page()
-    build_history_page()
-    build_gods_page()
-    build_guilds_page()
-    build_grouped_articles_page(
-        "dragons_of_athendria.html",
-        "Dragons",
-        "Draconic Lore",
-        "Legendary dragons encountered across the Capable Crew, Gateholders, and Greymoore Gang campaigns.",
+    build_gmbinder_chronicle_page(
+        SOURCES_DIR / "Heroes of Harmstead Summary.txt",
+        "heroes_of_harmstead_summary.html",
+        "Heroes of Harmstead Summary",
+        "The Heroes of Harmstead — Campaign Summary",
+        "Annals of Adventure for the Gateholders: party backstories, Parts I–VI, personal quests, and campaign statistics.",
     )
-    build_grouped_articles_page(
-        "heroes_of_athendria.html",
-        "Heroes",
-        "Champions of the Realm",
-        "Notable adventurers and party champions across Athendria's campaigns.",
+    build_gmbinder_chronicle_page(
+        SOURCES_DIR / "Greymoore Gang Summary.txt",
+        "greymoore_gang_summary.html",
+        "Greymoore Gang Summary",
+        "The Greymoore Gang — Campaign Summary",
+        "A firsthand account of the galavanting adventures of four rising heroes across the continent of Ikesh and beyond.",
     )
-    build_capable_crew_page()
-    build_search_page()
-    copy_supporting_files()
-    write_search_index()
-
-    print(f"Built {len(NAV_ITEMS) + 1} pages and indexed {len(SEARCH_INDEX)} searchable sections into {OUT_DIR}")
+    sync_navigation_and_crosslinks()
+    indexed = rebuild_search_index()
+    print(f"Updated all {len(list(OUT_DIR.glob('*.html')))} pages and indexed {indexed} searchable sections.")
 
 
 if __name__ == "__main__":

@@ -1,61 +1,58 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Gods &amp; Deities — Athendria Wiki</title>
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gods &amp; Deities — Athendria Wiki</title>
+<link href="assets/style.css" rel="stylesheet"/>
 </head>
 <body>
 <header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">A</span>
-      <span>Athendria</span>
-    </a>
-    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
-      <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link active" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a>
-    </nav>
-    <div class="header-actions">
-      <div class="search-box">
-        <form id="globalSearchForm" class="search-form" action="search.html" method="get" role="search">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="globalSearchInput" class="search-input" type="search" name="q" placeholder="Search Athendria…" autocomplete="off" aria-label="Search Athendria wiki">
-          <span class="search-kbd" aria-hidden="true">/</span>
-        </form>
-        <div id="searchDropdown" class="search-dropdown" role="listbox" aria-label="Search suggestions"></div>
-      </div>
-      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
-    </div>
-  </div>
+<div class="header-inner">
+<a class="brand" href="index.html">
+<span class="brand-mark">A</span>
+<span>Athendria</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" id="navToggle">☰</button>
+<nav aria-label="Primary navigation" class="site-nav" id="siteNav"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link active" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a><a class="nav-link" href="heroes_of_harmstead_summary.html">Harmstead</a><a class="nav-link" href="greymoore_gang_summary.html">Greymoore Gang</a></nav>
+<div class="header-actions">
+<div class="search-box">
+<form action="search.html" class="search-form" id="globalSearchForm" method="get" role="search">
+<span aria-hidden="true" class="search-icon">⌕</span>
+<input aria-label="Search Athendria wiki" autocomplete="off" class="search-input" id="globalSearchInput" name="q" placeholder="Search Athendria…" type="search"/>
+<span aria-hidden="true" class="search-kbd">/</span>
+</form>
+<div aria-label="Search suggestions" class="search-dropdown" id="searchDropdown" role="listbox"></div>
+</div>
+<button aria-label="Toggle dark mode" class="theme-toggle" id="themeToggle" type="button">☾</button>
+</div>
+</div>
 </header>
 <div class="page-shell">
-  <aside class="toc-sidebar" aria-label="On this page">
-  <div class="toc-title">On This Page</div>
-  <ul class="toc-list">
-    <li><a href="#the-seven-the-good-deities">The Seven (The Good Deities)</a></li><li><a class="toc-sub" href="#god-baharda-the-platinum-dragon">Baharda, The Platinum Dragon</a></li><li><a class="toc-sub" href="#god-kordon-the-harbinger">Kordon, The Harbinger</a></li><li><a class="toc-sub" href="#god-raina-the-earthmother">Raina, The Earthmother</a></li><li><a class="toc-sub" href="#god-loreus-the-rising-sun">Loreus, The Rising Sun</a></li><li><a class="toc-sub" href="#god-iwana-she-who-knows">Iwana, She Who Knows</a></li><li><a class="toc-sub" href="#god-edyno-the-edifier">Edyno, The Edifier</a></li><li><a class="toc-sub" href="#god-heironeous-the-brother">Heironeous, The Brother</a></li><li><a href="#the-neutral-deities">The Neutral Deities</a></li><li><a class="toc-sub" href="#god-voidera-the-shepardess">Voidera, The Shepardess</a></li><li><a class="toc-sub" href="#god-mardolin-the-tinker">Mardolin, The Tinker</a></li><li><a class="toc-sub" href="#god-aegir-aegira-the-deepwalker">Aegir/Aegira, The Deepwalker</a></li><li><a class="toc-sub" href="#god-sel-nar-the-moondancer">Selûnar, The Moondancer</a></li><li><a class="toc-sub" href="#god-gromm-the-orcsire">Gromm, The Orcsire</a></li><li><a class="toc-sub" href="#god-nivrag-ingvar-the-transient-the-fickle-guide">Nivrag/Ingvar the Transient, The Fickle Guide</a></li><li><a href="#the-evil-deities">The Evil Deities</a></li><li><a class="toc-sub" href="#god-orkhan-the-undying">Orkhan, The Undying</a></li><li><a class="toc-sub" href="#god-mammon-the-lord-of-greed">Mammon: The Lord of Greed</a></li><li><a class="toc-sub" href="#god-hexamanus-the-god-of-strife">Hexamanus: The God of Strife</a></li><li><a class="toc-sub" href="#god-nethrix-the-crawling-queen">Nethrix, the Crawling Queen</a></li><li><a class="toc-sub" href="#god-shar-the-faceless">Shar, the Faceless</a></li><li><a class="toc-sub" href="#god-tarmast">Tarmast</a></li><li><a href="#the-outsider-deities">The Outsider Deities</a></li><li><a class="toc-sub" href="#god-annam-father-to-giants">Annam: Father to Giants</a></li><li><a class="toc-sub" href="#god-bialis-archon">Bialis Archon</a></li>
-  </ul>
+<aside aria-label="On this page" class="toc-sidebar">
+<div class="toc-title">On This Page</div>
+<ul class="toc-list">
+<li><a href="#the-seven-the-good-deities">The Seven (The Good Deities)</a></li><li><a class="toc-sub" href="#god-baharda-the-platinum-dragon">Baharda, The Platinum Dragon</a></li><li><a class="toc-sub" href="#god-kordon-the-harbinger">Kordon, The Harbinger</a></li><li><a class="toc-sub" href="#god-raina-the-earthmother">Raina, The Earthmother</a></li><li><a class="toc-sub" href="#god-loreus-the-rising-sun">Loreus, The Rising Sun</a></li><li><a class="toc-sub" href="#god-iwana-she-who-knows">Iwana, She Who Knows</a></li><li><a class="toc-sub" href="#god-edyno-the-edifier">Edyno, The Edifier</a></li><li><a class="toc-sub" href="#god-heironeous-the-brother">Heironeous, The Brother</a></li><li><a href="#the-neutral-deities">The Neutral Deities</a></li><li><a class="toc-sub" href="#god-voidera-the-shepardess">Voidera, The Shepardess</a></li><li><a class="toc-sub" href="#god-mardolin-the-tinker">Mardolin, The Tinker</a></li><li><a class="toc-sub" href="#god-aegir-aegira-the-deepwalker">Aegir/Aegira, The Deepwalker</a></li><li><a class="toc-sub" href="#god-sel-nar-the-moondancer">Selûnar, The Moondancer</a></li><li><a class="toc-sub" href="#god-gromm-the-orcsire">Gromm, The Orcsire</a></li><li><a class="toc-sub" href="#god-nivrag-ingvar-the-transient-the-fickle-guide">Nivrag/Ingvar the Transient, The Fickle Guide</a></li><li><a href="#the-evil-deities">The Evil Deities</a></li><li><a class="toc-sub" href="#god-orkhan-the-undying">Orkhan, The Undying</a></li><li><a class="toc-sub" href="#god-mammon-the-lord-of-greed">Mammon: The Lord of Greed</a></li><li><a class="toc-sub" href="#god-hexamanus-the-god-of-strife">Hexamanus: The God of Strife</a></li><li><a class="toc-sub" href="#god-nethrix-the-crawling-queen">Nethrix, the Crawling Queen</a></li><li><a class="toc-sub" href="#god-shar-the-faceless">Shar, the Faceless</a></li><li><a class="toc-sub" href="#god-tarmast">Tarmast</a></li><li><a href="#the-outsider-deities">The Outsider Deities</a></li><li><a class="toc-sub" href="#god-annam-father-to-giants">Annam: Father to Giants</a></li><li><a class="toc-sub" href="#god-bialis-archon">Bialis Archon</a></li>
+</ul>
 </aside>
-  <main class="main-content">
-    
-    <section id="pantheon-overview" class="page-hero">
-      <div class="page-kicker">Divine Pantheon</div>
-      <h1>The Gods of Athendria</h1>
-      <p class="page-subtitle">There are many deities which receive worship within the realm of Athendria. The good and neutral deities receive active worship, while worshippers of the evil or destructive deities are more widely rejected and persecuted. Many individuals may worship more obscure entities, or cultural groups may follow distinct deities, such as the widespread orc worship of Gruumsh. Here are several significant deities across the continents.</p>
-    </section>
-    <div class="content-card"><img alt="Gods" src="https://i.postimg.cc/g2mgBQsM/All-Gods.png"/></div>
-    <div class="list-controls">
-      <input class="filter-input" type="search" placeholder="Filter deities by name or domain…" data-filter-target="godListA,godListB,godListC,godListD" aria-label="Filter deities">
-    </div>
-    
-        <section id="the-seven-the-good-deities">
-          <div class="section-heading-bar">
-            <h2>The Seven (The Good Deities)</h2>
-            <button class="btn" type="button" data-sort-target="godListA">Sort A–Z</button>
-          </div>
-          <ul id="godListA" class="entry-list">
-            <li class="entry-card">
+<main class="main-content">
+<section class="page-hero" id="pantheon-overview">
+<div class="page-kicker">Divine Pantheon</div>
+<h1>The Gods of Athendria</h1>
+<p class="page-subtitle">There are many deities which receive worship within the realm of Athendria. The good and neutral deities receive active worship, while worshippers of the evil or destructive deities are more widely rejected and persecuted. Many individuals may worship more obscure entities, or cultural groups may follow distinct deities, such as the widespread orc worship of Gruumsh. Here are several significant deities across the continents.</p>
+</section>
+<div class="content-card"><img alt="Gods" src="https://i.postimg.cc/g2mgBQsM/All-Gods.png"/></div>
+<div class="list-controls">
+<input aria-label="Filter deities" class="filter-input" data-filter-target="godListA,godListB,godListC,godListD" placeholder="Filter deities by name or domain…" type="search"/>
+</div>
+<section id="the-seven-the-good-deities">
+<div class="section-heading-bar">
+<h2>The Seven (The Good Deities)</h2>
+<button class="btn" data-sort-target="godListA" type="button">Sort A–Z</button>
+</div>
+<ul class="entry-list" id="godListA">
+<li class="entry-card">
 <h2 id="god-baharda-the-platinum-dragon">Baharda, The Platinum Dragon</h2>
 <p>Domain: Justice</p>
 <p>Subdomains: Just War, Strength, Curiosity</p>
@@ -98,17 +95,15 @@
 <p>Heironeous is worshipped by crusaders for chivalry, brotherhood, and justice, who go out into the world and promote goodwill. His opposite, Hextor, is followed by dark and hateful creatures seeking discord and violence.</p>
 <img alt="Heironeous" loading="lazy" src="https://i.postimg.cc/KzZYR4hX/Heironeus.png"/>
 </li>
-          </ul>
-        </section>
-        
-
-        <section id="the-neutral-deities">
-          <div class="section-heading-bar">
-            <h2>The Neutral Deities</h2>
-            <button class="btn" type="button" data-sort-target="godListB">Sort A–Z</button>
-          </div>
-          <ul id="godListB" class="entry-list">
-            <li class="entry-card">
+</ul>
+</section>
+<section id="the-neutral-deities">
+<div class="section-heading-bar">
+<h2>The Neutral Deities</h2>
+<button class="btn" data-sort-target="godListB" type="button">Sort A–Z</button>
+</div>
+<ul class="entry-list" id="godListB">
+<li class="entry-card">
 <h2 id="god-voidera-the-shepardess">Voidera, The Shepardess</h2>
 <p>The Goddess of night and the afterlife, this is a lawful neutral deity feared by many. Poorly understood, she is worshipped for her role in shepherding the dead to their places across the planes in the afterlife.</p>
 <img alt="Voidera" loading="lazy" src="https://i.postimg.cc/Twdzr64W/Voidera.png"/>
@@ -138,17 +133,15 @@
 <img alt="Atrexalon" loading="lazy" src="https://i.postimg.cc/cHpJPVDs/Atrexalon-NB.png"/>
 </li>
 </li>
-          </ul>
-        </section>
-        
-
-        <section id="the-evil-deities">
-          <div class="section-heading-bar">
-            <h2>The Evil Deities</h2>
-            <button class="btn" type="button" data-sort-target="godListC">Sort A–Z</button>
-          </div>
-          <ul id="godListC" class="entry-list">
-            <li class="entry-card">
+</ul>
+</section>
+<section id="the-evil-deities">
+<div class="section-heading-bar">
+<h2>The Evil Deities</h2>
+<button class="btn" data-sort-target="godListC" type="button">Sort A–Z</button>
+</div>
+<ul class="entry-list" id="godListC">
+<li class="entry-card">
 <h2 id="god-orkhan-the-undying">Orkhan, The Undying</h2>
 <p>A chaotic evil demon lord of Undeath, who resurrects powerful evil to torment others in retribution. It seems to be taking an interest in adventurers in Athendria, seeking to influence them and find a way out of the depths of the Abyss. If it had its way, it would end all life, leaving the universe in a permanent state of undeath.</p>
 <img alt="Orkhan" loading="lazy" src="https://i.postimg.cc/wMPn8sTh/Orkhan.png"/>
@@ -173,17 +166,15 @@
 <p>The Broodmother of Dragons, the goddess of chromatic dragons, hydras, and evil draconic beings. Imprisoned in the Hells, Tarmast eternally strives to escape and return to Athendria, once again destroying the land and slaughtering all she encounters.</p>
 <img alt="Tarmast" loading="lazy" src="https://i.postimg.cc/T2jf6yrW/Tarmak5.png"/>
 </li>
-          </ul>
-        </section>
-        
-
-        <section id="the-outsider-deities">
-          <div class="section-heading-bar">
-            <h2>The Outsider Deities</h2>
-            <button class="btn" type="button" data-sort-target="godListD">Sort A–Z</button>
-          </div>
-          <ul id="godListD" class="entry-list">
-            <li class="entry-card">
+</ul>
+</section>
+<section id="the-outsider-deities">
+<div class="section-heading-bar">
+<h2>The Outsider Deities</h2>
+<button class="btn" data-sort-target="godListD" type="button">Sort A–Z</button>
+</div>
+<ul class="entry-list" id="godListD">
+<li class="entry-card">
 <h2 id="god-annam-father-to-giants">Annam: Father to Giants</h2>
 <p>The original father of the different giant races, and long since believed dead or asleep by giantkind.</p>
 <img alt="Annam" loading="lazy" src="https://i.postimg.cc/WpfBJx6h/Annam.png"/>
@@ -220,27 +211,21 @@
 <img alt="Primogenitor" loading="lazy" src="https://i.postimg.cc/3JKhW80s/The-Primogenitor.png"/>
 </li>
 </li>
-          </ul>
-        </section>
-        
-  </main>
+</ul>
+</section>
+</main>
 </div>
-
-<div id="imageLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
-  <div class="lightbox-inner">
-    <img id="lightboxImg" src="" alt="">
-    <div id="lightboxCaption" class="lightbox-caption"></div>
-  </div>
+<div aria-label="Image preview" aria-modal="true" class="lightbox" id="imageLightbox" role="dialog">
+<div class="lightbox-inner">
+<img alt="" id="lightboxImg" src=""/>
+<div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
-
-<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
-
+</div>
+<button aria-label="Back to top" class="back-to-top" id="backToTop" title="Back to top" type="button">↑</button>
 <footer class="site-footer">
-  <div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference &middot; <a href="search.html">Full-Site Search</a> &middot; <a href="index.html">Home</a></div>
+<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="search.html">Full-Site Search</a> · <a href="index.html">Home</a></div>
 </footer>
-
 <script src="assets/search-index.js"></script>
-
 <script src="assets/app.js"></script>
 </body>
 </html>

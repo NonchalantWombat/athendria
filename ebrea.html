@@ -1,57 +1,54 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ebrea — Athendria Wiki</title>
-  <link rel="stylesheet" href="assets/style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ebrea — Athendria Wiki</title>
+<link href="assets/style.css" rel="stylesheet"/>
 </head>
 <body>
 <header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="index.html">
-      <span class="brand-mark">A</span>
-      <span>Athendria</span>
-    </a>
-    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
-      <a class="nav-link" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link active" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a>
-    </nav>
-    <div class="header-actions">
-      <div class="search-box">
-        <form id="globalSearchForm" class="search-form" action="search.html" method="get" role="search">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="globalSearchInput" class="search-input" type="search" name="q" placeholder="Search Athendria…" autocomplete="off" aria-label="Search Athendria wiki">
-          <span class="search-kbd" aria-hidden="true">/</span>
-        </form>
-        <div id="searchDropdown" class="search-dropdown" role="listbox" aria-label="Search suggestions"></div>
-      </div>
-      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
-    </div>
-  </div>
+<div class="header-inner">
+<a class="brand" href="index.html">
+<span class="brand-mark">A</span>
+<span>Athendria</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" id="navToggle">☰</button>
+<nav aria-label="Primary navigation" class="site-nav" id="siteNav"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link active" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a><a class="nav-link" href="heroes_of_harmstead_summary.html">Harmstead</a><a class="nav-link" href="greymoore_gang_summary.html">Greymoore Gang</a></nav>
+<div class="header-actions">
+<div class="search-box">
+<form action="search.html" class="search-form" id="globalSearchForm" method="get" role="search">
+<span aria-hidden="true" class="search-icon">⌕</span>
+<input aria-label="Search Athendria wiki" autocomplete="off" class="search-input" id="globalSearchInput" name="q" placeholder="Search Athendria…" type="search"/>
+<span aria-hidden="true" class="search-kbd">/</span>
+</form>
+<div aria-label="Search suggestions" class="search-dropdown" id="searchDropdown" role="listbox"></div>
+</div>
+<button aria-label="Toggle dark mode" class="theme-toggle" id="themeToggle" type="button">☾</button>
+</div>
+</div>
 </header>
 <div class="page-shell">
-  <aside class="toc-sidebar" aria-label="On this page">
-  <div class="toc-title">On This Page</div>
-  <ul class="toc-list">
-    <li><a href="#interactive-map">Interactive Map</a></li><li><a href="#continent-overview">Overview</a></li><li><a href="#notable-locales">Notable Locales (21)</a></li><li><a class="toc-sub" href="#section-aeracrest">Aeracrest</a></li><li><a class="toc-sub" href="#section-crystallia">Crystallia</a></li><li><a class="toc-sub" href="#section-kharstlands">The Kharstlands</a></li><li><a class="toc-sub" href="#section-xuanya">Xuanya</a></li><li><a class="toc-sub" href="#section-highdrift">The Highdrift Herd</a></li><li><a class="toc-sub" href="#section-crystal-sands">The Crystal Sands</a></li><li><a class="toc-sub" href="#section-bullwark">The Bullwark</a></li><li><a class="toc-sub" href="#section-null-plains">The Null Plains</a></li><li><a class="toc-sub" href="#section-ilhihuatl">Ilhihuatl</a></li><li><a class="toc-sub" href="#section-godsgate">Godsgate Caldera</a></li><li><a class="toc-sub" href="#section-sway">The Sway</a></li><li><a class="toc-sub" href="#section-domrgardr">Domrgardr</a></li><li><a class="toc-sub" href="#section-tusk-wilds">The Tusk Wilds</a></li><li><a class="toc-sub" href="#section-iouns-oasis">Iowana&#x27;s Oasis</a></li><li><a class="toc-sub" href="#section-tropics">The Tropics of Arabangan</a></li><li><a class="toc-sub" href="#section-isle-of-mists">Nangshi Monastery</a></li><li><a class="toc-sub" href="#section-blackstone">Blackstone Obelisk</a></li><li><a class="toc-sub" href="#section-undanknottr">Undanknottr</a></li><li><a class="toc-sub" href="#section-teyaco">Teyaco Mire</a></li><li><a class="toc-sub" href="#section-notton">Notton</a></li><li><a class="toc-sub" href="#section-murkshallow">Murkshallow</a></li>
-  </ul>
+<aside aria-label="On this page" class="toc-sidebar">
+<div class="toc-title">On This Page</div>
+<ul class="toc-list">
+<li><a href="#interactive-map">Interactive Map</a></li><li><a href="#continent-overview">Overview</a></li><li><a href="#notable-locales">Notable Locales (21)</a></li><li><a class="toc-sub" href="#section-aeracrest">Aeracrest</a></li><li><a class="toc-sub" href="#section-crystallia">Crystallia</a></li><li><a class="toc-sub" href="#section-kharstlands">The Kharstlands</a></li><li><a class="toc-sub" href="#section-xuanya">Xuanya</a></li><li><a class="toc-sub" href="#section-highdrift">The Highdrift Herd</a></li><li><a class="toc-sub" href="#section-crystal-sands">The Crystal Sands</a></li><li><a class="toc-sub" href="#section-bullwark">The Bullwark</a></li><li><a class="toc-sub" href="#section-null-plains">The Null Plains</a></li><li><a class="toc-sub" href="#section-ilhihuatl">Ilhihuatl</a></li><li><a class="toc-sub" href="#section-godsgate">Godsgate Caldera</a></li><li><a class="toc-sub" href="#section-sway">The Sway</a></li><li><a class="toc-sub" href="#section-domrgardr">Domrgardr</a></li><li><a class="toc-sub" href="#section-tusk-wilds">The Tusk Wilds</a></li><li><a class="toc-sub" href="#section-iouns-oasis">Iowana's Oasis</a></li><li><a class="toc-sub" href="#section-tropics">The Tropics of Arabangan</a></li><li><a class="toc-sub" href="#section-isle-of-mists">Nangshi Monastery</a></li><li><a class="toc-sub" href="#section-blackstone">Blackstone Obelisk</a></li><li><a class="toc-sub" href="#section-undanknottr">Undanknottr</a></li><li><a class="toc-sub" href="#section-teyaco">Teyaco Mire</a></li><li><a class="toc-sub" href="#section-notton">Notton</a></li><li><a class="toc-sub" href="#section-murkshallow">Murkshallow</a></li>
+</ul>
 </aside>
-  <main class="main-content">
-    
-    <section class="page-hero theme-ebrea">
-      <div class="page-kicker">The Western Continent</div>
-      <h1>The Continent of Ebrea (The West)</h1>
-    </section>
-    
-        <section id="interactive-map" class="map-card">
-          <div class="map-toolbar">
-            <span>Hover over any highlighted region to preview its name; click to jump to its lore entry.</span>
-            <span id="mapStatus" class="map-status"></span>
-          </div>
-          <div class="map-stage">
-            <img alt="Background Image" height="900" src="https://i.postimg.cc/wBtm6W4J/Ebrea-Fog-of-War-Border.jpg" width="675"/>
-            <svg height="900" id="svg923" inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20)" sodipodi:docname="Ebrea Fog of War (Border).svg" version="1.1" viewbox="0 0 675 900" width="675" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg">
+<main class="main-content">
+<section class="page-hero theme-ebrea">
+<div class="page-kicker">The Western Continent</div>
+<h1>The Continent of Ebrea (The West)</h1>
+</section>
+<section class="map-card" id="interactive-map">
+<div class="map-toolbar">
+<span>Hover over any highlighted region to preview its name; click to jump to its lore entry.</span>
+<span class="map-status" id="mapStatus"></span>
+</div>
+<div class="map-stage">
+<img alt="Background Image" height="900" src="https://i.postimg.cc/wBtm6W4J/Ebrea-Fog-of-War-Border.jpg" width="675"/>
+<svg height="900" id="svg923" inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20)" sodipodi:docname="Ebrea Fog of War (Border).svg" version="1.1" viewbox="0 0 675 900" width="675" xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd" xmlns:svg="http://www.w3.org/2000/svg">
 <defs id="defs927"></defs>
 <sodipodi:namedview bordercolor="#eeeeee" borderopacity="1" id="namedview925" inkscape:current-layer="g929" inkscape:cx="474.08958" inkscape:cy="433.1723" inkscape:pagecheckerboard="0" inkscape:pageopacity="0" inkscape:pageshadow="0" inkscape:window-height="1369" inkscape:window-maximized="1" inkscape:window-width="3440" inkscape:window-x="-8" inkscape:window-y="-8" inkscape:zoom="1.2708569" pagecolor="#505050" showgrid="false"></sodipodi:namedview>
 <g id="g929" inkscape:groupmode="layer" inkscape:label="Image">
@@ -79,25 +76,23 @@
 <path d="m 131.20515,264.98367 16.02713,-0.0425 0.30238,-12.38598 -8.29441,-9.49167 -8.38071,9.40654 z" id="goldenleaf" sodipodi:nodetypes="cccccc" style="stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"></path>
 </g>
 </svg>
-          </div>
-          <div id="mapTooltip" class="map-tooltip"></div>
-        </section>
-        
-        <section id="continent-overview" class="content-card">
-          <h2>Overview</h2>
-          <p> A wild and mostly untamed continent, ruled by the strong who tread on the weak. This land is home to extremes: blistering deserts, sweltering tropics, volcanic mountains, icy tundras, floating islands, mysterious expanses and barbaric tribes. In the eastern half of the continent, north of the desert regions and south of the tundra, lies the Tropics of Arabangan. This massive expanse of dense jungles and assorted tribes is home to a teeming mass of life, mostly reptilian.</p>
-        </section>
-        
-    <section id="notable-locales">
-      <div class="section-heading-bar">
-        <h2>Notable Locales of Ebrea</h2>
-      </div>
-      <div class="list-controls">
-        <input class="filter-input" type="search" placeholder="Filter Ebrea locales…" data-filter-target="locationList" aria-label="Filter locales">
-        <button class="btn" type="button" data-sort-target="locationList">Sort A–Z</button>
-      </div>
-      <ul id="locationList" class="entry-list">
-        <li class="entry-card"><h2 id="section-aeracrest">Aeracrest</h2><img alt="Aeracrest" loading="lazy" src="https://i.postimg.cc/B6DgBL2t/Aeracrest.png"/></li><li class="entry-card"><h2 id="section-crystallia">Crystallia</h2><img alt="Crystallia" loading="lazy" src="https://i.postimg.cc/vZc5vxsM/Crystallia.webp"/>
+</div>
+<div class="map-tooltip" id="mapTooltip"></div>
+</section>
+<section class="content-card" id="continent-overview">
+<h2>Overview</h2>
+<p> A wild and mostly untamed continent, ruled by the strong who tread on the weak. This land is home to extremes: blistering deserts, sweltering tropics, volcanic mountains, icy tundras, floating islands, mysterious expanses and barbaric tribes. In the eastern half of the continent, north of the desert regions and south of the tundra, lies the Tropics of Arabangan. This massive expanse of dense jungles and assorted tribes is home to a teeming mass of life, mostly reptilian.</p>
+</section>
+<section id="notable-locales">
+<div class="section-heading-bar">
+<h2>Notable Locales of Ebrea</h2>
+</div>
+<div class="list-controls">
+<input aria-label="Filter locales" class="filter-input" data-filter-target="locationList" placeholder="Filter Ebrea locales…" type="search"/>
+<button class="btn" data-sort-target="locationList" type="button">Sort A–Z</button>
+</div>
+<ul class="entry-list" id="locationList">
+<li class="entry-card"><h2 id="section-aeracrest">Aeracrest</h2><img alt="Aeracrest" loading="lazy" src="https://i.postimg.cc/B6DgBL2t/Aeracrest.png"/></li><li class="entry-card"><h2 id="section-crystallia">Crystallia</h2><img alt="Crystallia" loading="lazy" src="https://i.postimg.cc/vZc5vxsM/Crystallia.webp"/>
 <p> The three airship dock pyramids of Crystallia are its defining landmarks. Built a hundred years ago, these structures function as landing points and construction bays for a multitude of airships from across the continent and beyond. Lacking in natural resources, Crystallia relies on the floating islands of the Isles Gravitas and trade with the other continents to support its diverse and thriving economy. The methods and techniques for refining the floating islands into usable airships are closely guarded secrets by the noble houses of the Caliphate, the primary ruling body of Crystallia.</p>
 <ul>
 <li> The Marquis Hathorisis: Residing within the largest pyramid Apheru, the Marquis is responsible for the largest chunk of the Caliphate and production of airships. He is responsive to expensive gifts.</li>
@@ -133,25 +128,20 @@
 <p> The Maw of Achli: A massive cave in the heart of the jungle, and the origin of Syvleth. This once was the location of an ancient Velkian dissident biological laboratory. Syvleth is the culmination of heinous experiments with necromancy and genetic tampering. The deepest parts of the caves still have some research enclosures intact, running on long-forgotten technology. Adventurors investigating here will likely be devoured by Syvleth, but those who sneak past have much to learn from the ancient technology and records within.</p>
 <p> Teyaco Mire: This vile marshland is rumored to be the last site of a battle between a water goddess and Melora. The water and the land exsist in perpetual change, and few who venture in ever return. Dangerous monsters lurk beneath the murky waters.</p>
 </li><li class="entry-card"><h2 id="section-isle-of-mists">Nangshi Monastery</h2><img alt="Nangshi Monastery" loading="lazy" src="https://i.postimg.cc/YS1KD3Kw/Nangshi-Monastery.png"/></li><li class="entry-card"><h2 id="section-blackstone">Blackstone Obelisk</h2><img alt="Blackstone Obelisk" loading="lazy" src="https://i.postimg.cc/y8YLCNCr/Blackstone-Obelisk.webp"/></li><li class="entry-card"><h2 id="section-undanknottr">Undanknottr</h2><img alt="Undanknottr" loading="lazy" src="https://i.postimg.cc/QdJvpMpX/Undanknottr.png"/></li><li class="entry-card"><h2 id="section-teyaco">Teyaco Mire</h2><img alt="Teyaco Mire" loading="lazy" src="https://i.postimg.cc/26Kw4scj/Teyaco-Mire.png"/></li><li class="entry-card"><h2 id="section-notton">Notton</h2><img alt="Notton" loading="lazy" src="https://i.postimg.cc/9FnhD0ts/Notton.png"/></li><li class="entry-card"><h2 id="section-murkshallow">Murkshallow</h2><img alt="Murkshallow" loading="lazy" src="https://i.postimg.cc/3NrTvDqQ/Murkshallow.png"/></li>
-      </ul>
-    </section>
-    
-  </main>
+</ul>
+</section>
+</main>
 </div>
-
-<div id="imageLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
-  <div class="lightbox-inner">
-    <img id="lightboxImg" src="" alt="">
-    <div id="lightboxCaption" class="lightbox-caption"></div>
-  </div>
+<div aria-label="Image preview" aria-modal="true" class="lightbox" id="imageLightbox" role="dialog">
+<div class="lightbox-inner">
+<img alt="" id="lightboxImg" src=""/>
+<div class="lightbox-caption" id="lightboxCaption"></div>
 </div>
-
-<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
-
+</div>
+<button aria-label="Back to top" class="back-to-top" id="backToTop" title="Back to top" type="button">↑</button>
 <footer class="site-footer">
-  <div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference &middot; <a href="search.html">Full-Site Search</a> &middot; <a href="index.html">Home</a></div>
+<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="search.html">Full-Site Search</a> · <a href="index.html">Home</a></div>
 </footer>
-
 <script src="assets/search-index.js"></script>
 <script>
 window.ATHENDRIA_MAP_DATA = {
