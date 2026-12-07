@@ -27,6 +27,7 @@ NAV_ITEMS = [
     ("capable_crew_summary.html", "Capable Crew", ""),
     ("heroes_of_harmstead_summary.html", "Harmstead", ""),
     ("greymoore_gang_summary.html", "Greymoore Gang", ""),
+    ("notton_adventure_summary.html", "Notton", ""),
 ]
 
 PAGE_TITLES = {
@@ -43,6 +44,7 @@ PAGE_TITLES = {
     "capable_crew_summary.html": "Capable Crew Summary",
     "heroes_of_harmstead_summary.html": "Heroes of Harmstead Summary",
     "greymoore_gang_summary.html": "Greymoore Gang Summary",
+    "notton_adventure_summary.html": "The Notton Adventure Summary",
 }
 
 
@@ -479,6 +481,11 @@ def sync_navigation_and_crosslinks():
                         "Greymoore Gang Chronicle",
                         "The galavanting adventures across Ikesh, the Underdark, and beyond.",
                     ),
+                    (
+                        "notton_adventure_summary.html",
+                        "The Notton Adventure Chronicle",
+                        "Three heroes trapped in a time loop fight to save the town of Notton and return it to Athendria.",
+                    ),
                 ]
                 for href, title, desc in additions:
                     if href not in existing_hrefs:
@@ -511,6 +518,7 @@ def sync_navigation_and_crosslinks():
             "capable_crew_summary.html",
             "heroes_of_harmstead_summary.html",
             "greymoore_gang_summary.html",
+            "notton_adventure_summary.html",
         ):
             main_el = soup.find("main", class_="main-content")
             if main_el:
