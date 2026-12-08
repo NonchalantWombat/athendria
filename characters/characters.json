@@ -1,0 +1,989 @@
+[
+  {
+    "slug": "galaxea",
+    "name": "Galaxea Elsinor",
+    "shortName": "Galaxea",
+    "aliases": [
+      "Lady Galaxea Elsinor",
+      "Galaxea Elsinor",
+      "Galaxea"
+    ],
+    "epithet": "The Stormherald • Water Genasi Tempest Cleric",
+    "titles": [
+      "Lady Galaxea Elsinor",
+      "The Stormherald",
+      "Hero of Harmstead",
+      "Gateholder",
+      "Slayer of the Blood Queen of Yoria"
+    ],
+    "role": "Player Character",
+    "race": "Water Genasi (Elven heritage)",
+    "classBuild": "Tempest Domain Cleric",
+    "deity": "Aegir / Aegira (God of the Deep Ocean)",
+    "affiliation": "The Heroes of Harmstead (The Gateholders), Estellar Academy",
+    "home": [
+      { "label": "Gateholder Keep, Uthorim (Kamuin)", "href": "kamuin.html#section-uthorim" }
+    ],
+    "campaigns": [
+      { "label": "The Heroes of Harmstead", "href": "heroes_of_harmstead_summary.html" },
+      { "label": "The Greymoore Gang", "href": "greymoore_gang_summary.html" }
+    ],
+    "stats": {
+      "Kill Count": "501 enemies slain",
+      "Max Round Damage": "648 Thunder/Necrotic (Destructive Wave)",
+      "Most Kills in 1 Round": "87 enemies",
+      "Player Deaths": "0",
+      "Highest CR Slain": "The Blood Queen (CR 30)",
+      "Signature Gear": "Awakened Trident of Aegir, Elsinor Mace & Shield"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/6dOIcSe.png",
+        "caption": "Galaxea Elsinor — Water Genasi Tempest Cleric"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/NOEmJVg.png",
+        "caption": "Galaxea's Quest — Seeking the Shrines of Aegir"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/dXZFfjN.png",
+        "caption": "Tempest of the Deep — Shrine Relic & Trial"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/vQ5P03C.png",
+        "caption": "Heroes of Harmstead — Campaign Commemorative Illustration"
+      }
+    ],
+    "summary": "Lady Galaxea Elsinor is a Water Genasi Tempest Cleric of Aegir and one of the four founding Heroes of Harmstead (the Gateholders). Raised in aristocratic Uthorim as the ostracized eldest child of House Elsinor, she became one of Athendria's foremost storm-callers, slaying over 500 foes without ever falling in battle and restoring the ancient worship of Aegir across the seas.",
+    "backstory": [
+      "Born to Norillon Elsinor, an Elven aristocrat of the ruling class in Uthorim, Galaxea had a noble upbringing. Due to her appearance and mysterious circumstances surrounding her birth, her father was cold and distant to her, but she was raised alongside his other children mostly out of obligation. He provided her with all of the benefits and privileges that come with being a child of a noble house, except for a role in the court when she came of age, as he did with his other children. Galaxea is his oldest child, the product of an illicit affair with an outsider of unknown background who disappeared, leaving Galaxea on the steps of his home a number of months later.",
+      "Galaxea's half-siblings are Arrinian (closest in age to Galaxea) and Naebora. Galaxea and Arrinian were close when they were children, but once Arrinian became old enough to realize that Galaxea was different, he joined the other children in teasing and bullying her. This behavior continued into his teens and early adulthood; he acted like he is better than her simply because of her heritage and routinely attempted to sabotage her. He is heir to their father's position on the high council when he retires. Naebora is still young and has not yet adopted the crueler disposition of her older brother.",
+      "The Elsinor Manor's library became a place of refuge for Galaxea. As she grew older she took frequent excursions to the coast near Uthorim, feeling within her element near the water. She spent much of her time near the Alyndra Canal, part of the larger river system in Uthorim, where she first discovered her innate abilities to control the ebb and flow of water.",
+      "Imaine Gaethan, the housekeeper, was kind to Galaxea when no one else was, encouraging her natural curiosity as a child and serving as a friend and mentor figure. Through Imaine's guidance and her own studies in the family library, Galaxea discovered the Sea God/Goddess Aegir/Aegira. She began to pray to this deity in secret on the shores of the canals in Uthorim, practicing her control over water until she heard whispers in the lapping waves and became a Tempest Cleric—an uncommon devotion in Uthorim's respectfully agnostic culture.",
+      "Years earlier, Jovren Caemious—heir to another high council house—courted Galaxea and planned to marry her, but the Caemious family forbade the match due to her bastard status and heritage. When Jovren chose obligation to his family over running away with her, Galaxea left Uthorim to further her education, refine her divine storm magic, and find a sense of belonging."
+    ],
+    "notableEvents": [
+      {
+        "title": "Restoring the Shrines of Aegir (Galaxea's Quest)",
+        "text": "Following research with Imaine in Uthorim, Galaxea plane-shifted to the Tropics of Arabangan in Ebrea, navigated past a hydra and an ethereal curtain, and unlocked a submerged ruined city behind a jungle waterfall. Destroying hundreds of undead with the holy light of Aegir, she restored the first lost shrine. She then traveled to the steaming mountain pools outside Kellanora in Ikesh, defeated the Chuul guardians, answered a Couatl's three riddles, and spoke directly with Aegir—awakening her Trident and receiving a warning of the Aboleth threat."
+      },
+      {
+        "title": "Defending Harmstead & Slaying the Blood Queen",
+        "text": "Alongside Thuzzal, Porkchop, and Chad Broheart, Galaxea resurrected Chad after his battle with the white dragon Gellureth, helped seal the Fists of Hextor, and stood with the Gateholders to defeat the CR 30 Blood Queen of Yoria."
+      },
+      {
+        "title": "Later Years & The Greymoore Gang",
+        "text": "Galaxea made Gateholder Keep in Uthorim her permanent home, strengthened ties with her sister Naebora, and took an adjunct position at Estellar Academy teaching storm magic and artifacts. With the Vapos Coalition, she helped bring the planar community of Flotsam back to Athendria's oceans, reviving the ancient rites of Aegir. Decades later, she led a joint expedition with Typhon of Lysanor to investigate the Ceaseless Squall in Ikesh, aiding the Greymoore Gang."
+      }
+    ]
+  },
+  {
+    "slug": "chad",
+    "name": "Chad Broheart",
+    "shortName": "Chad",
+    "aliases": [
+      "St. Chadwick Broheart",
+      "Chadwick Broheart",
+      "Chad Broheart",
+      "Chad"
+    ],
+    "epithet": "Oath of Brotherhood Paladin • Champion of Heironeous",
+    "titles": [
+      "St. Chadwick Broheart",
+      "Hero of Harmstead",
+      "Gateholder",
+      "Slayer of Gellureth",
+      "Champion of Heironeous"
+    ],
+    "role": "Player Character",
+    "race": "Half-Orc",
+    "classBuild": "Oath of Brotherhood Paladin",
+    "deity": "Heironeous (The Brother)",
+    "affiliation": "The Heroes of Harmstead (The Gateholders), Order of Heironeous (Betarho Omega)",
+    "home": [
+      { "label": "Crystallia (Ebrea — origin)", "href": "ebrea.html#section-crystallia" },
+      { "label": "Gateholder Keep, Uthorim (Kamuin)", "href": "kamuin.html#section-uthorim" },
+      { "label": "The Eternal Battlefields of Avernus (afterlife)", "href": "history_of_athendria.html" }
+    ],
+    "campaigns": [
+      { "label": "The Heroes of Harmstead", "href": "heroes_of_harmstead_summary.html" }
+    ],
+    "stats": {
+      "Kill Count": "210 enemies slain",
+      "Max Single Hit": "157 Radiant damage",
+      "Max Round Damage": "212 Radiant/Slashing",
+      "Player Deaths": "3.5 (3 deaths + Void Card)",
+      "Deck of Many Things": "3 cards drawn (party record)",
+      "Signature Gear": "Blessed Sunblade, Pure Silver Armor, Steed (Brorse)"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/RcO7hzR.png",
+        "caption": "Chad Broheart — Oath of Brotherhood Paladin"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/MHN024U.png",
+        "caption": "Chad's Quest — Rescuing Zerissa in the Dustlands of Ikesh"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/0jl9Qkn.png",
+        "caption": "Heroes of Harmstead — Campaign Commemorative Illustration"
+      }
+    ],
+    "summary": "St. Chadwick \"Chad\" Broheart is a Half-Orc Oath of Brotherhood Paladin of Heironeous and a member of the Heroes of Harmstead (the Gateholders). Rising from a shoplifting street urchin in Crystallia to an unstoppable evangelist of the Bro Code, Chad slew the white dragon Gellureth from within, recovered the Fists of Hextor, and ultimately rode into eternity defending paradise against the infernal legions of Avernus.",
+    "backstory": [
+      "Chad was once a street urchin, wandering the sandy streets of Crystallia, begging for scraps of food and coin to get by. He was frequently spurned due to his unsightly thin form and half-orc heritage, developing a deep sense of insecurity and struggling to trust others or believe in himself.",
+      "One day in his early teenage years, Chad was caught trying to shoplift from a food stall in the heart of the city. The huge, muscular bearded man who caught him—Brother Brometheus, Marshal of the Betarho Omega chapter of the Order of Heironeous—gave Chad a choice: come to his temple and learn discipline, or be turned over to the Caliphate. Fearing the alternative, Chad joined the chapter, learning swordplay, magic, the tenets of the order, and brotherhood.",
+      "Under Brother Brometheus's personal mentorship, Chad spent years lifting weights, training, and overcoming his weaknesses until he grew into a shredded, confident half-orc warrior with tan-grey skin, small tusks, and impeccable hair. Upon completing his initiation as a paladin, he vowed to cherish and nurture brotherhood, strength, skill, and health while smiting evil and lethargy—taking the surname Broheart to cement his oath.",
+      "Vain and impulsive rather than scholarly, Chad values friendship, teamwork, and bromance above all else. Compelled by President Brodell Walker to spread the word of Heironeous and the Bro Code to distant lands, Chad sailed from Crystallia to Brightshore on Kamuin and journeyed north to Gnomeopolis, where he was immediately captivated by the sport of Gnomeball."
+    ],
+    "notableEvents": [
+      {
+        "title": "Slaying Gellureth the Ivory Demise",
+        "text": "When the white dragon Gellureth displaced the lakeside town of Harmstead, Chad convinced the dragon to fight inside a cave, flew into the beast's lungs via Gaseous Form, and slew it from the inside—dying from the cold before being resurrected by Galaxea Elsinor. Gellureth's horn and Chad's sword are displayed at the Dragonsfall Tavern in Gnomeopolis."
+      },
+      {
+        "title": "The Fifth Fist of Hextor (Chad's Quest)",
+        "text": "Teleported to New Uryopolis in Ikesh with Little Bro, Chad fought through radical warforged dissidents and a Gray Render in the dustlands to rescue the tiefling historian Zerissa. When the 5th Fist of Hextor tried to corrupt Little Bro in the night, Chad talked him down with a hug, delivered the relic to Nangshi Monastery, and received Heironeous's blessing—freeing Little Bro and empowering Chad's Sunblade before leading the hunt for the final Fist held by the ancient black dragon Umbralax in the Abyss."
+      },
+      {
+        "title": "Eternal Watch in the Afterlife",
+        "text": "In the afterlife, Chad grew restless with unchanging paradise and spoke to Heironeous about the importance of growth and protecting his bros. Proud of his champion, Heironeous outfitted Chad in pure silver armor, returned his sword, and sent him riding Brorse toward the eternal battlefields of Avernus to hold back the infernal legions—leaving a final scroll of encouragement at the base of his statue in Gateholder Keep."
+      }
+    ]
+  },
+  {
+    "slug": "porkchop",
+    "name": "Porkchop",
+    "shortName": "Porkchop",
+    "aliases": [
+      "Porkchop"
+    ],
+    "epithet": "Feral Shifter Arcane Rogue • Proprietor of Pork & Cork",
+    "titles": [
+      "Hero of Harmstead",
+      "Gateholder",
+      "Proprietor of Pork & Cork",
+      "Savior of the Lost Shifters of Arborea"
+    ],
+    "role": "Player Character",
+    "race": "Feral Shifter",
+    "classBuild": "Arcane Trickster Rogue",
+    "deity": "Malune (Selune & Malar)",
+    "affiliation": "The Heroes of Harmstead (The Gateholders), Pork & Cork / Pork & Fork",
+    "home": [
+      { "label": "Clifftop Castle, Kamuin", "href": "kamuin.html" },
+      { "label": "Lutetia (origin)", "href": "kamuin.html#section-lutetia" }
+    ],
+    "campaigns": [
+      { "label": "The Heroes of Harmstead", "href": "heroes_of_harmstead_summary.html" },
+      { "label": "The Greymoore Gang", "href": "greymoore_gang_summary.html" }
+    ],
+    "stats": {
+      "Kill Count": "230 enemies slain",
+      "Max Round Damage": "86 Piercing/Necrotic",
+      "Max Speed": "460 ft/s (314 mph)",
+      "Max Stealth Roll": "45 (with Pass Without Trace)",
+      "Player Deaths": "1",
+      "Signature Gear": "Crimson Talon (Magic Kukri), Stone Cat Tablet, Fire Dagger"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/KctlFlL.png",
+        "caption": "Porkchop — Feral Shifter Arcane Rogue"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/8rLp0r2.png",
+        "caption": "Porkchop's Quest — Journey into Arborea"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/hdebvnn.png",
+        "caption": "Malune's Blessing & The Crimson Talon"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/FSY4pus.png",
+        "caption": "Epilogue — Clifftop Castle & Pork and Cork"
+      }
+    ],
+    "summary": "Porkchop is a Feral Shifter Arcane Rogue, master thief, and one of the four Heroes of Harmstead (the Gateholders). Raised by a black jaguar in the Killifyn Wilds before leading a clan of street urchins in Lutetia, she rescued a lost Shifter tribe from Arborea, built the Pork & Cork wine empire from Clifftop Castle, and later crossed paths with the Greymoore Gang.",
+    "backstory": [
+      "Porkchop has few memories from her early days, remembering only the creature she considers to be her mother: a black jaguar in the heart of the Killifyn Wilds east of the Empire. It was a hard upbringing—going days without food, struggling to eat or be eaten—where she learned to hide and prowl with the best of them. Eventually pushed out into the world by the great cat, she wandered to Frostford, where witnessing a traveling troupe sparked her curiosity about community.",
+      "Tailing the troupe to the imperial capital of Lutetia, Porkchop settled into a life on the rooftops and streets. One day she rescued a half-starved seven-year-old human orphan named Rakela in a back alley and nursed her back to health. Rakela—who gave Porkchop her name after the first food she stole for her—became like a younger sister, and together they built a clan of street urchins who knew every sewer passage and forgotten catacomb beneath the Magician's Respite.",
+      "Drawn to the ancient relics in those catacombs, Porkchop once approached a mage to ask about studying at Clearwater Academy, only to be spat on and called filth—deepening her fierce divide between \"her people\" and \"everyone else.\" She steals eagerly from the wealthy, but never from those who cannot afford the loss.",
+      "When Rakela fell ill from the sewers and died despite Porkchop stealing medicine, food, and blankets to save her, Porkchop left Lutetia carrying only a small bag of possessions—including an intricately carved stone tablet depicting great cats running through a dense forest, whose carvings she traces to fall asleep."
+    ],
+    "notableEvents": [
+      {
+        "title": "Saving the Lost Shifters of Arborea (Porkchop's Quest)",
+        "text": "Meeting Sumia Silvertail and Togma near Avaricity, Porkchop followed a moonlit portal into the endless jungle of Arborea and discovered a treetop village of Shifters afflicted by a plague from ancient Velki Enclave ruins. Defeating an undead Velki wizard and a monstrous plant creature, she triggered a shrinking green portal and—transformed into a mammoth—evacuated the entire village back to Athendria. Relocated near Crooked Rock with Galaxea's help, village leader Crag gifted her the magic kukri Crimson Talon, and the hybrid deity Malune blessed her in a vision."
+      },
+      {
+        "title": "Pork & Cork, Clifftop Castle, and Vigilante Justice",
+        "text": "Following the campaign, Porkchop grew her Pork & Cork wine business across Kamuin, launched a money-lending enterprise backed by her hoards in Clifftop Castle, funded orphanages and scholarships, and partnered with Thuzzal on Pork & Fork. By night, she and Thuzzal patrolled Kamuin's cities to keep organized crime and the remnants of the Nightshade from rising again—and she quietly burgled Lutetia's councilmembers until she had stolen back the full fine levied on the party."
+      },
+      {
+        "title": "The Hidden Vault & Later Appearances",
+        "text": "Rumor holds that Porkchop concealed a magically sealed, unbreakable chest containing her greatest treasures somewhere inside Clifftop Castle. Years later, she remained an influential figure across Kamuin and crossed paths with the Greymoore Gang."
+      }
+    ]
+  },
+  {
+    "slug": "thuzzal",
+    "name": "Thuzzal",
+    "shortName": "Thuzzal",
+    "aliases": [
+      "Thuzzal"
+    ],
+    "epithet": "Changeling Bow Fighter • Chef & Co-Founder of Pork & Fork",
+    "titles": [
+      "Hero of Harmstead",
+      "Gateholder",
+      "Champion of the Seelie Court",
+      "Co-Founder of Pork & Fork",
+      "Former Imperial Corporal"
+    ],
+    "role": "Player Character",
+    "race": "Changeling",
+    "classBuild": "Bow-Wielding Fighter",
+    "deity": "None (formerly marked by the fey trickster Ragnadod)",
+    "affiliation": "The Heroes of Harmstead (The Gateholders), Pork & Fork",
+    "home": [
+      { "label": "Brooksburg (Kamuin — cottage)", "href": "kamuin.html#section-brooksburg" },
+      { "label": "Gnomeopolis & Kamuin (Pork & Fork)", "href": "kamuin.html" }
+    ],
+    "campaigns": [
+      { "label": "The Heroes of Harmstead", "href": "heroes_of_harmstead_summary.html" }
+    ],
+    "stats": {
+      "Kill Count": "140 enemies slain",
+      "Max Round Damage": "236 Piercing damage",
+      "Max Armor Class": "34 AC",
+      "Max Attacks / Round": "9 attacks",
+      "Max Saving Throw": "37 (Strength)",
+      "Player Deaths": "1",
+      "Signature Gear": "Fey-Enchanted Gnomish Longbow, Chef's Tools"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/zV18KIy.png",
+        "caption": "Thuzzal — Changeling Bow Fighter"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/5cm21C8.png",
+        "caption": "Thuzzal's Quest — The Seelie Court of the Feywild"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/wawfjV0.png",
+        "caption": "Heroes of Harmstead — Campaign Commemorative Illustration"
+      }
+    ],
+    "summary": "Thuzzal is a Changeling Bow-Wielding Fighter, former Imperial Corporal, and one of the four Heroes of Harmstead (the Gateholders). Preferring his pale, featureless true form after a childhood of forced disguises, he deserted the corrupt Grasslanders company to live quietly as a cook near Brooksburg—before becoming a legendary marksman capable of nine attacks in a single round.",
+    "backstory": [
+      "Thuzzal was an only child, hurried from place to place as his parents wove new personas to imitate the wealthiest nobles and gain prestige. Because of this constant shifting and inability to keep friends or be himself, he rarely uses his changeling gift and prefers to remain in his pale, featureless true form. His parents were eventually executed for treason against the Empire after attempting to trick Crimson Cloak guards in Lutetia into believing they were members of the High Council.",
+      "Left on his own, Thuzzal joined the Imperial military in search of meaning. His swordplay was formidable and his archery second to none, earning him the rank of Corporal, yet his refusal to shift his face made fellow soldiers wary and kept him transferring from company to company without ever finding true brotherhood.",
+      "He was eventually assigned to the Grasslanders, a cruel, battle-hardened company from the Balmere Plateau led by Commander Edrik \"Skullcrusher\" Gunderson. On a reconnaissance mission to the fishing village of Harmstead on Attiwich Loch, the Grasslanders slaughtered orcish noncombatants alongside invaders and ordered the squad to cover up the massacre. Disgusted, Thuzzal confronted his squad and was forced to fight his way out when they turned on him.",
+      "Knowing he faced court-martial on Edrik's word, Thuzzal fled north through the Crast Hills and built a quiet cottage in the pine woods near Brooksburg. Accepted without scorn by the townsfolk, he tended his chickens, honed his archery, and developed a passion for cooking—creating an alternate persona as an expert chef."
+    ],
+    "notableEvents": [
+      {
+        "title": "Champion of the Seelie Court (Thuzzal's Quest)",
+        "text": "Pulled through a bookshelf portal into the Feywild by the mischievous fey Ragnadod, Thuzzal was volunteered into a gladiatorial display before Queen Titania—defeating three owlbears and three quicklings in front of the Seelie Court. When a gargantuan albino Quetzalcoatlus swooped down and abducted the Queen's pet giant cricket, Thuzzal took flight alongside the golden eladrin Prince Fenthrir, slew the beast without harming the pet, and earned the Queen's gratitude—receiving a potent fey enchantment on his Gnomish Longbow."
+      },
+      {
+        "title": "Reforming the Firstborn & Defending Athendria",
+        "text": "Throughout the campaign, Thuzzal stood as the Gateholders' unmatched marksman and frontline anchor (reaching 34 AC and 9 attacks per round), helping defeat the Blood Queen of Yoria while Esme and Visk later reformed the anti-changeling Firstborn into a monster-hunting guild."
+      },
+      {
+        "title": "Pork & Fork and Breaking Ragnadod's Mark",
+        "text": "After the war, Thuzzal partnered with Porkchop to launch Pork & Fork alongside Pork & Cork, teaching culinary skills to orphans at their Gnomeopolis franchise and patrolling Kamuin's cities by night to suppress organized crime. He eventually defaced Ragnadod's mark on his palm to sever his fey pact—though he still swears he occasionally catches the flicker of a bushy tail vanishing from the corner of his eye."
+      }
+    ]
+  },
+  {
+    "slug": "janos",
+    "name": "Duke Janos Dragonslayer",
+    "shortName": "Janos",
+    "aliases": [
+      "Duke Janos Dragonslayer",
+      "Duke Janos Dragonslay",
+      "Lord Janos the Avaricious",
+      "Duke Janos The Ambitious and Incorrigible",
+      "Janos Dragonslayer",
+      "Duke Janos",
+      "Janos"
+    ],
+    "epithet": "Half-Elf Monk/Warlock • Founder of the Way of the Grasping Fist",
+    "titles": [
+      "Knight of the Realm",
+      "Duke Janos the Ambitious and Incorrigible",
+      "Lord Janos the Avaricious",
+      "Duke of Minarous",
+      "Dragonslayer",
+      "Agent of Fortune",
+      "Founder of the Way of the Grasping Fist"
+    ],
+    "role": "Player Character",
+    "race": "Half-Elf",
+    "classBuild": "Monk / Warlock (Level 20)",
+    "deity": "Patron: Racknar (and ally to the Temple of Selune)",
+    "affiliation": "The Capable Crew, Order of the Grasping Fist (The Grasp)",
+    "home": [
+      { "label": "Avaricity (Kamuin — Monastery of the Grasp)", "href": "kamuin.html#section-avaricity" },
+      { "label": "Lutetia (origin)", "href": "kamuin.html#section-lutetia" }
+    ],
+    "campaigns": [
+      { "label": "The Capable Crew", "href": "capable_crew_summary.html" },
+      { "label": "The Heroes of Harmstead (guest ally)", "href": "heroes_of_harmstead_summary.html" }
+    ],
+    "stats": {
+      "Final Level": "Level 20",
+      "Party Kill Count": "1,356 monsters slain (Capable Crew)",
+      "Highest CR Slain": "Zeano (CR 27), Syvleth (CR 25), Hemdorak (CR 24)",
+      "Signature Gear": "Dragonsbane, Wide-Brimmed Hat & Red-and-Gold Vesture"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/6ZqutXD.png",
+        "caption": "Duke Janos Dragonslayer — Half-Elf Monk/Warlock"
+      },
+      {
+        "src": "https://i.imgur.com/P2wsnbi.png",
+        "caption": "Duke Janos — Agent of Fortune"
+      },
+      {
+        "src": "https://i.postimg.cc/YStGTV3w/The-Order-of-the-Grasping-Fist.png",
+        "caption": "The Order of the Grasping Fist (The Grasp)"
+      }
+    ],
+    "summary": "Duke Janos Dragonslayer is a charismatic Half-Elf Monk/Warlock, legendary hero of the Capable Crew, and founder of the monastic order known as the Way of the Grasping Fist. Rising from a street con-artist in Lutetia who accidentally summoned a pyramid-scheme patron into reality, Janos slew ancient dragons, aided the Gateholders in the Abyss, and built a wealthy, inclusive order of monks in Avaricity.",
+    "backstory": [
+      "Originally a poor half-elf running scams and lifting purses on the streets of Lutetia alongside street performers, Janos first stumbled onto his destiny when he encountered a suspicious \"recruitment and investment\" scheme masquerading as a church for a fabricated god named Racknar. Gifted a cheap wire talisman and promised endless wealth if he recruited others, Janos initially scoffed at the pyramid scheme—yet kept the talisman in his tattered robe.",
+      "Setting out into Kamuin and joining the Capable Crew in Frostford in 1075 PC, Janos playfully promoted Racknar until one night the literal embodiment of the made-up deity appeared before him, offering a real pact and granting him warlock powers. Blending street-smart deception, martial arts, and arcane might, Janos quickly became one of the realm's most daring—and shamelessly ambitious—adventurers."
+    ],
+    "notableEvents": [
+      {
+        "title": "Slaying Hemdorak, Syvleth, and Zeano",
+        "text": "Alongside Spinel, Notrick, and Abdiel Lutair (Nameless), Janos climbed to Level 20 across a whirlwind 8-month campaign, helping slay the Ancient Red Dragon Hemdorak atop Mount Strohlcairn, striking down the Ancient Pestilence Dragon Syvleth in Arabangan with Dragonsbane, dismantling the Nightwalker Guild, and defeating the partially ascended Primordial Zeano."
+      },
+      {
+        "title": "Founding the Way of the Grasping Fist",
+        "text": "In 1075 PC, Janos established the Order of the Grasping Fist (The Grasp) in Avaricity—an inclusive monastic order welcoming outcasts, lycanthropes, and seekers of fortune alike under the 10 Tenets of the Grasp, working closely with the priesthood of Selune and supporting Notrick's League of Blue Steel."
+      },
+      {
+        "title": "Aiding the Gateholders & Later Life",
+        "text": "Years later, the Gateholders convinced the aging wielder of Dragonsbane to descend with them into the 632nd layer of the Abyss to slay the Ancient Black Dragon Umbralax and recover a Fist of Hextor. In his later years as a noble of Lutetia, Janos advocated for personal freedoms, free trade, and the abolition of slavery, and found lasting companionship with Parvanah McNelly."
+      }
+    ]
+  },
+  {
+    "slug": "spinel",
+    "name": "Duchess Spinel",
+    "shortName": "Spinel",
+    "aliases": [
+      "Duchess Spinel the Compassionate and Wise",
+      "Lady Spinel, Arbiter of Balance",
+      "Lady Spinel",
+      "Archdruid Spinel",
+      "Duchess Spinel",
+      "Spinel"
+    ],
+    "epithet": "Earth Genasi Druid/Cleric • Arbiter of Balance",
+    "titles": [
+      "Knight of the Realm",
+      "Duchess Spinel the Compassionate and Wise",
+      "Lady Spinel, Arbiter of Balance",
+      "Archdruid of the Alder Conclave",
+      "Champion of the Earthmother"
+    ],
+    "role": "Player Character",
+    "race": "Earth Genasi",
+    "classBuild": "Druid / Cleric (Level 20)",
+    "deity": "Raina / Melora (The Earthmother)",
+    "affiliation": "The Capable Crew, The Alder Conclave",
+    "home": [
+      { "label": "Lubdin (origin)", "href": "kamuin.html" },
+      { "label": "Hall of Heroes, Frostford (Kamuin)", "href": "kamuin.html#section-frostford" },
+      { "label": "The Great Alder, Olmothian Deepwoods (Ikesh)", "href": "ikesh.html#section-Alder-Conclave" }
+    ],
+    "campaigns": [
+      { "label": "The Capable Crew", "href": "capable_crew_summary.html" },
+      { "label": "The Greymoore Gang (referenced)", "href": "greymoore_gang_summary.html" }
+    ],
+    "stats": {
+      "Final Level": "Level 20",
+      "Party Kill Count": "1,356 monsters slain (Capable Crew)",
+      "Highest CR Slain": "Zeano (CR 27), The Kraken (CR 23)",
+      "Signature Gear": "The Vermillion Staff (awakened by Raina)"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/3Viluvx.png",
+        "caption": "Duchess Spinel — Earth Genasi Druid/Cleric"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/6Kfg46J.png",
+        "caption": "The Capable Crew — Heroes of the Realm"
+      }
+    ],
+    "summary": "Duchess Spinel is an Earth Genasi Druid/Cleric, clerical champion of the Earthmother Raina, and one of the four Knights of the Realm known as the Capable Crew. Growing up ostracized on a modest farm near Lubdin for her dark grey skin and gemstone blemishes, she rose to become Archdruid and Arbiter of Balance across Athendria.",
+    "backstory": [
+      "Spinel grew up working a modest family farm near the village of Lubdin alongside her human mother, Ruby. Born out of wedlock with dark grey skin and small gemstones protruding from her skin, Spinel was teased and shunned by the villagers, resorting to stream-clay makeup to hide the stones while finding solace in the surrounding oak forests and their wildlife.",
+      "From childhood, the earth naturally answered her whispers—parting soil into neat rows or sculpting mud cities by the creek. Although her mother long urged her to hide her powers from prejudice, one evening after watching Spinel effortlessly till an entire field, Ruby gently told her daughter it was time to leave the farm and seek a wider world where her gifts belonged."
+    ],
+    "notableEvents": [
+      {
+        "title": "Champion of the Earthmother & The Capable Crew",
+        "text": "Charged by Raina (the Earthmother) to restore balance to the natural order, Spinel wielded the Vermillion Staff—whose full potential Raina unlocked after the Capable Crew defeated the Kraken—and helped save Athendria from the Velkian Dissidents, Hemdorak, Syvleth, and Zeano."
+      },
+      {
+        "title": "Arbiter of Balance",
+        "text": "After helping rebuild Lutetia and Crystallia and spending several peaceful years with her family at the Hall of Heroes in Frostford, Spinel answered the call of Melora to travel Athendria hunting down necromancers, liches, and unnatural abominations."
+      },
+      {
+        "title": "The Great Alder & Atrexalon's Seal",
+        "text": "Decades later as Archdruid, Spinel attempted with the Alder Conclave and the protolich Gowron to reinforce Rhu'Darok's ancient 10th-level Sleep spell holding the Dragon God Atrexalon beneath the Olmothian Deepwoods. Atrexalon's immense power corrupted the preservation ritual, trapping Spinel and the druids in living crystal until Ser Primus and Zephyr Cy of the Greymoore Gang shattered the corruption."
+      }
+    ]
+  },
+  {
+    "slug": "abdiel",
+    "name": "Abdiel Lutair (Nameless)",
+    "shortName": "Abdiel Lutair",
+    "aliases": [
+      "Sir Abdiel Lutair",
+      "Abdiel Lutair",
+      "Nameless"
+    ],
+    "epithet": "Fallen Aasimar Shadow Sorcerer • Wielder of Unhallowed Necrofire",
+    "titles": [
+      "Knight of the Realm",
+      "Sir Abdiel Lutair",
+      "Nameless",
+      "The Winged Horror",
+      "Wielder of the Unhallowed Necrofire"
+    ],
+    "role": "Player Character",
+    "race": "Fallen Aasimar",
+    "classBuild": "Shadow Sorcerer (Level 20)",
+    "deity": "Celestial lineage (son of the Solar Azazel)",
+    "affiliation": "The Capable Crew",
+    "home": [
+      { "label": "Frostford / Kamuin (Hall of Heroes)", "href": "kamuin.html#section-frostford" },
+      { "label": "The Outer Planes (wanderer)", "href": "index.html#the-multiverse" }
+    ],
+    "campaigns": [
+      { "label": "The Capable Crew", "href": "capable_crew_summary.html" }
+    ],
+    "stats": {
+      "Final Level": "Level 20",
+      "Party Kill Count": "1,356 monsters slain (Capable Crew)",
+      "Highest CR Slain": "Zeano (CR 27), Syvleth (CR 25), Hemdorak (CR 24)",
+      "Signature Gear": "Featureless Porcelain Mask, Shadow-Touched Cloak"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/Z6hS3pU.png",
+        "caption": "Sir Abdiel Lutair (Nameless) — Fallen Aasimar Shadow Sorcerer"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/6Kfg46J.png",
+        "caption": "The Capable Crew — Heroes of the Realm"
+      }
+    ],
+    "summary": "Sir Abdiel Lutair—far better known simply as Nameless—is a Fallen Aasimar Shadow Sorcerer and one of the four heroes of the Capable Crew. Awakening in a scorched crater wearing a featureless porcelain mask with no memory of his past, he mastered unhallowed necrofire, helped save Athendria, and later stormed the heavenly gardens of Elysium to confront his celestial father, Azazel.",
+    "backstory": [
+      "Nameless's earliest memory is waking alone in a bleak, ash-swept wasteland, lying inside a smoldering humanoid crater with faintly glowing orange eyes peering through a featureless porcelain mask. Instinctively gesturing to clean the grit from his cloak with effortless magic, he realized he had no memory of who he was, how he fell, or why he wore the mask.",
+      "Distrustful of names and titles alike, he traveled Kamuin as \"Nameless,\" eventually uniting with Janos, Spinel, and Notrick at the Soggy Grindylow Inn in Frostford. Through their trials across Athendria and the planes, he uncovered his fallen celestial heritage and his true name: Abdiel Lutair."
+    ],
+    "notableEvents": [
+      {
+        "title": "Knight of the Realm & Capable Crew",
+        "text": "Wielding terrifying shadow magic and unhallowed necrofire, Nameless stood beside the Capable Crew through the destruction of the Nightwalker Guild, the slaying of Hemdorak and Syvleth, and the defeat of the Primordial Zeano, earning knighthood and a statue in Frostford's town square."
+      },
+      {
+        "title": "Confronting Azazel in Elysium",
+        "text": "Following the defeat of the Velkian Dissidents, Abdiel traveled the planes to confront his father, the Solar Azazel—famously blasting his way straight into Pelor's heavenly gardens in Elysium to demand answers about his parentage. Satisfied by whatever passed between them, he departed Elysium without further conflict to wander the multiverse on his own mysterious quests."
+      }
+    ]
+  },
+  {
+    "slug": "knotrick",
+    "name": "King Knotrick the Brave",
+    "shortName": "Knotrick",
+    "aliases": [
+      "King Knotrick the Brave",
+      "Duke Notrick, the Creative and Strong",
+      "Chief Notrick the Strong",
+      "Notrick the Brave",
+      "Duke Notrick",
+      "Knotrick",
+      "Notrick"
+    ],
+    "epithet": "Orc Barbarian Blacksmith • First Urkian Diplomat & Founder of the League of Blue Steel",
+    "titles": [
+      "King Knotrick the Brave",
+      "Knight of the Realm",
+      "Duke Notrick, the Creative and Strong",
+      "Chief Notrick the Strong",
+      "The Scarred Seeker of Steel",
+      "First Urkian Diplomat"
+    ],
+    "role": "Player Character",
+    "race": "Kamui Orc",
+    "classBuild": "Barbarian / Master Blacksmith (Level 20)",
+    "deity": "Kordon / Kord (allied with the Temple of Kord)",
+    "affiliation": "The Capable Crew, Sovereign City of Urk, League of Blue Steel",
+    "home": [
+      { "label": "Urk (Kamuin)", "href": "kamuin.html#section-urk" },
+      { "label": "Frostford (Hall of Heroes)", "href": "kamuin.html#section-frostford" }
+    ],
+    "campaigns": [
+      { "label": "The Capable Crew", "href": "capable_crew_summary.html" }
+    ],
+    "stats": {
+      "Final Level": "Level 20",
+      "Party Kill Count": "1,356 monsters slain (Capable Crew)",
+      "Highest CR Slain": "Zeano (CR 27), Hemdorak (CR 24)",
+      "Signature Gear": "Thunderfury (forged from Red Cardium), Masterwork Smithing Tools"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/RtVL7X3.png",
+        "caption": "King Knotrick (Notrick) — Orc Barbarian Blacksmith"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/6Kfg46J.png",
+        "caption": "The Capable Crew — Heroes of the Realm"
+      }
+    ],
+    "summary": "King Knotrick the Brave (also known as Duke Notrick and Chief Notrick the Strong) is a Kamui Orc Barbarian, master blacksmith, and legendary hero of the Capable Crew. Driven by a passion for metallurgy and rare alloys, he harvested the heart of the Ancient Red Dragon Hemdorak to forge Thunderfury, united the orc tribes of Urk into a respected nation, and founded the League of Blue Steel.",
+    "backstory": [
+      "A proud member of the orc tribe of Urk, Notrick grew up at the anvil helping his father Kolle forge arms and armor for their village. Raised single-handedly by Kolle—who nurtured both his strength and his boundless curiosity—Notrick became fascinated by metallurgy upon learning that steel was an alloy of iron and ash, setting his heart on traveling the world to discover the rarest materials ever forged.",
+      "Joining the Capable Crew in Frostford, Notrick combined ferocious barbarian resilience with a craftsman's eye, earning renown across Kamuin as both a fearless warrior and an inventive smith."
+    ],
+    "notableEvents": [
+      {
+        "title": "Harvesting Hemdorak's Heart & Forging Thunderfury",
+        "text": "During the Capable Crew's climactic battle atop volcanic Mount Strohlcairn, Notrick burrowed directly into the chest of the Ancient Red Dragon Hemdorak the Merciless to extract his heart—harvesting a vast quantity of Red Cardium that was later forged into the legendary blade Thunderfury."
+      },
+      {
+        "title": "King of Urk & The League of Blue Steel",
+        "text": "Returning home after the defeat of Zeano, Knotrick and his father rallied the wandering orc tribes to establish a formal government in Urk, transforming the city into a celebrated center of smithing and diplomacy. Partnering with Janos's Order of the Grasping Fist, he founded the League of Blue Steel—an organization dedicated to monster-slaying and rare-material acquisition—and was later courted for marriage by Master Coldren of the Temple of Kord."
+      }
+    ]
+  },
+  {
+    "slug": "dhamiria",
+    "name": "Dhamiria Goldfeather",
+    "shortName": "Dhamiria",
+    "aliases": [
+      "Dhamiria Kubiri Goldfeather",
+      "Dhamiria Goldfeather",
+      "Dhamiria"
+    ],
+    "epithet": "Dark Elf Warrior • Arbiter of the Veil",
+    "titles": [
+      "Arbiter of the Veil",
+      "Warrior of the Kubiri Tribe",
+      "Member of the Greymoore Gang"
+    ],
+    "role": "Player Character",
+    "race": "Dark Elf (Drow — Kubiri Tribe)",
+    "classBuild": "Martial Glaive Warrior",
+    "deity": "Raven Queen / Kubiri Veil Traditions",
+    "affiliation": "The Greymoore Gang, The Kubiri Tribe (Raven's Wing Sepulchre)",
+    "home": [
+      { "label": "Darkspire Mountains / Ikesh (origin)", "href": "ikesh.html" },
+      { "label": "Drakkengrad & The Perilous Peryton (Airship)", "href": "ikesh.html#section-Drakkengrad" }
+    ],
+    "campaigns": [
+      { "label": "The Greymoore Gang", "href": "greymoore_gang_summary.html" }
+    ],
+    "stats": {
+      "Campaign Level": "Level 13+",
+      "Notable Mount / Ally": "Mittens",
+      "Signature Gear": "Raven-Feathered Glaive, Siphon Glaive (later purged of curse)"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/GbQ785X.png",
+        "caption": "The Greymoore Gang — Adventures Across Ikesh"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/kVjkkE2.png",
+        "caption": "Escape from Kellanora — Dhamiria & Kazbiel"
+      },
+      {
+        "src": "https://i.postimg.cc/3rkY4zwh/Squall.png",
+        "caption": "The Ceaseless Squall — Confronting Byvorus"
+      }
+    ],
+    "summary": "Dhamiria Kubiri Goldfeather, the Arbiter of the Veil, is a formidable Dark Elf warrior of the reclusive Kubiri tribe from the Darkspire Mountains and a founding member of the Greymoore Gang. Instantly recognizable by her braided white hair, tattooed arms, and raven-feathered glaive, she fought through the Reznor Dominion, broke the Ceaseless Squall, and stood against the awakened Dragon God Atrexalon.",
+    "backstory": [
+      "Born into the reclusive drow tribe of the Kubiri hidden deep within the Darkspire Mountains of Ikesh, Dhamiria grew into an imposing, disciplined warrior marked with tribal tattoos, braided and beaded white hair, and a glaive adorned with a raven's feather. As a youth, she crossed paths with a young firbolg named Ser Primus while his family traded in the Darkspire Mountains—a friendship that would reunite them twenty years later.",
+      "On the 21st of Isoldre, 1127 PC, Dhamiria met Ser again at the Glowing Hearth Inn in the dreary riverside town of Graymoore, where they joined forces with Kazbiel Daetoris and Zephyr Cy to investigate strange earthquakes and crazed vagabonds—forging the Greymoore Gang."
+    ],
+    "notableEvents": [
+      {
+        "title": "Infiltrating Kellanora & Rescuing Her Father Amani",
+        "text": "Traveling with Kazbiel to the Reznor holy city of Kellanora disguised as a drow noblewoman and Kaz's fiancée, Dhamiria endured a treacherous dinner with Duchess Daetoris—who gifted her a secretly cursed Siphon Glaive to spy on the party. Escaping Reznor assassins, Dhamiria tracked down her father Amani, a Kubiri spy operating in disguise as a blacksmith, and fled the city atop Mittens while Kaz drew ballista fire in the skies."
+      },
+      {
+        "title": "Slaying Byvorus, Moorvuna, and Banishing Atrexalon",
+        "text": "Alongside the Greymoore Gang aboard their airship the Perilous Peryton, Dhamiria pierced the Ceaseless Squall to slay the blue dragon Byvorus, defeated the Elder Brain Dragon Moorvuna in mid-air combat, helped defend Nyumbani against Kaz's siblings and draegloths in an icy ravine, and joined the ritual at the Stonefields of southern Ikesh that banished the Dragon God Atrexalon to Limbo."
+      }
+    ]
+  },
+  {
+    "slug": "kazbiel",
+    "name": "Kazbiel Daetoris",
+    "shortName": "Kazbiel",
+    "aliases": [
+      "Kazbiel Daetoris",
+      "Kazbiel",
+      "Kaz"
+    ],
+    "epithet": "Drow Noble Exile • Arcanist & Winged Duelist",
+    "titles": [
+      "Scion of House Daetoris",
+      "Member of the Greymoore Gang"
+    ],
+    "role": "Player Character",
+    "race": "Dark Elf (Drow — House Daetoris)",
+    "classBuild": "Spellblade / Warlock-Arcanist",
+    "deity": "None (defied Duchess Daetoris's demonic pacts)",
+    "affiliation": "The Greymoore Gang, House Daetoris (estranged)",
+    "home": [
+      { "label": "Kellanora (Ikesh — ancestral home)", "href": "ikesh.html#section-Kellanora" },
+      { "label": "The Perilous Peryton (Airship)", "href": "ikesh.html#section-Drakkengrad" }
+    ],
+    "campaigns": [
+      { "label": "The Greymoore Gang", "href": "greymoore_gang_summary.html" }
+    ],
+    "stats": {
+      "Campaign Level": "Level 13+",
+      "Familiar": "Zehruut",
+      "Signature Gear": "Blue-Flame Sword, Flaming Blue Wings"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/kVjkkE2.png",
+        "caption": "Kazbiel Daetoris — Escaping Kellanora"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/GbQ785X.png",
+        "caption": "The Greymoore Gang — Adventures Across Ikesh"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/OYxzaOK.png",
+        "caption": "The Glowing Hearth Inn in Graymoore"
+      }
+    ],
+    "summary": "Kazbiel \"Kaz\" Daetoris is an exiled drow noble of Kellanora with faintly luminescent cerulean eyes, pointed grey ears, and a flare for illusions, blue-flame swordplay, and planar teleportation. Rejecting his mother Duchess Daetoris's ruthless ambitions within the Reznor Dominion, he helped found the Greymoore Gang and stood against both his own house and the cosmic threats of Ikesh.",
+    "backstory": [
+      "Born into the powerful House Daetoris overlooking the Reznor holy city of Kellanora, Kazbiel grew up alongside his siblings Indra and Yumenar under the calculating eye of his mother, Duchess Daetoris. Refusing to become a pawn of Reznor politics or his mother's secret demonic pacts, Kaz left Kellanora to walk his own path across Ikesh.",
+      "Stumbling soaked from the rain into the Glowing Hearth Inn on the shores of the Bay of Denalas on the 21st of Isoldre, 1127 PC, Kaz introduced himself to Ser Primus, Dhamiria Goldfeather, and Zephyr Cy—immediately proving his mettle by knocking out a crazed assailant the very next morning."
+    ],
+    "notableEvents": [
+      {
+        "title": "Defying House Daetoris & The Escape from Kellanora",
+        "text": "Returning to Kellanora with Dhamiria, Kaz turned down his mother's offer to become a Reznor Ambassador—triggering an assassination attempt in his own childhood bedroom. Using Mislead to evade the killers, Kaz unleashed his flaming blue wings and blue-flame sword over the battlements to draw ballista fire so Dhamiria and her father Amani could escape into the pine forests, crashing like a comet before teleporting them all to safety."
+      },
+      {
+        "title": "Defense of Nyumbani & Confronting His Siblings",
+        "text": "When Indra and Yumenar marched a force of drow warriors and draegloths toward Nyumbani, Kaz confronted them in an icy ravine—exposing their mother's demonic warlock pacts to Yumenar, rattling Dhamiria free from the cursed glaive's mind control, and ultimately convincing Yumenar to turn Indra over to the Shade Queen in Shelthalas rather than executing her in cold blood."
+      },
+      {
+        "title": "Delving the Isles Gravitaas & Banishing Atrexalon",
+        "text": "Combining his Ghostly Gaze with Ser's creation magic to unlock the ancient Ascendant vault in the Isles Gravitaas, Kaz helped uncover a glowing blue Quintessahedron and rescue the surviving Aarakocra guards, alongside fighting Byvorus, Moorvuna, and Atrexalon."
+      }
+    ]
+  },
+  {
+    "slug": "ser",
+    "name": "Ser Primus",
+    "shortName": "Ser Primus",
+    "aliases": [
+      "Ser Primus"
+    ],
+    "epithet": "Firbolg Nature-Caster • Wielder of the Tabor of Rhu'Darok",
+    "titles": [
+      "Wielder of the Tabor of Rhu'Darok",
+      "Dispeller of the Deepwoods Darkness",
+      "Member of the Greymoore Gang"
+    ],
+    "role": "Player Character",
+    "race": "Firbolg",
+    "classBuild": "Nature / Bardic-Druidic Caster",
+    "deity": "Melora / The Natural Order of the Olmothian Woods",
+    "affiliation": "The Greymoore Gang, Oakheart",
+    "home": [
+      { "label": "Oakheart, Olmothian Deepwoods (Ikesh)", "href": "ikesh.html#section-Alder-Conclave" },
+      { "label": "The Perilous Peryton (Airship)", "href": "ikesh.html#section-Drakkengrad" }
+    ],
+    "campaigns": [
+      { "label": "The Greymoore Gang", "href": "greymoore_gang_summary.html" }
+    ],
+    "stats": {
+      "Campaign Level": "Level 13+",
+      "Signature Gear": "The Mythical Tabor of Rhu'Darok"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/Buy9m6w.png",
+        "caption": "The Olmothian Deepwoods & The Great Alder"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/GbQ785X.png",
+        "caption": "The Greymoore Gang — Adventures Across Ikesh"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/zWScNcY.png",
+        "caption": "Chapter 1 — Graymoore & The Bay of Denalas"
+      }
+    ],
+    "summary": "Ser Primus is a warm-hearted, red-bearded Firbolg from Oakheart and a founding member of the Greymoore Gang. Leaving home to find a cure for the spreading crystalline Darkness consuming the Olmothian Deepwoods, Ser acquired the mythical Tabor of Rhu'Darok and shattered the corrupted magic at the Great Alder—inadvertently awakening the Dragon God Atrexalon before helping banish him to Limbo.",
+    "backstory": [
+      "Raised in the forest community of Oakheart on the fringes of the Olmothian Deepwoods, Ser Primus was a genial, looming firbolg with a bushy red beard who had traveled with his family to trade in the Darkspire Mountains as a child—where he first befriended Dhamiria Goldfeather.",
+      "When a creeping, unnatural Darkness and ominous mental humming began spreading through the Deepwoods—and the elders of Oakheart proved too hesitant to seek outside aid—Ser set out into Ikesh looking for answers, reuniting with Dhamiria at the Glowing Hearth Inn in Graymoore and forming the Greymoore Gang alongside Kazbiel and Zephyr."
+    ],
+    "notableEvents": [
+      {
+        "title": "Dispelling the Darkness at the Great Alder",
+        "text": "Piloting the Perilous Peryton back to Oakheart with Zephyr Cy, Ser marched into the crystal-transmuted heart of the Olmothian Deepwoods beating the mythical Tabor of Rhu'Darok to hold back the havoc haze. At the base of the Great Alder, he freed Archdruid Spinel and the trapped druids from living crystal and destroyed the Darkness—ending Rhu'Darok's millennia-old Sleep spell and inadvertently unleashing the Greatwyrm Atrexalon."
+      },
+      {
+        "title": "Defending Nyumbani & Banishing Atrexalon",
+        "text": "Ser triggered a decisive avalanche with Thunderwave during the defense of Nyumbani, polymorphed Indra Daetoris into a slug to end the battle without needless bloodshed, combined his creation magic with Kaz to unlock the Ascendant vault in the Isles Gravitaas, and stood at the Stonefields of southern Ikesh to banish Atrexalon forever to Limbo."
+      }
+    ]
+  },
+  {
+    "slug": "zephyr",
+    "name": "Zephyr Cy",
+    "shortName": "Zephyr",
+    "aliases": [
+      "Zephyr Cy",
+      "Zephyr"
+    ],
+    "epithet": "Human Wizard • Aeromancy Enthusiast & Keeper of the Atlas of Endless Horizons",
+    "titles": [
+      "Wizard Extraordinaire & Aeromancy Enthusiast",
+      "Keeper of the Atlas of Endless Horizons",
+      "Member of the Greymoore Gang"
+    ],
+    "role": "Player Character",
+    "race": "Human",
+    "classBuild": "Wizard (Aeromancy / Conjuration & Evocation)",
+    "deity": "None (arcane scholar)",
+    "affiliation": "The Greymoore Gang",
+    "home": [
+      { "label": "The Perilous Peryton (Airship)", "href": "ikesh.html#section-Drakkengrad" },
+      { "label": "Graymoore (Ikesh — campaign start)", "href": "ikesh.html#section-Graymoore" }
+    ],
+    "campaigns": [
+      { "label": "The Greymoore Gang", "href": "greymoore_gang_summary.html" }
+    ],
+    "stats": {
+      "Campaign Level": "Level 13+",
+      "Signature Summons": "Invisibelle (Unseen Servant), Tourbillion (Elemental)",
+      "Signature Gear": "Atlas of Endless Horizons (Möbius Spellbook), Long Orange Scarf, Wand of Polymorph"
+    },
+    "artwork": [
+      {
+        "src": "https://www.gmbinder.com/images/19K6ozH.png",
+        "caption": "Zephyr Cy & The Greymoore Gang in Graymoore"
+      },
+      {
+        "src": "https://www.gmbinder.com/images/GbQ785X.png",
+        "caption": "The Greymoore Gang — Adventures Across Ikesh"
+      },
+      {
+        "src": "https://i.postimg.cc/L87nNRSr/Aeracrest-Mines.webp",
+        "caption": "The Isles Gravitaas — Discovering the Atlas of Endless Horizons"
+      }
+    ],
+    "summary": "Zephyr Cy is an excitable, brilliant human wizard, aeromancy enthusiast, and chronicler of the Greymoore Gang. Easily spotted by her green eyes, brown curls, and long orange scarf, she wields devastating wind and mist magic, claimed the ancient Möbius-strip spellbook known as the Atlas of Endless Horizons in the Isles Gravitaas, and stood beside Ser Primus at the awakening of Atrexalon.",
+    "backstory": [
+      "A curious young human wizard obsessed with aeromancy, tectonic plates, and magical leylines, Zephyr Cy was sitting quietly by the fire reading a book in Graymoore's Glowing Hearth Inn on the 21st of Isoldre, 1127 PC when a sudden tremor shook dust from the rafters.",
+      "Thrilled rather than frightened by the earthquake, she immediately joined the table of Ser Primus, Dhamiria Goldfeather, and Kazbiel Daetoris—having already learned their names by eavesdropping from the hearth—and launched into animated theories about the quakes. From levitating crazed attackers to summoning multiple invisible servants (led by \"Invisibelle\") to harvest wheat for coin, Zephyr quickly became the party's arcane engine and sharpest tactical mind."
+    ],
+    "notableEvents": [
+      {
+        "title": "The Great Alder & The Awakening of Atrexalon",
+        "text": "Zephyr accompanied Ser Primus deep into the crystal-warped Olmothian Deepwoods to confront the Darkness at the Great Alder, fighting off dark fey and shadowfell monsters before witnessing the Greatwyrm Atrexalon rise from his thousand-year slumber."
+      },
+      {
+        "title": "Claiming the Atlas of Endless Horizons",
+        "text": "In the ancient Ascendant ruins beneath the Isles Gravitaas, Zephyr recognized a flower sculpture matching ruins from their earliest expedition for Kelly Seekerton. Channeling multiple spell types into the fountain, she unlocked a floating Möbius strip of engraved metal—the legendary teleportation spellbook known as the Atlas of Endless Horizons."
+      },
+      {
+        "title": "The Collector's Arena & Defense of Nyumbani",
+        "text": "Zephyr helped fulfill the party's contract with Demiurge by defeating a Nightwalker (funneling it into a whirlwind darkness-twister) and a Pit Fiend in the Collector's arena, aided in defending Nyumbani with Arcane Eye and Disintegrate, and stood at the Stonefields to banish Atrexalon to Limbo."
+      }
+    ]
+  },
+  {
+    "slug": "ruby",
+    "name": "Ruby McKinnley",
+    "shortName": "Ruby",
+    "aliases": [
+      "Ruby McKinnley"
+    ],
+    "epithet": "Human Artificer • Breaker of the Notton Time Loop",
+    "titles": [
+      "Hero of Notton",
+      "Organic Delegate to the Uryon Confederation",
+      "Breaker of the Time Loop"
+    ],
+    "role": "Player Character",
+    "race": "Human",
+    "classBuild": "Artificer (Armorer — Level 5)",
+    "deity": "Iowana (Goddess of Wisdom & Intelligence)",
+    "affiliation": "The Heroes of Notton, Chantry of the Seven, Uryon Confederation (Delegate)",
+    "home": [
+      { "label": "Notton (Ebrea)", "href": "ebrea.html#section-notton" }
+    ],
+    "campaigns": [
+      { "label": "The Notton Adventure", "href": "notton_adventure_summary.html" }
+    ],
+    "stats": {
+      "Progression": "Level 0 → Level 5 (11 Time-Loop Iterations)",
+      "Campaign Length": "24 Sessions (Year 1152 PC)",
+      "Signature Gear": "Dreadnaught Arcane Armor, Repeating Shot Pistol, Wand of the War Mage +1, Talking Doll, Armor of Gleaming"
+    },
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/9FnhD0ts/Notton.png",
+        "caption": "Notton — Isolated Frontier Town on Western Ebrea"
+      }
+    ],
+    "summary": "Ruby McKinnley is a brilliant, inventive Human Artificer and devoted follower of Iowana who rose from a humble Chantry apprentice in Notton to crack the secrets of the Chronohedron time loop, hack ancient Uryon constructs, and serve as an unprecedented organic delegate to the xenophobic Uryon Confederation.",
+    "backstory": [
+      "The youngest of seven children from a humble, blue-collar family in Notton, Ruby McKinnley was apprenticed to the Chantry of the Seven so her sharp intellect and boundless curiosity could flourish. A devoted follower of Iowana (the goddess of wisdom and intelligence), she spent her quiet days before the time loop taking meals at the Chantry, browsing oddities at Chadwick's General Store, chatting with the eccentric goblin alchemist Dr. Flabben, and attempting to decode the guttural language of the migrating Garglemaws."
+    ],
+    "notableEvents": [
+      {
+        "title": "Hacking the Uryons & Bottling Noon Well Water",
+        "text": "Across eleven iterations of the Garglemaw Festival day, Ruby's ingenuity repeatedly broke the loop open: she reprogrammed the prototype Uryon constructs in the Triglaff Family Crypt, impersonated the devil Mazenoth the Profane to outwit the Goliath cultist Gawp, and proved that glowing noon well water could be bottled, splashed, and served in drinks to awaken townsfolk and preserve potions across resets."
+      },
+      {
+        "title": "Rewiring the Time Battery & Shattering the Loop",
+        "text": "Crafting Dreadnaught Arcane Armor and a Repeating Shot Pistol along the way, Ruby rewired the subterranean Time Battery beneath Triglaff Manor to supercharge Jimmathy's pocketwatch—allowing the trio to confront the Dark Elf sorceress Kaylen Yoblanna outside of time and restore Notton to Athendria."
+      },
+      {
+        "title": "Delegate to the Uryon Confederation",
+        "text": "Following the loop's end, Ruby served for a year as an organic delegate to the notoriously xenophobic Uryon Confederation, discovering that Uryon consciousness is born from soul-energy crystals mined underground—where she glimpsed an unsettlingly familiar glowing light trapped inside a crystal. Returning to Notton, she studied glyphcraft under Triglaff and built a booming business crafting non-sentient magical home security constructs."
+      }
+    ]
+  },
+  {
+    "slug": "hal",
+    "name": "Hal Darunia",
+    "shortName": "Hal Darunia",
+    "aliases": [
+      "Hal Darunia"
+    ],
+    "epithet": "Elf Fighter • Anchor-Bearer & Sharpshooter of Notton",
+    "titles": [
+      "Hero of Notton",
+      "Anchor-Bearer of the Pocketwatch",
+      "Dragonslayer of Notton"
+    ],
+    "role": "Player Character",
+    "race": "Elf",
+    "classBuild": "Fighter (Sharpshooter — Level 5)",
+    "deity": "None",
+    "affiliation": "The Heroes of Notton",
+    "home": [
+      { "label": "Notton Croplands (Ebrea)", "href": "ebrea.html#section-notton" }
+    ],
+    "campaigns": [
+      { "label": "The Notton Adventure", "href": "notton_adventure_summary.html" }
+    ],
+    "stats": {
+      "Progression": "Level 0 → Level 5 (11 Time-Loop Iterations)",
+      "Campaign Length": "24 Sessions (Year 1152 PC)",
+      "Signature Gear": "Unit 4235's Monster Sniper Rifle, Ruby's Repeating Shot Pistol, +1 Mithral Plate Armor, Jimmathy's Pocketwatch, Lasso"
+    },
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/9FnhD0ts/Notton.png",
+        "caption": "Notton — Isolated Frontier Town on Western Ebrea"
+      }
+    ],
+    "summary": "Hal Darunia is a tall, slender, perpetually grouchy Elf Fighter who traded a rougher drifter's past for quiet farming in Notton's Croplands alongside his mute farmhand Clod—until rescuing a boy from the Town Square well made him the anchor-bearer of the time loop and Notton's coolest-headed sharpshooter and dragonslayer.",
+    "backstory": [
+      "An older elf who spent his younger years as a wandering drifter before returning home to Notton, Hal Darunia realized that contentment had to be earned through steady work and settled down to farm the Croplands alongside his mute farmhand, Clod. Yet beneath the floorboards of his modest farmhouse, Hal kept a locked leather satchel holding his old flintlock pistol and rifle—remnants of a rougher past he never expected to revisit."
+    ],
+    "notableEvents": [
+      {
+        "title": "Discovering the Noon Well Secret",
+        "text": "After rescuing eight-year-old Jimmathy from the Town Square well on the first morning of the loop, Hal became the keeper of Jimmathy's late father's pocketwatch—the lone constant persisting across resets. By dunking his bowie knife and pistol into the glowing well at noon, Hal discovered how to break equipment—and eventually people—out of the time loop."
+      },
+      {
+        "title": "Sharpshooter & Dragonslayer",
+        "text": "Wielding Unit 4235's monster sniper rifle, Ruby's Repeating Shot Pistol, a trusty lasso, and Sir Kevin's +1 Mithral Plate Armor, Hal served as the trio's strategist and sharpshooter—slaying the bronze dragon Razorjaw in an earlier iteration before helping win Razorjaw's alliance and defeating Yoblanna outside of time."
+      },
+      {
+        "title": "Rebuilding the Farm & Returning to the Road",
+        "text": "After restoring Notton, Hal rebuilt his farm, built a house next door for Clod (who stayed on as his heir), hired sharecropping goblins, and returned to life as a happy wandering adventurer once the harvest was secure—reuniting with Ruby and Wyman every Garglemaw Festival."
+      }
+    ]
+  },
+  {
+    "slug": "wyman",
+    "name": "Wyman",
+    "shortName": "Wyman",
+    "aliases": [
+      "Wyman"
+    ],
+    "epithet": "Dwarf Sorcerer • The Thunder-Caller of Notton",
+    "titles": [
+      "Hero of Notton",
+      "The Thunder-Caller",
+      "Slayer of the Zombie Dragon"
+    ],
+    "role": "Player Character",
+    "race": "Dwarf",
+    "classBuild": "Sorcerer (Level 5)",
+    "deity": "None (arcane storm & draconic awakening)",
+    "affiliation": "The Heroes of Notton, Grinding Guild (formerly)",
+    "home": [
+      { "label": "Notton (Ebrea — origin)", "href": "ebrea.html#section-notton" }
+    ],
+    "campaigns": [
+      { "label": "The Notton Adventure", "href": "notton_adventure_summary.html" }
+    ],
+    "stats": {
+      "Progression": "Level 0 → Level 5 (11 Time-Loop Iterations)",
+      "Campaign Length": "24 Sessions (Year 1152 PC)",
+      "Draconic Boons": "Draconic Flight, Lightning Resistance, Dragon's Terror",
+      "Signature Magic": "Purple Lightning, Circle Magic, Tremorsense, Cloud of Daggers, Fly"
+    },
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/9FnhD0ts/Notton.png",
+        "caption": "Notton — Isolated Frontier Town on Western Ebrea"
+      }
+    ],
+    "summary": "Wyman is a Dwarf Sorcerer who rose from a discontented ore-hauler in Notton's Grinding Guild to become the Thunder-Caller—enduring prophetic Well Run dreams, a brush with the devil Mazenoth the Profane, and the full lightning breath of the bronze dragon Razorjaw to master Circle Magic and help shatter the time loop.",
+    "backstory": [
+      "Before the arcane time storm engulfed Notton, Wyman worked the ore shafts of the Grinding Guild, yearning for more from life than hauling stone. A cheerful regular at the Grinning Garglemaw Tavern, a collector of shiny rocks, and an admirer of the dragonborn innkeeper Runa, Wyman also carried the quiet ache of estrangement from his childhood friend Magnus Uggblud, who had grown cruel under his father's wealth and privilege."
+    ],
+    "notableEvents": [
+      {
+        "title": "Prophetic Dreams & Touching the Time Battery",
+        "text": "Awakening raw sorcerous power when the time loop began, Wyman experienced prophetic \"Well Run\" dreams before every reset. Enduring a permanent hellish mental scar from peering through the eyes of the devil Mazenoth the Profane, he later touched the subterranean Time Battery—getting knocked out of space and time and receiving a vision of how to save Notton."
+      },
+      {
+        "title": "Earning the Title of Thunder-Caller",
+        "text": "Wyman slew a zombie dragon, used Circle Magic to destroy the cursed Garglemaw talisman, and withstood the full fury of the bronze dragon Razorjaw's lightning breath—earning the title of Thunder-Caller along with draconic flight, lightning resistance, and Dragon's Terror."
+      },
+      {
+        "title": "Seeking the Secrets of the Universe",
+        "text": "Debt-free and restless after the loop ended, Wyman went on three dates with Runa before parting warmly as friends. Spending time with Razorjaw and wandering Athendria to study how change takes root, he was eventually directed by Archmage Vexyll to a humble shed to study the profound secrets of the universe under Kevin, one of the world's most powerful druids—returning to Notton every Garglemaw Festival to reunite with Hal and Ruby."
+      }
+    ]
+  }
+]
