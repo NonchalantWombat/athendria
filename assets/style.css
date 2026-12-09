@@ -222,6 +222,138 @@ img {
 .nav-dot.kamuin { background: #dc5b5d; }
 .nav-dot.ebrea { background: #5cc458; }
 
+/* ---------- Dropdown Navigation ---------- */
+
+.nav-group {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.nav-caret {
+  font-size: 0.7rem;
+  opacity: 0.75;
+  margin-left: 2px;
+}
+
+.nav-dropdown {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  min-width: 215px;
+  background: var(--header-bg);
+  border: 1px solid var(--header-border);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: 6px;
+  display: none;
+  flex-direction: column;
+  gap: 2px;
+  z-index: 1000;
+}
+
+.nav-group:hover .nav-dropdown,
+.nav-group:focus-within .nav-dropdown,
+.nav-group.open .nav-dropdown {
+  display: flex;
+}
+
+.nav-dropdown a {
+  color: var(--header-muted);
+  font-size: 0.87rem;
+  font-weight: 500;
+  padding: 7px 11px;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+
+.nav-dropdown a:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  text-decoration: none;
+}
+
+.nav-dropdown a.active {
+  background: rgba(216, 166, 72, 0.22);
+  color: #f7d996;
+  font-weight: 600;
+}
+
+.nav-dropdown-divider {
+  height: 1px;
+  background: var(--header-border);
+  margin: 4px 6px;
+}
+
+.char-badges {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  justify-content: flex-end;
+}
+
+.char-badges .char-role-badge {
+  position: static;
+}
+
+.char-label-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(30, 41, 59, 0.88);
+  color: #e2e8f0;
+  border: 1px solid rgba(148, 163, 184, 0.45);
+}
+
+.char-label-badge.villain {
+  background: rgba(153, 27, 27, 0.92);
+  color: #fee2e2;
+  border-color: rgba(248, 113, 113, 0.6);
+}
+
+.infobox-labels {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.hub-sublinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.hub-pill {
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  color: var(--heading);
+  text-decoration: none;
+}
+
+.hub-pill:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+}
+
 .header-actions {
   display: flex;
   align-items: center;
@@ -1190,8 +1322,6 @@ tr:last-child td {
   border-radius: var(--radius-md);
   overflow: hidden;
   box-shadow: var(--shadow-sm);
-  position: sticky;
-  top: calc(var(--header-height) + 20px);
 }
 
 .infobox-header {
@@ -1223,33 +1353,30 @@ tr:last-child td {
 
 .carousel-viewport {
   position: relative;
-  height: 320px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  width: 100%;
+  height: auto;
+  display: block;
   overflow: hidden;
 }
 
 .carousel-slide {
   display: none;
   width: 100%;
-  height: 100%;
-  align-items: center;
-  justify-content: center;
-  padding: 8px;
+  height: auto;
+  padding: 0;
 }
 
 .carousel-slide.active {
-  display: flex;
+  display: block;
 }
 
 .carousel-slide img {
+  display: block;
+  width: 100% !important;
   max-width: 100%;
-  max-height: 100%;
-  width: auto !important;
   height: auto;
-  object-fit: contain;
-  border-radius: 4px;
+  max-height: none;
+  border-radius: 0;
   cursor: zoom-in;
   margin: 0;
   border: none;
@@ -1440,6 +1567,19 @@ a.char-link:hover {
     align-items: stretch;
   }
   .site-nav.open {
+    display: flex;
+  }
+  .nav-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .nav-dropdown {
+    position: static;
+    box-shadow: none;
+    border: none;
+    border-left: 2px solid var(--header-border);
+    margin: 2px 0 6px 12px;
+    padding: 2px 0 2px 8px;
     display: flex;
   }
   .header-actions {

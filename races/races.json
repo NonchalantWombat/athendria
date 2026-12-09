@@ -1,0 +1,303 @@
+[
+  {
+    "slug": "humans",
+    "name": "Humans",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/mgj9Rsnq/Humans.webp",
+        "caption": "Humans"
+      }
+    ],
+    "summary": "Physically diverse, adaptable, and ambitious with varying tastes, morals, and customs.",
+    "description": [
+      "Physically diverse, adaptable, and ambitious with varying tastes, morals, and customs."
+    ]
+  },
+  {
+    "slug": "elves",
+    "name": "Elves",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/4dSny4vL/Arboreal-Elves.webp",
+        "caption": "Arboreal Elves"
+      },
+      {
+        "src": "https://i.postimg.cc/pVfnVW0w/Dark-Elves-V2.webp",
+        "caption": "Dark Elves (Drow)"
+      }
+    ],
+    "summary": "Includes Arboreal Elves and Dark Elves (Drow), known for their unearthly grace and connection to nature or the Underdark.",
+    "description": [
+      "Includes Arboreal Elves and Dark Elves (Drow), known for their unearthly grace and connection to nature or the Underdark."
+    ]
+  },
+  {
+    "slug": "dwarves",
+    "name": "Dwarves",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/K827xQ8K/Dwarves.webp",
+        "caption": "Dwarves"
+      }
+    ],
+    "summary": "Subcategories include Mountain Dwarves, Hill Dwarves, and Deep Dwarves.",
+    "description": [
+      "Subcategories include Mountain Dwarves, Hill Dwarves, and Deep Dwarves."
+    ]
+  },
+  {
+    "slug": "orcs",
+    "name": "Orcs",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/sXyG7bx6/Orcs-V2.webp",
+        "caption": "Orcs"
+      }
+    ],
+    "summary": "Kamui Orcs (known for smithing) and Ebrean Orcs (located in southern Ebrea).",
+    "description": [
+      "Kamui Orcs (known for smithing) and Ebrean Orcs (located in southern Ebrea)."
+    ]
+  },
+  {
+    "slug": "goblinoids",
+    "name": "Goblinoids",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/R0Pw1BQf/Goblins.webp",
+        "caption": "Goblins"
+      },
+      {
+        "src": "https://i.postimg.cc/ZnSH9fz4/Hobgoblins-Bugbears-V2.webp",
+        "caption": "Hobgoblins and Bugbears"
+      }
+    ],
+    "summary": "Bluebrows, Cinderskins, and Shrubbin Goblins.",
+    "description": [
+      "Bluebrows, Cinderskins, and Shrubbin Goblins.",
+      "Hobgoblins and Bugbears."
+    ]
+  },
+  {
+    "slug": "stoutlings",
+    "name": "Stoutlings",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/FsgdgvhR/Stoutlings.png",
+        "caption": "Stoutlings"
+      }
+    ],
+    "summary": "Consists of Gnomes, Lightfoots, and Strongarms.",
+    "description": [
+      "Consists of Gnomes, Lightfoots, and Strongarms."
+    ]
+  },
+  {
+    "slug": "uryons",
+    "name": "Uryons (The Warforged)",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/xjmb8H7L/Warforged.webp",
+        "caption": "Uryons (The Warforged)"
+      }
+    ],
+    "summary": "Divided into Infrastructure Designation, Combat Designation, and Service Designation.",
+    "description": [
+      "Divided into Infrastructure Designation, Combat Designation, and Service Designation."
+    ]
+  },
+  {
+    "slug": "dragonborn",
+    "name": "Dragonborn",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/fW1jgM4f/Dragonborn-Chromatic.webp",
+        "caption": "Dragonborn (Chromatic)"
+      },
+      {
+        "src": "https://i.postimg.cc/bNb074pc/Dragonborn-Metallic.webp",
+        "caption": "Dragonborn (Metallic)"
+      },
+      {
+        "src": "https://i.postimg.cc/pTTpP5j5/Dragonborn-Gemstone.webp",
+        "caption": "Dragonborn (Gemstone)"
+      }
+    ],
+    "summary": "Categorized into Chromatic Dragonborn, Metallic Dragonborn, and Gemstone Dragonborn.",
+    "description": [
+      "Categorized into Chromatic Dragonborn, Metallic Dragonborn, and Gemstone Dragonborn."
+    ]
+  },
+  {
+    "slug": "giantfolk",
+    "name": "Giantfolk",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/LXwf73W8/Firbolgs.webp",
+        "caption": "Firbolgs"
+      },
+      {
+        "src": "https://i.postimg.cc/Bvw1LC4B/Oxenfolk.webp",
+        "caption": "Firbolgs"
+      },
+      {
+        "src": "https://i.postimg.cc/2yWvfBpF/Half-Giants.webp",
+        "caption": "Half-Giants"
+      }
+    ],
+    "summary": "Includes Firbolgs, Oxenfolk, and Half-Giants.",
+    "description": [
+      "Includes Firbolgs, Oxenfolk, and Half-Giants."
+    ]
+  },
+  {
+    "slug": "reptilia",
+    "name": "Reptilia",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/8Cdjpw4h/Reptilia-V2.webp",
+        "caption": "Reptilia"
+      }
+    ],
+    "summary": "Comprising Turtlefolk, Lizardfolk, Snakefolk, Grung and Kobolds.",
+    "description": [
+      "Comprising Turtlefolk, Lizardfolk, Snakefolk, Grung and Kobolds."
+    ]
+  },
+  {
+    "slug": "pantheri",
+    "name": "Pantheri",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/wvyRhsB8/Pantheri.webp",
+        "caption": "Pantheri"
+      }
+    ],
+    "summary": "Includes Catfolk and Lionfolk.",
+    "description": [
+      "Includes Catfolk and Lionfolk."
+    ]
+  },
+  {
+    "slug": "birdfolk",
+    "name": "Birdfolk",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/R0WHvw8d/Birdfolk-V2.webp",
+        "caption": "Birdfolk"
+      }
+    ],
+    "summary": "Consists of Skybound (Aarakokra) and Striders (Owlin, Kenku).",
+    "description": [
+      "Consists of Skybound (Aarakokra) and Striders (Owlin, Kenku)."
+    ]
+  },
+  {
+    "slug": "yuan-ti",
+    "name": "Yuan=Ti",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/PrkvwJs9/Yuan-Ti.webp",
+        "caption": "Yuan-Ti"
+      }
+    ],
+    "summary": "Snake-like abominations, or lithe, stealthy purebloods.",
+    "description": [
+      "Snake-like abominations, or lithe, stealthy purebloods."
+    ]
+  },
+  {
+    "slug": "aquaan",
+    "name": "Aquaan",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/xjX3RcZd/Aquatica.webp",
+        "caption": "Aquaan"
+      }
+    ],
+    "summary": "Features Tritons, Merfolk, and Octarians.",
+    "description": [
+      "Features Tritons, Merfolk, and Octarians."
+    ]
+  },
+  {
+    "slug": "shifters",
+    "name": "Shifters",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/8cLFYQWZ/Shifters.webp",
+        "caption": "Shifters"
+      }
+    ],
+    "summary": "Includes Swiftstride, Longtooth, and Beasthide.",
+    "description": [
+      "Includes Swiftstride, Longtooth, and Beasthide."
+    ]
+  },
+  {
+    "slug": "fae-touched",
+    "name": "Fae-Touched",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/9MrZJnJk/Faetouched.webp",
+        "caption": "Fae-Touched"
+      }
+    ],
+    "summary": "Comprises Changelings, Satyrs, and Eladrin.",
+    "description": [
+      "Comprises Changelings, Satyrs, and Eladrin."
+    ]
+  },
+  {
+    "slug": "ascendants",
+    "name": "Ascendants",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/ZY7jYqBf/Ascendants-V2.webp",
+        "caption": "Ascendants"
+      }
+    ],
+    "summary": "A progenitor race to many of Athendria's races.",
+    "description": [
+      "A progenitor race to many of Athendria's races."
+    ]
+  },
+  {
+    "slug": "half-breeds",
+    "name": "Half-Breeds",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/Fst3VGcP/Halfbreeds.webp",
+        "caption": "Half-Breeds"
+      }
+    ],
+    "summary": "Hybrid races formed from pairings of various races.",
+    "description": [
+      "Hybrid races formed from pairings of various races."
+    ]
+  },
+  {
+    "slug": "plane-touched",
+    "name": "Plane-touched",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/ZKr373xJ/Hellblood.webp",
+        "caption": "Blightbloods"
+      },
+      {
+        "src": "https://i.postimg.cc/yN7DrbYP/Angelborn.webp",
+        "caption": "Angelborn"
+      },
+      {
+        "src": "https://i.postimg.cc/Jh7bBnJM/Elementarons.webp",
+        "caption": "Elemental Lineages"
+      }
+    ],
+    "summary": "Races with extraplanar influences, including Blightbloods (Infernal and Demonic Bloodlines).",
+    "description": [
+      "Races with extraplanar influences, including Blightbloods (Infernal and Demonic Bloodlines).",
+      "Angelborn (Protector, Fallen, Scourge)",
+      "Elemental Lineages (Fire, Earth, Water, Air-blessed)"
+    ]
+  }
+]

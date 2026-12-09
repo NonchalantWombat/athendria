@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Magic Items — Athendria Wiki</title>
+<link href="assets/style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="site-header">
+<div class="header-inner">
+<a class="brand" href="index.html">
+<span class="brand-mark">A</span>
+<span>Athendria</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" id="navToggle">☰</button>
+<nav aria-label="Primary navigation" class="site-nav" id="siteNav"><a class="nav-link" href="index.html">Home</a>
+<div class="nav-group">
+<a class="nav-link" href="geography.html">Geography <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a>
+</div>
+</div>
+<div class="nav-group">
+<a class="nav-link active" href="lore.html">Lore <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="key_characters.html">Key Characters</a><a class="" href="gods_of_athendria.html">Gods &amp; Deities</a><a class="" href="races_of_athendria.html">Races &amp; Ancestries</a><a class="active" href="magic_items.html">Magic Items</a><div class="nav-dropdown-divider"></div><a class="" href="history_of_athendria.html">Recorded History</a><a class="" href="guilds_of_athendria.html">Guilds &amp; Kingdoms</a>
+</div>
+</div>
+<div class="nav-group">
+<a class="nav-link" href="campaigns.html">Campaigns <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="capable_crew_summary.html">The Capable Crew</a><a class="" href="heroes_of_harmstead_summary.html">The Heroes of Harmstead</a><a class="" href="greymoore_gang_summary.html">The Greymoore Gang</a><a class="" href="notton_adventure_summary.html">The Notton Adventure</a>
+</div>
+</div>
+</nav>
+<div class="header-actions">
+<div class="search-box">
+<form action="search.html" class="search-form" id="globalSearchForm" method="get" role="search">
+<span aria-hidden="true" class="search-icon">⌕</span>
+<input aria-label="Search Athendria wiki" autocomplete="off" class="search-input" id="globalSearchInput" name="q" placeholder="Search Athendria…" type="search"/>
+<span aria-hidden="true" class="search-kbd">/</span>
+</form>
+<div aria-label="Search suggestions" class="search-dropdown" id="searchDropdown" role="listbox"></div>
+</div>
+<button aria-label="Toggle dark mode" class="theme-toggle" id="themeToggle" type="button">☾</button>
+</div>
+</div>
+</header>
+<div class="page-shell no-sidebar">
+<main class="main-content">
+<nav aria-label="Breadcrumb" class="breadcrumb">
+<a href="index.html">Home</a>
+<span aria-hidden="true">/</span>
+<a href="lore.html">Lore</a>
+<span aria-hidden="true">/</span>
+<span>Magic Items</span>
+</nav>
+<section class="page-hero">
+<div class="page-kicker">Lore • Relics &amp; Artifacts</div>
+<h1>Magic Items of Athendria</h1>
+<p class="page-subtitle">Legendary weapons, cursed relics, and Ascendant artifacts wielded across the campaigns of Athendria.</p>
+</section>
+<div class="list-controls">
+<input aria-label="Filter magic items" class="filter-input" id="charFilterInput" placeholder="Search magic items by name, type, or wielder…" type="search"/>
+<span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
+</div>
+<div aria-label="Filter by rarity" class="search-filters">
+<button class="filter-chip active" data-category-filter="" type="button">All Rarities</button><button class="filter-chip" data-category-filter="Legendary" type="button">Legendary</button><button class="filter-chip" data-category-filter="Artifact" type="button">Artifact</button><button class="filter-chip" data-category-filter="Very Rare" type="button">Very Rare</button>
+</div>
+<div aria-label="Filter by campaign" class="search-filters">
+<button class="filter-chip active" data-campaign-filter="" type="button">All Campaigns</button><button class="filter-chip" data-campaign-filter="The Capable Crew" type="button">The Capable Crew</button><button class="filter-chip" data-campaign-filter="The Greymoore Gang" type="button">The Greymoore Gang</button><button class="filter-chip" data-campaign-filter="The Heroes of Harmstead" type="button">The Heroes of Harmstead</button><button class="filter-chip" data-campaign-filter="The Notton Adventure" type="button">The Notton Adventure</button>
+</div>
+<div class="char-grid" data-noun="magic item" id="characterGrid">
+<a class="char-card" data-campaigns="The Capable Crew" data-category="Legendary" href="items/thunderfury.html">
+<div class="char-card-media" style="height:170px;">
+<img alt="Thunderfury" loading="lazy" src="Images/Items/thunderfury/Thunderfury.webp"/>
+<div class="char-badges"><span class="char-role-badge">Legendary</span></div>
+</div>
+<div class="char-card-body">
+<h3>Thunderfury</h3>
+<p class="char-card-epithet">Legendary • Weapon (Legendary Blade)</p>
+<p class="char-card-meta">A legendary blade forged using a vast quantity of Red Cardium harvested by King Knotrick the Brave directly from the heart of the Ancient Red Dragon Hemdorak the Merciless atop Mount Strohlcairn.</p>
+<div class="char-card-tags"><span class="char-tag">The Capable Crew</span></div>
+</div>
+</a>
+<a class="char-card" data-campaigns="The Capable Crew|The Heroes of Harmstead" data-category="Legendary" href="items/dragonsbane.html">
+<div class="char-card-media" style="height:170px;">
+<img alt="Dragonsbane" loading="lazy" src="Images/Items/dragonsbane/dragonsbane_transparent.webp"/>
+<div class="char-badges"><span class="char-role-badge">Legendary</span></div>
+</div>
+<div class="char-card-body">
+<h3>Dragonsbane</h3>
+<p class="char-card-epithet">Legendary • Weapon (Sword)</p>
+<p class="char-card-meta">The signature dragon-slaying sword wielded by Duke Janos Dragonslayer, used to fell both the Ancient Pestilence Dragon Syvleth in Arabangan and the Ancient Black Dragon Umbralax in the 632nd layer of the Abyss.</p>
+<div class="char-card-tags"><span class="char-tag">The Capable Crew</span><span class="char-tag">The Heroes of Harmstead</span></div>
+</div>
+</a>
+<a class="char-card" data-campaigns="The Capable Crew" data-category="Artifact" href="items/vermillion-staff.html">
+<div class="char-card-body">
+<h3>The Vermillion Staff</h3>
+<p class="char-card-epithet">Artifact • Staff</p>
+<p class="char-card-meta">The sacred druidic staff of Duchess Spinel, blessed and awakened to its full divine potential by Raina, the Earthmother, following the Capable Crew's defeat of the Kraken.</p>
+<div class="char-card-tags"><span class="char-tag">The Capable Crew</span></div>
+</div>
+</a>
+<a class="char-card" data-campaigns="The Heroes of Harmstead" data-category="Artifact" href="items/fists-of-hextor.html">
+<div class="char-card-body">
+<h3>The Six Fists of Hextor</h3>
+<p class="char-card-epithet">Artifact • Wondrous Relic Set (6 Relics)</p>
+<p class="char-card-meta">Six dark, corrupting relics of Hextor hunted down and sealed away in Nangshi Monastery in the Astral Sea by Chad Broheart and the Gateholders.</p>
+<div class="char-card-tags"><span class="char-tag">The Heroes of Harmstead</span></div>
+</div>
+</a>
+<a class="char-card" data-campaigns="The Heroes of Harmstead" data-category="Legendary" href="items/trident-of-aegir.html">
+<div class="char-card-body">
+<h3>Awakened Trident of Aegir</h3>
+<p class="char-card-epithet">Legendary • Weapon (Trident)</p>
+<p class="char-card-meta">A divine storm-and-sea trident carried by Lady Galaxea Elsinor, used to ward off jungle predators, unseal submerged temples, and fully awakened when she restored Aegir's lost shrines.</p>
+<div class="char-card-tags"><span class="char-tag">The Heroes of Harmstead</span></div>
+</div>
+</a>
+<a class="char-card" data-campaigns="The Heroes of Harmstead" data-category="Very Rare" href="items/crimson-talon.html">
+<div class="char-card-body">
+<h3>Crimson Talon</h3>
+<p class="char-card-epithet">Very Rare • Weapon (Magic Kukri)</p>
+<p class="char-card-meta">An enchanted kukri gifted to Porkchop by the shifter leader Crag after she rescued his entire plague-stricken village from the endless jungles of Arborea.</p>
+<div class="char-card-tags"><span class="char-tag">The Heroes of Harmstead</span></div>
+</div>
+</a>
+<a class="char-card" data-campaigns="The Greymoore Gang" data-category="Artifact" href="items/tabor-of-rhudarok.html">
+<div class="char-card-body">
+<h3>Tabor of Rhu'Darok</h3>
+<p class="char-card-epithet">Artifact • Wondrous Item (Mythical Drum)</p>
+<p class="char-card-meta">The mythical drum of the ancient Ascendant-era bard Rhu'Darok, wielded by Ser Primus to repel the psionic Darkness of the Olmothian Deepwoods and shatter the corrupted crystal binding the Great Alder.</p>
+<div class="char-card-tags"><span class="char-tag">The Greymoore Gang</span></div>
+</div>
+</a>
+<a class="char-card" data-campaigns="The Greymoore Gang" data-category="Very Rare" href="items/atlas-of-endless-horizons.html">
+<div class="char-card-body">
+<h3>Atlas of Endless Horizons</h3>
+<p class="char-card-epithet">Very Rare • Wondrous Item (Spellbook)</p>
+<p class="char-card-meta">An ancient Ascendant spellbook shaped like a floating Möbius strip of engraved metal, packed with powerful conjuration and teleportation magic and claimed by Zephyr Cy in the Isles Gravitaas.</p>
+<div class="char-card-tags"><span class="char-tag">The Greymoore Gang</span></div>
+</div>
+</a>
+<a class="char-card" data-campaigns="The Greymoore Gang" data-category="Very Rare" href="items/siphon-glaive.html">
+<div class="char-card-body">
+<h3>Siphon Glaive</h3>
+<p class="char-card-epithet">Very Rare • Weapon (Glaive — Cursed)</p>
+<p class="char-card-meta">An enchanted glaive gifted to Dhamiria Goldfeather by Duchess Daetoris in Kellanora as a supposed wedding gift—secretly laced with divination and mind-control curses.</p>
+<div class="char-card-tags"><span class="char-tag">The Greymoore Gang</span></div>
+</div>
+</a>
+<a class="char-card" data-campaigns="The Notton Adventure" data-category="Artifact" href="items/chronohedron.html">
+<div class="char-card-media" style="height:170px;">
+<img alt="The Chronohedron" loading="lazy" src="Images/Items/chronohedron/Chronohedron.webp"/>
+<div class="char-badges"><span class="char-role-badge">Artifact</span></div>
+</div>
+<div class="char-card-body">
+<h3>The Chronohedron</h3>
+<p class="char-card-epithet">Artifact • Wondrous Artifact (Temporal Engine)</p>
+<p class="char-card-meta">The temporal artifact used by the Dark Elf sorceress Kaylen Yoblanna to trap the frontier town of Notton inside an eleven-iteration time loop in 1152 PC.</p>
+<div class="char-card-tags"><span class="char-tag">The Notton Adventure</span></div>
+</div>
+</a>
+</div>
+</main>
+</div>
+<div aria-label="Image preview" aria-modal="true" class="lightbox" id="imageLightbox" role="dialog">
+<div class="lightbox-inner">
+<img alt="" id="lightboxImg" src=""/>
+<div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+</div>
+<button aria-label="Back to top" class="back-to-top" id="backToTop" title="Back to top" type="button">↑</button>
+<footer class="site-footer">
+<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="geography.html">Geography</a> · <a href="lore.html">Lore</a> · <a href="campaigns.html">Campaigns</a> · <a href="search.html">Search</a></div>
+</footer>
+<script src="assets/search-index.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

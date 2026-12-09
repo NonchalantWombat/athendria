@@ -15,7 +15,26 @@
 <span>Athendria</span>
 </a>
 <button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" id="navToggle">☰</button>
-<nav aria-label="Primary navigation" class="site-nav" id="siteNav"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link active" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="key_characters.html">Key Characters</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a><a class="nav-link" href="heroes_of_harmstead_summary.html">Harmstead</a><a class="nav-link" href="greymoore_gang_summary.html">Greymoore Gang</a><a class="nav-link" href="notton_adventure_summary.html">Notton</a></nav>
+<nav aria-label="Primary navigation" class="site-nav" id="siteNav"><a class="nav-link" href="index.html">Home</a>
+<div class="nav-group">
+<a class="nav-link" href="geography.html">Geography <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a>
+</div>
+</div>
+<div class="nav-group">
+<a class="nav-link active" href="lore.html">Lore <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="key_characters.html">Key Characters</a><a class="active" href="gods_of_athendria.html">Gods &amp; Deities</a><a class="" href="races_of_athendria.html">Races &amp; Ancestries</a><a class="" href="magic_items.html">Magic Items</a><div class="nav-dropdown-divider"></div><a class="" href="history_of_athendria.html">Recorded History</a><a class="" href="guilds_of_athendria.html">Guilds &amp; Kingdoms</a>
+</div>
+</div>
+<div class="nav-group">
+<a class="nav-link" href="campaigns.html">Campaigns <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="capable_crew_summary.html">The Capable Crew</a><a class="" href="heroes_of_harmstead_summary.html">The Heroes of Harmstead</a><a class="" href="greymoore_gang_summary.html">The Greymoore Gang</a><a class="" href="notton_adventure_summary.html">The Notton Adventure</a>
+</div>
+</div>
+</nav>
 <div class="header-actions">
 <div class="search-box">
 <form action="search.html" class="search-form" id="globalSearchForm" method="get" role="search">
@@ -29,190 +48,259 @@
 </div>
 </div>
 </header>
-<div class="page-shell">
-<aside aria-label="On this page" class="toc-sidebar">
-<div class="toc-title">On This Page</div>
-<ul class="toc-list">
-<li><a href="#the-seven-the-good-deities">The Seven (The Good Deities)</a></li><li><a class="toc-sub" href="#god-baharda-the-platinum-dragon">Baharda, The Platinum Dragon</a></li><li><a class="toc-sub" href="#god-kordon-the-harbinger">Kordon, The Harbinger</a></li><li><a class="toc-sub" href="#god-raina-the-earthmother">Raina, The Earthmother</a></li><li><a class="toc-sub" href="#god-loreus-the-rising-sun">Loreus, The Rising Sun</a></li><li><a class="toc-sub" href="#god-iwana-she-who-knows">Iwana, She Who Knows</a></li><li><a class="toc-sub" href="#god-edyno-the-edifier">Edyno, The Edifier</a></li><li><a class="toc-sub" href="#god-heironeous-the-brother">Heironeous, The Brother</a></li><li><a href="#the-neutral-deities">The Neutral Deities</a></li><li><a class="toc-sub" href="#god-voidera-the-shepardess">Voidera, The Shepardess</a></li><li><a class="toc-sub" href="#god-mardolin-the-tinker">Mardolin, The Tinker</a></li><li><a class="toc-sub" href="#god-aegir-aegira-the-deepwalker">Aegir/Aegira, The Deepwalker</a></li><li><a class="toc-sub" href="#god-sel-nar-the-moondancer">Selûnar, The Moondancer</a></li><li><a class="toc-sub" href="#god-gromm-the-orcsire">Gromm, The Orcsire</a></li><li><a class="toc-sub" href="#god-nivrag-ingvar-the-transient-the-fickle-guide">Nivrag/Ingvar the Transient, The Fickle Guide</a></li><li><a href="#the-evil-deities">The Evil Deities</a></li><li><a class="toc-sub" href="#god-orkhan-the-undying">Orkhan, The Undying</a></li><li><a class="toc-sub" href="#god-mammon-the-lord-of-greed">Mammon: The Lord of Greed</a></li><li><a class="toc-sub" href="#god-hexamanus-the-god-of-strife">Hexamanus: The God of Strife</a></li><li><a class="toc-sub" href="#god-nethrix-the-crawling-queen">Nethrix, the Crawling Queen</a></li><li><a class="toc-sub" href="#god-shar-the-faceless">Shar, the Faceless</a></li><li><a class="toc-sub" href="#god-tarmast">Tarmast</a></li><li><a href="#the-outsider-deities">The Outsider Deities</a></li><li><a class="toc-sub" href="#god-annam-father-to-giants">Annam: Father to Giants</a></li><li><a class="toc-sub" href="#god-bialis-archon">Bialis Archon</a></li>
-</ul>
-</aside>
+<div class="page-shell no-sidebar">
 <main class="main-content">
+<nav aria-label="Breadcrumb" class="breadcrumb">
+<a href="index.html">Home</a>
+<span aria-hidden="true">/</span>
+<a href="lore.html">Lore</a>
+<span aria-hidden="true">/</span>
+<span>Gods &amp; Deities</span>
+</nav>
 <section class="page-hero" id="pantheon-overview">
-<div class="page-kicker">Divine Pantheon</div>
+<div class="page-kicker">Lore • Divine Pantheon</div>
 <h1>The Gods of Athendria</h1>
-<p class="page-subtitle">There are many deities which receive worship within the realm of Athendria. The good and neutral deities receive active worship, while worshippers of the evil or destructive deities are more widely rejected and persecuted. Many individuals may worship more obscure entities, or cultural groups may follow distinct deities, such as the widespread orc worship of Gruumsh. Here are several significant deities across the continents.</p>
+<p class="page-subtitle">There are many deities which receive worship within the realm of Athendria. Select any deity to open their wiki dossier.</p>
 </section>
-<div class="content-card"><img alt="Gods" src="https://i.postimg.cc/g2mgBQsM/All-Gods.png"/></div>
+<div class="content-card">
+<img alt="The Gods of Athendria" class="illustration" loading="lazy" src="https://i.postimg.cc/g2mgBQsM/All-Gods.png"/>
+</div>
 <div class="list-controls">
-<input aria-label="Filter deities" class="filter-input" data-filter-target="godListA,godListB,godListC,godListD" placeholder="Filter deities by name or domain…" type="search"/>
+<input aria-label="Filter deities" class="filter-input" id="charFilterInput" placeholder="Search deities by name, domain, or subdomain…" type="search"/>
+<span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
 </div>
-<section id="the-seven-the-good-deities">
-<div class="section-heading-bar">
-<h2>The Seven (The Good Deities)</h2>
-<button class="btn" data-sort-target="godListA" type="button">Sort A–Z</button>
+<div aria-label="Filter by pantheon" class="search-filters">
+<button class="filter-chip active" data-category-filter="" type="button">All Pantheons</button><button class="filter-chip" data-category-filter="The Seven (The Good Deities)" type="button">The Seven (The Good Deities)</button><button class="filter-chip" data-category-filter="The Neutral Deities" type="button">The Neutral Deities</button><button class="filter-chip" data-category-filter="The Evil Deities" type="button">The Evil Deities</button><button class="filter-chip" data-category-filter="The Outsider Deities" type="button">The Outsider Deities</button>
 </div>
-<ul class="entry-list" id="godListA">
-<li class="entry-card">
-<h2 id="god-baharda-the-platinum-dragon">Baharda, The Platinum Dragon</h2>
-<p>Domain: Justice</p>
-<p>Subdomains: Just War, Strength, Curiosity</p>
-<p>The lawful good deity, primary figurehead for worship by the Dragonborn. A benevolent platinum dragon responsible for order, new life, and rebirth.</p>
-<img alt="Baharda" loading="lazy" src="https://i.postimg.cc/tJFgb2fF/Baharda-BG.png"/>
-</li><li class="entry-card">
-<h2 id="god-kordon-the-harbinger">Kordon, The Harbinger</h2>
-<p>Domain: Perseverance</p>
-<p>Subdomains: Storms, Combat, Forging, New Beginnings</p>
-<p>A chaotic good God, his followers adhere to rules of ritual combat, and strive to distinguish themselves in battle using their own strength and weapons on their own creation.</p>
-<img alt="Kord" loading="lazy" src="https://i.postimg.cc/pXZfyTQZ/Kord.png"/>
-</li><li class="entry-card">
-<h2 id="god-raina-the-earthmother">Raina, The Earthmother</h2>
-<p>Domain: Nature</p>
-<p>Subdomains: Birth, Farming, Weather, Healing</p>
-<p>The chaotic good goddess of nature, and clerical sponsor of <a class="char-link" href="characters/spinel.html" title="View Duchess Spinel character wiki">Spinel</a>. She gave <a class="char-link" href="characters/spinel.html" title="View Duchess Spinel character wiki">Spinel</a> the charge of restoring balance to the world, and respecting the natural order of nature as it should be. She watches <a class="char-link" href="characters/spinel.html" title="View Duchess Spinel character wiki">Spinel</a>’s progress with interest. She recently released the full potential of <a class="char-link" href="characters/spinel.html" title="View Duchess Spinel character wiki">Spinel</a>’s staff after the Capable Crew defeated the Kraken.</p>
-<img alt="Moloraina" loading="lazy" src="https://i.postimg.cc/3Jdd9n3c/Melora2.png"/>
-</li><li class="entry-card">
-<h2 id="god-loreus-the-rising-sun">Loreus, The Rising Sun</h2>
-<p>Domain: Light</p>
-<p>Subdomains: Kindness, Warmth, Altruism, Charity, Sunrise, Farming</p>
-<p>The neutral good god, Pelor is well-liked amongst the empire and beyond, and is one of the most-worshipped deities in the modern pantheon.</p>
-<img alt="Peloreus" loading="lazy" src="https://i.postimg.cc/ZKB1PjVj/Loreus.png"/>
-</li><li class="entry-card">
-<h2 id="god-iwana-she-who-knows">Iwana, She Who Knows</h2>
-<p>Domain: Knowledge</p>
-<p>Subdomains: Secrets, Education, Creativity, Intuition</p>
-<p>This neutral goddess is commonly worshiped by historians and arcane magic users, and she is often associated with Erathis and Mirrodin for their shared roles in shaping society.</p>
-<img alt="Iowana" loading="lazy" src="https://i.postimg.cc/zX5wJWhv/Iowana.png"/>
-</li><li class="entry-card">
-<h2 id="god-edyno-the-edifier">Edyno, The Edifier</h2>
-<p>Domain: Civilization</p>
-<p>Subdomains: Motivation, Industry, Technology</p>
-<p>This true neutral god is admired by some wizards and political figures for its pure expression of progress for progress's sake.</p>
-<img alt="Erathis" loading="lazy" src="https://i.postimg.cc/vT7Wr8JG/Erathis.png"/>
-</li><li class="entry-card">
-<h2 id="god-heironeous-the-brother">Heironeous, The Brother</h2>
-<p>Domain: Friendship, Camaraderie</p>
-<p>Subdomains: Community, Healing, Mental and Physical Health, Purpose, Beauty, Fitness</p>
-<p>Heironeous is worshipped by crusaders for chivalry, brotherhood, and justice, who go out into the world and promote goodwill. His opposite, Hextor, is followed by dark and hateful creatures seeking discord and violence.</p>
-<img alt="Heironeous" loading="lazy" src="https://i.postimg.cc/KzZYR4hX/Heironeus.png"/>
-</li>
-</ul>
-</section>
-<section id="the-neutral-deities">
-<div class="section-heading-bar">
-<h2>The Neutral Deities</h2>
-<button class="btn" data-sort-target="godListB" type="button">Sort A–Z</button>
+<div class="char-grid" data-noun="deity" id="characterGrid">
+<a class="char-card" data-category="The Seven (The Good Deities)" href="gods/baharda.html">
+<div class="char-card-media">
+<img alt="Baharda, The Platinum Dragon" loading="lazy" src="https://i.postimg.cc/tJFgb2fF/Baharda-BG.png"/>
+<div class="char-badges"><span class="char-role-badge">Justice</span></div>
 </div>
-<ul class="entry-list" id="godListB">
-<li class="entry-card">
-<h2 id="god-voidera-the-shepardess">Voidera, The Shepardess</h2>
-<p>The Goddess of night and the afterlife, this is a lawful neutral deity feared by many. Poorly understood, she is worshipped for her role in shepherding the dead to their places across the planes in the afterlife.</p>
-<img alt="Voidera" loading="lazy" src="https://i.postimg.cc/Twdzr64W/Voidera.png"/>
-</li><li class="entry-card">
-<h2 id="god-mardolin-the-tinker">Mardolin, The Tinker</h2>
-<p>A dwarven god of Invention and Tinkering, this chaotic good deity is also commonly worshipped by gnomes. He is friends with Ioun and Erathis.</p>
-<img alt="Mardolin" loading="lazy" src="https://i.postimg.cc/SRGMXT9s/Mirrodin.png"/>
-</li><li class="entry-card">
-<h2 id="god-aegir-aegira-the-deepwalker">Aegir/Aegira, The Deepwalker</h2>
-<p>A god of the oceans, the depths, contemplation, and aquatic creatures good and bad. Aegir has a dual nature; Aegira represents their lawful side, focusing on healing, community, bountiful fishing, and more. Aegir represents their chaotic side, focusing on riptides, lurking monsters in the depths, horrible storms at sea, solitude, and more. Sailors used to pay tribute to Aegir before a voyage, praying for safe passage, but worship of the deity went out of style in favor of Kord or Melora (Storms and Nature).</p>
-<img alt="Aegir" loading="lazy" src="https://i.postimg.cc/1tnBqQRz/Aegir-the-Deepwalker.png"/>
-</li><li class="entry-card">
-<h2 id="god-sel-nar-the-moondancer">Selûnar, The Moondancer</h2>
-<img alt="Selunar" loading="lazy" src="https://i.postimg.cc/k436T3FG/Selunar.png"/>
-</li><li class="entry-card">
-<h2 id="god-gromm-the-orcsire">Gromm, The Orcsire</h2>
-<img alt="Gromm" loading="lazy" src="https://i.postimg.cc/9MLvbn6g/Gromm.png"/>
-</li><li class="entry-card">
-<h2 id="god-nivrag-ingvar-the-transient-the-fickle-guide">Nivrag/Ingvar the Transient, The Fickle Guide</h2>
-<img alt="Nivrag" loading="lazy" src="https://i.postimg.cc/qMknfrfC/Nivrag-the-Transient.png"/>
-<img alt="Ingvar" loading="lazy" src="https://i.postimg.cc/Njj1Xcpw/Ingvar-Seven-Toes-the-Ephemeral.png"/>
-<img alt="The-Eyes-of-Fate-2" loading="lazy" src="https://i.postimg.cc/9ffKj0Sp/The-Eyes-of-Fate-2.png"/>
-</li><li class="entry-card">
-<li>
-<h2>Atrexalon, the Sightless</h2>
-<p>One of the Draconic Triad, Atrexalon wanders the Astral Sea after his banishment and binding performed by the heroic efforts of the Archmages of Ikesh and the Greymoore Gang.</p>
-<img alt="Atrexalon" loading="lazy" src="https://i.postimg.cc/cHpJPVDs/Atrexalon-NB.png"/>
-</li>
-</li>
-</ul>
-</section>
-<section id="the-evil-deities">
-<div class="section-heading-bar">
-<h2>The Evil Deities</h2>
-<button class="btn" data-sort-target="godListC" type="button">Sort A–Z</button>
+<div class="char-card-body">
+<h3>Baharda, The Platinum Dragon</h3>
+<p class="char-card-epithet">The Seven (The Good Deities)</p>
+<p class="char-card-meta"><strong>Subdomains:</strong> Just War, Strength, Curiosity</p>
 </div>
-<ul class="entry-list" id="godListC">
-<li class="entry-card">
-<h2 id="god-orkhan-the-undying">Orkhan, The Undying</h2>
-<p>A chaotic evil demon lord of Undeath, who resurrects powerful evil to torment others in retribution. It seems to be taking an interest in adventurers in Athendria, seeking to influence them and find a way out of the depths of the Abyss. If it had its way, it would end all life, leaving the universe in a permanent state of undeath.</p>
-<img alt="Orkhan" loading="lazy" src="https://i.postimg.cc/wMPn8sTh/Orkhan.png"/>
-</li><li class="entry-card">
-<h2 id="god-mammon-the-lord-of-greed">Mammon: The Lord of Greed</h2>
-<p>The lawful evil Arch-Devil of wealth and lies, whose power trickles down to those who seek wealth via a series of decreasingly powerful devils.</p>
-<img alt="Mammon" loading="lazy" src="https://i.postimg.cc/wjBxd0Ny/Mammon.png"/>
-</li><li class="entry-card">
-<h2 id="god-hexamanus-the-god-of-strife">Hexamanus: The God of Strife</h2>
-<p>The antithesis of Hieroneous, Hexamanus is a 6-armed menace, bent on the destruction of civilization through war and chaos.</p>
-<img alt="Hexamanus" loading="lazy" src="https://i.postimg.cc/8PBHWwGL/Hexamanus.webp"/>
-</li><li class="entry-card">
-<h2 id="god-nethrix-the-crawling-queen">Nethrix, the Crawling Queen</h2>
-<p>A forbidden drow deity, this ancient being is the goddess of the underdark and spiders.</p>
-<img alt="Nethrix" loading="lazy" src="https://i.postimg.cc/g2t3qTTL/Llolth.png"/>
-</li><li class="entry-card">
-<h2 id="god-shar-the-faceless">Shar, the Faceless</h2>
-<p>The dark sister to Selûnar. A once powerful goddess of shadow, this entity now resides in the Shadowfell in a ruined onyx palace, dealing with mortals to learn new knowledge, secrets, and twist their lives. She has a personal vendetta against Pelor from the conflicts of the past, and wants <a class="char-link" href="characters/abdiel.html" title="View Abdiel Lutair (Nameless) character wiki">Nameless</a> to bring her his archangel, Azazel. Shar resembles a woman with flowing back hair, but has a rudimentary face of shifting shadow that creates only rough black holes where eyes and a mouth should be. She resides in the Obsidian Palace, a mysterious castle that moves across the Shadowfell randomly.</p>
-<img alt="Sharr" loading="lazy" src="https://i.postimg.cc/RVn3xQpD/Sharr.png"/>
-</li><li class="entry-card">
-<h2 id="god-tarmast">Tarmast</h2>
-<p>The Broodmother of Dragons, the goddess of chromatic dragons, hydras, and evil draconic beings. Imprisoned in the Hells, Tarmast eternally strives to escape and return to Athendria, once again destroying the land and slaughtering all she encounters.</p>
+</a>
+<a class="char-card" data-category="The Seven (The Good Deities)" href="gods/kordon.html">
+<div class="char-card-media">
+<img alt="Kordon, The Harbinger" loading="lazy" src="https://i.postimg.cc/pXZfyTQZ/Kord.png"/>
+<div class="char-badges"><span class="char-role-badge">Perseverance</span></div>
+</div>
+<div class="char-card-body">
+<h3>Kordon, The Harbinger</h3>
+<p class="char-card-epithet">The Seven (The Good Deities)</p>
+<p class="char-card-meta"><strong>Subdomains:</strong> Storms, Combat, Forging, New Beginnings</p>
+</div>
+</a>
+<a class="char-card" data-category="The Seven (The Good Deities)" href="gods/raina.html">
+<div class="char-card-media">
+<img alt="Raina, The Earthmother" loading="lazy" src="https://i.postimg.cc/3Jdd9n3c/Melora2.png"/>
+<div class="char-badges"><span class="char-role-badge">Nature</span></div>
+</div>
+<div class="char-card-body">
+<h3>Raina, The Earthmother</h3>
+<p class="char-card-epithet">The Seven (The Good Deities)</p>
+<p class="char-card-meta"><strong>Subdomains:</strong> Birth, Farming, Weather, Healing</p>
+</div>
+</a>
+<a class="char-card" data-category="The Seven (The Good Deities)" href="gods/loreus.html">
+<div class="char-card-media">
+<img alt="Loreus, The Rising Sun" loading="lazy" src="https://i.postimg.cc/ZKB1PjVj/Loreus.png"/>
+<div class="char-badges"><span class="char-role-badge">Light</span></div>
+</div>
+<div class="char-card-body">
+<h3>Loreus, The Rising Sun</h3>
+<p class="char-card-epithet">The Seven (The Good Deities)</p>
+<p class="char-card-meta"><strong>Subdomains:</strong> Kindness, Warmth, Altruism, Charity, Sunrise, Farming</p>
+</div>
+</a>
+<a class="char-card" data-category="The Seven (The Good Deities)" href="gods/iwana.html">
+<div class="char-card-media">
+<img alt="Iwana, She Who Knows" loading="lazy" src="https://i.postimg.cc/zX5wJWhv/Iowana.png"/>
+<div class="char-badges"><span class="char-role-badge">Knowledge</span></div>
+</div>
+<div class="char-card-body">
+<h3>Iwana, She Who Knows</h3>
+<p class="char-card-epithet">The Seven (The Good Deities)</p>
+<p class="char-card-meta"><strong>Subdomains:</strong> Secrets, Education, Creativity, Intuition</p>
+</div>
+</a>
+<a class="char-card" data-category="The Seven (The Good Deities)" href="gods/edyno.html">
+<div class="char-card-media">
+<img alt="Edyno, The Edifier" loading="lazy" src="https://i.postimg.cc/vT7Wr8JG/Erathis.png"/>
+<div class="char-badges"><span class="char-role-badge">Civilization</span></div>
+</div>
+<div class="char-card-body">
+<h3>Edyno, The Edifier</h3>
+<p class="char-card-epithet">The Seven (The Good Deities)</p>
+<p class="char-card-meta"><strong>Subdomains:</strong> Motivation, Industry, Technology</p>
+</div>
+</a>
+<a class="char-card" data-category="The Seven (The Good Deities)" href="gods/heironeous.html">
+<div class="char-card-media">
+<img alt="Heironeous, The Brother" loading="lazy" src="https://i.postimg.cc/KzZYR4hX/Heironeus.png"/>
+<div class="char-badges"><span class="char-role-badge">Friendship, Camaraderie</span></div>
+</div>
+<div class="char-card-body">
+<h3>Heironeous, The Brother</h3>
+<p class="char-card-epithet">The Seven (The Good Deities)</p>
+<p class="char-card-meta"><strong>Subdomains:</strong> Community, Healing, Mental and Physical Health, Purpose, Beauty, Fitness</p>
+</div>
+</a>
+<a class="char-card" data-category="The Neutral Deities" href="gods/voidera.html">
+<div class="char-card-media">
+<img alt="Voidera, The Shepardess" loading="lazy" src="https://i.postimg.cc/Twdzr64W/Voidera.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Voidera, The Shepardess</h3>
+<p class="char-card-epithet">The Neutral Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Neutral Deities" href="gods/mardolin.html">
+<div class="char-card-media">
+<img alt="Mardolin, The Tinker" loading="lazy" src="https://i.postimg.cc/SRGMXT9s/Mirrodin.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Mardolin, The Tinker</h3>
+<p class="char-card-epithet">The Neutral Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Neutral Deities" href="gods/aegir-aegira.html">
+<div class="char-card-media">
+<img alt="Aegir/Aegira, The Deepwalker" loading="lazy" src="https://i.postimg.cc/1tnBqQRz/Aegir-the-Deepwalker.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Aegir/Aegira, The Deepwalker</h3>
+<p class="char-card-epithet">The Neutral Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Neutral Deities" href="gods/sel-nar.html">
+<div class="char-card-media">
+<img alt="Selûnar, The Moondancer" loading="lazy" src="https://i.postimg.cc/k436T3FG/Selunar.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Selûnar, The Moondancer</h3>
+<p class="char-card-epithet">The Neutral Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Neutral Deities" href="gods/gromm.html">
+<div class="char-card-media">
+<img alt="Gromm, The Orcsire" loading="lazy" src="https://i.postimg.cc/9MLvbn6g/Gromm.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Gromm, The Orcsire</h3>
+<p class="char-card-epithet">The Neutral Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Neutral Deities" href="gods/nivrag-ingvar-the-transient.html">
+<div class="char-card-media">
+<img alt="Nivrag/Ingvar the Transient, The Fickle Guide" loading="lazy" src="https://i.postimg.cc/qMknfrfC/Nivrag-the-Transient.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Nivrag/Ingvar the Transient, The Fickle Guide</h3>
+<p class="char-card-epithet">The Neutral Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Neutral Deities" href="gods/atrexalon.html">
+<div class="char-card-media">
+<img alt="Atrexalon, the Sightless" loading="lazy" src="https://i.postimg.cc/cHpJPVDs/Atrexalon-NB.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Atrexalon, the Sightless</h3>
+<p class="char-card-epithet">The Neutral Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Evil Deities" href="gods/orkhan.html">
+<div class="char-card-media">
+<img alt="Orkhan, The Undying" loading="lazy" src="https://i.postimg.cc/wMPn8sTh/Orkhan.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Orkhan, The Undying</h3>
+<p class="char-card-epithet">The Evil Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Evil Deities" href="gods/mammon-the-lord-of-greed.html">
+<div class="char-card-media">
+<img alt="Mammon: The Lord of Greed" loading="lazy" src="https://i.postimg.cc/wjBxd0Ny/Mammon.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Mammon: The Lord of Greed</h3>
+<p class="char-card-epithet">The Evil Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Evil Deities" href="gods/hexamanus-the-god-of-strife.html">
+<div class="char-card-media">
+<img alt="Hexamanus: The God of Strife" loading="lazy" src="https://i.postimg.cc/8PBHWwGL/Hexamanus.webp"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Hexamanus: The God of Strife</h3>
+<p class="char-card-epithet">The Evil Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Evil Deities" href="gods/nethrix.html">
+<div class="char-card-media">
+<img alt="Nethrix, the Crawling Queen" loading="lazy" src="https://i.postimg.cc/g2t3qTTL/Llolth.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Nethrix, the Crawling Queen</h3>
+<p class="char-card-epithet">The Evil Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Evil Deities" href="gods/shar.html">
+<div class="char-card-media">
+<img alt="Shar, the Faceless" loading="lazy" src="https://i.postimg.cc/RVn3xQpD/Sharr.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Shar, the Faceless</h3>
+<p class="char-card-epithet">The Evil Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Evil Deities" href="gods/tarmast.html">
+<div class="char-card-media">
 <img alt="Tarmast" loading="lazy" src="https://i.postimg.cc/T2jf6yrW/Tarmak5.png"/>
-</li>
-</ul>
-</section>
-<section id="the-outsider-deities">
-<div class="section-heading-bar">
-<h2>The Outsider Deities</h2>
-<button class="btn" data-sort-target="godListD" type="button">Sort A–Z</button>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
 </div>
-<ul class="entry-list" id="godListD">
-<li class="entry-card">
-<h2 id="god-annam-father-to-giants">Annam: Father to Giants</h2>
-<p>The original father of the different giant races, and long since believed dead or asleep by giantkind.</p>
-<img alt="Annam" loading="lazy" src="https://i.postimg.cc/WpfBJx6h/Annam.png"/>
-</li><li class="entry-card">
-<h2 id="god-bialis-archon">Bialis Archon</h2>
-<p>A mysterious forgotten deity, whose desire for entertainment is never satisfied. It seeks heroes and villains, transports them to a demi-plane of his own design, and commands them to engage in mortal combat, rewarding the victor with wealth or good fortune in the Athendria afterwards.</p>
-<img alt="Annam" loading="lazy" src="https://i.postimg.cc/RCtGC4bs/Bialis-Archon-the-Primogenitor.png"/>
-<li>
-<h2>Pantheon of the Reznor Dominion: The Primaries</h2>
-<!-- Additional details or images for the Reznor Dominion can be added here -->
-</li>
-<li>
-<h2>Elizarae: Dark Elven God of Beauty, Leadership, and Matriarchs</h2>
-<img alt="Elizarae" loading="lazy" src="https://i.postimg.cc/rpzCBkr9/Ellisatree.png"/>
-</li>
-<li>
-<h2>Selvetarm, the Dark Elven War God for conquest and expansion</h2>
-<img alt="Selvetarm" loading="lazy" src="https://i.postimg.cc/3wD0jJGz/Selvetarm.png"/>
-</li>
-<li>
-<h2>Pantheon of the Kingdom of Uthor: The Highlords</h2>
-<!-- Additional details or images for the Kingdom of Uthor can be added here -->
-</li>
-<li>
-<h2>Pantheon of the Orc Tribes: The Orcsires</h2>
-<!-- Additional details or images for the Orc Tribes can be added here -->
-</li>
-<li>
-<h2>Pantheon of the Goblinoids: The Nimble Ones</h2>
-<!-- Additional details or images for the Goblinoids can be added here -->
-</li>
-<li>
-<h2>The Primogenitor</h2>
-<img alt="Primogenitor" loading="lazy" src="https://i.postimg.cc/3JKhW80s/The-Primogenitor.png"/>
-</li>
-</li>
-</ul>
-</section>
+<div class="char-card-body">
+<h3>Tarmast</h3>
+<p class="char-card-epithet">The Evil Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Outsider Deities" href="gods/annam-father-to-giants.html">
+<div class="char-card-media">
+<img alt="Annam: Father to Giants" loading="lazy" src="https://i.postimg.cc/WpfBJx6h/Annam.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Annam: Father to Giants</h3>
+<p class="char-card-epithet">The Outsider Deities</p>
+</div>
+</a>
+<a class="char-card" data-category="The Outsider Deities" href="gods/bialis-archon.html">
+<div class="char-card-media">
+<img alt="Bialis Archon" loading="lazy" src="https://i.postimg.cc/RCtGC4bs/Bialis-Archon-the-Primogenitor.png"/>
+<div class="char-badges"><span class="char-role-badge">Unknown</span></div>
+</div>
+<div class="char-card-body">
+<h3>Bialis Archon</h3>
+<p class="char-card-epithet">The Outsider Deities</p>
+</div>
+</a>
+</div>
 </main>
 </div>
 <div aria-label="Image preview" aria-modal="true" class="lightbox" id="imageLightbox" role="dialog">
@@ -223,7 +311,7 @@
 </div>
 <button aria-label="Back to top" class="back-to-top" id="backToTop" title="Back to top" type="button">↑</button>
 <footer class="site-footer">
-<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="search.html">Full-Site Search</a> · <a href="index.html">Home</a></div>
+<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="geography.html">Geography</a> · <a href="lore.html">Lore</a> · <a href="campaigns.html">Campaigns</a> · <a href="search.html">Search</a></div>
 </footer>
 <script src="assets/search-index.js"></script>
 <script src="assets/app.js"></script>

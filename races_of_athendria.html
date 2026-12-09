@@ -15,7 +15,26 @@
 <span>Athendria</span>
 </a>
 <button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" id="navToggle">☰</button>
-<nav aria-label="Primary navigation" class="site-nav" id="siteNav"><a class="nav-link" href="index.html">Home</a><a class="nav-link" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="nav-link" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="nav-link" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a><a class="nav-link active" href="races_of_athendria.html">Races</a><a class="nav-link" href="history_of_athendria.html">History</a><a class="nav-link" href="gods_of_athendria.html">Gods</a><a class="nav-link" href="guilds_of_athendria.html">Guilds</a><a class="nav-link" href="dragons_of_athendria.html">Dragons</a><a class="nav-link" href="heroes_of_athendria.html">Heroes</a><a class="nav-link" href="key_characters.html">Key Characters</a><a class="nav-link" href="capable_crew_summary.html">Capable Crew</a><a class="nav-link" href="heroes_of_harmstead_summary.html">Harmstead</a><a class="nav-link" href="greymoore_gang_summary.html">Greymoore Gang</a><a class="nav-link" href="notton_adventure_summary.html">Notton</a></nav>
+<nav aria-label="Primary navigation" class="site-nav" id="siteNav"><a class="nav-link" href="index.html">Home</a>
+<div class="nav-group">
+<a class="nav-link" href="geography.html">Geography <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a>
+</div>
+</div>
+<div class="nav-group">
+<a class="nav-link active" href="lore.html">Lore <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="key_characters.html">Key Characters</a><a class="" href="gods_of_athendria.html">Gods &amp; Deities</a><a class="active" href="races_of_athendria.html">Races &amp; Ancestries</a><a class="" href="magic_items.html">Magic Items</a><div class="nav-dropdown-divider"></div><a class="" href="history_of_athendria.html">Recorded History</a><a class="" href="guilds_of_athendria.html">Guilds &amp; Kingdoms</a>
+</div>
+</div>
+<div class="nav-group">
+<a class="nav-link" href="campaigns.html">Campaigns <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="capable_crew_summary.html">The Capable Crew</a><a class="" href="heroes_of_harmstead_summary.html">The Heroes of Harmstead</a><a class="" href="greymoore_gang_summary.html">The Greymoore Gang</a><a class="" href="notton_adventure_summary.html">The Notton Adventure</a>
+</div>
+</div>
+</nav>
 <div class="header-actions">
 <div class="search-box">
 <form action="search.html" class="search-form" id="globalSearchForm" method="get" role="search">
@@ -29,92 +48,216 @@
 </div>
 </div>
 </header>
-<div class="page-shell">
-<aside aria-label="On this page" class="toc-sidebar">
-<div class="toc-title">On This Page</div>
-<ul class="toc-list">
-<li><a href="#race-humans">Humans</a></li><li><a href="#race-elves">Elves</a></li><li><a href="#race-dwarves">Dwarves</a></li><li><a href="#race-orcs">Orcs</a></li><li><a href="#race-goblinoids">Goblinoids</a></li><li><a href="#race-stoutlings">Stoutlings</a></li><li><a href="#race-uryons-the-warforged">Uryons (The Warforged)</a></li><li><a href="#race-dragonborn">Dragonborn</a></li><li><a href="#race-giantfolk">Giantfolk</a></li><li><a href="#race-reptilia">Reptilia</a></li><li><a href="#race-pantheri">Pantheri</a></li><li><a href="#race-birdfolk">Birdfolk</a></li><li><a href="#race-yuan-ti">Yuan=Ti</a></li><li><a href="#race-aquaan">Aquaan</a></li><li><a href="#race-shifters">Shifters</a></li><li><a href="#race-fae-touched">Fae-Touched</a></li><li><a href="#race-ascendants">Ascendants</a></li><li><a href="#race-half-breeds">Half-Breeds</a></li><li><a href="#race-plane-touched">Plane-touched</a></li>
-</ul>
-</aside>
+<div class="page-shell no-sidebar">
 <main class="main-content">
+<nav aria-label="Breadcrumb" class="breadcrumb">
+<a href="index.html">Home</a>
+<span aria-hidden="true">/</span>
+<a href="lore.html">Lore</a>
+<span aria-hidden="true">/</span>
+<span>Races &amp; Ancestries</span>
+</nav>
 <section class="page-hero">
-<div class="page-kicker">Peoples of the Realm</div>
+<div class="page-kicker">Lore • Peoples of the Realm</div>
 <h1>Athendria's Magical Races</h1>
-<p class="page-subtitle">Ancestries, subraces, and cultures found across Kamuin, Ebrea, and Ikesh.</p>
+<p class="page-subtitle">Ancestries, subraces, and cultures across Kamuin, Ebrea, and Ikesh. Select any ancestry to view its gallery and wiki page.</p>
 </section>
 <div class="list-controls">
-<input aria-label="Filter races" class="filter-input" data-filter-target="raceList" placeholder="Filter races and ancestries…" type="search"/>
-<button class="btn" data-sort-target="raceList" type="button">Sort A–Z</button>
+<input aria-label="Filter races" class="filter-input" id="charFilterInput" placeholder="Search races and subraces…" type="search"/>
+<span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
 </div>
-<ul class="entry-list" id="raceList"><li class="entry-card"><h2 id="race-humans">Humans</h2>
-<p>Physically diverse, adaptable, and ambitious with varying tastes, morals, and customs.</p>
+<div class="char-grid" data-noun="race" id="characterGrid">
+<a class="char-card" href="races/humans.html">
+<div class="char-card-media">
 <img alt="Humans" loading="lazy" src="https://i.postimg.cc/mgj9Rsnq/Humans.webp"/>
-</li><li class="entry-card"><h2 id="race-elves">Elves</h2>
-<p>Includes Arboreal Elves and Dark Elves (Drow), known for their unearthly grace and connection to nature or the Underdark.</p>
-<img alt="Arboreal Elves" loading="lazy" src="https://i.postimg.cc/4dSny4vL/Arboreal-Elves.webp"/>
-<img alt="Dark Elves (Drow)" loading="lazy" src="https://i.postimg.cc/pVfnVW0w/Dark-Elves-V2.webp"/>
-</li><li class="entry-card"><h2 id="race-dwarves">Dwarves</h2>
-<p>Subcategories include Mountain Dwarves, Hill Dwarves, and Deep Dwarves.</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Humans</h3>
+<p class="char-card-meta">Physically diverse, adaptable, and ambitious with varying tastes, morals, and customs.</p>
+</div>
+</a>
+<a class="char-card" href="races/elves.html">
+<div class="char-card-media">
+<img alt="Elves" loading="lazy" src="https://i.postimg.cc/4dSny4vL/Arboreal-Elves.webp"/>
+<div class="char-badges"><span class="char-role-badge">2 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Elves</h3>
+<p class="char-card-meta">Includes Arboreal Elves and Dark Elves (Drow), known for their unearthly grace and connection to nature or the Underdark.</p>
+</div>
+</a>
+<a class="char-card" href="races/dwarves.html">
+<div class="char-card-media">
 <img alt="Dwarves" loading="lazy" src="https://i.postimg.cc/K827xQ8K/Dwarves.webp"/>
-</li><li class="entry-card"><h2 id="race-orcs">Orcs</h2>
-<p>Kamui Orcs (known for smithing) and Ebrean Orcs (located in southern Ebrea).</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Dwarves</h3>
+<p class="char-card-meta">Subcategories include Mountain Dwarves, Hill Dwarves, and Deep Dwarves.</p>
+</div>
+</a>
+<a class="char-card" href="races/orcs.html">
+<div class="char-card-media">
 <img alt="Orcs" loading="lazy" src="https://i.postimg.cc/sXyG7bx6/Orcs-V2.webp"/>
-</li><li class="entry-card"><h2 id="race-goblinoids">Goblinoids</h2>
-<p> Bluebrows, Cinderskins, and Shrubbin Goblins.</p>
-<img alt="Goblins" loading="lazy" src="https://i.postimg.cc/R0Pw1BQf/Goblins.webp"/>
-<p> Hobgoblins and Bugbears.</p>
-<img alt="Hobgoblins and Bugbears" loading="lazy" src="https://i.postimg.cc/ZnSH9fz4/Hobgoblins-Bugbears-V2.webp"/>
-</li><li class="entry-card"><h2 id="race-stoutlings">Stoutlings</h2>
-<p>Consists of Gnomes, Lightfoots, and Strongarms.</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Orcs</h3>
+<p class="char-card-meta">Kamui Orcs (known for smithing) and Ebrean Orcs (located in southern Ebrea).</p>
+</div>
+</a>
+<a class="char-card" href="races/goblinoids.html">
+<div class="char-card-media">
+<img alt="Goblinoids" loading="lazy" src="https://i.postimg.cc/R0Pw1BQf/Goblins.webp"/>
+<div class="char-badges"><span class="char-role-badge">2 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Goblinoids</h3>
+<p class="char-card-meta">Bluebrows, Cinderskins, and Shrubbin Goblins.</p>
+</div>
+</a>
+<a class="char-card" href="races/stoutlings.html">
+<div class="char-card-media">
 <img alt="Stoutlings" loading="lazy" src="https://i.postimg.cc/FsgdgvhR/Stoutlings.png"/>
-</li><li class="entry-card"><h2 id="race-uryons-the-warforged">Uryons (The Warforged)</h2>
-<p>Divided into Infrastructure Designation, Combat Designation, and Service Designation.</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Stoutlings</h3>
+<p class="char-card-meta">Consists of Gnomes, Lightfoots, and Strongarms.</p>
+</div>
+</a>
+<a class="char-card" href="races/uryons.html">
+<div class="char-card-media">
 <img alt="Uryons (The Warforged)" loading="lazy" src="https://i.postimg.cc/xjmb8H7L/Warforged.webp"/>
-</li><li class="entry-card"><h2 id="race-dragonborn">Dragonborn</h2>
-<p>Categorized into Chromatic Dragonborn, Metallic Dragonborn, and Gemstone Dragonborn.</p>
-<img alt="Dragonborn (Chromatic)" loading="lazy" src="https://i.postimg.cc/fW1jgM4f/Dragonborn-Chromatic.webp"/>
-<img alt="Dragonborn (Metallic)" loading="lazy" src="https://i.postimg.cc/bNb074pc/Dragonborn-Metallic.webp"/>
-<img alt="Dragonborn (Gemstone)" loading="lazy" src="https://i.postimg.cc/pTTpP5j5/Dragonborn-Gemstone.webp"/>
-</li><li class="entry-card"><h2 id="race-giantfolk">Giantfolk</h2>
-<p>Includes Firbolgs, Oxenfolk, and Half-Giants.</p>
-<img alt="Firbolgs" loading="lazy" src="https://i.postimg.cc/LXwf73W8/Firbolgs.webp"/>
-<img alt="Firbolgs" loading="lazy" src="https://i.postimg.cc/Bvw1LC4B/Oxenfolk.webp"/>
-<img alt="Half-Giants" loading="lazy" src="https://i.postimg.cc/2yWvfBpF/Half-Giants.webp"/>
-</li><li class="entry-card"><h2 id="race-reptilia">Reptilia</h2>
-<p>Comprising Turtlefolk, Lizardfolk, Snakefolk, Grung and Kobolds.</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Uryons (The Warforged)</h3>
+<p class="char-card-meta">Divided into Infrastructure Designation, Combat Designation, and Service Designation.</p>
+</div>
+</a>
+<a class="char-card" href="races/dragonborn.html">
+<div class="char-card-media">
+<img alt="Dragonborn" loading="lazy" src="https://i.postimg.cc/fW1jgM4f/Dragonborn-Chromatic.webp"/>
+<div class="char-badges"><span class="char-role-badge">3 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Dragonborn</h3>
+<p class="char-card-meta">Categorized into Chromatic Dragonborn, Metallic Dragonborn, and Gemstone Dragonborn.</p>
+</div>
+</a>
+<a class="char-card" href="races/giantfolk.html">
+<div class="char-card-media">
+<img alt="Giantfolk" loading="lazy" src="https://i.postimg.cc/LXwf73W8/Firbolgs.webp"/>
+<div class="char-badges"><span class="char-role-badge">3 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Giantfolk</h3>
+<p class="char-card-meta">Includes Firbolgs, Oxenfolk, and Half-Giants.</p>
+</div>
+</a>
+<a class="char-card" href="races/reptilia.html">
+<div class="char-card-media">
 <img alt="Reptilia" loading="lazy" src="https://i.postimg.cc/8Cdjpw4h/Reptilia-V2.webp"/>
-</li><li class="entry-card"><h2 id="race-pantheri">Pantheri</h2>
-<p>Includes Catfolk and Lionfolk.</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Reptilia</h3>
+<p class="char-card-meta">Comprising Turtlefolk, Lizardfolk, Snakefolk, Grung and Kobolds.</p>
+</div>
+</a>
+<a class="char-card" href="races/pantheri.html">
+<div class="char-card-media">
 <img alt="Pantheri" loading="lazy" src="https://i.postimg.cc/wvyRhsB8/Pantheri.webp"/>
-</li><li class="entry-card"><h2 id="race-birdfolk">Birdfolk</h2>
-<p>Consists of Skybound (Aarakokra) and Striders (Owlin, Kenku).</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Pantheri</h3>
+<p class="char-card-meta">Includes Catfolk and Lionfolk.</p>
+</div>
+</a>
+<a class="char-card" href="races/birdfolk.html">
+<div class="char-card-media">
 <img alt="Birdfolk" loading="lazy" src="https://i.postimg.cc/R0WHvw8d/Birdfolk-V2.webp"/>
-</li><li class="entry-card"><h2 id="race-yuan-ti">Yuan=Ti</h2>
-<p>Snake-like abominations, or lithe, stealthy purebloods.</p>
-<img alt="Yuan-Ti" loading="lazy" src="https://i.postimg.cc/PrkvwJs9/Yuan-Ti.webp"/>
-</li><li class="entry-card"><h2 id="race-aquaan">Aquaan</h2>
-<p>Features Tritons, Merfolk, and Octarians.</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Birdfolk</h3>
+<p class="char-card-meta">Consists of Skybound (Aarakokra) and Striders (Owlin, Kenku).</p>
+</div>
+</a>
+<a class="char-card" href="races/yuan-ti.html">
+<div class="char-card-media">
+<img alt="Yuan=Ti" loading="lazy" src="https://i.postimg.cc/PrkvwJs9/Yuan-Ti.webp"/>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Yuan=Ti</h3>
+<p class="char-card-meta">Snake-like abominations, or lithe, stealthy purebloods.</p>
+</div>
+</a>
+<a class="char-card" href="races/aquaan.html">
+<div class="char-card-media">
 <img alt="Aquaan" loading="lazy" src="https://i.postimg.cc/xjX3RcZd/Aquatica.webp"/>
-</li><li class="entry-card"><h2 id="race-shifters">Shifters</h2>
-<p>Includes Swiftstride, Longtooth, and Beasthide.</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Aquaan</h3>
+<p class="char-card-meta">Features Tritons, Merfolk, and Octarians.</p>
+</div>
+</a>
+<a class="char-card" href="races/shifters.html">
+<div class="char-card-media">
 <img alt="Shifters" loading="lazy" src="https://i.postimg.cc/8cLFYQWZ/Shifters.webp"/>
-</li><li class="entry-card"><h2 id="race-fae-touched">Fae-Touched</h2>
-<p>Comprises Changelings, Satyrs, and Eladrin.</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Shifters</h3>
+<p class="char-card-meta">Includes Swiftstride, Longtooth, and Beasthide.</p>
+</div>
+</a>
+<a class="char-card" href="races/fae-touched.html">
+<div class="char-card-media">
 <img alt="Fae-Touched" loading="lazy" src="https://i.postimg.cc/9MrZJnJk/Faetouched.webp"/>
-</li><li class="entry-card"><h2 id="race-ascendants">Ascendants</h2>
-<p>A progenitor race to many of Athendria's races.</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Fae-Touched</h3>
+<p class="char-card-meta">Comprises Changelings, Satyrs, and Eladrin.</p>
+</div>
+</a>
+<a class="char-card" href="races/ascendants.html">
+<div class="char-card-media">
 <img alt="Ascendants" loading="lazy" src="https://i.postimg.cc/ZY7jYqBf/Ascendants-V2.webp"/>
-</li><li class="entry-card"><h2 id="race-half-breeds">Half-Breeds</h2>
-<p>Hybrid races formed from pairings of various races.</p>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Ascendants</h3>
+<p class="char-card-meta">A progenitor race to many of Athendria's races.</p>
+</div>
+</a>
+<a class="char-card" href="races/half-breeds.html">
+<div class="char-card-media">
 <img alt="Half-Breeds" loading="lazy" src="https://i.postimg.cc/Fst3VGcP/Halfbreeds.webp"/>
-</li><li class="entry-card"><h2 id="race-plane-touched">Plane-touched</h2>
-<p>Races with extraplanar influences, including Blightbloods (Infernal and Demonic Bloodlines).</p>
-<img alt="Blightbloods" loading="lazy" src="https://i.postimg.cc/ZKr373xJ/Hellblood.webp"/>
-<p> Angelborn (Protector, Fallen, Scourge) </p>
-<img alt="Angelborn" loading="lazy" src="https://i.postimg.cc/yN7DrbYP/Angelborn.webp"/>
-<p> Elemental Lineages (Fire, Earth, Water, Air-blessed) </p>
-<img alt="Elemental Lineages" loading="lazy" src="https://i.postimg.cc/Jh7bBnJM/Elementarons.webp"/>
-</li></ul>
+<div class="char-badges"><span class="char-role-badge">1 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Half-Breeds</h3>
+<p class="char-card-meta">Hybrid races formed from pairings of various races.</p>
+</div>
+</a>
+<a class="char-card" href="races/plane-touched.html">
+<div class="char-card-media">
+<img alt="Plane-touched" loading="lazy" src="https://i.postimg.cc/ZKr373xJ/Hellblood.webp"/>
+<div class="char-badges"><span class="char-role-badge">3 Art</span></div>
+</div>
+<div class="char-card-body">
+<h3>Plane-touched</h3>
+<p class="char-card-meta">Races with extraplanar influences, including Blightbloods (Infernal and Demonic Bloodlines).</p>
+</div>
+</a>
+</div>
 </main>
 </div>
 <div aria-label="Image preview" aria-modal="true" class="lightbox" id="imageLightbox" role="dialog">
@@ -125,7 +268,7 @@
 </div>
 <button aria-label="Back to top" class="back-to-top" id="backToTop" title="Back to top" type="button">↑</button>
 <footer class="site-footer">
-<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="search.html">Full-Site Search</a> · <a href="index.html">Home</a></div>
+<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="geography.html">Geography</a> · <a href="lore.html">Lore</a> · <a href="campaigns.html">Campaigns</a> · <a href="search.html">Search</a></div>
 </footer>
 <script src="assets/search-index.js"></script>
 <script src="assets/app.js"></script>

@@ -1,7 +1,20 @@
 """
-Athendria Wiki Standalone Updater & Chronicle Builder
-Builds GM Binder campaign chronicles from sources/, syncs site-wide navigation
-and cross-links across all HTML pages, and regenerates assets/search-index.js.
+Athendria Wiki Site Generator
+- Clean top-level dropdown navigation: Home, Geography, Lore, Campaigns
+- Dedicated section hubs: geography.html, lore.html, campaigns.html
+- Wiki hubs & subpages under Lore:
+    * Key Characters (key_characters.html -> characters/<slug>.html)
+      - Supports Player Character & NPC/Villain templates (NPCs omit Stats section)
+      - Generates characters/_template_pc.html and characters/_template_npc.html
+    * Gods & Deities (gods_of_athendria.html -> gods/<slug>.html)
+    * Races & Ancestries (races_of_athendria.html -> races/<slug>.html)
+    * Magic Items (magic_items.html -> items/<slug>.html)
+- Automatic grouped-image carousel discovery from:
+    * Images/Characters/<slug>/
+    * Images/Gods/<slug>/
+    * Images/Races/<slug>/
+    * Images/Items/<slug>/
+- Auto-links character mentions across non-frozen pages and rebuilds assets/search-index.js
 """
 
 import html
@@ -12,32 +25,63 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 
 OUT_DIR = Path(__file__).resolve().parent
 SOURCES_DIR = OUT_DIR / "sources"
+IMAGES_DIR = OUT_DIR / "Images"
+
 CHARACTERS_DIR = OUT_DIR / "characters"
-CHARACTERS_JSON = CHARACTERS_DIR / "characters.json"
+GODS_DIR = OUT_DIR / "gods"
+RACES_DIR = OUT_DIR / "races"
+ITEMS_DIR = OUT_DIR / "items"
+
+IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
 
 # Files intentionally excluded from modification for now
 FROZEN_FILES = {"heroes_of_harmstead_summary.html"}
 
-NAV_ITEMS = [
-    ("index.html", "Home", ""),
-    ("ikesh.html", "Ikesh", "ikesh"),
-    ("kamuin.html", "Kamuin", "kamuin"),
-    ("ebrea.html", "Ebrea", "ebrea"),
-    ("races_of_athendria.html", "Races", ""),
-    ("history_of_athendria.html", "History", ""),
-    ("gods_of_athendria.html", "Gods", ""),
-    ("guilds_of_athendria.html", "Guilds", ""),
-    ("dragons_of_athendria.html", "Dragons", ""),
-    ("heroes_of_athendria.html", "Heroes", ""),
-    ("key_characters.html", "Key Characters", ""),
-    ("capable_crew_summary.html", "Capable Crew", ""),
-    ("heroes_of_harmstead_summary.html", "Harmstead", ""),
-    ("greymoore_gang_summary.html", "Greymoore Gang", ""),
-    ("notton_adventure_summary.html", "Notton", ""),
+NAV_GROUPS = [
+    {
+        "label": "Home",
+        "href": "index.html",
+        "children": [],
+    },
+    {
+        "label": "Geography",
+        "href": "geography.html",
+        "children": [
+            ("ikesh.html", "Ikesh", "ikesh"),
+            ("kamuin.html", "Kamuin", "kamuin"),
+            ("ebrea.html", "Ebrea", "ebrea"),
+        ],
+    },
+    {
+        "label": "Lore",
+        "href": "lore.html",
+        "children": [
+            ("key_characters.html", "Key Characters", ""),
+            ("gods_of_athendria.html", "Gods & Deities", ""),
+            ("races_of_athendria.html", "Races & Ancestries", ""),
+            ("magic_items.html", "Magic Items", ""),
+            ("---", "", ""),
+            ("history_of_athendria.html", "Recorded History", ""),
+            ("guilds_of_athendria.html", "Guilds & Kingdoms", ""),
+        ],
+    },
+    {
+        "label": "Campaigns",
+        "href": "campaigns.html",
+        "children": [
+            ("capable_crew_summary.html", "The Capable Crew", ""),
+            ("heroes_of_harmstead_summary.html", "The Heroes of Harmstead", ""),
+            ("greymoore_gang_summary.html", "The Greymoore Gang", ""),
+            ("notton_adventure_summary.html", "The Notton Adventure", ""),
+        ],
+    },
 ]
 
 PAGE_TITLES = {
     "index.html": "Home",
+    "geography.html": "Geography",
+    "lore.html": "Lore",
+    "campaigns.html": "Campaigns",
     "ikesh.html": "Ikesh",
     "kamuin.html": "Kamuin",
     "ebrea.html": "Ebrea",
@@ -45,9 +89,8 @@ PAGE_TITLES = {
     "history_of_athendria.html": "Recorded History",
     "gods_of_athendria.html": "Gods & Deities",
     "guilds_of_athendria.html": "Guilds & Kingdoms",
-    "dragons_of_athendria.html": "Dragons",
-    "heroes_of_athendria.html": "Heroes",
     "key_characters.html": "Key Characters",
+    "magic_items.html": "Magic Items",
     "capable_crew_summary.html": "Capable Crew Summary",
     "heroes_of_harmstead_summary.html": "Heroes of Harmstead Summary",
     "greymoore_gang_summary.html": "Greymoore Gang Summary",
@@ -74,15 +117,71 @@ def clean_whitespace(text: str) -> str:
     return re.sub(r"\s+", " ", text or "").strip()
 
 
+def discover_grouped_images(category_folder: str, slug: str, existing_artwork: list, root_prefix: str = "../") -> list:
+    """
+    Scan Images/<category_folder>/<slug>/ for local artwork files.
+    If the local folder contains any images, use ONLY those local images;
+    otherwise fall back to the artwork entries declared in JSON.
+    """
+    folder = IMAGES_DIR / category_folder / slug
+    local_items = []
+    if folder.exists() and folder.is_dir():
+        for img_path in sorted(folder.iterdir()):
+            if img_path.is_file() and img_path.suffix.lower() in IMAGE_EXTS:
+                rel_src = f"{root_prefix}Images/{category_folder}/{slug}/{img_path.name}"
+                caption = img_path.stem.replace("_", " ").replace("-", " ").strip().title()
+                local_items.append({"src": rel_src, "caption": caption})
+
+    if local_items:
+        return local_items
+
+    fallback = []
+    seen = set()
+    for art in existing_artwork or []:
+        src = art.get("src", "").strip()
+        if not src:
+            continue
+        if not src.startswith(("http://", "https://", "../", "/")) and root_prefix:
+            src = f"{root_prefix}{src}"
+        if src not in seen:
+            fallback.append({"src": src, "caption": art.get("caption", "")})
+            seen.add(src)
+    return fallback
+
+
 def render_nav_links(active_page: str, root_prefix: str = "") -> str:
-    links_html = []
-    for href, label, dot_cls in NAV_ITEMS:
-        active = " active" if href == active_page else ""
-        dot = f'<span class="nav-dot {dot_cls}"></span>' if dot_cls else ""
-        links_html.append(
-            f'<a class="nav-link{active}" href="{root_prefix}{href}">{dot}{html.escape(label)}</a>'
-        )
-    return "".join(links_html)
+    parts = []
+    for grp in NAV_GROUPS:
+        href = grp["href"]
+        label = grp["label"]
+        children = grp["children"]
+        child_hrefs = {c[0] for c in children if c[0] != "---"}
+        is_active = (active_page == href) or (active_page in child_hrefs)
+
+        if not children:
+            act_cls = " active" if is_active else ""
+            parts.append(f'<a class="nav-link{act_cls}" href="{root_prefix}{href}">{html.escape(label)}</a>')
+        else:
+            act_cls = " active" if is_active else ""
+            drop_items = []
+            for ch_href, ch_label, dot_cls in children:
+                if ch_href == "---":
+                    drop_items.append('<div class="nav-dropdown-divider"></div>')
+                    continue
+                c_act = " active" if active_page == ch_href else ""
+                dot = f'<span class="nav-dot {dot_cls}"></span>' if dot_cls else ""
+                drop_items.append(
+                    f'<a class="{c_act.strip()}" href="{root_prefix}{ch_href}">{dot}{html.escape(ch_label)}</a>'
+                )
+            parts.append(f"""
+              <div class="nav-group">
+                <a class="nav-link{act_cls}" href="{root_prefix}{href}">{html.escape(label)} <span class="nav-caret" aria-hidden="true">▾</span></a>
+                <div class="nav-dropdown">
+                  {''.join(drop_items)}
+                </div>
+              </div>
+            """)
+    return "".join(parts)
 
 
 def render_header(active_page: str, root_prefix: str = "") -> str:
@@ -112,7 +211,7 @@ def render_header(active_page: str, root_prefix: str = "") -> str:
 
 
 def render_page(
-    filename: str,
+    active_page: str,
     title: str,
     body_html: str,
     toc_items: list,
@@ -147,7 +246,7 @@ def render_page(
   <link rel="stylesheet" href="{root_prefix}assets/style.css">
 </head>
 <body>
-{render_header(filename, root_prefix)}
+{render_header(active_page, root_prefix)}
 <div class="{shell_cls}">
   {sidebar_html}
   <main class="main-content">
@@ -165,7 +264,7 @@ def render_page(
 <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
 
 <footer class="site-footer">
-  <div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference &middot; <a href="{root_prefix}search.html">Full-Site Search</a> &middot; <a href="{root_prefix}index.html">Home</a></div>
+  <div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference &middot; <a href="{root_prefix}geography.html">Geography</a> &middot; <a href="{root_prefix}lore.html">Lore</a> &middot; <a href="{root_prefix}campaigns.html">Campaigns</a> &middot; <a href="{root_prefix}search.html">Search</a></div>
 </footer>
 
 {prefix_script}<script src="{root_prefix}assets/search-index.js"></script>
@@ -176,340 +275,29 @@ def render_page(
 """
 
 
-def strip_inline_image_widths(soup_fragment: Tag):
-    for img in soup_fragment.find_all("img"):
-        if img.has_attr("style"):
-            del img["style"]
-        if not img.has_attr("loading"):
-            img["loading"] = "lazy"
-
-
-def wrap_tables(container: Tag, soup: BeautifulSoup):
-    for tbl in container.find_all("table"):
-        if tbl.parent and "table-wrap" in (tbl.parent.get("class") or []):
-            continue
-        wrapper = soup.new_tag("div", attrs={"class": "table-wrap"})
-        tbl.wrap(wrapper)
-
-
-def format_inline_markdown(text: str) -> str:
-    """Convert inline markdown (links, bold, italic, code) while preserving safe inline HTML."""
-    text = re.sub(r"\s*</?br\s*/?>\s*", " ", text, flags=re.I)
-
-    placeholders = []
-
-    def _stash(match):
-        placeholders.append(match.group(0))
-        return f"\x00TAG{len(placeholders) - 1}\x00"
-
-    text = re.sub(r"<[^>]+>", _stash, text)
-
-    def _link(m):
-        label = m.group(1)
-        href = m.group(2).strip()
-        target = ' target="_blank" rel="noopener"' if href.startswith(("http://", "https://")) else ""
-        return f'<a href="{html.escape(href, quote=True)}"{target}>{label}</a>'
-
-    text = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", _link, text)
-
-    text = re.sub(r"\*\*\*(.+?)\*\*\*", r"<strong><em>\1</em></strong>", text)
-    text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
-    text = re.sub(r"(?<!\*)\*(?!\s)(.+?)(?<!\s)\*(?!\*)", r"<em>\1</em>", text)
-    text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
-
-    for idx, tag_html in enumerate(placeholders):
-        text = text.replace(f"\x00TAG{idx}\x00", tag_html)
-
-    return text
-
-
-def convert_gmbinder_markdown(raw_text: str) -> str:
-    """Convert a GM Binder Markdown document into clean semantic HTML."""
-    text = raw_text.replace("\r\n", "\n").replace("\r", "\n")
-
-    # Strip <style> blocks and markdown comments
-    text = re.sub(r"<style[^>]*>.*?</style>", "", text, flags=re.S | re.I)
-    text = re.sub(r"^\s*\[//\]:\s*<>.*$", "", text, flags=re.M)
-
-    # Remove GM Binder footnotes, cover diamonds, and empty spacer divs
-    text = re.sub(r"<div\s+class=['\"]footnote['\"][^>]*>.*?</div>", "", text, flags=re.S | re.I)
-    text = re.sub(r"<div\s+class=['\"]cover-diamond['\"][^>]*>\s*</div>", "", text, flags=re.S | re.I)
-    text = re.sub(r"<div\s+style=['\"]margin-top:[^'\"]*['\"][^>]*>\s*</div>", "", text, flags=re.S | re.I)
-    text = re.sub(r"<div>\s*&nbsp;\s*</div>", "", text, flags=re.S | re.I)
-
-    # Convert cover-header and cover-footer divs
-    def _cover_header(m):
-        inner = re.sub(r"\s*</?br\s*/?>\s*", " ", m.group(1), flags=re.I)
-        return f"\n# {clean_whitespace(inner)}\n"
-
-    text = re.sub(r"<div\s+class=['\"]cover-header['\"][^>]*>(.*?)</div>", _cover_header, text, flags=re.S | re.I)
-
-    def _cover_footer(m):
-        inner = clean_whitespace(re.sub(r"\s*</?br\s*/?>\s*", " ", m.group(1), flags=re.I))
-        return f'\n<p class="chapter-subtitle">{inner}</p>\n'
-
-    text = re.sub(r"<div\s+class=['\"]cover-footer['\"][^>]*>(.*?)</div>", _cover_footer, text, flags=re.S | re.I)
-
-    # Collapse multi-line <img ...> tags and strip absolute positioning styles
-    def _clean_img(m):
-        tag_str = m.group(0)
-        src_m = re.search(r"src\s*=\s*['\"]([^'\"]+)['\"]", tag_str, flags=re.I)
-        if not src_m:
-            return ""
-        alt_m = re.search(r"alt\s*=\s*['\"]([^'\"]*)['\"]", tag_str, flags=re.I)
-        src_val = src_m.group(1).strip()
-        alt_val = alt_m.group(1).strip() if alt_m else "Campaign illustration"
-        return f'\n<img class="illustration" src="{html.escape(src_val, quote=True)}" alt="{html.escape(alt_val, quote=True)}" loading="lazy" />\n'
-
-    text = re.sub(r"<img\b[^>]*?>", _clean_img, text, flags=re.S | re.I)
-
-    # Mark descriptive boxes; strip layout wrapper divs
-    text = re.sub(r"<div\s+class=['\"]descriptive['\"][^>]*>", "\n@@DESC_OPEN@@\n", text, flags=re.I)
-    text = re.sub(r"<div\b[^>]*>", "\n", text, flags=re.I)
-    text = re.sub(r"</div>", "\n@@DIV_CLOSE@@\n", text, flags=re.I)
-
-    # Remove column breaks
-    text = re.sub(r"^\s*\\columnbreak\s*$", "", text, flags=re.M)
-
-    lines = text.split("\n")
-    out = []
-    page_num = 1
-    out.append('<span id="p1" class="page-anchor"></span>')
-
-    in_ul = False
-    in_ol = False
-    in_quote = False
-    in_desc = False
-    para_buf = []
-
-    def flush_para():
-        nonlocal para_buf
-        if para_buf:
-            joined = " ".join(para_buf).strip()
-            if joined:
-                out.append(f"<p>{format_inline_markdown(joined)}</p>")
-            para_buf = []
-
-    def close_lists():
-        nonlocal in_ul, in_ol
-        if in_ul:
-            out.append("</ul>")
-            in_ul = False
-        if in_ol:
-            out.append("</ol>")
-            in_ol = False
-
-    def close_quote():
-        nonlocal in_quote
-        if in_quote:
-            out.append("</blockquote>")
-            in_quote = False
-
-    for raw_line in lines:
-        line = raw_line.strip()
-
-        if not line:
-            flush_para()
-            close_lists()
-            close_quote()
-            continue
-
-        if re.match(r"^\\pagebreak(Num)?$", line):
-            flush_para()
-            close_lists()
-            close_quote()
-            page_num += 1
-            out.append(f'<span id="p{page_num}" class="page-anchor"></span>')
-            continue
-
-        if line == "@@DESC_OPEN@@":
-            flush_para()
-            close_lists()
-            close_quote()
-            if not in_desc:
-                out.append('<div class="descriptive-box">')
-                in_desc = True
-            continue
-
-        if line == "@@DIV_CLOSE@@":
-            flush_para()
-            close_lists()
-            close_quote()
-            if in_desc:
-                out.append("</div>")
-                in_desc = False
-            continue
-
-        if line.startswith(("<img ", '<p class="chapter-subtitle">')):
-            flush_para()
-            close_lists()
-            close_quote()
-            out.append(line)
-            continue
-
-        if re.match(r"^([-*_])\1{2,}$", line):
-            flush_para()
-            close_lists()
-            close_quote()
-            out.append("<hr>")
-            continue
-
-        h_m = re.match(r"^(#{1,6})\s+(.+)$", line)
-        if h_m:
-            flush_para()
-            close_lists()
-            close_quote()
-            level = len(h_m.group(1))
-            content = h_m.group(2).strip()
-            plain = re.sub(r"[*_`]", "", content).strip()
-            if re.match(r"^LEVEL(ED)?\s+UP\b", plain, flags=re.I):
-                out.append(f'<div class="level-up-banner">{html.escape(plain)}</div>')
-            else:
-                out.append(f"<h{level}>{format_inline_markdown(content)}</h{level}>")
-            continue
-
-        if line.startswith(">"):
-            flush_para()
-            close_lists()
-            if not in_quote:
-                out.append("<blockquote>")
-                in_quote = True
-            q_text = line.lstrip(">").strip()
-            if q_text:
-                out.append(f"<p>{format_inline_markdown(q_text)}</p>")
-            continue
-        else:
-            close_quote()
-
-        ul_m = re.match(r"^[-*+]\s+(.+)$", line)
-        if ul_m:
-            flush_para()
-            if in_ol:
-                out.append("</ol>")
-                in_ol = False
-            if not in_ul:
-                out.append("<ul>")
-                in_ul = True
-            out.append(f"<li>{format_inline_markdown(ul_m.group(1))}</li>")
-            continue
-
-        ol_m = re.match(r"^\d+\.\s+(.+)$", line)
-        if ol_m:
-            flush_para()
-            if in_ul:
-                out.append("</ul>")
-                in_ul = False
-            if not in_ol:
-                out.append("<ol>")
-                in_ol = True
-            out.append(f"<li>{format_inline_markdown(ol_m.group(1))}</li>")
-            continue
-
-        close_lists()
-        para_buf.append(line)
-
-    flush_para()
-    close_lists()
-    close_quote()
-    if in_desc:
-        out.append("</div>")
-
-    return "\n".join(out)
-
-
-def build_gmbinder_chronicle_page(
-    source_path: Path,
-    filename: str,
-    page_title: str,
-    hero_heading: str,
-    hero_subtitle: str,
-):
-    raw = source_path.read_text(encoding="utf-8", errors="replace")
-    converted_html = convert_gmbinder_markdown(raw)
-    soup = BeautifulSoup(converted_html, "html.parser")
-
-    used_ids = {el["id"] for el in soup.find_all(id=True)}
-    toc = []
-
-    headings = soup.find_all(["h1", "h2", "h3", "h4"])
-    for h in headings:
-        htext = clean_whitespace(h.get_text(" "))
-        if not htext:
-            continue
-        if h.has_attr("id"):
-            hid = h["id"]
-        else:
-            hid = unique_id(slugify(htext), used_ids)
-            h["id"] = hid
-        if h.name in ("h1", "h2"):
-            toc.append((hid, htext, h.name == "h2"))
-
-    container = BeautifulSoup('<article class="content-card"></article>', "html.parser").article
-    for n in list(soup.children):
-        container.append(n)
-    wrap_tables(container, soup)
-    strip_inline_image_widths(container)
-
-    hero = f"""
-    <section class="page-hero">
-      <div class="page-kicker">Campaign Chronicle</div>
-      <h1>{html.escape(hero_heading)}</h1>
-      <p class="page-subtitle">{html.escape(hero_subtitle)}</p>
-    </section>
-    """
-
-    out = render_page(filename, page_title, hero + str(container), toc)
-    (OUT_DIR / filename).write_text(out, encoding="utf-8")
-
-
-def load_characters() -> list:
-    if not CHARACTERS_JSON.exists():
-        return []
-    return json.loads(CHARACTERS_JSON.read_text(encoding="utf-8"))
-
-
-def build_character_subpage(char: dict):
-    """Render a wiki-style character page into characters/<slug>.html."""
-    slug = char["slug"]
-    name = char["name"]
-    epithet = char.get("epithet", "")
-    titles = char.get("titles", [])
-    role = char.get("role", "Player Character")
-    race = char.get("race", "Unknown")
-    class_build = char.get("classBuild", "")
-    deity = char.get("deity", "")
-    affiliation = char.get("affiliation", "")
-    homes = char.get("home", [])
-    campaigns = char.get("campaigns", [])
-    stats = char.get("stats", {})
-    artwork = char.get("artwork", [])
-    summary = char.get("summary", "")
-    backstory_paras = char.get("backstory", [])
-    notable_events = char.get("notableEvents", [])
-
-    # Build Artwork Carousel
+def render_carousel(artwork: list, fallback_alt: str) -> str:
+    if not artwork:
+        return ""
     slides_html = []
     dots_html = []
     for idx, art in enumerate(artwork):
         active = " active" if idx == 0 else ""
         src = html.escape(art["src"], quote=True)
-        cap = html.escape(art.get("caption", name), quote=True)
+        cap = html.escape(art.get("caption") or fallback_alt, quote=True)
         slides_html.append(
             f'<div class="carousel-slide{active}"><img src="{src}" alt="{cap}" data-caption="{cap}" loading="lazy"></div>'
         )
         dots_html.append(
             f'<button type="button" class="carousel-dot{active}" aria-label="View artwork {idx + 1}"></button>'
         )
-
     nav_btns = ""
     if len(artwork) > 1:
         nav_btns = """
           <button type="button" class="carousel-btn prev" aria-label="Previous artwork">‹</button>
           <button type="button" class="carousel-btn next" aria-label="Next artwork">›</button>
         """
-
-    first_caption = html.escape(artwork[0].get("caption", name)) if artwork else ""
-    carousel_html = f"""
+    first_caption = html.escape(artwork[0].get("caption") or fallback_alt)
+    return f"""
       <div class="carousel" data-carousel>
         <div class="carousel-viewport">
           {''.join(slides_html)}
@@ -523,9 +311,153 @@ def build_character_subpage(char: dict):
           </div>
         </div>
       </div>
-    """ if artwork else ""
+    """
 
-    # Infobox rows
+
+def render_label_badges(labels: list) -> str:
+    out = []
+    for lbl in labels or []:
+        cls = " villain" if lbl.strip().lower() == "villain" else ""
+        out.append(f'<span class="char-label-badge{cls}">{html.escape(lbl)}</span>')
+    return "".join(out)
+
+
+# ==========================================================================
+# Section Hub Pages: Geography, Lore, Campaigns
+# ==========================================================================
+
+def build_section_hubs():
+    # 1. Geography Hub
+    geo_body = """
+      <section class="page-hero">
+        <div class="page-kicker">Atlas of Athendria</div>
+        <h1>Geography &amp; Continents</h1>
+        <p class="page-subtitle">Explore the three major continents of Athendria through interactive SVG region maps and detailed locale dossiers.</p>
+      </section>
+      <section class="quick-grid">
+        <a class="quick-card kamuin" href="kamuin.html">
+          <h3>Kamuin (The East)</h3>
+          <p>Temperate, civilized kingdoms, imperial capitals, and classic starting regions including Lutetia, Uthorim, Frostford, and Urk.</p>
+        </a>
+        <a class="quick-card ebrea" href="ebrea.html">
+          <h3>Ebrea (The West)</h3>
+          <p>Untamed frontiers, airship pyramids of Crystallia, the Tropics of Arabangan, Godsgate Caldera, and the town of Notton.</p>
+        </a>
+        <a class="quick-card ikesh" href="ikesh.html">
+          <h3>Ikesh (The South)</h3>
+          <p>Dreary southern seas, the Reznor Dominion of Kellanora, Drakkengrad, Graymoore, and the Olmothian Deepwoods.</p>
+        </a>
+      </section>
+    """
+    (OUT_DIR / "geography.html").write_text(
+        render_page("geography.html", "Geography", geo_body, [], no_sidebar=True),
+        encoding="utf-8",
+    )
+
+    # 2. Lore Hub
+    lore_body = """
+      <section class="page-hero">
+        <div class="page-kicker">Encyclopedia of the Realm</div>
+        <h1>Lore of Athendria</h1>
+        <p class="page-subtitle">Browse characters, deities, ancestries, legendary artifacts, recorded history, and major factions across the setting.</p>
+      </section>
+      <section class="quick-grid">
+        <a class="quick-card" href="key_characters.html">
+          <h3>Key Characters</h3>
+          <p>Wiki dossiers for Player Characters, NPCs, and Villainous Dragons—with artwork carousels, titles, stats, and backstories.</p>
+        </a>
+        <a class="quick-card" href="gods_of_athendria.html">
+          <h3>Gods &amp; Deities</h3>
+          <p>Wiki entries for The Seven, Neutral, Evil, and Outsider deities—domains, subdomains, and worship across Athendria.</p>
+        </a>
+        <a class="quick-card" href="races_of_athendria.html">
+          <h3>Races &amp; Ancestries</h3>
+          <p>Playable peoples, subraces, and magical lineages with illustrated galleries across all three continents.</p>
+        </a>
+        <a class="quick-card" href="magic_items.html">
+          <h3>Magic Items</h3>
+          <p>Legendary blades, ancient Ascendant relics, cursed arms, and planar artifacts forged or uncovered by heroes.</p>
+        </a>
+        <a class="quick-card" href="history_of_athendria.html">
+          <h3>Recorded History</h3>
+          <p>Complete timeline from the Primogenitor and First Age through the Fourth Age campaign chronicles.</p>
+        </a>
+        <a class="quick-card" href="guilds_of_athendria.html">
+          <h3>Guilds &amp; Kingdoms</h3>
+          <p>Monastic orders, empires, trading syndicates, and sovereign realms shaping Athendria.</p>
+        </a>
+      </section>
+    """
+    (OUT_DIR / "lore.html").write_text(
+        render_page("lore.html", "Lore", lore_body, [], no_sidebar=True),
+        encoding="utf-8",
+    )
+
+    # 3. Campaigns Hub
+    camp_body = """
+      <section class="page-hero">
+        <div class="page-kicker">Chronicles of Play</div>
+        <h1>Campaigns of Athendria</h1>
+        <p class="page-subtitle">Read the full illustrated session summaries, travel logs, and epilogues of the campaigns set in Athendria.</p>
+      </section>
+      <section class="quick-grid">
+        <a class="quick-card" href="capable_crew_summary.html">
+          <h3>The Capable Crew (1075 PC)</h3>
+          <p>Duke Janos, Duchess Spinel, Abdiel Lutair (Nameless), and King Knotrick rise to Level 20 against Hemdorak, Syvleth, and Zeano.</p>
+        </a>
+        <a class="quick-card" href="heroes_of_harmstead_summary.html">
+          <h3>The Heroes of Harmstead (1093 PC)</h3>
+          <p>Galaxea Elsinor, Chad Broheart, Porkchop, and Thuzzal become the Gateholders and confront the Blood Queen of Yoria.</p>
+        </a>
+        <a class="quick-card" href="greymoore_gang_summary.html">
+          <h3>The Greymoore Gang (1127 PC)</h3>
+          <p>Dhamiria Goldfeather, Kazbiel Daetoris, Ser Primus, and Zephyr Cy sail the skies of Ikesh against the Reznor Dominion and Atrexalon.</p>
+        </a>
+        <a class="quick-card" href="notton_adventure_summary.html">
+          <h3>The Notton Adventure (1152 PC)</h3>
+          <p>Hal Darunia, Wyman, and Ruby McKinnley fight through eleven iterations of a time loop to save Notton and shatter the Chronohedron.</p>
+        </a>
+      </section>
+    """
+    (OUT_DIR / "campaigns.html").write_text(
+        render_page("campaigns.html", "Campaigns", camp_body, [], no_sidebar=True),
+        encoding="utf-8",
+    )
+
+
+# ==========================================================================
+# Key Characters (PC + NPC/Villain Templates)
+# ==========================================================================
+
+def load_json_list(path: Path) -> list:
+    if not path.exists():
+        return []
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def build_character_subpage(char: dict, output_filename: str = None):
+    """Render a wiki-style character page into characters/<slug>.html (NPCs omit Stats section)."""
+    slug = char["slug"]
+    name = char["name"]
+    epithet = char.get("epithet", "")
+    titles = char.get("titles", [])
+    role = char.get("role", "Player Character")
+    labels = char.get("labels", [])
+    is_npc = role.strip().lower() != "player character"
+    race = char.get("race", "Unknown")
+    class_build = char.get("classBuild", "")
+    deity = char.get("deity", "")
+    affiliation = char.get("affiliation", "")
+    homes = char.get("home", [])
+    campaigns = char.get("campaigns", [])
+    stats = {} if is_npc else (char.get("stats") or {})
+    artwork = discover_grouped_images("Characters", slug, char.get("artwork", []), root_prefix="../")
+    summary = char.get("summary", "")
+    backstory_paras = char.get("backstory", [])
+    notable_events = char.get("notableEvents", [])
+
+    carousel_html = render_carousel(artwork, name)
+
     def _links_list(items):
         parts = []
         for item in items:
@@ -537,9 +469,7 @@ def build_character_subpage(char: dict):
                 parts.append(lbl)
         return "<br>".join(parts)
 
-    info_rows = [
-        ("Role", html.escape(role)),
-    ]
+    info_rows = [("Role", html.escape(role))]
     if titles:
         info_rows.append(("Titles", "<br>".join(html.escape(t) for t in titles)))
     info_rows.append(("Race", html.escape(race)))
@@ -553,16 +483,18 @@ def build_character_subpage(char: dict):
         info_rows.append(("Home / Residence", _links_list(homes)))
     if campaigns:
         info_rows.append(("Campaigns", _links_list(campaigns)))
-    if "Signature Gear" in stats:
+    if not is_npc and "Signature Gear" in stats:
         info_rows.append(("Signature Gear", html.escape(stats["Signature Gear"])))
 
     rows_html = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in info_rows)
+    labels_html = f'<div class="infobox-labels">{render_label_badges(labels)}</div>' if labels else ""
 
     infobox_html = f"""
       <aside class="wiki-infobox" aria-label="{html.escape(name)} quick facts">
         <div class="infobox-header">
           <h2>{html.escape(name)}</h2>
           {f'<p>{html.escape(epithet)}</p>' if epithet else ''}
+          {labels_html}
         </div>
         {carousel_html}
         <table class="infobox-table">
@@ -573,12 +505,14 @@ def build_character_subpage(char: dict):
       </aside>
     """
 
-    # Stat tiles (all stats except Signature Gear which is in infobox)
-    stat_tiles = [
-        f'<div class="stat-tile"><div class="stat-label">{html.escape(k)}</div><div class="stat-value">{html.escape(v)}</div></div>'
-        for k, v in stats.items()
-        if k != "Signature Gear"
-    ]
+    # Stats section ONLY for Player Characters (NPCs explicitly omit stats)
+    stat_tiles = []
+    if not is_npc:
+        stat_tiles = [
+            f'<div class="stat-tile"><div class="stat-label">{html.escape(k)}</div><div class="stat-value">{html.escape(v)}</div></div>'
+            for k, v in stats.items()
+            if k != "Signature Gear"
+        ]
     stats_section = f"""
       <section id="stats" class="content-card">
         <h2>Campaign Statistics &amp; Feats</h2>
@@ -593,6 +527,12 @@ def build_character_subpage(char: dict):
         f'<h3>{html.escape(ev["title"])}</h3><p>{html.escape(ev["text"])}</p>'
         for ev in notable_events
     )
+    events_section = f"""
+      <section id="notable-events" class="content-card">
+        <h2>Notable Events &amp; Deeds</h2>
+        {events_html}
+      </section>
+    """ if events_html else ""
 
     appearances_items = []
     for c in campaigns:
@@ -604,10 +544,22 @@ def build_character_subpage(char: dict):
             appearances_items.append(
                 f'<li>Location: <a href="../{html.escape(h["href"], quote=True)}">{html.escape(h["label"])}</a></li>'
             )
+    appearances_section = f"""
+      <section id="appearances" class="content-card">
+        <h2>Campaigns &amp; Related Pages</h2>
+        <ul>
+          {''.join(appearances_items)}
+        </ul>
+      </section>
+    """ if appearances_items else ""
+
+    kicker_text = f"{role} • {' • '.join(labels)}" if labels else role
 
     body_html = f"""
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="../index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="../lore.html">Lore</a>
         <span aria-hidden="true">/</span>
         <a href="../key_characters.html">Key Characters</a>
         <span aria-hidden="true">/</span>
@@ -617,7 +569,7 @@ def build_character_subpage(char: dict):
       <div class="wiki-layout">
         <div class="wiki-article">
           <section id="overview" class="page-hero">
-            <div class="page-kicker">{html.escape(role)}</div>
+            <div class="page-kicker">{html.escape(kicker_text)}</div>
             <h1>{html.escape(name)}</h1>
             {f'<p class="page-subtitle">{html.escape(epithet)}</p>' if epithet else ''}
           </section>
@@ -628,23 +580,13 @@ def build_character_subpage(char: dict):
           </section>
 
           <section id="backstory" class="content-card">
-            <h2>Backstory</h2>
+            <h2>Backstory &amp; Lore</h2>
             {backstory_html}
           </section>
 
-          <section id="notable-events" class="content-card">
-            <h2>Notable Events &amp; Deeds</h2>
-            {events_html}
-          </section>
-
+          {events_section}
           {stats_section}
-
-          <section id="appearances" class="content-card">
-            <h2>Campaigns &amp; Related Pages</h2>
-            <ul>
-              {''.join(appearances_items)}
-            </ul>
-          </section>
+          {appearances_section}
         </div>
         {infobox_html}
       </div>
@@ -652,25 +594,80 @@ def build_character_subpage(char: dict):
 
     toc = [
         ("summary", "Summary", False),
-        ("backstory", "Backstory", False),
-        ("notable-events", "Notable Events & Deeds", False),
+        ("backstory", "Backstory & Lore", False),
     ]
+    if events_html:
+        toc.append(("notable-events", "Notable Events & Deeds", False))
     if stat_tiles:
         toc.append(("stats", "Campaign Statistics & Feats", False))
-    toc.append(("appearances", "Campaigns & Related Pages", False))
+    if appearances_items:
+        toc.append(("appearances", "Campaigns & Related Pages", False))
 
-    out = render_page(
-        "key_characters.html",
-        name,
-        body_html,
-        toc,
-        root_prefix="../",
-    )
-    (CHARACTERS_DIR / f"{slug}.html").write_text(out, encoding="utf-8")
+    out = render_page("key_characters.html", name, body_html, toc, root_prefix="../")
+    target = CHARACTERS_DIR / (output_filename or f"{slug}.html")
+    target.write_text(out, encoding="utf-8")
+
+
+def build_character_templates():
+    """Generate standalone visual reference templates for Player Characters and NPCs."""
+    pc_sample = {
+        "slug": "_template_pc",
+        "name": "Player Character Name",
+        "epithet": "Race Class • Primary Epithet",
+        "titles": ["Title One", "Title Two"],
+        "role": "Player Character",
+        "labels": [],
+        "race": "Race / Subrace",
+        "classBuild": "Class / Subclass (Level)",
+        "deity": "Deity or Patron",
+        "affiliation": "Party / Guild / Faction",
+        "home": [{"label": "Home City (Continent)", "href": "geography.html"}],
+        "campaigns": [{"label": "Campaign Name", "href": "campaigns.html"}],
+        "stats": {
+            "Final Level": "Level X",
+            "Kill Count": "0",
+            "Max Round Damage": "0",
+            "Signature Gear": "Weapon, Armor, Iconic Relic",
+        },
+        "artwork": [],
+        "summary": "Write a 2–3 sentence wiki overview summarizing who this player character is and their legacy in Athendria.",
+        "backstory": [
+            "Paragraph 1 of the character's origin and early life.",
+            "Paragraph 2 describing how they joined the party.",
+        ],
+        "notableEvents": [
+            {"title": "Major Deed or Personal Quest", "text": "Summarize a defining campaign moment."}
+        ],
+    }
+    npc_sample = {
+        "slug": "_template_npc",
+        "name": "NPC or Villain Name",
+        "epithet": "Species / Role • Epithet",
+        "titles": ["Title One", "Title Two"],
+        "role": "NPC",
+        "labels": ["Villain"],
+        "race": "Species / Monster Type",
+        "classBuild": "",
+        "deity": "",
+        "affiliation": "Faction / Organization",
+        "home": [{"label": "Lair or City", "href": "geography.html"}],
+        "campaigns": [{"label": "Campaign Name", "href": "campaigns.html"}],
+        "stats": {},
+        "artwork": [],
+        "summary": "Write a 2–3 sentence wiki overview of this NPC or Villain. Note that NPC pages intentionally omit the Campaign Statistics section.",
+        "backstory": [
+            "Paragraph 1 of the NPC's lore, origins, and motivations.",
+            "Paragraph 2 of their impact on Athendria.",
+        ],
+        "notableEvents": [
+            {"title": "Key Encounter", "text": "Describe how the party encountered or defeated this NPC."}
+        ],
+    }
+    build_character_subpage(pc_sample, "_template_pc.html")
+    build_character_subpage(npc_sample, "_template_npc.html")
 
 
 def build_key_characters_hub(characters: list):
-    """Render key_characters.html directory page."""
     all_campaigns = sorted({c["label"] for ch in characters for c in ch.get("campaigns", [])})
     camp_chips = ['<button type="button" class="filter-chip active" data-campaign-filter="">All Campaigns</button>']
     for camp in all_campaigns:
@@ -681,16 +678,19 @@ def build_key_characters_hub(characters: list):
     cards_html = []
     for ch in characters:
         slug = ch["slug"]
-        portrait = ch["artwork"][0]["src"] if ch.get("artwork") else ""
+        artwork = discover_grouped_images("Characters", slug, ch.get("artwork", []), root_prefix="")
+        portrait = artwork[0]["src"] if artwork else ""
         role = ch.get("role", "Player Character")
+        labels = ch.get("labels", [])
         camps = [c["label"] for c in ch.get("campaigns", [])]
         homes = ", ".join(h["label"] for h in ch.get("home", [])[:1])
         tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
+        badges_html = f'<span class="char-role-badge">{html.escape(role)}</span>{render_label_badges(labels)}'
         cards_html.append(f"""
-          <a class="char-card" href="characters/{slug}.html" data-role="{html.escape(role, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+          <a class="char-card" href="characters/{slug}.html" data-role="{html.escape(role, quote=True)}" data-labels="{html.escape('|'.join(labels), quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
             <div class="char-card-media">
               {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(ch["name"], quote=True)}" loading="lazy">' if portrait else ''}
-              <span class="char-role-badge">{html.escape(role)}</span>
+              <div class="char-badges">{badges_html}</div>
             </div>
             <div class="char-card-body">
               <h3>{html.escape(ch["name"])}</h3>
@@ -703,28 +703,46 @@ def build_key_characters_hub(characters: list):
         """)
 
     body_html = f"""
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="lore.html">Lore</a>
+        <span aria-hidden="true">/</span>
+        <span>Key Characters</span>
+      </nav>
+
       <section class="page-hero">
-        <div class="page-kicker">Dramatis Personae</div>
+        <div class="page-kicker">Lore &bull; Dramatis Personae</div>
         <h1>Key Characters of Athendria</h1>
-        <p class="page-subtitle">Wiki dossiers for player characters and notable NPCs across Athendria's campaigns—including artwork galleries, stats, origins, backstories, and major deeds.</p>
+        <p class="page-subtitle">Wiki dossiers for Player Characters, NPCs, and Villainous Dragons across Athendria's campaigns.</p>
+        <div class="hub-sublinks">
+          <a class="hub-pill" href="characters/_template_pc.html">PC Template</a>
+          <a class="hub-pill" href="characters/_template_npc.html">NPC / Villain Template</a>
+        </div>
       </section>
 
       <div class="list-controls">
-        <input id="charFilterInput" class="filter-input" type="search" placeholder="Search characters by name, race, class, or home…" aria-label="Filter characters">
+        <input id="charFilterInput" class="filter-input" type="search" placeholder="Search characters by name, title, race, or class…" aria-label="Filter characters">
         <span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
       </div>
 
       <div class="search-filters" aria-label="Filter by role">
         <button type="button" class="filter-chip active" data-role-filter="">All Roles</button>
         <button type="button" class="filter-chip" data-role-filter="Player Character">Player Characters</button>
-        <button type="button" class="filter-chip" data-role-filter="Key NPC">Key NPCs</button>
+        <button type="button" class="filter-chip" data-role-filter="NPC">NPCs</button>
+      </div>
+
+      <div class="search-filters" aria-label="Filter by label">
+        <button type="button" class="filter-chip active" data-label-filter="">All Labels</button>
+        <button type="button" class="filter-chip" data-label-filter="Villain">Villains</button>
+        <button type="button" class="filter-chip" data-label-filter="Dragon">Dragons</button>
       </div>
 
       <div class="search-filters" aria-label="Filter by campaign">
         {''.join(camp_chips)}
       </div>
 
-      <div id="characterGrid" class="char-grid">
+      <div id="characterGrid" class="char-grid" data-noun="character">
         {''.join(cards_html)}
       </div>
     """
@@ -735,22 +753,446 @@ def build_key_characters_hub(characters: list):
 
 def build_character_pages() -> list:
     CHARACTERS_DIR.mkdir(parents=True, exist_ok=True)
-    characters = load_characters()
+    characters = load_json_list(CHARACTERS_DIR / "characters.json")
     build_key_characters_hub(characters)
     for ch in characters:
         build_character_subpage(ch)
+    build_character_templates()
     return characters
 
 
-def auto_link_character_mentions(characters: list):
-    """
-    Hyperlink character mentions in prose across wiki pages (excluding FROZEN_FILES,
-    search.html, key_characters.html, and each character's own page).
-    """
-    if not characters:
-        return
+# ==========================================================================
+# Lore Subsections: Gods, Races, Magic Items (Hub + Wiki Subpages)
+# ==========================================================================
 
-    # Build alias -> slug lookup, longest alias first so full names win over short names
+def build_gods_section() -> list:
+    GODS_DIR.mkdir(parents=True, exist_ok=True)
+    gods = load_json_list(GODS_DIR / "gods.json")
+    pantheons = list(dict.fromkeys(g["pantheon"] for g in gods))
+
+    # Build individual deity wiki pages
+    for g in gods:
+        slug = g["slug"]
+        name = g["name"]
+        artwork = discover_grouped_images("Gods", slug, g.get("artwork", []), root_prefix="../")
+        carousel_html = render_carousel(artwork, name)
+
+        info_rows = [
+            ("Pantheon", html.escape(g["pantheon"])),
+            ("Domain", html.escape(g.get("domain", "Unknown"))),
+        ]
+        if g.get("subdomains"):
+            info_rows.append(("Subdomains", html.escape(g["subdomains"])))
+        rows_html = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in info_rows)
+
+        infobox_html = f"""
+          <aside class="wiki-infobox" aria-label="{html.escape(name)} quick facts">
+            <div class="infobox-header">
+              <h2>{html.escape(name)}</h2>
+              <p>{html.escape(g["pantheon"])}</p>
+            </div>
+            {carousel_html}
+            <table class="infobox-table"><tbody>{rows_html}</tbody></table>
+          </aside>
+        """
+
+        desc_html = "".join(f"<p>{html.escape(p)}</p>" for p in g.get("description", []))
+        body_html = f"""
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="../lore.html">Lore</a>
+            <span aria-hidden="true">/</span>
+            <a href="../gods_of_athendria.html">Gods &amp; Deities</a>
+            <span aria-hidden="true">/</span>
+            <span>{html.escape(g["shortName"])}</span>
+          </nav>
+          <div class="wiki-layout">
+            <div class="wiki-article">
+              <section id="overview" class="page-hero">
+                <div class="page-kicker">{html.escape(g["pantheon"])}</div>
+                <h1>{html.escape(name)}</h1>
+                <p class="page-subtitle">Domain: {html.escape(g.get("domain", "Unknown"))}</p>
+              </section>
+              <section id="lore" class="content-card">
+                <h2>Divine Lore &amp; Worship</h2>
+                {desc_html or f'<p>{html.escape(g.get("summary", ""))}</p>'}
+              </section>
+            </div>
+            {infobox_html}
+          </div>
+        """
+        out = render_page("gods_of_athendria.html", name, body_html, [("lore", "Divine Lore & Worship", False)], root_prefix="../")
+        (GODS_DIR / f"{slug}.html").write_text(out, encoding="utf-8")
+
+    # Build Gods hub page
+    cat_chips = ['<button type="button" class="filter-chip active" data-category-filter="">All Pantheons</button>']
+    for pan in pantheons:
+        cat_chips.append(
+            f'<button type="button" class="filter-chip" data-category-filter="{html.escape(pan, quote=True)}">{html.escape(pan)}</button>'
+        )
+
+    cards_html = []
+    for g in gods:
+        artwork = discover_grouped_images("Gods", g["slug"], g.get("artwork", []), root_prefix="")
+        portrait = artwork[0]["src"] if artwork else ""
+        cards_html.append(f"""
+          <a class="char-card" href="gods/{g['slug']}.html" data-category="{html.escape(g['pantheon'], quote=True)}">
+            <div class="char-card-media">
+              {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(g["name"], quote=True)}" loading="lazy">' if portrait else ''}
+              <div class="char-badges"><span class="char-role-badge">{html.escape(g.get("domain", "Deity"))}</span></div>
+            </div>
+            <div class="char-card-body">
+              <h3>{html.escape(g["name"])}</h3>
+              <p class="char-card-epithet">{html.escape(g["pantheon"])}</p>
+              {f'<p class="char-card-meta"><strong>Subdomains:</strong> {html.escape(g["subdomains"])}</p>' if g.get("subdomains") else ''}
+            </div>
+          </a>
+        """)
+
+    hub_body = f"""
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="lore.html">Lore</a>
+        <span aria-hidden="true">/</span>
+        <span>Gods &amp; Deities</span>
+      </nav>
+      <section id="pantheon-overview" class="page-hero">
+        <div class="page-kicker">Lore &bull; Divine Pantheon</div>
+        <h1>The Gods of Athendria</h1>
+        <p class="page-subtitle">There are many deities which receive worship within the realm of Athendria. Select any deity to open their wiki dossier.</p>
+      </section>
+      <div class="content-card">
+        <img class="illustration" src="https://i.postimg.cc/g2mgBQsM/All-Gods.png" alt="The Gods of Athendria" loading="lazy">
+      </div>
+      <div class="list-controls">
+        <input id="charFilterInput" class="filter-input" type="search" placeholder="Search deities by name, domain, or subdomain…" aria-label="Filter deities">
+        <span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
+      </div>
+      <div class="search-filters" aria-label="Filter by pantheon">
+        {''.join(cat_chips)}
+      </div>
+      <div id="characterGrid" class="char-grid" data-noun="deity">
+        {''.join(cards_html)}
+      </div>
+    """
+    (OUT_DIR / "gods_of_athendria.html").write_text(
+        render_page("gods_of_athendria.html", "Gods & Deities", hub_body, [], no_sidebar=True),
+        encoding="utf-8",
+    )
+    return gods
+
+
+def build_races_section() -> list:
+    RACES_DIR.mkdir(parents=True, exist_ok=True)
+    races = load_json_list(RACES_DIR / "races.json")
+
+    for r in races:
+        slug = r["slug"]
+        name = r["name"]
+        artwork = discover_grouped_images("Races", slug, r.get("artwork", []), root_prefix="../")
+        carousel_html = render_carousel(artwork, name)
+
+        infobox_html = f"""
+          <aside class="wiki-infobox" aria-label="{html.escape(name)} quick facts">
+            <div class="infobox-header">
+              <h2>{html.escape(name)}</h2>
+              <p>Playable Race &amp; Ancestry</p>
+            </div>
+            {carousel_html}
+            <table class="infobox-table">
+              <tbody>
+                <tr><th>Category</th><td>Ancestry / Lineage</td></tr>
+                <tr><th>Artwork Slides</th><td>{len(artwork)}</td></tr>
+              </tbody>
+            </table>
+          </aside>
+        """
+
+        desc_html = "".join(f"<p>{html.escape(p)}</p>" for p in r.get("description", []))
+        body_html = f"""
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="../lore.html">Lore</a>
+            <span aria-hidden="true">/</span>
+            <a href="../races_of_athendria.html">Races &amp; Ancestries</a>
+            <span aria-hidden="true">/</span>
+            <span>{html.escape(name)}</span>
+          </nav>
+          <div class="wiki-layout">
+            <div class="wiki-article">
+              <section id="overview" class="page-hero">
+                <div class="page-kicker">Lore &bull; Ancestry</div>
+                <h1>{html.escape(name)}</h1>
+              </section>
+              <section id="lore" class="content-card">
+                <h2>Overview &amp; Subraces</h2>
+                {desc_html}
+              </section>
+            </div>
+            {infobox_html}
+          </div>
+        """
+        out = render_page("races_of_athendria.html", name, body_html, [("lore", "Overview & Subraces", False)], root_prefix="../")
+        (RACES_DIR / f"{slug}.html").write_text(out, encoding="utf-8")
+
+    cards_html = []
+    for r in races:
+        artwork = discover_grouped_images("Races", r["slug"], r.get("artwork", []), root_prefix="")
+        portrait = artwork[0]["src"] if artwork else ""
+        cards_html.append(f"""
+          <a class="char-card" href="races/{r['slug']}.html">
+            <div class="char-card-media">
+              {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(r["name"], quote=True)}" loading="lazy">' if portrait else ''}
+              <div class="char-badges"><span class="char-role-badge">{len(artwork)} Art</span></div>
+            </div>
+            <div class="char-card-body">
+              <h3>{html.escape(r["name"])}</h3>
+              <p class="char-card-meta">{html.escape(r.get("summary", ""))}</p>
+            </div>
+          </a>
+        """)
+
+    hub_body = f"""
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="lore.html">Lore</a>
+        <span aria-hidden="true">/</span>
+        <span>Races &amp; Ancestries</span>
+      </nav>
+      <section class="page-hero">
+        <div class="page-kicker">Lore &bull; Peoples of the Realm</div>
+        <h1>Athendria's Magical Races</h1>
+        <p class="page-subtitle">Ancestries, subraces, and cultures across Kamuin, Ebrea, and Ikesh. Select any ancestry to view its gallery and wiki page.</p>
+      </section>
+      <div class="list-controls">
+        <input id="charFilterInput" class="filter-input" type="search" placeholder="Search races and subraces…" aria-label="Filter races">
+        <span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
+      </div>
+      <div id="characterGrid" class="char-grid" data-noun="race">
+        {''.join(cards_html)}
+      </div>
+    """
+    (OUT_DIR / "races_of_athendria.html").write_text(
+        render_page("races_of_athendria.html", "Races & Ancestries", hub_body, [], no_sidebar=True),
+        encoding="utf-8",
+    )
+    return races
+
+
+def build_magic_items_section() -> list:
+    ITEMS_DIR.mkdir(parents=True, exist_ok=True)
+    items = load_json_list(ITEMS_DIR / "items.json")
+    rarities = list(dict.fromkeys(it.get("rarity", "Rare") for it in items))
+    all_campaigns = sorted({c["label"] for it in items for c in it.get("campaigns", [])})
+
+    for it in items:
+        slug = it["slug"]
+        name = it["name"]
+        artwork = discover_grouped_images("Items", slug, it.get("artwork", []), root_prefix="../")
+        carousel_html = render_carousel(artwork, name)
+
+        def _links(lst):
+            return "<br>".join(
+                f'<a href="../{html.escape(x["href"], quote=True)}">{html.escape(x["label"])}</a>' if x.get("href") else html.escape(x["label"])
+                for x in lst
+            )
+
+        info_rows = [
+            ("Type", html.escape(it.get("itemType", "Wondrous Item"))),
+            ("Rarity", html.escape(it.get("rarity", "Rare"))),
+            ("Attunement", html.escape(it.get("attunement", "None"))),
+        ]
+        if it.get("wielders"):
+            info_rows.append(("Notable Wielders", _links(it["wielders"])))
+        if it.get("campaigns"):
+            info_rows.append(("Campaigns", _links(it["campaigns"])))
+        rows_html = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in info_rows)
+
+        infobox_html = f"""
+          <aside class="wiki-infobox" aria-label="{html.escape(name)} quick facts">
+            <div class="infobox-header">
+              <h2>{html.escape(name)}</h2>
+              <p>{html.escape(it.get("rarity", ""))} {html.escape(it.get("itemType", ""))}</p>
+            </div>
+            {carousel_html}
+            <table class="infobox-table"><tbody>{rows_html}</tbody></table>
+          </aside>
+        """
+
+        desc_html = "".join(f"<p>{html.escape(p)}</p>" for p in it.get("description", []))
+        body_html = f"""
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="../index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="../lore.html">Lore</a>
+            <span aria-hidden="true">/</span>
+            <a href="../magic_items.html">Magic Items</a>
+            <span aria-hidden="true">/</span>
+            <span>{html.escape(name)}</span>
+          </nav>
+          <div class="wiki-layout">
+            <div class="wiki-article">
+              <section id="overview" class="page-hero">
+                <div class="page-kicker">Lore &bull; {html.escape(it.get("rarity", "Magic Item"))}</div>
+                <h1>{html.escape(name)}</h1>
+                <p class="page-subtitle">{html.escape(it.get("itemType", ""))}</p>
+              </section>
+              <section id="summary" class="content-card">
+                <h2>Summary</h2>
+                <p>{html.escape(it.get("summary", ""))}</p>
+              </section>
+              <section id="history" class="content-card">
+                <h2>History &amp; Lore</h2>
+                {desc_html}
+              </section>
+            </div>
+            {infobox_html}
+          </div>
+        """
+        out = render_page("magic_items.html", name, body_html, [("summary", "Summary", False), ("history", "History & Lore", False)], root_prefix="../")
+        (ITEMS_DIR / f"{slug}.html").write_text(out, encoding="utf-8")
+
+    rarity_chips = ['<button type="button" class="filter-chip active" data-category-filter="">All Rarities</button>']
+    for r in rarities:
+        rarity_chips.append(
+            f'<button type="button" class="filter-chip" data-category-filter="{html.escape(r, quote=True)}">{html.escape(r)}</button>'
+        )
+    camp_chips = ['<button type="button" class="filter-chip active" data-campaign-filter="">All Campaigns</button>']
+    for c in all_campaigns:
+        camp_chips.append(
+            f'<button type="button" class="filter-chip" data-campaign-filter="{html.escape(c, quote=True)}">{html.escape(c)}</button>'
+        )
+
+    cards_html = []
+    for it in items:
+        artwork = discover_grouped_images("Items", it["slug"], it.get("artwork", []), root_prefix="")
+        portrait = artwork[0]["src"] if artwork else ""
+        camps = [c["label"] for c in it.get("campaigns", [])]
+        tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
+        media_block = f"""
+            <div class="char-card-media" style="height:170px;">
+              {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(it["name"], quote=True)}" loading="lazy">' if portrait else ''}
+              <div class="char-badges"><span class="char-role-badge">{html.escape(it.get("rarity", "Magic"))}</span></div>
+            </div>
+        """ if portrait else ""
+        cards_html.append(f"""
+          <a class="char-card" href="items/{it['slug']}.html" data-category="{html.escape(it.get('rarity', ''), quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+            {media_block}
+            <div class="char-card-body">
+              <h3>{html.escape(it["name"])}</h3>
+              <p class="char-card-epithet">{html.escape(it.get("rarity", ""))} &bull; {html.escape(it.get("itemType", ""))}</p>
+              <p class="char-card-meta">{html.escape(it.get("summary", ""))}</p>
+              <div class="char-card-tags">{tags_html}</div>
+            </div>
+          </a>
+        """)
+
+    hub_body = f"""
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="lore.html">Lore</a>
+        <span aria-hidden="true">/</span>
+        <span>Magic Items</span>
+      </nav>
+      <section class="page-hero">
+        <div class="page-kicker">Lore &bull; Relics &amp; Artifacts</div>
+        <h1>Magic Items of Athendria</h1>
+        <p class="page-subtitle">Legendary weapons, cursed relics, and Ascendant artifacts wielded across the campaigns of Athendria.</p>
+      </section>
+      <div class="list-controls">
+        <input id="charFilterInput" class="filter-input" type="search" placeholder="Search magic items by name, type, or wielder…" aria-label="Filter magic items">
+        <span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
+      </div>
+      <div class="search-filters" aria-label="Filter by rarity">
+        {''.join(rarity_chips)}
+      </div>
+      <div class="search-filters" aria-label="Filter by campaign">
+        {''.join(camp_chips)}
+      </div>
+      <div id="characterGrid" class="char-grid" data-noun="magic item">
+        {''.join(cards_html)}
+      </div>
+    """
+    (OUT_DIR / "magic_items.html").write_text(
+        render_page("magic_items.html", "Magic Items", hub_body, [], no_sidebar=True),
+        encoding="utf-8",
+    )
+    return items
+
+
+# ==========================================================================
+# Cross-Page Navigation Sync, Auto-Linking, and Search Index
+# ==========================================================================
+
+def sync_navigation_and_home():
+    """Update dropdown navigation on all non-frozen root pages and streamline index.html."""
+    for html_path in sorted(OUT_DIR.glob("*.html")):
+        filename = html_path.name
+        if filename in FROZEN_FILES:
+            continue
+        soup = BeautifulSoup(html_path.read_text(encoding="utf-8", errors="replace"), "html.parser")
+
+        nav = soup.find("nav", id="siteNav")
+        if nav:
+            nav.clear()
+            nav_frag = BeautifulSoup(render_nav_links(filename, root_prefix=""), "html.parser")
+            for child in list(nav_frag.children):
+                nav.append(child)
+
+        # Streamline index.html quick-grid into the 3 clean top-level hubs
+        if filename == "index.html":
+            grid = soup.find("section", class_="quick-grid")
+            if grid:
+                grid.clear()
+                hub_cards = BeautifulSoup("""
+                  <div class="quick-card kamuin">
+                    <h3><a href="geography.html">Geography &amp; Continents</a></h3>
+                    <p>Interactive region maps and locale guides across the three major continents.</p>
+                    <div class="hub-sublinks">
+                      <a class="hub-pill" href="kamuin.html">Kamuin</a>
+                      <a class="hub-pill" href="ebrea.html">Ebrea</a>
+                      <a class="hub-pill" href="ikesh.html">Ikesh</a>
+                    </div>
+                  </div>
+                  <div class="quick-card">
+                    <h3><a href="lore.html">Lore &amp; Worldbuilding</a></h3>
+                    <p>Wiki dossiers for characters, villains, deities, races, magic items, history, and factions.</p>
+                    <div class="hub-sublinks">
+                      <a class="hub-pill" href="key_characters.html">Key Characters</a>
+                      <a class="hub-pill" href="gods_of_athendria.html">Gods</a>
+                      <a class="hub-pill" href="races_of_athendria.html">Races</a>
+                      <a class="hub-pill" href="magic_items.html">Magic Items</a>
+                      <a class="hub-pill" href="history_of_athendria.html">History</a>
+                      <a class="hub-pill" href="guilds_of_athendria.html">Guilds</a>
+                    </div>
+                  </div>
+                  <div class="quick-card ikesh">
+                    <h3><a href="campaigns.html">Campaign Chronicles</a></h3>
+                    <p>Full illustrated travel logs, session summaries, and epilogues across four campaigns.</p>
+                    <div class="hub-sublinks">
+                      <a class="hub-pill" href="capable_crew_summary.html">Capable Crew</a>
+                      <a class="hub-pill" href="heroes_of_harmstead_summary.html">Harmstead</a>
+                      <a class="hub-pill" href="greymoore_gang_summary.html">Greymoore Gang</a>
+                      <a class="hub-pill" href="notton_adventure_summary.html">Notton</a>
+                    </div>
+                  </div>
+                """, "html.parser")
+                for ch in list(hub_cards.children):
+                    grid.append(ch)
+
+        html_path.write_text(str(soup), encoding="utf-8")
+
+
+def auto_link_character_mentions(characters: list):
+    """Hyperlink character mentions across non-frozen root pages and wiki subpages."""
+    if not characters:
+        return 0
+
     alias_pairs = []
     for ch in characters:
         slug = ch["slug"]
@@ -759,10 +1201,7 @@ def auto_link_character_mentions(characters: list):
     alias_pairs.sort(key=lambda x: len(x[0]), reverse=True)
 
     alias_to_info = {a.lower(): (slug, full_name) for a, slug, full_name in alias_pairs}
-    pattern = re.compile(
-        r"\b(" + "|".join(re.escape(a) for a, _, _ in alias_pairs) + r")\b"
-    )
-
+    pattern = re.compile(r"\b(" + "|".join(re.escape(a) for a, _, _ in alias_pairs) + r")\b")
     skip_tags = {"a", "script", "style", "code", "pre", "h1", "h2", "h3", "h4", "h5", "h6", "title"}
 
     def process_file(html_path: Path, href_prefix: str, own_slug: str = ""):
@@ -771,19 +1210,16 @@ def auto_link_character_mentions(characters: list):
         if not main_el:
             return 0
 
-        # Unwrap any previous auto-links first so re-running is 100% idempotent
         for old_a in main_el.find_all("a", class_="char-link"):
             old_a.unwrap()
 
         links_added = 0
-        # Collect text nodes first so modifying DOM doesn't confuse iterator
         text_nodes = [
             node for node in main_el.descendants
             if isinstance(node, NavigableString) and str(node).strip()
         ]
 
         for node in text_nodes:
-            # Skip disallowed ancestor tags or hero/breadcrumb/infobox-header containers
             blocked = False
             for parent in node.parents:
                 if not isinstance(parent, Tag):
@@ -792,7 +1228,7 @@ def auto_link_character_mentions(characters: list):
                     blocked = True
                     break
                 p_classes = set(parent.get("class") or [])
-                if p_classes & {"breadcrumb", "infobox-header", "page-hero", "carousel-caption"}:
+                if p_classes & {"breadcrumb", "infobox-header", "page-hero", "carousel-caption", "char-grid", "quick-grid"}:
                     blocked = True
                     break
             if blocked:
@@ -838,141 +1274,68 @@ def auto_link_character_mentions(characters: list):
         return links_added
 
     total_links = 0
+    skip_root = FROZEN_FILES | {"search.html", "key_characters.html", "gods_of_athendria.html", "races_of_athendria.html", "magic_items.html", "geography.html", "lore.html", "campaigns.html"}
     for html_path in sorted(OUT_DIR.glob("*.html")):
-        if html_path.name in FROZEN_FILES or html_path.name in ("search.html", "key_characters.html"):
+        if html_path.name in skip_root:
             continue
         total_links += process_file(html_path, "characters/")
 
     for char_path in sorted(CHARACTERS_DIR.glob("*.html")):
+        if char_path.name.startswith("_template"):
+            continue
         total_links += process_file(char_path, "", own_slug=char_path.stem)
+
+    for sub_dir in (GODS_DIR, RACES_DIR, ITEMS_DIR):
+        if sub_dir.exists():
+            for sub_path in sorted(sub_dir.glob("*.html")):
+                total_links += process_file(sub_path, "../characters/")
 
     return total_links
 
 
-def sync_navigation_and_crosslinks():
-    """Update header nav across all non-frozen pages, plus quick-cards on index.html and chronicle links on heroes_of_athendria.html."""
-    for html_path in sorted(OUT_DIR.glob("*.html")):
-        filename = html_path.name
-        if filename in FROZEN_FILES:
-            continue
-        text = html_path.read_text(encoding="utf-8", errors="replace")
-        soup = BeautifulSoup(text, "html.parser")
-
-        nav = soup.find("nav", id="siteNav")
-        if nav:
-            nav.clear()
-            nav_frag = BeautifulSoup(render_nav_links(filename), "html.parser")
-            for child in list(nav_frag.children):
-                nav.append(child)
-
-        if filename == "index.html":
-            grid = soup.find("section", class_="quick-grid")
-            if grid:
-                existing_hrefs = {a.get("href") for a in grid.find_all("a")}
-                additions = [
-                    (
-                        "key_characters.html",
-                        "Key Characters",
-                        "Wiki dossiers, artwork galleries, stats, and backstories for PCs and key NPCs.",
-                    ),
-                    (
-                        "heroes_of_harmstead_summary.html",
-                        "Heroes of Harmstead Chronicle",
-                        "Annals of Adventure for the Gateholders, from Brooksburg to Yoria.",
-                    ),
-                    (
-                        "greymoore_gang_summary.html",
-                        "Greymoore Gang Chronicle",
-                        "The galavanting adventures across Ikesh, the Underdark, and beyond.",
-                    ),
-                    (
-                        "notton_adventure_summary.html",
-                        "The Notton Adventure Chronicle",
-                        "Three heroes trapped in a time loop fight to save the town of Notton and return it to Athendria.",
-                    ),
-                ]
-                for href, title, desc in additions:
-                    if href not in existing_hrefs:
-                        card_html = f'<a class="quick-card" href="{href}"><h3>{html.escape(title)}</h3><p>{html.escape(desc)}</p></a>'
-                        grid.append(BeautifulSoup(card_html, "html.parser").a)
-
-        if filename == "heroes_of_athendria.html":
-            link_map = {
-                "capable": ("capable_crew_summary.html", "Read Capable Crew Chronicle →"),
-                "gateholders": ("heroes_of_harmstead_summary.html", "Read Heroes of Harmstead Chronicle →"),
-                "harmstead": ("heroes_of_harmstead_summary.html", "Read Heroes of Harmstead Chronicle →"),
-                "greymoore": ("greymoore_gang_summary.html", "Read Greymoore Gang Chronicle →"),
-                "graymoore": ("greymoore_gang_summary.html", "Read Greymoore Gang Chronicle →"),
-            }
-            for bar in soup.find_all("div", class_="section-heading-bar"):
-                if bar.find("a", class_="chronicle-link"):
-                    continue
-                h2 = bar.find("h2")
-                if not h2:
-                    continue
-                low = h2.get_text(" ").lower()
-                for key, (href, label) in link_map.items():
-                    if key in low:
-                        a_tag = soup.new_tag("a", href=href, attrs={"class": "chronicle-link"})
-                        a_tag.string = label
-                        bar.append(a_tag)
-                        break
-
-        if filename in (
-            "capable_crew_summary.html",
-            "heroes_of_harmstead_summary.html",
-            "greymoore_gang_summary.html",
-            "notton_adventure_summary.html",
-        ):
-            main_el = soup.find("main", class_="main-content")
-            if main_el:
-                for img in main_el.find_all("img"):
-                    classes = img.get("class") or []
-                    if "illustration" not in classes:
-                        classes.append("illustration")
-                        img["class"] = classes
-                    if img.has_attr("style"):
-                        del img["style"]
-                    if not img.has_attr("loading"):
-                        img["loading"] = "lazy"
-
-        html_path.write_text(str(soup), encoding="utf-8")
-
-
 def rebuild_search_index():
-    """Index all HTML pages in OUT_DIR and characters/ (excluding search.html) into assets/search-index.js."""
+    """Index all HTML pages across root, characters/, gods/, races/, and items/."""
     entries = []
     all_pages = [(p, p.name) for p in sorted(OUT_DIR.glob("*.html"))]
-    if CHARACTERS_DIR.exists():
-        all_pages.extend((p, f"characters/{p.name}") for p in sorted(CHARACTERS_DIR.glob("*.html")))
+    for folder, prefix in ((CHARACTERS_DIR, "characters"), (GODS_DIR, "gods"), (RACES_DIR, "races"), (ITEMS_DIR, "items")):
+        if folder.exists():
+            for p in sorted(folder.glob("*.html")):
+                if not p.name.startswith("_template"):
+                    all_pages.append((p, f"{prefix}/{p.name}"))
+
+    sub_labels = {
+        "characters/": "Key Characters",
+        "gods/": "Gods & Deities",
+        "races/": "Races & Ancestries",
+        "items/": "Magic Items",
+    }
 
     for html_path, rel_page in all_pages:
-        if rel_page == "search.html":
+        if rel_page in ("search.html", "geography.html", "lore.html", "campaigns.html", "key_characters.html", "gods_of_athendria.html", "races_of_athendria.html", "magic_items.html"):
             continue
         soup = BeautifulSoup(html_path.read_text(encoding="utf-8", errors="replace"), "html.parser")
         main_el = soup.find("main", class_="main-content")
         if not main_el:
             continue
 
-        if rel_page.startswith("characters/"):
+        matched_prefix = next((k for k in sub_labels if rel_page.startswith(k)), None)
+        if matched_prefix:
             h1 = main_el.find("h1")
-            char_name = clean_whitespace(h1.get_text(" ")) if h1 else html_path.stem.title()
+            title = clean_whitespace(h1.get_text(" ")) if h1 else html_path.stem.title()
             article_el = main_el.find("div", class_="wiki-article") or main_el
             entries.append({
                 "page": rel_page,
-                "pageTitle": "Key Characters",
-                "title": char_name,
+                "pageTitle": sub_labels[matched_prefix],
+                "title": title,
                 "anchor": "overview",
                 "content": clean_whitespace(article_el.get_text(" ", strip=True))[:3000],
             })
             continue
 
         page_title = PAGE_TITLES.get(rel_page, rel_page.replace(".html", "").replace("_", " ").title())
-
-        # 1) Index .entry-card items (continents, gods, guilds, races, dragons, heroes)
         cards = main_el.find_all(class_="entry-card")
         if cards:
-            overview = main_el.find(id="continent-overview") or main_el.find(id="pantheon-overview")
+            overview = main_el.find(id="continent-overview")
             if overview:
                 ov_text = clean_whitespace(overview.get_text(" ", strip=True))
                 if ov_text:
@@ -987,18 +1350,14 @@ def rebuild_search_index():
                 h = card.find(["h2", "h3"])
                 if not h:
                     continue
-                htext = clean_whitespace(h.get_text(" ", strip=True))
-                hid = h.get("id", "")
-                ctext = clean_whitespace(card.get_text(" ", strip=True))
                 entries.append({
                     "page": rel_page,
                     "pageTitle": page_title,
-                    "title": htext,
-                    "anchor": hid,
-                    "content": ctext[:3000],
+                    "title": clean_whitespace(h.get_text(" ", strip=True)),
+                    "anchor": h.get("id", ""),
+                    "content": clean_whitespace(card.get_text(" ", strip=True))[:3000],
                 })
         else:
-            # 2) Index heading-based content pages (index, history, campaign chronicles)
             headings = main_el.find_all(["h1", "h2", "h3"])
             for h in headings:
                 if h.find_parent(class_="page-hero") or h.find_parent(class_="quick-grid"):
@@ -1006,22 +1365,19 @@ def rebuild_search_index():
                 htext = clean_whitespace(h.get_text(" ", strip=True))
                 if not htext:
                     continue
-                hid = h.get("id", "")
-                if not hid and h.parent and h.parent.get("id"):
-                    hid = h.parent.get("id")
+                hid = h.get("id", "") or (h.parent.get("id", "") if h.parent else "")
                 chunk_parts = []
                 sib = h.find_next_sibling()
                 while sib and not (isinstance(sib, Tag) and sib.name in ("h1", "h2", "h3")):
                     if isinstance(sib, Tag):
                         chunk_parts.append(sib.get_text(" ", strip=True))
                     sib = sib.find_next_sibling()
-                ctext = clean_whitespace(" ".join(chunk_parts))
                 entries.append({
                     "page": rel_page,
                     "pageTitle": page_title,
                     "title": htext,
                     "anchor": hid,
-                    "content": ctext[:3000],
+                    "content": clean_whitespace(" ".join(chunk_parts))[:3000],
                 })
 
     js_path = OUT_DIR / "assets" / "search-index.js"
@@ -1030,29 +1386,30 @@ def rebuild_search_index():
     return len(entries)
 
 
+def ensure_artwork_folders(characters, gods, races, items):
+    for sub in ("Characters", "Gods", "Races", "Items"):
+        (IMAGES_DIR / sub).mkdir(parents=True, exist_ok=True)
+    # Create per-character drop-in folders for PCs so the user can drop images right in
+    for ch in characters:
+        (IMAGES_DIR / "Characters" / ch["slug"]).mkdir(parents=True, exist_ok=True)
+
+
 def main():
-    if "heroes_of_harmstead_summary.html" not in FROZEN_FILES:
-        build_gmbinder_chronicle_page(
-            SOURCES_DIR / "Heroes of Harmstead Summary.txt",
-            "heroes_of_harmstead_summary.html",
-            "Heroes of Harmstead Summary",
-            "The Heroes of Harmstead — Campaign Summary",
-            "Annals of Adventure for the Gateholders: party backstories, Parts I–VI, personal quests, and campaign statistics.",
-        )
-    if "greymoore_gang_summary.html" not in FROZEN_FILES:
-        build_gmbinder_chronicle_page(
-            SOURCES_DIR / "Greymoore Gang Summary.txt",
-            "greymoore_gang_summary.html",
-            "Greymoore Gang Summary",
-            "The Greymoore Gang — Campaign Summary",
-            "A firsthand account of the galavanting adventures of four rising heroes across the continent of Ikesh and beyond.",
-        )
+    build_section_hubs()
     characters = build_character_pages()
-    sync_navigation_and_crosslinks()
+    gods = build_gods_section()
+    races = build_races_section()
+    items = build_magic_items_section()
+    ensure_artwork_folders(characters, gods, races, items)
+    sync_navigation_and_home()
     linked = auto_link_character_mentions(characters)
     indexed = rebuild_search_index()
-    total_pages = len(list(OUT_DIR.glob("*.html"))) + len(list(CHARACTERS_DIR.glob("*.html")))
-    print(f"Built {len(characters)} character pages, synced {total_pages} total pages, added {linked} character cross-links, indexed {indexed} sections.")
+
+    print(
+        f"Built {len(characters)} characters (incl. PC/NPC templates), "
+        f"{len(gods)} gods, {len(races)} races, {len(items)} magic items | "
+        f"{linked} character cross-links | {indexed} indexed search entries."
+    )
 
 
 if __name__ == "__main__":

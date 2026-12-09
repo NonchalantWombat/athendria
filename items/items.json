@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "thunderfury",
+    "name": "Thunderfury",
+    "aliases": ["Thunderfury"],
+    "itemType": "Weapon (Legendary Blade)",
+    "rarity": "Legendary",
+    "attunement": "Required",
+    "wielders": [
+      { "label": "King Knotrick the Brave", "href": "characters/knotrick.html" }
+    ],
+    "campaigns": [
+      { "label": "The Capable Crew", "href": "capable_crew_summary.html" }
+    ],
+    "artwork": [],
+    "summary": "A legendary blade forged using a vast quantity of Red Cardium harvested by King Knotrick the Brave directly from the heart of the Ancient Red Dragon Hemdorak the Merciless atop Mount Strohlcairn.",
+    "description": [
+      "After the Capable Crew slew the Ancient Red Dragon Hemdorak atop volcanic Mount Strohlcairn in a pool of magma, Notrick the Brave burrowed into the wyrm's chest and extracted its heart to harvest a rare supply of Red Cardium.",
+      "Combined with other exotic alloys and elemental reagents gathered across Athendria, that Red Cardium was forged into the legendary blade known as Thunderfury—a testament to both Notrick's mastery of metallurgy and the Capable Crew's triumph over dragonkind."
+    ]
+  },
+  {
+    "slug": "dragonsbane",
+    "name": "Dragonsbane",
+    "aliases": ["Dragonsbane"],
+    "itemType": "Weapon (Sword)",
+    "rarity": "Legendary",
+    "attunement": "Required",
+    "wielders": [
+      { "label": "Duke Janos Dragonslayer", "href": "characters/janos.html" }
+    ],
+    "campaigns": [
+      { "label": "The Capable Crew", "href": "capable_crew_summary.html" },
+      { "label": "The Heroes of Harmstead", "href": "heroes_of_harmstead_summary.html" }
+    ],
+    "artwork": [],
+    "summary": "The signature dragon-slaying sword wielded by Duke Janos Dragonslayer, used to fell both the Ancient Pestilence Dragon Syvleth in Arabangan and the Ancient Black Dragon Umbralax in the 632nd layer of the Abyss.",
+    "description": [
+      "Forged to pierce draconic scales and end ancient wyrms, Dragonsbane first proved its might when the Capable Crew hunted down the Velkian Dissidents in the Tropics of Arabangan and struck down Syvleth the Rotten, dispersing her contagious miasma.",
+      "Decades later, the Gateholders recruited Duke Janos Dragonslayer—still bearing Dragonsbane—to accompany them into the 632nd layer of the Abyss, where the blade once again helped defeat an ancient dragon: the undead monstrosity Umbralax."
+    ]
+  },
+  {
+    "slug": "vermillion-staff",
+    "name": "The Vermillion Staff",
+    "aliases": ["Vermillion Staff"],
+    "itemType": "Staff",
+    "rarity": "Artifact",
+    "attunement": "Required (Druid or Cleric of Raina)",
+    "wielders": [
+      { "label": "Duchess Spinel", "href": "characters/spinel.html" }
+    ],
+    "campaigns": [
+      { "label": "The Capable Crew", "href": "capable_crew_summary.html" }
+    ],
+    "artwork": [],
+    "summary": "The sacred druidic staff of Duchess Spinel, blessed and awakened to its full divine potential by Raina, the Earthmother, following the Capable Crew's defeat of the Kraken.",
+    "description": [
+      "Carried by Duchess Spinel throughout her service as the Arbiter of Balance, the Vermillion Staff channels the primal restorative forces of nature.",
+      "Impressed by Spinel's devotion to the natural order, Raina the Earthmother unlocked the staff's full power after the Capable Crew slew the Kraken, empowering Spinel to mend ravaged lands and oppose undead corruption across Athendria."
+    ]
+  },
+  {
+    "slug": "fists-of-hextor",
+    "name": "The Six Fists of Hextor",
+    "aliases": ["Fists of Hextor", "Fist of Hextor"],
+    "itemType": "Wondrous Relic Set (6 Relics)",
+    "rarity": "Artifact",
+    "attunement": "Required (Cursed / Corrupting)",
+    "wielders": [
+      { "label": "Chad Broheart (Sealer)", "href": "characters/chad.html" },
+      { "label": "Umbralax, the Banished (Former Holder)", "href": "characters/umbralax.html" }
+    ],
+    "campaigns": [
+      { "label": "The Heroes of Harmstead", "href": "heroes_of_harmstead_summary.html" }
+    ],
+    "artwork": [],
+    "summary": "Six dark, corrupting relics of Hextor hunted down and sealed away in Nangshi Monastery in the Astral Sea by Chad Broheart and the Gateholders.",
+    "description": [
+      "Imbued with tyrannical necrotic power and a malign will of their own, the Six Fists of Hextor were capable of whispering dark compulsions to nearby mortals and even resurrecting slain wielders in monstrous undead form.",
+      "The 5th Fist was recovered by Chad Broheart in New Uryopolis from tiefling historian Zerissa after nearly corrupting Little Bro. The 6th and deadliest Fist was held by the Ancient Black Dragon Umbralax in the Abyss—resurrecting him mid-battle with extra arms and necrotic fury before the Gateholders and Duke Janos extracted it and sealed it permanently inside Nangshi Monastery."
+    ]
+  },
+  {
+    "slug": "trident-of-aegir",
+    "name": "Awakened Trident of Aegir",
+    "aliases": ["Trident of Aegir"],
+    "itemType": "Weapon (Trident)",
+    "rarity": "Legendary",
+    "attunement": "Required (Cleric of Aegir)",
+    "wielders": [
+      { "label": "Galaxea Elsinor", "href": "characters/galaxea.html" }
+    ],
+    "campaigns": [
+      { "label": "The Heroes of Harmstead", "href": "heroes_of_harmstead_summary.html" }
+    ],
+    "artwork": [],
+    "summary": "A divine storm-and-sea trident carried by Lady Galaxea Elsinor, used to ward off jungle predators, unseal submerged temples, and fully awakened when she restored Aegir's lost shrines.",
+    "description": [
+      "Channeling the authority of the ancient ocean deity Aegir, the trident enabled Galaxea Elsinor to ward off crocodiles in the Tropics of Arabangan and unlock the hidden underwater passage to a sunken temple.",
+      "After Galaxea cleansed the Arabangan shrine and answered the Couatl's riddles at the steaming mountain temple outside Kellanora, Aegir spoke to her directly and awakened the trident to its fullest storm-forged strength."
+    ]
+  },
+  {
+    "slug": "crimson-talon",
+    "name": "Crimson Talon",
+    "aliases": ["Crimson Talon"],
+    "itemType": "Weapon (Magic Kukri)",
+    "rarity": "Very Rare",
+    "attunement": "Required",
+    "wielders": [
+      { "label": "Porkchop", "href": "characters/porkchop.html" }
+    ],
+    "campaigns": [
+      { "label": "The Heroes of Harmstead", "href": "heroes_of_harmstead_summary.html" }
+    ],
+    "artwork": [],
+    "summary": "An enchanted kukri gifted to Porkchop by the shifter leader Crag after she rescued his entire plague-stricken village from the endless jungles of Arborea.",
+    "description": [
+      "Following Porkchop's daring evacuation of the lost Shifter tribe from Arborea through a collapsing Velki portal, village leader Crag presented her with the Crimson Talon in gratitude as the tribe settled safely near Crooked Rock."
+    ]
+  },
+  {
+    "slug": "tabor-of-rhudarok",
+    "name": "Tabor of Rhu'Darok",
+    "aliases": ["Tabor of Rhu'Darok"],
+    "itemType": "Wondrous Item (Mythical Drum)",
+    "rarity": "Artifact",
+    "attunement": "Required",
+    "wielders": [
+      { "label": "Ser Primus", "href": "characters/ser.html" }
+    ],
+    "campaigns": [
+      { "label": "The Greymoore Gang", "href": "greymoore_gang_summary.html" }
+    ],
+    "artwork": [],
+    "summary": "The mythical drum of the ancient Ascendant-era bard Rhu'Darok, wielded by Ser Primus to repel the psionic Darkness of the Olmothian Deepwoods and shatter the corrupted crystal binding the Great Alder.",
+    "description": [
+      "Once belonging to Rhu'Darok—the legendary bard who cast Sleep at 10th level to put the Dragon God Atrexalon into a millennia-long slumber—the Tabor resonates with ancient counter-magic.",
+      "Beating the Tabor allowed Ser Primus and Zephyr Cy to push through the mind-numbing havoc haze of the Deepwoods and dispel the corrupted druidic ritual at the Great Alder, freeing the trapped druids while inadvertently breaking the ancient Sleep spell keeping Atrexalon bound."
+    ]
+  },
+  {
+    "slug": "atlas-of-endless-horizons",
+    "name": "Atlas of Endless Horizons",
+    "aliases": ["Atlas of Endless Horizons"],
+    "itemType": "Wondrous Item (Spellbook)",
+    "rarity": "Very Rare",
+    "attunement": "Required (Wizard)",
+    "wielders": [
+      { "label": "Zephyr Cy", "href": "characters/zephyr.html" }
+    ],
+    "campaigns": [
+      { "label": "The Greymoore Gang", "href": "greymoore_gang_summary.html" }
+    ],
+    "artwork": [],
+    "summary": "An ancient Ascendant spellbook shaped like a floating Möbius strip of engraved metal, packed with powerful conjuration and teleportation magic and claimed by Zephyr Cy in the Isles Gravitaas.",
+    "description": [
+      "Hidden inside an ornate flower-sculpture fountain deep within the Ascendant ruins beneath the Isles Gravitaas, the Atlas of Endless Horizons unlocked only when multiple distinct schools of magic were channeled into its basin.",
+      "Claimed immediately by Zephyr Cy, the floating metallic Möbius strip granted her access to advanced planar and teleportation spells."
+    ]
+  },
+  {
+    "slug": "siphon-glaive",
+    "name": "Siphon Glaive",
+    "aliases": ["Siphon Glaive"],
+    "itemType": "Weapon (Glaive — Cursed)",
+    "rarity": "Very Rare",
+    "attunement": "Required",
+    "wielders": [
+      { "label": "Dhamiria Goldfeather", "href": "characters/dhamiria.html" }
+    ],
+    "campaigns": [
+      { "label": "The Greymoore Gang", "href": "greymoore_gang_summary.html" }
+    ],
+    "artwork": [],
+    "summary": "An enchanted glaive gifted to Dhamiria Goldfeather by Duchess Daetoris in Kellanora as a supposed wedding gift—secretly laced with divination and mind-control curses.",
+    "description": [
+      "Presented to Dhamiria in the armory of House Daetoris, the Siphon Glaive allowed Duchess Daetoris to spy on the Greymoore Gang and even enabled Indra Daetoris to trigger a command phrase during the battle for Nyumbani, briefly turning Dhamiria against her own allies before Kazbiel rattled her free."
+    ]
+  },
+  {
+    "slug": "chronohedron",
+    "name": "The Chronohedron",
+    "aliases": ["Chronohedron"],
+    "itemType": "Wondrous Artifact (Temporal Engine)",
+    "rarity": "Artifact",
+    "attunement": "None (Site-Bound / Planar)",
+    "wielders": [
+      { "label": "Ruby McKinnley (Neutralizer)", "href": "characters/ruby.html" },
+      { "label": "Hal Darunia (Anchor-Bearer)", "href": "characters/hal.html" },
+      { "label": "Wyman (Thunder-Caller)", "href": "characters/wyman.html" }
+    ],
+    "campaigns": [
+      { "label": "The Notton Adventure", "href": "notton_adventure_summary.html" }
+    ],
+    "artwork": [],
+    "summary": "The temporal artifact used by the Dark Elf sorceress Kaylen Yoblanna to trap the frontier town of Notton inside an eleven-iteration time loop in 1152 PC.",
+    "description": [
+      "Powered by a subterranean Time Battery and resonant Time Shards, the Chronohedron severed Notton inside a magical dome and reset the day of the Garglemaw Festival repeatedly.",
+      "After Hal Darunia, Wyman, and Ruby McKinnley broke out of the loop and defeated Yoblanna outside of time, the depleted Chronohedron was transported to the Astral Observatory in orbit to keep it safely out of dangerous hands."
+    ]
+  }
+]

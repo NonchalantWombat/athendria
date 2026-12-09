@@ -1,0 +1,412 @@
+[
+  {
+    "slug": "baharda",
+    "name": "Baharda, The Platinum Dragon",
+    "shortName": "Baharda",
+    "pantheon": "The Seven (The Good Deities)",
+    "domain": "Justice",
+    "subdomains": "Just War, Strength, Curiosity",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/tJFgb2fF/Baharda-BG.png",
+        "caption": "Baharda"
+      }
+    ],
+    "summary": "The lawful good deity, primary figurehead for worship by the Dragonborn. A benevolent platinum dragon responsible for order, new life, and rebirth.",
+    "description": [
+      "The lawful good deity, primary figurehead for worship by the Dragonborn. A benevolent platinum dragon responsible for order, new life, and rebirth."
+    ]
+  },
+  {
+    "slug": "kordon",
+    "name": "Kordon, The Harbinger",
+    "shortName": "Kordon",
+    "pantheon": "The Seven (The Good Deities)",
+    "domain": "Perseverance",
+    "subdomains": "Storms, Combat, Forging, New Beginnings",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/pXZfyTQZ/Kord.png",
+        "caption": "Kord"
+      }
+    ],
+    "summary": "A chaotic good God, his followers adhere to rules of ritual combat, and strive to distinguish themselves in battle using their own strength and weapons on their own creation.",
+    "description": [
+      "A chaotic good God, his followers adhere to rules of ritual combat, and strive to distinguish themselves in battle using their own strength and weapons on their own creation."
+    ]
+  },
+  {
+    "slug": "raina",
+    "name": "Raina, The Earthmother",
+    "shortName": "Raina",
+    "pantheon": "The Seven (The Good Deities)",
+    "domain": "Nature",
+    "subdomains": "Birth, Farming, Weather, Healing",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/3Jdd9n3c/Melora2.png",
+        "caption": "Moloraina"
+      }
+    ],
+    "summary": "The chaotic good goddess of nature, and clerical sponsor of Spinel . She gave Spinel the charge of restoring balance to the world, and respecting the natural order of nature as it should be. She watches Spinel ’s progress with interest. She recently released the full potential of Spinel ’s staff after the Capable Crew defeated the Kraken.",
+    "description": [
+      "The chaotic good goddess of nature, and clerical sponsor of Spinel . She gave Spinel the charge of restoring balance to the world, and respecting the natural order of nature as it should be. She watches Spinel ’s progress with interest. She recently released the full potential of Spinel ’s staff after the Capable Crew defeated the Kraken."
+    ]
+  },
+  {
+    "slug": "loreus",
+    "name": "Loreus, The Rising Sun",
+    "shortName": "Loreus",
+    "pantheon": "The Seven (The Good Deities)",
+    "domain": "Light",
+    "subdomains": "Kindness, Warmth, Altruism, Charity, Sunrise, Farming",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/ZKB1PjVj/Loreus.png",
+        "caption": "Peloreus"
+      }
+    ],
+    "summary": "The neutral good god, Pelor is well-liked amongst the empire and beyond, and is one of the most-worshipped deities in the modern pantheon.",
+    "description": [
+      "The neutral good god, Pelor is well-liked amongst the empire and beyond, and is one of the most-worshipped deities in the modern pantheon."
+    ]
+  },
+  {
+    "slug": "iwana",
+    "name": "Iwana, She Who Knows",
+    "shortName": "Iwana",
+    "pantheon": "The Seven (The Good Deities)",
+    "domain": "Knowledge",
+    "subdomains": "Secrets, Education, Creativity, Intuition",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/zX5wJWhv/Iowana.png",
+        "caption": "Iowana"
+      }
+    ],
+    "summary": "This neutral goddess is commonly worshiped by historians and arcane magic users, and she is often associated with Erathis and Mirrodin for their shared roles in shaping society.",
+    "description": [
+      "This neutral goddess is commonly worshiped by historians and arcane magic users, and she is often associated with Erathis and Mirrodin for their shared roles in shaping society."
+    ]
+  },
+  {
+    "slug": "edyno",
+    "name": "Edyno, The Edifier",
+    "shortName": "Edyno",
+    "pantheon": "The Seven (The Good Deities)",
+    "domain": "Civilization",
+    "subdomains": "Motivation, Industry, Technology",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/vT7Wr8JG/Erathis.png",
+        "caption": "Erathis"
+      }
+    ],
+    "summary": "This true neutral god is admired by some wizards and political figures for its pure expression of progress for progress's sake.",
+    "description": [
+      "This true neutral god is admired by some wizards and political figures for its pure expression of progress for progress's sake."
+    ]
+  },
+  {
+    "slug": "heironeous",
+    "name": "Heironeous, The Brother",
+    "shortName": "Heironeous",
+    "pantheon": "The Seven (The Good Deities)",
+    "domain": "Friendship, Camaraderie",
+    "subdomains": "Community, Healing, Mental and Physical Health, Purpose, Beauty, Fitness",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/KzZYR4hX/Heironeus.png",
+        "caption": "Heironeous"
+      }
+    ],
+    "summary": "Heironeous is worshipped by crusaders for chivalry, brotherhood, and justice, who go out into the world and promote goodwill. His opposite, Hextor, is followed by dark and hateful creatures seeking discord and violence.",
+    "description": [
+      "Heironeous is worshipped by crusaders for chivalry, brotherhood, and justice, who go out into the world and promote goodwill. His opposite, Hextor, is followed by dark and hateful creatures seeking discord and violence."
+    ]
+  },
+  {
+    "slug": "voidera",
+    "name": "Voidera, The Shepardess",
+    "shortName": "Voidera",
+    "pantheon": "The Neutral Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/Twdzr64W/Voidera.png",
+        "caption": "Voidera"
+      }
+    ],
+    "summary": "The Goddess of night and the afterlife, this is a lawful neutral deity feared by many. Poorly understood, she is worshipped for her role in shepherding the dead to their places across the planes in the afterlife.",
+    "description": [
+      "The Goddess of night and the afterlife, this is a lawful neutral deity feared by many. Poorly understood, she is worshipped for her role in shepherding the dead to their places across the planes in the afterlife."
+    ]
+  },
+  {
+    "slug": "mardolin",
+    "name": "Mardolin, The Tinker",
+    "shortName": "Mardolin",
+    "pantheon": "The Neutral Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/SRGMXT9s/Mirrodin.png",
+        "caption": "Mardolin"
+      }
+    ],
+    "summary": "A dwarven god of Invention and Tinkering, this chaotic good deity is also commonly worshipped by gnomes. He is friends with Ioun and Erathis.",
+    "description": [
+      "A dwarven god of Invention and Tinkering, this chaotic good deity is also commonly worshipped by gnomes. He is friends with Ioun and Erathis."
+    ]
+  },
+  {
+    "slug": "aegir-aegira",
+    "name": "Aegir/Aegira, The Deepwalker",
+    "shortName": "Aegir/Aegira",
+    "pantheon": "The Neutral Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/1tnBqQRz/Aegir-the-Deepwalker.png",
+        "caption": "Aegir"
+      }
+    ],
+    "summary": "A god of the oceans, the depths, contemplation, and aquatic creatures good and bad. Aegir has a dual nature; Aegira represents their lawful side, focusing on healing, community, bountiful fishing, and more. Aegir represents their chaotic side, focusing on riptides, lurking monsters in the depths, horrible storms at sea, solitude, and more. Sailors used to pay tribute to Aegir before a voyage, praying for safe passage, but worship of the deity went out of style in favor of Kord or Melora (Storms and Nature).",
+    "description": [
+      "A god of the oceans, the depths, contemplation, and aquatic creatures good and bad. Aegir has a dual nature; Aegira represents their lawful side, focusing on healing, community, bountiful fishing, and more. Aegir represents their chaotic side, focusing on riptides, lurking monsters in the depths, horrible storms at sea, solitude, and more. Sailors used to pay tribute to Aegir before a voyage, praying for safe passage, but worship of the deity went out of style in favor of Kord or Melora (Storms and Nature)."
+    ]
+  },
+  {
+    "slug": "sel-nar",
+    "name": "Selûnar, The Moondancer",
+    "shortName": "Selûnar",
+    "pantheon": "The Neutral Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/k436T3FG/Selunar.png",
+        "caption": "Selunar"
+      }
+    ],
+    "summary": "Selûnar, The Moondancer, a deity worshipped in Athendria.",
+    "description": []
+  },
+  {
+    "slug": "gromm",
+    "name": "Gromm, The Orcsire",
+    "shortName": "Gromm",
+    "pantheon": "The Neutral Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/9MLvbn6g/Gromm.png",
+        "caption": "Gromm"
+      }
+    ],
+    "summary": "Gromm, The Orcsire, a deity worshipped in Athendria.",
+    "description": []
+  },
+  {
+    "slug": "nivrag-ingvar-the-transient",
+    "name": "Nivrag/Ingvar the Transient, The Fickle Guide",
+    "shortName": "Nivrag/Ingvar the Transient",
+    "pantheon": "The Neutral Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/qMknfrfC/Nivrag-the-Transient.png",
+        "caption": "Nivrag"
+      },
+      {
+        "src": "https://i.postimg.cc/Njj1Xcpw/Ingvar-Seven-Toes-the-Ephemeral.png",
+        "caption": "Ingvar"
+      },
+      {
+        "src": "https://i.postimg.cc/9ffKj0Sp/The-Eyes-of-Fate-2.png",
+        "caption": "The-Eyes-of-Fate-2"
+      }
+    ],
+    "summary": "Nivrag/Ingvar the Transient, The Fickle Guide, a deity worshipped in Athendria.",
+    "description": []
+  },
+  {
+    "slug": "atrexalon",
+    "name": "Atrexalon, the Sightless",
+    "shortName": "Atrexalon",
+    "pantheon": "The Neutral Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/cHpJPVDs/Atrexalon-NB.png",
+        "caption": "Atrexalon"
+      }
+    ],
+    "summary": "One of the Draconic Triad, Atrexalon wanders the Astral Sea after his banishment and binding performed by the heroic efforts of the Archmages of Ikesh and the Greymoore Gang.",
+    "description": [
+      "One of the Draconic Triad, Atrexalon wanders the Astral Sea after his banishment and binding performed by the heroic efforts of the Archmages of Ikesh and the Greymoore Gang."
+    ]
+  },
+  {
+    "slug": "orkhan",
+    "name": "Orkhan, The Undying",
+    "shortName": "Orkhan",
+    "pantheon": "The Evil Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/wMPn8sTh/Orkhan.png",
+        "caption": "Orkhan"
+      }
+    ],
+    "summary": "A chaotic evil demon lord of Undeath, who resurrects powerful evil to torment others in retribution. It seems to be taking an interest in adventurers in Athendria, seeking to influence them and find a way out of the depths of the Abyss. If it had its way, it would end all life, leaving the universe in a permanent state of undeath.",
+    "description": [
+      "A chaotic evil demon lord of Undeath, who resurrects powerful evil to torment others in retribution. It seems to be taking an interest in adventurers in Athendria, seeking to influence them and find a way out of the depths of the Abyss. If it had its way, it would end all life, leaving the universe in a permanent state of undeath."
+    ]
+  },
+  {
+    "slug": "mammon-the-lord-of-greed",
+    "name": "Mammon: The Lord of Greed",
+    "shortName": "Mammon: The Lord of Greed",
+    "pantheon": "The Evil Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/wjBxd0Ny/Mammon.png",
+        "caption": "Mammon"
+      }
+    ],
+    "summary": "The lawful evil Arch-Devil of wealth and lies, whose power trickles down to those who seek wealth via a series of decreasingly powerful devils.",
+    "description": [
+      "The lawful evil Arch-Devil of wealth and lies, whose power trickles down to those who seek wealth via a series of decreasingly powerful devils."
+    ]
+  },
+  {
+    "slug": "hexamanus-the-god-of-strife",
+    "name": "Hexamanus: The God of Strife",
+    "shortName": "Hexamanus: The God of Strife",
+    "pantheon": "The Evil Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/8PBHWwGL/Hexamanus.webp",
+        "caption": "Hexamanus"
+      }
+    ],
+    "summary": "The antithesis of Hieroneous, Hexamanus is a 6-armed menace, bent on the destruction of civilization through war and chaos.",
+    "description": [
+      "The antithesis of Hieroneous, Hexamanus is a 6-armed menace, bent on the destruction of civilization through war and chaos."
+    ]
+  },
+  {
+    "slug": "nethrix",
+    "name": "Nethrix, the Crawling Queen",
+    "shortName": "Nethrix",
+    "pantheon": "The Evil Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/g2t3qTTL/Llolth.png",
+        "caption": "Nethrix"
+      }
+    ],
+    "summary": "A forbidden drow deity, this ancient being is the goddess of the underdark and spiders.",
+    "description": [
+      "A forbidden drow deity, this ancient being is the goddess of the underdark and spiders."
+    ]
+  },
+  {
+    "slug": "shar",
+    "name": "Shar, the Faceless",
+    "shortName": "Shar",
+    "pantheon": "The Evil Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/RVn3xQpD/Sharr.png",
+        "caption": "Sharr"
+      }
+    ],
+    "summary": "The dark sister to Selûnar. A once powerful goddess of shadow, this entity now resides in the Shadowfell in a ruined onyx palace, dealing with mortals to learn new knowledge, secrets, and twist their lives. She has a personal vendetta against Pelor from the conflicts of the past, and wants Nameless to bring her his archangel, Azazel. Shar resembles a woman with flowing back hair, but has a rudimentary face of shifting shadow that creates only rough black holes where eyes and a mouth should be. She resides in the Obsidian Palace, a mysterious castle that moves across the Shadowfell randomly.",
+    "description": [
+      "The dark sister to Selûnar. A once powerful goddess of shadow, this entity now resides in the Shadowfell in a ruined onyx palace, dealing with mortals to learn new knowledge, secrets, and twist their lives. She has a personal vendetta against Pelor from the conflicts of the past, and wants Nameless to bring her his archangel, Azazel. Shar resembles a woman with flowing back hair, but has a rudimentary face of shifting shadow that creates only rough black holes where eyes and a mouth should be. She resides in the Obsidian Palace, a mysterious castle that moves across the Shadowfell randomly."
+    ]
+  },
+  {
+    "slug": "tarmast",
+    "name": "Tarmast",
+    "shortName": "Tarmast",
+    "pantheon": "The Evil Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/T2jf6yrW/Tarmak5.png",
+        "caption": "Tarmast"
+      }
+    ],
+    "summary": "The Broodmother of Dragons, the goddess of chromatic dragons, hydras, and evil draconic beings. Imprisoned in the Hells, Tarmast eternally strives to escape and return to Athendria, once again destroying the land and slaughtering all she encounters.",
+    "description": [
+      "The Broodmother of Dragons, the goddess of chromatic dragons, hydras, and evil draconic beings. Imprisoned in the Hells, Tarmast eternally strives to escape and return to Athendria, once again destroying the land and slaughtering all she encounters."
+    ]
+  },
+  {
+    "slug": "annam-father-to-giants",
+    "name": "Annam: Father to Giants",
+    "shortName": "Annam: Father to Giants",
+    "pantheon": "The Outsider Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/WpfBJx6h/Annam.png",
+        "caption": "Annam"
+      }
+    ],
+    "summary": "The original father of the different giant races, and long since believed dead or asleep by giantkind.",
+    "description": [
+      "The original father of the different giant races, and long since believed dead or asleep by giantkind."
+    ]
+  },
+  {
+    "slug": "bialis-archon",
+    "name": "Bialis Archon",
+    "shortName": "Bialis Archon",
+    "pantheon": "The Outsider Deities",
+    "domain": "Unknown",
+    "subdomains": "",
+    "artwork": [
+      {
+        "src": "https://i.postimg.cc/RCtGC4bs/Bialis-Archon-the-Primogenitor.png",
+        "caption": "Annam"
+      },
+      {
+        "src": "https://i.postimg.cc/rpzCBkr9/Ellisatree.png",
+        "caption": "Elizarae"
+      },
+      {
+        "src": "https://i.postimg.cc/3wD0jJGz/Selvetarm.png",
+        "caption": "Selvetarm"
+      },
+      {
+        "src": "https://i.postimg.cc/3JKhW80s/The-Primogenitor.png",
+        "caption": "Primogenitor"
+      }
+    ],
+    "summary": "A mysterious forgotten deity, whose desire for entertainment is never satisfied. It seeks heroes and villains, transports them to a demi-plane of his own design, and commands them to engage in mortal combat, rewarding the victor with wealth or good fortune in the Athendria afterwards.",
+    "description": [
+      "A mysterious forgotten deity, whose desire for entertainment is never satisfied. It seeks heroes and villains, transports them to a demi-plane of his own design, and commands them to engage in mortal combat, rewarding the victor with wealth or good fortune in the Athendria afterwards."
+    ]
+  }
+]

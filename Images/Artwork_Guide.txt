@@ -1,0 +1,14 @@
+# Grouped Artwork & Carousel Guide
+
+Any image file (.png, .jpg, .jpeg, .webp, .gif) placed in a subfolder matching an entry's slug is automatically discovered by `build.py` and added to that wiki page's artwork carousel!
+
+## Folder Structure
+- Characters: `Images/Characters/<slug>/`  (e.g. `Images/Characters/janos/portrait.webp`, `Images/Characters/janos/battle.png`)
+- Gods:       `Images/Gods/<slug>/`        (e.g. `Images/Gods/baharda/shrine.png`)
+- Races:      `Images/Races/<slug>/`       (e.g. `Images/Races/elves/wood_elf.webp`)
+- Items:      `Images/Items/<slug>/`       (e.g. `Images/Items/thunderfury/blade.png`)
+
+## How It Works
+1. Drop as many images as you want into the entry's folder (filenames become readable captions automatically, e.g., `janos_dragonslayer.webp` -> "Janos Dragonslayer").
+2. Run `python build.py`.
+3. Local images in the folder appear first in the carousel (and the first image becomes the hub portrait thumbnail), followed by any remote URLs listed in the JSON file.

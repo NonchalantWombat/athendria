@@ -517,35 +517,44 @@
     });
   }
 
-  /* ---------- Key Characters Directory Filters ---------- */
+  /* ---------- Wiki Directory Filters (Characters, Gods, Races, Magic Items) ---------- */
   function initCharacterDirectory() {
     const grid = document.getElementById("characterGrid");
     if (!grid) return;
     const searchInput = document.getElementById("charFilterInput");
     const roleBtns = Array.from(document.querySelectorAll("[data-role-filter]"));
+    const labelBtns = Array.from(document.querySelectorAll("[data-label-filter]"));
     const campBtns = Array.from(document.querySelectorAll("[data-campaign-filter]"));
+    const catBtns = Array.from(document.querySelectorAll("[data-category-filter]"));
     const countEl = document.getElementById("charCountLabel");
     const cards = Array.from(grid.querySelectorAll(".char-card"));
+    const noun = grid.getAttribute("data-noun") || "character";
 
     let activeRole = "";
+    let activeLabel = "";
     let activeCampaign = "";
+    let activeCategory = "";
 
     function applyFilters() {
       const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
       let shown = 0;
       cards.forEach((card) => {
         const role = (card.getAttribute("data-role") || "").toLowerCase();
+        const labels = (card.getAttribute("data-labels") || "").toLowerCase();
         const camps = (card.getAttribute("data-campaigns") || "").toLowerCase();
+        const cat = (card.getAttribute("data-category") || "").toLowerCase();
         const text = card.textContent.toLowerCase();
         const ok =
           (!q || text.includes(q)) &&
           (!activeRole || role === activeRole) &&
-          (!activeCampaign || camps.includes(activeCampaign));
+          (!activeLabel || labels.includes(activeLabel)) &&
+          (!activeCampaign || camps.includes(activeCampaign)) &&
+          (!activeCategory || cat === activeCategory);
         card.style.display = ok ? "" : "none";
         if (ok) shown++;
       });
       if (countEl) {
-        countEl.textContent = `Showing ${shown} of ${cards.length} character${cards.length === 1 ? "" : "s"}`;
+        countEl.textContent = `Showing ${shown} of ${cards.length} ${noun}${cards.length === 1 ? "" : "s"}`;
       }
     }
 
@@ -557,10 +566,24 @@
         applyFilters();
       });
     });
+    labelBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeLabel = (btn.getAttribute("data-label-filter") || "").toLowerCase();
+        labelBtns.forEach((b) => b.classList.toggle("active", b === btn));
+        applyFilters();
+      });
+    });
     campBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
         activeCampaign = (btn.getAttribute("data-campaign-filter") || "").toLowerCase();
         campBtns.forEach((b) => b.classList.toggle("active", b === btn));
+        applyFilters();
+      });
+    });
+    catBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeCategory = (btn.getAttribute("data-category-filter") || "").toLowerCase();
+        catBtns.forEach((b) => b.classList.toggle("active", b === btn));
         applyFilters();
       });
     });
