@@ -314,12 +314,21 @@ def render_carousel(artwork: list, fallback_alt: str) -> str:
     """
 
 
-def render_label_badges(labels: list) -> str:
-    out = []
-    for lbl in labels or []:
-        cls = " villain" if lbl.strip().lower() == "villain" else ""
-        out.append(f'<span class="char-label-badge{cls}">{html.escape(lbl)}</span>')
-    return "".join(out)
+def render_archetype_badge(archetype: str) -> str:
+    low = (archetype or "NPC").strip().lower()
+    if low == "player character":
+        cls = " player-character"
+    elif low == "villain":
+        cls = " villain"
+    else:
+        cls = " npc"
+    return f'<span class="char-label-badge{cls}">{html.escape(archetype)}</span>'
+
+
+def render_creature_badge(creature_type: str) -> str:
+    if not creature_type:
+        return ""
+    return f'<span class="char-label-badge creature">{html.escape(creature_type)}</span>'
 
 
 # ==========================================================================
@@ -436,21 +445,21 @@ def load_json_list(path: Path) -> list:
 
 
 def build_character_subpage(char: dict, output_filename: str = None):
-    """Render a wiki-style character page into characters/<slug>.html (NPCs omit Stats section)."""
+    """Render a wiki-style character page into characters/<slug>.html (non-PCs omit Stats section)."""
     slug = char["slug"]
     name = char["name"]
     epithet = char.get("epithet", "")
     titles = char.get("titles", [])
-    role = char.get("role", "Player Character")
-    labels = char.get("labels", [])
-    is_npc = role.strip().lower() != "player character"
+    archetype = char.get("archetype", "Player Character")
+    creature_type = char.get("creatureType", "Humanoid")
+    is_pc = archetype.strip().lower() == "player character"
     race = char.get("race", "Unknown")
     class_build = char.get("classBuild", "")
     deity = char.get("deity", "")
     affiliation = char.get("affiliation", "")
     homes = char.get("home", [])
     campaigns = char.get("campaigns", [])
-    stats = {} if is_npc else (char.get("stats") or {})
+    stats = (char.get("stats") or {}) if is_pc else {}
     artwork = discover_grouped_images("Characters", slug, char.get("artwork", []), root_prefix="../")
     summary = char.get("summary", "")
     backstory_paras = char.get("backstory", [])
@@ -469,7 +478,10 @@ def build_character_subpage(char: dict, output_filename: str = None):
                 parts.append(lbl)
         return "<br>".join(parts)
 
-    info_rows = [("Role", html.escape(role))]
+    info_rows = [
+        ("Archetype", html.escape(archetype)),
+        ("Creature Type", html.escape(creature_type)),
+    ]
     if titles:
         info_rows.append(("Titles", "<br>".join(html.escape(t) for t in titles)))
     info_rows.append(("Race", html.escape(race)))
@@ -483,18 +495,18 @@ def build_character_subpage(char: dict, output_filename: str = None):
         info_rows.append(("Home / Residence", _links_list(homes)))
     if campaigns:
         info_rows.append(("Campaigns", _links_list(campaigns)))
-    if not is_npc and "Signature Gear" in stats:
+    if is_pc and "Signature Gear" in stats:
         info_rows.append(("Signature Gear", html.escape(stats["Signature Gear"])))
 
     rows_html = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in info_rows)
-    labels_html = f'<div class="infobox-labels">{render_label_badges(labels)}</div>' if labels else ""
+    badges_html = f'<div class="infobox-labels">{render_archetype_badge(archetype)}{render_creature_badge(creature_type)}</div>'
 
     infobox_html = f"""
       <aside class="wiki-infobox" aria-label="{html.escape(name)} quick facts">
         <div class="infobox-header">
           <h2>{html.escape(name)}</h2>
           {f'<p>{html.escape(epithet)}</p>' if epithet else ''}
-          {labels_html}
+          {badges_html}
         </div>
         {carousel_html}
         <table class="infobox-table">
@@ -505,9 +517,9 @@ def build_character_subpage(char: dict, output_filename: str = None):
       </aside>
     """
 
-    # Stats section ONLY for Player Characters (NPCs explicitly omit stats)
+    # Stats section ONLY for Player Characters (NPCs and Villains omit stats)
     stat_tiles = []
-    if not is_npc:
+    if is_pc:
         stat_tiles = [
             f'<div class="stat-tile"><div class="stat-label">{html.escape(k)}</div><div class="stat-value">{html.escape(v)}</div></div>'
             for k, v in stats.items()
@@ -553,7 +565,7 @@ def build_character_subpage(char: dict, output_filename: str = None):
       </section>
     """ if appearances_items else ""
 
-    kicker_text = f"{role} • {' • '.join(labels)}" if labels else role
+    kicker_text = f"{archetype} • {creature_type}"
 
     body_html = f"""
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -609,14 +621,14 @@ def build_character_subpage(char: dict, output_filename: str = None):
 
 
 def build_character_templates():
-    """Generate standalone visual reference templates for Player Characters and NPCs."""
+    """Generate standalone visual reference templates for Player Characters and NPCs/Villains."""
     pc_sample = {
         "slug": "_template_pc",
         "name": "Player Character Name",
         "epithet": "Race Class • Primary Epithet",
         "titles": ["Title One", "Title Two"],
-        "role": "Player Character",
-        "labels": [],
+        "archetype": "Player Character",
+        "creatureType": "Humanoid",
         "race": "Race / Subrace",
         "classBuild": "Class / Subclass (Level)",
         "deity": "Deity or Patron",
@@ -644,9 +656,9 @@ def build_character_templates():
         "name": "NPC or Villain Name",
         "epithet": "Species / Role • Epithet",
         "titles": ["Title One", "Title Two"],
-        "role": "NPC",
-        "labels": ["Villain"],
-        "race": "Species / Monster Type",
+        "archetype": "Villain",
+        "creatureType": "Dragon",
+        "race": "Species / Monster Subtype",
         "classBuild": "",
         "deity": "",
         "affiliation": "Faction / Organization",
@@ -654,7 +666,7 @@ def build_character_templates():
         "campaigns": [{"label": "Campaign Name", "href": "campaigns.html"}],
         "stats": {},
         "artwork": [],
-        "summary": "Write a 2–3 sentence wiki overview of this NPC or Villain. Note that NPC pages intentionally omit the Campaign Statistics section.",
+        "summary": "Write a 2–3 sentence wiki overview of this NPC or Villain. Set archetype to 'NPC' or 'Villain' and creatureType to any D&D 5e type (Humanoid, Dragon, Construct, Fiend, Undead, Fey, etc.). NPC and Villain pages intentionally omit the Campaign Statistics section.",
         "backstory": [
             "Paragraph 1 of the NPC's lore, origins, and motivations.",
             "Paragraph 2 of their impact on Athendria.",
@@ -669,10 +681,18 @@ def build_character_templates():
 
 def build_key_characters_hub(characters: list):
     all_campaigns = sorted({c["label"] for ch in characters for c in ch.get("campaigns", [])})
+    all_creatures = sorted({ch.get("creatureType", "Humanoid") for ch in characters})
+
     camp_chips = ['<button type="button" class="filter-chip active" data-campaign-filter="">All Campaigns</button>']
     for camp in all_campaigns:
         camp_chips.append(
             f'<button type="button" class="filter-chip" data-campaign-filter="{html.escape(camp, quote=True)}">{html.escape(camp)}</button>'
+        )
+
+    creature_chips = ['<button type="button" class="filter-chip active" data-label-filter="">All Creature Types</button>']
+    for ct in all_creatures:
+        creature_chips.append(
+            f'<button type="button" class="filter-chip" data-label-filter="{html.escape(ct, quote=True)}">{html.escape(ct)}</button>'
         )
 
     cards_html = []
@@ -680,14 +700,14 @@ def build_key_characters_hub(characters: list):
         slug = ch["slug"]
         artwork = discover_grouped_images("Characters", slug, ch.get("artwork", []), root_prefix="")
         portrait = artwork[0]["src"] if artwork else ""
-        role = ch.get("role", "Player Character")
-        labels = ch.get("labels", [])
+        archetype = ch.get("archetype", "Player Character")
+        creature_type = ch.get("creatureType", "Humanoid")
         camps = [c["label"] for c in ch.get("campaigns", [])]
         homes = ", ".join(h["label"] for h in ch.get("home", [])[:1])
         tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
-        badges_html = f'<span class="char-role-badge">{html.escape(role)}</span>{render_label_badges(labels)}'
+        badges_html = f'{render_archetype_badge(archetype)}{render_creature_badge(creature_type)}'
         cards_html.append(f"""
-          <a class="char-card" href="characters/{slug}.html" data-role="{html.escape(role, quote=True)}" data-labels="{html.escape('|'.join(labels), quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+          <a class="char-card" href="characters/{slug}.html" data-role="{html.escape(archetype, quote=True)}" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
             <div class="char-card-media">
               {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(ch["name"], quote=True)}" loading="lazy">' if portrait else ''}
               <div class="char-badges">{badges_html}</div>
@@ -714,7 +734,7 @@ def build_key_characters_hub(characters: list):
       <section class="page-hero">
         <div class="page-kicker">Lore &bull; Dramatis Personae</div>
         <h1>Key Characters of Athendria</h1>
-        <p class="page-subtitle">Wiki dossiers for Player Characters, NPCs, and Villainous Dragons across Athendria's campaigns.</p>
+        <p class="page-subtitle">Wiki dossiers for Player Characters, NPCs, and Villains across Athendria's campaigns.</p>
         <div class="hub-sublinks">
           <a class="hub-pill" href="characters/_template_pc.html">PC Template</a>
           <a class="hub-pill" href="characters/_template_npc.html">NPC / Villain Template</a>
@@ -722,20 +742,19 @@ def build_key_characters_hub(characters: list):
       </section>
 
       <div class="list-controls">
-        <input id="charFilterInput" class="filter-input" type="search" placeholder="Search characters by name, title, race, or class…" aria-label="Filter characters">
+        <input id="charFilterInput" class="filter-input" type="search" placeholder="Search characters by name, title, race, or creature type…" aria-label="Filter characters">
         <span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
       </div>
 
-      <div class="search-filters" aria-label="Filter by role">
-        <button type="button" class="filter-chip active" data-role-filter="">All Roles</button>
-        <button type="button" class="filter-chip" data-role-filter="Player Character">Player Characters</button>
-        <button type="button" class="filter-chip" data-role-filter="NPC">NPCs</button>
+      <div class="search-filters" aria-label="Filter by archetype">
+        <button type="button" class="filter-chip active" data-role-filter="">All Archetypes</button>
+        <button type="button" class="filter-chip" data-role-filter="Player Character">Player Character</button>
+        <button type="button" class="filter-chip" data-role-filter="NPC">NPC</button>
+        <button type="button" class="filter-chip" data-role-filter="Villain">Villain</button>
       </div>
 
-      <div class="search-filters" aria-label="Filter by label">
-        <button type="button" class="filter-chip active" data-label-filter="">All Labels</button>
-        <button type="button" class="filter-chip" data-label-filter="Villain">Villains</button>
-        <button type="button" class="filter-chip" data-label-filter="Dragon">Dragons</button>
+      <div class="search-filters" aria-label="Filter by creature type">
+        {''.join(creature_chips)}
       </div>
 
       <div class="search-filters" aria-label="Filter by campaign">

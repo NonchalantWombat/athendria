@@ -16,7 +16,6 @@
       "Gateholder",
       "Slayer of the Blood Queen of Yoria"
     ],
-    "role": "Player Character",
     "race": "Water Genasi (Elven heritage)",
     "classBuild": "Tempest Domain Cleric",
     "deity": "Aegir / Aegira (God of the Deep Ocean)",
@@ -84,7 +83,9 @@
         "title": "Later Years & The Greymoore Gang",
         "text": "Galaxea made Gateholder Keep in Uthorim her permanent home, strengthened ties with her sister Naebora, and took an adjunct position at Estellar Academy teaching storm magic and artifacts. With the Vapos Coalition, she helped bring the planar community of Flotsam back to Athendria's oceans, reviving the ancient rites of Aegir. Decades later, she led a joint expedition with Typhon of Lysanor to investigate the Ceaseless Squall in Ikesh, aiding the Greymoore Gang."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "chad",
@@ -104,7 +105,6 @@
       "Slayer of Gellureth",
       "Champion of Heironeous"
     ],
-    "role": "Player Character",
     "race": "Half-Orc",
     "classBuild": "Oath of Brotherhood Paladin",
     "deity": "Heironeous (The Brother)",
@@ -171,7 +171,9 @@
         "title": "Eternal Watch in the Afterlife",
         "text": "In the afterlife, Chad grew restless with unchanging paradise and spoke to Heironeous about the importance of growth and protecting his bros. Proud of his champion, Heironeous outfitted Chad in pure silver armor, returned his sword, and sent him riding Brorse toward the eternal battlefields of Avernus to hold back the infernal legions—leaving a final scroll of encouragement at the base of his statue in Gateholder Keep."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "porkchop",
@@ -187,7 +189,6 @@
       "Proprietor of Pork & Cork",
       "Savior of the Lost Shifters of Arborea"
     ],
-    "role": "Player Character",
     "race": "Feral Shifter",
     "classBuild": "Arcane Trickster Rogue",
     "deity": "Malune (Selune & Malar)",
@@ -258,7 +259,9 @@
         "title": "The Hidden Vault & Later Appearances",
         "text": "Rumor holds that Porkchop concealed a magically sealed, unbreakable chest containing her greatest treasures somewhere inside Clifftop Castle. Years later, she remained an influential figure across Kamuin and crossed paths with the Greymoore Gang."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "thuzzal",
@@ -275,7 +278,6 @@
       "Co-Founder of Pork & Fork",
       "Former Imperial Corporal"
     ],
-    "role": "Player Character",
     "race": "Changeling",
     "classBuild": "Bow-Wielding Fighter",
     "deity": "None (formerly marked by the fey trickster Ragnadod)",
@@ -339,7 +341,9 @@
         "title": "Pork & Fork and Breaking Ragnadod's Mark",
         "text": "After the war, Thuzzal partnered with Porkchop to launch Pork & Fork alongside Pork & Cork, teaching culinary skills to orphans at their Gnomeopolis franchise and patrolling Kamuin's cities by night to suppress organized crime. He eventually defaced Ragnadod's mark on his palm to sever his fey pact—though he still swears he occasionally catches the flicker of a bushy tail vanishing from the corner of his eye."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "janos",
@@ -364,7 +368,6 @@
       "Agent of Fortune",
       "Founder of the Way of the Grasping Fist"
     ],
-    "role": "Player Character",
     "race": "Half-Elf",
     "classBuild": "Monk / Warlock (Level 20)",
     "deity": "Patron: Racknar (and ally to the Temple of Selune)",
@@ -385,7 +388,7 @@
         "href": "capable_crew_summary.html"
       },
       {
-        "label": "The Heroes of Harmstead (guest ally)",
+        "label": "The Heroes of Harmstead",
         "href": "heroes_of_harmstead_summary.html"
       }
     ],
@@ -427,7 +430,9 @@
         "title": "Aiding the Gateholders & Later Life",
         "text": "Years later, the Gateholders convinced the aging wielder of Dragonsbane to descend with them into the 632nd layer of the Abyss to slay the Ancient Black Dragon Umbralax and recover a Fist of Hextor. In his later years as a noble of Lutetia, Janos advocated for personal freedoms, free trade, and the abolition of slavery, and found lasting companionship with Parvanah McNelly."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "spinel",
@@ -449,7 +454,6 @@
       "Archdruid of the Alder Conclave",
       "Champion of the Earthmother"
     ],
-    "role": "Player Character",
     "race": "Earth Genasi",
     "classBuild": "Druid / Cleric (Level 20)",
     "deity": "Raina / Melora (The Earthmother)",
@@ -474,7 +478,7 @@
         "href": "capable_crew_summary.html"
       },
       {
-        "label": "The Greymoore Gang (referenced)",
+        "label": "The Greymoore Gang",
         "href": "greymoore_gang_summary.html"
       }
     ],
@@ -512,7 +516,9 @@
         "title": "The Great Alder & Atrexalon's Seal",
         "text": "Decades later as Archdruid, Spinel attempted with the Alder Conclave and the protolich Gowron to reinforce Rhu'Darok's ancient 10th-level Sleep spell holding the Dragon God Atrexalon beneath the Olmothian Deepwoods. Atrexalon's immense power corrupted the preservation ritual, trapping Spinel and the druids in living crystal until Ser Primus and Zephyr Cy of the Greymoore Gang shattered the corruption."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "abdiel",
@@ -531,7 +537,6 @@
       "The Winged Horror",
       "Wielder of the Unhallowed Necrofire"
     ],
-    "role": "Player Character",
     "race": "Fallen Aasimar",
     "classBuild": "Shadow Sorcerer (Level 20)",
     "deity": "Celestial lineage (son of the Solar Azazel)",
@@ -582,7 +587,9 @@
         "title": "Confronting Azazel in Elysium",
         "text": "Following the defeat of the Velkian Dissidents, Abdiel traveled the planes to confront his father, the Solar Azazel—famously blasting his way straight into Pelor's heavenly gardens in Elysium to demand answers about his parentage. Satisfied by whatever passed between them, he departed Elysium without further conflict to wander the multiverse on his own mysterious quests."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "knotrick",
@@ -606,7 +613,6 @@
       "The Scarred Seeker of Steel",
       "First Urkian Diplomat"
     ],
-    "role": "Player Character",
     "race": "Kamui Orc",
     "classBuild": "Barbarian / Master Blacksmith (Level 20)",
     "deity": "Kordon / Kord (allied with the Temple of Kord)",
@@ -657,7 +663,9 @@
         "title": "King of Urk & The League of Blue Steel",
         "text": "Returning home after the defeat of Zeano, Knotrick and his father rallied the wandering orc tribes to establish a formal government in Urk, transforming the city into a celebrated center of smithing and diplomacy. Partnering with Janos's Order of the Grasping Fist, he founded the League of Blue Steel—an organization dedicated to monster-slaying and rare-material acquisition—and was later courted for marriage by Master Coldren of the Temple of Kord."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "dhamiria",
@@ -674,7 +682,6 @@
       "Warrior of the Kubiri Tribe",
       "Member of the Greymoore Gang"
     ],
-    "role": "Player Character",
     "race": "Dark Elf (Drow — Kubiri Tribe)",
     "classBuild": "Martial Glaive Warrior",
     "deity": "Raven Queen / Kubiri Veil Traditions",
@@ -728,7 +735,9 @@
         "title": "Slaying Byvorus, Moorvuna, and Banishing Atrexalon",
         "text": "Alongside the Greymoore Gang aboard their airship the Perilous Peryton, Dhamiria pierced the Ceaseless Squall to slay the blue dragon Byvorus, defeated the Elder Brain Dragon Moorvuna in mid-air combat, helped defend Nyumbani against Kaz's siblings and draegloths in an icy ravine, and joined the ritual at the Stonefields of southern Ikesh that banished the Dragon God Atrexalon to Limbo."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "kazbiel",
@@ -744,7 +753,6 @@
       "Scion of House Daetoris",
       "Member of the Greymoore Gang"
     ],
-    "role": "Player Character",
     "race": "Dark Elf (Drow — House Daetoris)",
     "classBuild": "Spellblade / Warlock-Arcanist",
     "deity": "None (defied Duchess Daetoris's demonic pacts)",
@@ -802,7 +810,9 @@
         "title": "Delving the Isles Gravitaas & Banishing Atrexalon",
         "text": "Combining his Ghostly Gaze with Ser's creation magic to unlock the ancient Ascendant vault in the Isles Gravitaas, Kaz helped uncover a glowing blue Quintessahedron and rescue the surviving Aarakocra guards, alongside fighting Byvorus, Moorvuna, and Atrexalon."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "ser",
@@ -817,7 +827,6 @@
       "Dispeller of the Deepwoods Darkness",
       "Member of the Greymoore Gang"
     ],
-    "role": "Player Character",
     "race": "Firbolg",
     "classBuild": "Nature / Bardic-Druidic Caster",
     "deity": "Melora / The Natural Order of the Olmothian Woods",
@@ -870,7 +879,9 @@
         "title": "Defending Nyumbani & Banishing Atrexalon",
         "text": "Ser triggered a decisive avalanche with Thunderwave during the defense of Nyumbani, polymorphed Indra Daetoris into a slug to end the battle without needless bloodshed, combined his creation magic with Kaz to unlock the Ascendant vault in the Isles Gravitaas, and stood at the Stonefields of southern Ikesh to banish Atrexalon forever to Limbo."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "zephyr",
@@ -886,7 +897,6 @@
       "Keeper of the Atlas of Endless Horizons",
       "Member of the Greymoore Gang"
     ],
-    "role": "Player Character",
     "race": "Human",
     "classBuild": "Wizard (Aeromancy / Conjuration & Evocation)",
     "deity": "None (arcane scholar)",
@@ -944,7 +954,9 @@
         "title": "The Collector's Arena & Defense of Nyumbani",
         "text": "Zephyr helped fulfill the party's contract with Demiurge by defeating a Nightwalker (funneling it into a whirlwind darkness-twister) and a Pit Fiend in the Collector's arena, aided in defending Nyumbani with Arcane Eye and Disintegrate, and stood at the Stonefields to banish Atrexalon to Limbo."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "ruby",
@@ -959,7 +971,6 @@
       "Organic Delegate to the Uryon Confederation",
       "Breaker of the Time Loop"
     ],
-    "role": "Player Character",
     "race": "Human",
     "classBuild": "Artificer (Armorer — Level 5)",
     "deity": "Iowana (Goddess of Wisdom & Intelligence)",
@@ -1004,7 +1015,9 @@
         "title": "Delegate to the Uryon Confederation",
         "text": "Following the loop's end, Ruby served for a year as an organic delegate to the notoriously xenophobic Uryon Confederation, discovering that Uryon consciousness is born from soul-energy crystals mined underground—where she glimpsed an unsettlingly familiar glowing light trapped inside a crystal. Returning to Notton, she studied glyphcraft under Triglaff and built a booming business crafting non-sentient magical home security constructs."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "hal",
@@ -1019,7 +1032,6 @@
       "Anchor-Bearer of the Pocketwatch",
       "Dragonslayer of Notton"
     ],
-    "role": "Player Character",
     "race": "Elf",
     "classBuild": "Fighter (Sharpshooter — Level 5)",
     "deity": "None",
@@ -1064,7 +1076,9 @@
         "title": "Rebuilding the Farm & Returning to the Road",
         "text": "After restoring Notton, Hal rebuilt his farm, built a house next door for Clod (who stayed on as his heir), hired sharecropping goblins, and returned to life as a happy wandering adventurer once the harvest was secure—reuniting with Ruby and Wyman every Garglemaw Festival."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "wyman",
@@ -1079,7 +1093,6 @@
       "The Thunder-Caller",
       "Slayer of the Zombie Dragon"
     ],
-    "role": "Player Character",
     "race": "Dwarf",
     "classBuild": "Sorcerer (Level 5)",
     "deity": "None (arcane storm & draconic awakening)",
@@ -1125,7 +1138,9 @@
         "title": "Seeking the Secrets of the Universe",
         "text": "Debt-free and restless after the loop ended, Wyman went on three dates with Runa before parting warmly as friends. Spending time with Razorjaw and wandering Athendria to study how change takes root, he was eventually directed by Archmage Vexyll to a humble shed to study the profound secrets of the universe under Kevin, one of the world's most powerful druids—returning to Notton every Garglemaw Festival to reunite with Hal and Ruby."
       }
-    ]
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid"
   },
   {
     "slug": "hemdorak",
@@ -1139,11 +1154,6 @@
     "titles": [
       "The Merciless",
       "Ancient Red Dragon"
-    ],
-    "role": "NPC",
-    "labels": [
-      "Villain",
-      "Dragon"
     ],
     "race": "Dragon (Ancient Red)",
     "classBuild": "",
@@ -1167,7 +1177,9 @@
     "backstory": [
       "Originally banished to the elemental chaos nearly 700 years ago, Hemdorak's quasi-permanent removal ended abruptly with the collapsing of the planar seals put in place by Emperor Birru. His ensuing return to the top of Mount Strohlcairn resulted in the utter destruction of the Dragonborn mountain city of Thaumdural, and the resident Dragonborn were scattered to the corners of Athendria. This diaspora of the Dragonborn people has never been restored. Some time later, the famous Capable Crew returned with a few Dragonborn heroes to end the firey menance, and slew him atop the mountain in a pool of lava. Notrick the Brave burrowed into his chest, and extracted his heart, harvesting a large quantity of Red Cardium. This was eventually crafted, along with many other elements, into the legendary blade known as Thunderfury. Hemdorak's bones lie in a pool of magma, atop the volcanic peak, surrounded by the ruins of Thamdural. The portal to the Plane of Fire remains, and the fiendish sorceror known as Demiurge has established a base of operations among the ruins, seeking to capitalize upon planar trade."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "archetype": "Villain",
+    "creatureType": "Dragon"
   },
   {
     "slug": "syvleth",
@@ -1181,11 +1193,6 @@
     "titles": [
       "The Rotten",
       "Ancient Pestilence Dragon"
-    ],
-    "role": "NPC",
-    "labels": [
-      "Villain",
-      "Dragon"
     ],
     "race": "Dragon (Ancient Pestilence)",
     "classBuild": "",
@@ -1209,7 +1216,9 @@
     "backstory": [
       "Awakening within a secret Velkian lab, deep within the rainforests of Arabangan, this heinous chimera of a black and green dragon emerged and quickly spread a contagious miasma over the region. Syvleth was a pestilence dragon, a true horror wrought by Velkian science and never intended to be released. The Velkian Dissidents removing the power crystal during their investigations into available technologies in the region led to her escape, and the mammalian species in the tropics all suffered greatly as a result. Syvleth was eventually defeated by the Capable Crew in their pursuit to track down the Dissidents, knocked low by the might of their new sword, Dragonsbane. After her demise, the miasma was dispersed, and the locals were able to gradually return to the tropical areas of Ebrea."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "archetype": "Villain",
+    "creatureType": "Dragon"
   },
   {
     "slug": "gellureth",
@@ -1223,11 +1232,6 @@
     "titles": [
       "The Ivory Demise",
       "Young White Dragon"
-    ],
-    "role": "NPC",
-    "labels": [
-      "Villain",
-      "Dragon"
     ],
     "race": "Dragon (Young White)",
     "classBuild": "",
@@ -1251,7 +1255,9 @@
     "backstory": [
       "Once a reclusive white dragon living in the Worldspine peaks, Gellureth terrorized the local population of Frost Giants in order to collect a hoard of rare and potent magic items. Gellureth was displaced by Goht Du'mag, a powerful purple Pit Fiend who arrived in the region to take over his wealth and wrest control of the Frost Giants away from him. Forced to flee, Gellureth traveled to Attiwich Loch, seeking new sources of wealth. There, he arrived at Harmstead, a small lakeside town, and made it his new home, displacing all the townsfolk. The Heroes of Harmstead (not yet called by this name) arrived to challenge him, and to escort the refuges. After a brief and tense trade of words, St. Chadwick Broheart (then a lowly paladin), convinced the dragon to fight them inside a cave, to even the playing field and \"prove\" Gellureth's power. After a brief and terrible battle, Chad managed to fly into the dragon's lungs via Gaseous Form, and even though he managed to slay the beast from within, died from the cold exposure in the process. Chad was brought back to life by Galaxea Elsinor , and the team was lavished with gifts and praise by the people of Gnomeopolis. Gellureth's horn and Chad 's sword now reside at the Dragonsfall Tavern in Gnomeopolis, as testament to the events that transpired, and to Chad 's bravery and bravado."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "archetype": "Villain",
+    "creatureType": "Dragon"
   },
   {
     "slug": "umbralax",
@@ -1265,11 +1271,6 @@
     "titles": [
       "The Banished",
       "Ancient Black Dragon"
-    ],
-    "role": "NPC",
-    "labels": [
-      "Villain",
-      "Dragon"
     ],
     "race": "Dragon (Ancient Black)",
     "classBuild": "",
@@ -1293,7 +1294,9 @@
     "backstory": [
       "From an era unknown, the ancient black dragon Umbralax was banished to the 632nd layer of the Abyss by ancient powers. The Gateholders discovered that Umbralax was in possession of one of the six Fists of Hextor, dark and powerful relics which Chad Broheart was seeking to uncover and seal away. After convincing Duke Janos Dragonslayer , weilder of Dragonsbane, to join them, the party transported themselves into the Abyss to find and destroy Umbralax. They found the monster deep within an endless swamp, surrounded by demons. After defeating him, Umbralax was ressurrected by the power of the Fist, causing him to sprout additional arms and wield terrible necrotic power. The undead monstrosity was eventually defeated, and the Fist of Hextor extracted from his corpse, where it was eventually sealed away into Nangshi Monastery in the Astral Sea."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "archetype": "Villain",
+    "creatureType": "Dragon"
   },
   {
     "slug": "byvorus",
@@ -1307,11 +1310,6 @@
     "titles": [
       "The Gale-Eater",
       "Adult Blue Dragon"
-    ],
-    "role": "NPC",
-    "labels": [
-      "Villain",
-      "Dragon"
     ],
     "race": "Dragon (Adult Blue)",
     "classBuild": "",
@@ -1335,7 +1333,9 @@
     "backstory": [
       "Byvorus was once the brother to a silver dragon (now known as Old Silverhands), and the two were inseparable. They lorded over the southwestern regions of Ikesh, and none could stop them. One day, they flew out over the Twilight Archipelligo, and landed upon an island. There, they encountered two reclusive Storm Giants, who had made it their home. Seeing the kinship of the Storm Giant sisters, Old Silverhands suggested they, leave; however, Byvorus, knowing his lightning immunity would grant him an advantage, attacked and slew one of the sisters. Seeing for the first time the depths of evil in the heart of his brother, Old Silverhands fled in despair. The remaining Storm Giant, in her grief, invoked an ancient ritual, transforming into a living storm to trap and imprison Byvorus as punishment. This hurricane, centered on the lonely island, became known as the Ceaseless Squall, and persisted for centuries. Much later, a joint research expedition led by Typhon from Lysanor and Galaxea Elsinor from Uthorim sought to pierce the storm and investigate its source. The Greymoore Gang attempted to sail through it with Galaxea 's aid, but were swept away and became marooned on the island. After managing to discover the cause of the storm by speaking with the spirit of the Storm Giant sister, and striking down Byvorus, they released her spirit and ended the storm. Old Silverhands was saddened to learn of his brother's passing, but accepted it as inevitable."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "archetype": "Villain",
+    "creatureType": "Dragon"
   },
   {
     "slug": "moorvuna",
@@ -1349,11 +1349,6 @@
     "titles": [
       "The Voiceless One",
       "Elder Brain Dragon Dragon"
-    ],
-    "role": "NPC",
-    "labels": [
-      "Villain",
-      "Dragon"
     ],
     "race": "Dragon (Elder Brain Dragon)",
     "classBuild": "",
@@ -1377,7 +1372,9 @@
     "backstory": [
       "An ancient dragon who lived in the underdark, Moorvuna was once a champion of justice and a dangerous foe to the evil drow worshippers of Llolth. She singlehandedly drove them out from their stronghold of Silh Unareth, making it her home. Centuries later, following the psionic awakening of Athendria in the wake of the Aboleth Invasion, Mind Flayers rose from the depths and ambushed her in her lair, successfully converting her into a puppet of their Elder Brain. It fused into her body, and flew to the surface world, breaking forth from the center of the capital city of Buhlgraz. The Elder Brain Dragon was eventually defeated by the Greymoore Gang when it assaulted them upon their airship, the Perilous Peryton, attempting to steal their Astral Engine technology to use in its conquest of the surface world."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "archetype": "Villain",
+    "creatureType": "Dragon"
   },
   {
     "slug": "atrexalon",
@@ -1391,11 +1388,6 @@
     "titles": [
       "The Forgotten",
       "Greatwyrm/Dragon God Dragon"
-    ],
-    "role": "NPC",
-    "labels": [
-      "Villain",
-      "Dragon"
     ],
     "race": "Dragon (Greatwyrm/Dragon God)",
     "classBuild": "",
@@ -1419,6 +1411,8 @@
     "backstory": [
       "The Source of all gemstone dragons, Atrexalon the dragon god is one of the Draconic Triad: Bahamut, Tiamat, and himself. Eons ago, during the era of the Ascendants, Atrexalon was weakened and defeated by the efforts of an ancient bard known as Rhu'Darok. This mage managed to cast the spell Sleep at 10th level, a feat that has never been replicated since. In this casting, Atrexalon fell into a deep sleep for 1000+ years. All the gemstone dragons across Athendria were encased into impenetrable crystal spheres, and all knowledge of the crystal dragons was banished from the world's collective memory. Over his slumbering form, the Olmothian Woods grew, and the Great Alder became the focal point for the Alder Conclave, a commune for druids. Eventually, the enchantment began to weaken. The Archduid Spinel sought to reinforce the mysterious magic and prevent the emergence of an unknown ancient evil. With the help of the other druids and the protolich Gowron, she cast a preservation spell to prevent the ending of Rhu'Darok's magic; however, the inevitable power of Atrexalon corrupted the magic, imprisoning the druids and spreading a horrible crystalline Darkness across the Deepwoods. This corrupting influence could be first sensed as an ominous humming, deep in the mind of those near the region. Ser Primus , of the Greymoore Gang, sought to uncover the source of the Darkness and dispel it. Eventually, with the aid of fellow heroine Zephyr Cy , he arrived at the Great Alder, weilding the mythical Tabor of Rhu'Darok. Ser dispelled the corrupted magic of the druids, destroying the Darkness, but in the process ending the Sleep spell keeping Atrexalon at bay. As the Greatwyrm rose from the Deepwoods, leaving a valley in his wake, gemstone dragons emerged across the world, causing chaos and wreaking havoc upon unsuspecting cities and towns. Atrexalon flew across the ocean to the top of Godsgate Mountain, where he slumbered for many months as the trace amounts of the spell resolved. Eventually he fully awakened, and Atrexalon swam through the oceans of Athendria, surrounded by a host of gemstone dragons and wyverns. He was eventually lured to the Stonefields in southern Ikesh, where the Greymoore Gang and a powerful gathering of mages banished Atrexalon forever to the plane of Limbo."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "archetype": "Villain",
+    "creatureType": "Dragon"
   }
 ]

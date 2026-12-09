@@ -60,34 +60,33 @@
 <section class="page-hero">
 <div class="page-kicker">Lore • Dramatis Personae</div>
 <h1>Key Characters of Athendria</h1>
-<p class="page-subtitle">Wiki dossiers for Player Characters, NPCs, and Villainous Dragons across Athendria's campaigns.</p>
+<p class="page-subtitle">Wiki dossiers for Player Characters, NPCs, and Villains across Athendria's campaigns.</p>
 <div class="hub-sublinks">
 <a class="hub-pill" href="characters/_template_pc.html">PC Template</a>
 <a class="hub-pill" href="characters/_template_npc.html">NPC / Villain Template</a>
 </div>
 </section>
 <div class="list-controls">
-<input aria-label="Filter characters" class="filter-input" id="charFilterInput" placeholder="Search characters by name, title, race, or class…" type="search"/>
+<input aria-label="Filter characters" class="filter-input" id="charFilterInput" placeholder="Search characters by name, title, race, or creature type…" type="search"/>
 <span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
 </div>
-<div aria-label="Filter by role" class="search-filters">
-<button class="filter-chip active" data-role-filter="" type="button">All Roles</button>
-<button class="filter-chip" data-role-filter="Player Character" type="button">Player Characters</button>
-<button class="filter-chip" data-role-filter="NPC" type="button">NPCs</button>
+<div aria-label="Filter by archetype" class="search-filters">
+<button class="filter-chip active" data-role-filter="" type="button">All Archetypes</button>
+<button class="filter-chip" data-role-filter="Player Character" type="button">Player Character</button>
+<button class="filter-chip" data-role-filter="NPC" type="button">NPC</button>
+<button class="filter-chip" data-role-filter="Villain" type="button">Villain</button>
 </div>
-<div aria-label="Filter by label" class="search-filters">
-<button class="filter-chip active" data-label-filter="" type="button">All Labels</button>
-<button class="filter-chip" data-label-filter="Villain" type="button">Villains</button>
-<button class="filter-chip" data-label-filter="Dragon" type="button">Dragons</button>
+<div aria-label="Filter by creature type" class="search-filters">
+<button class="filter-chip active" data-label-filter="" type="button">All Creature Types</button><button class="filter-chip" data-label-filter="Dragon" type="button">Dragon</button><button class="filter-chip" data-label-filter="Humanoid" type="button">Humanoid</button>
 </div>
 <div aria-label="Filter by campaign" class="search-filters">
-<button class="filter-chip active" data-campaign-filter="" type="button">All Campaigns</button><button class="filter-chip" data-campaign-filter="The Capable Crew" type="button">The Capable Crew</button><button class="filter-chip" data-campaign-filter="The Greymoore Gang" type="button">The Greymoore Gang</button><button class="filter-chip" data-campaign-filter="The Greymoore Gang (referenced)" type="button">The Greymoore Gang (referenced)</button><button class="filter-chip" data-campaign-filter="The Heroes of Harmstead" type="button">The Heroes of Harmstead</button><button class="filter-chip" data-campaign-filter="The Heroes of Harmstead (guest ally)" type="button">The Heroes of Harmstead (guest ally)</button><button class="filter-chip" data-campaign-filter="The Notton Adventure" type="button">The Notton Adventure</button>
+<button class="filter-chip active" data-campaign-filter="" type="button">All Campaigns</button><button class="filter-chip" data-campaign-filter="The Capable Crew" type="button">The Capable Crew</button><button class="filter-chip" data-campaign-filter="The Greymoore Gang" type="button">The Greymoore Gang</button><button class="filter-chip" data-campaign-filter="The Heroes of Harmstead" type="button">The Heroes of Harmstead</button><button class="filter-chip" data-campaign-filter="The Notton Adventure" type="button">The Notton Adventure</button>
 </div>
 <div class="char-grid" data-noun="character" id="characterGrid">
-<a class="char-card" data-campaigns="The Heroes of Harmstead|The Greymoore Gang" data-labels="" data-role="Player Character" href="characters/galaxea.html">
+<a class="char-card" data-campaigns="The Heroes of Harmstead|The Greymoore Gang" data-labels="Humanoid" data-role="Player Character" href="characters/galaxea.html">
 <div class="char-card-media">
 <img alt="Galaxea Elsinor" loading="lazy" src="Images/Characters/galaxea/A Galaxea Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Galaxea Elsinor</h3>
@@ -97,10 +96,10 @@
 <div class="char-card-tags"><span class="char-tag">The Heroes of Harmstead</span><span class="char-tag">The Greymoore Gang</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Heroes of Harmstead" data-labels="" data-role="Player Character" href="characters/chad.html">
+<a class="char-card" data-campaigns="The Heroes of Harmstead" data-labels="Humanoid" data-role="Player Character" href="characters/chad.html">
 <div class="char-card-media">
 <img alt="Chad Broheart" loading="lazy" src="Images/Characters/chad/A Chad Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Chad Broheart</h3>
@@ -110,10 +109,10 @@
 <div class="char-card-tags"><span class="char-tag">The Heroes of Harmstead</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Heroes of Harmstead|The Greymoore Gang" data-labels="" data-role="Player Character" href="characters/porkchop.html">
+<a class="char-card" data-campaigns="The Heroes of Harmstead|The Greymoore Gang" data-labels="Humanoid" data-role="Player Character" href="characters/porkchop.html">
 <div class="char-card-media">
 <img alt="Porkchop" loading="lazy" src="Images/Characters/porkchop/A Porkchop Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Porkchop</h3>
@@ -123,10 +122,10 @@
 <div class="char-card-tags"><span class="char-tag">The Heroes of Harmstead</span><span class="char-tag">The Greymoore Gang</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Heroes of Harmstead" data-labels="" data-role="Player Character" href="characters/thuzzal.html">
+<a class="char-card" data-campaigns="The Heroes of Harmstead" data-labels="Humanoid" data-role="Player Character" href="characters/thuzzal.html">
 <div class="char-card-media">
 <img alt="Thuzzal" loading="lazy" src="Images/Characters/thuzzal/A Thuzzal Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Thuzzal</h3>
@@ -136,36 +135,36 @@
 <div class="char-card-tags"><span class="char-tag">The Heroes of Harmstead</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Capable Crew|The Heroes of Harmstead (guest ally)" data-labels="" data-role="Player Character" href="characters/janos.html">
+<a class="char-card" data-campaigns="The Capable Crew|The Heroes of Harmstead" data-labels="Humanoid" data-role="Player Character" href="characters/janos.html">
 <div class="char-card-media">
 <img alt="Duke Janos Dragonslayer" loading="lazy" src="Images/Characters/janos/Duke Janos Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Duke Janos Dragonslayer</h3>
 <p class="char-card-epithet">Half-Elf Monk/Warlock • Founder of the Way of the Grasping Fist</p>
 <p class="char-card-meta"><strong>Race:</strong> Half-Elf</p>
 <p class="char-card-meta"><strong>Home:</strong> Avaricity (Kamuin — Monastery of the Grasp)</p>
-<div class="char-card-tags"><span class="char-tag">The Capable Crew</span><span class="char-tag">The Heroes of Harmstead (guest ally)</span></div>
+<div class="char-card-tags"><span class="char-tag">The Capable Crew</span><span class="char-tag">The Heroes of Harmstead</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Capable Crew|The Greymoore Gang (referenced)" data-labels="" data-role="Player Character" href="characters/spinel.html">
+<a class="char-card" data-campaigns="The Capable Crew|The Greymoore Gang" data-labels="Humanoid" data-role="Player Character" href="characters/spinel.html">
 <div class="char-card-media">
 <img alt="Duchess Spinel" loading="lazy" src="Images/Characters/spinel/A Spinel Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Duchess Spinel</h3>
 <p class="char-card-epithet">Earth Genasi Druid/Cleric • Arbiter of Balance</p>
 <p class="char-card-meta"><strong>Race:</strong> Earth Genasi</p>
 <p class="char-card-meta"><strong>Home:</strong> Lubdin (origin)</p>
-<div class="char-card-tags"><span class="char-tag">The Capable Crew</span><span class="char-tag">The Greymoore Gang (referenced)</span></div>
+<div class="char-card-tags"><span class="char-tag">The Capable Crew</span><span class="char-tag">The Greymoore Gang</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Capable Crew" data-labels="" data-role="Player Character" href="characters/abdiel.html">
+<a class="char-card" data-campaigns="The Capable Crew" data-labels="Humanoid" data-role="Player Character" href="characters/abdiel.html">
 <div class="char-card-media">
 <img alt="Abdiel Lutair (Nameless)" loading="lazy" src="Images/Characters/abdiel/A Abdiel Lutair Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Abdiel Lutair (Nameless)</h3>
@@ -175,10 +174,10 @@
 <div class="char-card-tags"><span class="char-tag">The Capable Crew</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Capable Crew" data-labels="" data-role="Player Character" href="characters/knotrick.html">
+<a class="char-card" data-campaigns="The Capable Crew" data-labels="Humanoid" data-role="Player Character" href="characters/knotrick.html">
 <div class="char-card-media">
 <img alt="King Knotrick the Brave" loading="lazy" src="Images/Characters/knotrick/A Knotrick Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>King Knotrick the Brave</h3>
@@ -188,10 +187,10 @@
 <div class="char-card-tags"><span class="char-tag">The Capable Crew</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="" data-role="Player Character" href="characters/dhamiria.html">
+<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="Humanoid" data-role="Player Character" href="characters/dhamiria.html">
 <div class="char-card-media">
 <img alt="Dhamiria Goldfeather" loading="lazy" src="Images/Characters/dhamiria/A Dhamiria Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Dhamiria Goldfeather</h3>
@@ -201,10 +200,10 @@
 <div class="char-card-tags"><span class="char-tag">The Greymoore Gang</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="" data-role="Player Character" href="characters/kazbiel.html">
+<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="Humanoid" data-role="Player Character" href="characters/kazbiel.html">
 <div class="char-card-media">
 <img alt="Kazbiel Daetoris" loading="lazy" src="Images/Characters/kazbiel/A Kazbiel Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Kazbiel Daetoris</h3>
@@ -214,10 +213,10 @@
 <div class="char-card-tags"><span class="char-tag">The Greymoore Gang</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="" data-role="Player Character" href="characters/ser.html">
+<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="Humanoid" data-role="Player Character" href="characters/ser.html">
 <div class="char-card-media">
 <img alt="Ser Primus" loading="lazy" src="Images/Characters/ser/A Ser Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Ser Primus</h3>
@@ -227,10 +226,10 @@
 <div class="char-card-tags"><span class="char-tag">The Greymoore Gang</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="" data-role="Player Character" href="characters/zephyr.html">
+<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="Humanoid" data-role="Player Character" href="characters/zephyr.html">
 <div class="char-card-media">
 <img alt="Zephyr Cy" loading="lazy" src="Images/Characters/zephyr/A Zephyr Final.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Zephyr Cy</h3>
@@ -240,10 +239,10 @@
 <div class="char-card-tags"><span class="char-tag">The Greymoore Gang</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Notton Adventure" data-labels="" data-role="Player Character" href="characters/ruby.html">
+<a class="char-card" data-campaigns="The Notton Adventure" data-labels="Humanoid" data-role="Player Character" href="characters/ruby.html">
 <div class="char-card-media">
 <img alt="Ruby McKinnley" loading="lazy" src="Images/Characters/ruby/Ruby (Level 5).webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Ruby McKinnley</h3>
@@ -253,10 +252,10 @@
 <div class="char-card-tags"><span class="char-tag">The Notton Adventure</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Notton Adventure" data-labels="" data-role="Player Character" href="characters/hal.html">
+<a class="char-card" data-campaigns="The Notton Adventure" data-labels="Humanoid" data-role="Player Character" href="characters/hal.html">
 <div class="char-card-media">
 <img alt="Hal Darunia" loading="lazy" src="Images/Characters/hal/Hal Darunia (Level 5).webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Hal Darunia</h3>
@@ -266,10 +265,10 @@
 <div class="char-card-tags"><span class="char-tag">The Notton Adventure</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Notton Adventure" data-labels="" data-role="Player Character" href="characters/wyman.html">
+<a class="char-card" data-campaigns="The Notton Adventure" data-labels="Humanoid" data-role="Player Character" href="characters/wyman.html">
 <div class="char-card-media">
-<img alt="Wyman" loading="lazy" src="Images/Characters/wyman/Token_Wyman.webp"/>
-<div class="char-badges"><span class="char-role-badge">Player Character</span></div>
+<img alt="Wyman" loading="lazy" src="Images/Characters/wyman/A Wyman (Level 5).webp"/>
+<div class="char-badges"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
 <div class="char-card-body">
 <h3>Wyman</h3>
@@ -279,10 +278,10 @@
 <div class="char-card-tags"><span class="char-tag">The Notton Adventure</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Capable Crew" data-labels="Villain|Dragon" data-role="NPC" href="characters/hemdorak.html">
+<a class="char-card" data-campaigns="The Capable Crew" data-labels="Dragon" data-role="Villain" href="characters/hemdorak.html">
 <div class="char-card-media">
 <img alt="Hemdorak, the Merciless" loading="lazy" src="Images/Characters/hemdorak/Hemdorak the Merciless.webp"/>
-<div class="char-badges"><span class="char-role-badge">NPC</span><span class="char-label-badge villain">Villain</span><span class="char-label-badge">Dragon</span></div>
+<div class="char-badges"><span class="char-label-badge villain">Villain</span><span class="char-label-badge creature">Dragon</span></div>
 </div>
 <div class="char-card-body">
 <h3>Hemdorak, the Merciless</h3>
@@ -291,10 +290,10 @@
 <div class="char-card-tags"><span class="char-tag">The Capable Crew</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Capable Crew" data-labels="Villain|Dragon" data-role="NPC" href="characters/syvleth.html">
+<a class="char-card" data-campaigns="The Capable Crew" data-labels="Dragon" data-role="Villain" href="characters/syvleth.html">
 <div class="char-card-media">
 <img alt="Syvleth, the Rotten" loading="lazy" src="Images/Characters/syvleth/Syvleth the Rotten.webp"/>
-<div class="char-badges"><span class="char-role-badge">NPC</span><span class="char-label-badge villain">Villain</span><span class="char-label-badge">Dragon</span></div>
+<div class="char-badges"><span class="char-label-badge villain">Villain</span><span class="char-label-badge creature">Dragon</span></div>
 </div>
 <div class="char-card-body">
 <h3>Syvleth, the Rotten</h3>
@@ -303,10 +302,10 @@
 <div class="char-card-tags"><span class="char-tag">The Capable Crew</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Heroes of Harmstead" data-labels="Villain|Dragon" data-role="NPC" href="characters/gellureth.html">
+<a class="char-card" data-campaigns="The Heroes of Harmstead" data-labels="Dragon" data-role="Villain" href="characters/gellureth.html">
 <div class="char-card-media">
 <img alt="Gellureth, the Ivory Demise" loading="lazy" src="Images/Characters/gellureth/Gellureth.webp"/>
-<div class="char-badges"><span class="char-role-badge">NPC</span><span class="char-label-badge villain">Villain</span><span class="char-label-badge">Dragon</span></div>
+<div class="char-badges"><span class="char-label-badge villain">Villain</span><span class="char-label-badge creature">Dragon</span></div>
 </div>
 <div class="char-card-body">
 <h3>Gellureth, the Ivory Demise</h3>
@@ -315,10 +314,10 @@
 <div class="char-card-tags"><span class="char-tag">The Heroes of Harmstead</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Heroes of Harmstead" data-labels="Villain|Dragon" data-role="NPC" href="characters/umbralax.html">
+<a class="char-card" data-campaigns="The Heroes of Harmstead" data-labels="Dragon" data-role="Villain" href="characters/umbralax.html">
 <div class="char-card-media">
 <img alt="Umbralax, the Banished" loading="lazy" src="Images/Characters/umbralax/Umbralax the Banished.webp"/>
-<div class="char-badges"><span class="char-role-badge">NPC</span><span class="char-label-badge villain">Villain</span><span class="char-label-badge">Dragon</span></div>
+<div class="char-badges"><span class="char-label-badge villain">Villain</span><span class="char-label-badge creature">Dragon</span></div>
 </div>
 <div class="char-card-body">
 <h3>Umbralax, the Banished</h3>
@@ -327,10 +326,10 @@
 <div class="char-card-tags"><span class="char-tag">The Heroes of Harmstead</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="Villain|Dragon" data-role="NPC" href="characters/byvorus.html">
+<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="Dragon" data-role="Villain" href="characters/byvorus.html">
 <div class="char-card-media">
 <img alt="Byvorus the Gale-Eater" loading="lazy" src="Images/Characters/byvorus/Byvorus the Galeeater.webp"/>
-<div class="char-badges"><span class="char-role-badge">NPC</span><span class="char-label-badge villain">Villain</span><span class="char-label-badge">Dragon</span></div>
+<div class="char-badges"><span class="char-label-badge villain">Villain</span><span class="char-label-badge creature">Dragon</span></div>
 </div>
 <div class="char-card-body">
 <h3>Byvorus the Gale-Eater</h3>
@@ -339,10 +338,10 @@
 <div class="char-card-tags"><span class="char-tag">The Greymoore Gang</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="Villain|Dragon" data-role="NPC" href="characters/moorvuna.html">
+<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="Dragon" data-role="Villain" href="characters/moorvuna.html">
 <div class="char-card-media">
 <img alt="Moorvuna the Voiceless One" loading="lazy" src="Images/Characters/moorvuna/Moorvuna the Voiceless.webp"/>
-<div class="char-badges"><span class="char-role-badge">NPC</span><span class="char-label-badge villain">Villain</span><span class="char-label-badge">Dragon</span></div>
+<div class="char-badges"><span class="char-label-badge villain">Villain</span><span class="char-label-badge creature">Dragon</span></div>
 </div>
 <div class="char-card-body">
 <h3>Moorvuna the Voiceless One</h3>
@@ -351,10 +350,10 @@
 <div class="char-card-tags"><span class="char-tag">The Greymoore Gang</span></div>
 </div>
 </a>
-<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="Villain|Dragon" data-role="NPC" href="characters/atrexalon.html">
+<a class="char-card" data-campaigns="The Greymoore Gang" data-labels="Dragon" data-role="Villain" href="characters/atrexalon.html">
 <div class="char-card-media">
 <img alt="Atrexalon, the Forgotten" loading="lazy" src="Images/Characters/atrexalon/Atrexalon the Sightless.webp"/>
-<div class="char-badges"><span class="char-role-badge">NPC</span><span class="char-label-badge villain">Villain</span><span class="char-label-badge">Dragon</span></div>
+<div class="char-badges"><span class="char-label-badge villain">Villain</span><span class="char-label-badge creature">Dragon</span></div>
 </div>
 <div class="char-card-body">
 <h3>Atrexalon, the Forgotten</h3>
