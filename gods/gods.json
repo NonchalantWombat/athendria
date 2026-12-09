@@ -69,7 +69,8 @@
     "summary": "The neutral good god, Pelor is well-liked amongst the empire and beyond, and is one of the most-worshipped deities in the modern pantheon.",
     "description": [
       "The neutral good god, Pelor is well-liked amongst the empire and beyond, and is one of the most-worshipped deities in the modern pantheon."
-    ]
+    ],
+    "imageFolder": "soleus"
   },
   {
     "slug": "iwana",
@@ -87,7 +88,8 @@
     "summary": "This neutral goddess is commonly worshiped by historians and arcane magic users, and she is often associated with Erathis and Mirrodin for their shared roles in shaping society.",
     "description": [
       "This neutral goddess is commonly worshiped by historians and arcane magic users, and she is often associated with Erathis and Mirrodin for their shared roles in shaping society."
-    ]
+    ],
+    "imageFolder": "iowana"
   },
   {
     "slug": "edyno",
@@ -177,12 +179,13 @@
     "summary": "A god of the oceans, the depths, contemplation, and aquatic creatures good and bad. Aegir has a dual nature; Aegira represents their lawful side, focusing on healing, community, bountiful fishing, and more. Aegir represents their chaotic side, focusing on riptides, lurking monsters in the depths, horrible storms at sea, solitude, and more. Sailors used to pay tribute to Aegir before a voyage, praying for safe passage, but worship of the deity went out of style in favor of Kord or Melora (Storms and Nature).",
     "description": [
       "A god of the oceans, the depths, contemplation, and aquatic creatures good and bad. Aegir has a dual nature; Aegira represents their lawful side, focusing on healing, community, bountiful fishing, and more. Aegir represents their chaotic side, focusing on riptides, lurking monsters in the depths, horrible storms at sea, solitude, and more. Sailors used to pay tribute to Aegir before a voyage, praying for safe passage, but worship of the deity went out of style in favor of Kord or Melora (Storms and Nature)."
-    ]
+    ],
+    "imageFolder": "aegir"
   },
   {
     "slug": "sel-nar",
-    "name": "Selûnar, The Moondancer",
-    "shortName": "Selûnar",
+    "name": "Malune / Selûnar, The Moondancer",
+    "shortName": "Malune / Selûnar",
     "pantheon": "The Neutral Deities",
     "domain": "Unknown",
     "subdomains": "",
@@ -192,8 +195,12 @@
         "caption": "Selunar"
       }
     ],
-    "summary": "Selûnar, The Moondancer, a deity worshipped in Athendria.",
-    "description": []
+    "summary": "The Moondancer—also worshipped as Malune by the lost Shifters of Arborea as a hybrid deity of Selûne and Malar, depicted as a shifter-like elven figure with a long tail.",
+    "description": [
+      "The Moondancer—also worshipped as Malune by the lost Shifters of Arborea as a hybrid deity of Selûne and Malar, depicted as a shifter-like elven figure with a long tail.",
+      "During the Heroes of Harmstead campaign, Malune appeared to Porkchop in a vision after she rescued the plague-stricken Shifter village from Arborea, thanking her for saving their followers and encouraging her in the trials ahead."
+    ],
+    "imageFolder": "malune"
   },
   {
     "slug": "gromm",
@@ -232,8 +239,12 @@
         "caption": "The-Eyes-of-Fate-2"
       }
     ],
-    "summary": "Nivrag/Ingvar the Transient, The Fickle Guide, a deity worshipped in Athendria.",
-    "description": []
+    "summary": "The Fickle Guide—an enigmatic transient deity of fate and bargains who periodically walks Athendria in mortal guise as the mysterious tabaxi tattoo artist Ingvar.",
+    "description": [
+      "The Fickle Guide—an enigmatic transient deity of fate and bargains who periodically walks Athendria in mortal guise as the mysterious tabaxi tattoo artist Ingvar.",
+      "In Crystallia, Ingvar inked a magical fire-breathing tattoo for Duke Janos Dragonslayer in exchange for 'a piece of his luck' before vanishing into thin air, and later tattooed the symbol of Heironeous onto Chad Broheart's bicep in a purple-smoke-filled back-alley tent."
+    ],
+    "imageFolder": "ingvar"
   },
   {
     "slug": "atrexalon",
@@ -287,7 +298,8 @@
     "summary": "The lawful evil Arch-Devil of wealth and lies, whose power trickles down to those who seek wealth via a series of decreasingly powerful devils.",
     "description": [
       "The lawful evil Arch-Devil of wealth and lies, whose power trickles down to those who seek wealth via a series of decreasingly powerful devils."
-    ]
+    ],
+    "imageFolder": "mammon"
   },
   {
     "slug": "hexamanus-the-god-of-strife",
@@ -305,7 +317,8 @@
     "summary": "The antithesis of Hieroneous, Hexamanus is a 6-armed menace, bent on the destruction of civilization through war and chaos.",
     "description": [
       "The antithesis of Hieroneous, Hexamanus is a 6-armed menace, bent on the destruction of civilization through war and chaos."
-    ]
+    ],
+    "imageFolder": "hexamanus"
   },
   {
     "slug": "nethrix",
@@ -377,7 +390,8 @@
     "summary": "The original father of the different giant races, and long since believed dead or asleep by giantkind.",
     "description": [
       "The original father of the different giant races, and long since believed dead or asleep by giantkind."
-    ]
+    ],
+    "imageFolder": "annam"
   },
   {
     "slug": "bialis-archon",
@@ -407,6 +421,36 @@
     "summary": "A mysterious forgotten deity, whose desire for entertainment is never satisfied. It seeks heroes and villains, transports them to a demi-plane of his own design, and commands them to engage in mortal combat, rewarding the victor with wealth or good fortune in the Athendria afterwards.",
     "description": [
       "A mysterious forgotten deity, whose desire for entertainment is never satisfied. It seeks heroes and villains, transports them to a demi-plane of his own design, and commands them to engage in mortal combat, rewarding the victor with wealth or good fortune in the Athendria afterwards."
+    ]
+  },
+  {
+    "slug": "primogenitor",
+    "imageFolder": "primogenitor",
+    "name": "The Primogenitor",
+    "shortName": "The Primogenitor",
+    "pantheon": "The Outsider Deities",
+    "domain": "Creation & Primal Magic",
+    "subdomains": "Origin, Sentience, The Multiverse",
+    "artwork": [],
+    "summary": "The omnipotent cosmic entity from beyond the stars who arrived on barren Athendria during the First Age, seeded the world with life and sentience, and departed leaving behind the residual magic that gave rise to the Ascendants and the gods.",
+    "description": [
+      "During the First Age (??? – 500 BD), the entity known only as the Primogenitor wandered across the multiverse and arrived on Athendria—then an empty, barren rock in a quiet corner of the universe.",
+      "Using unfathomable power, the Primogenitor populated the planet with plants and animals and granted sentience to the ancient titan races: the Aboleths of the deep oceans, the Giants of the mountains, and the Dragons of the skies, while smaller mortal humanoid races emerged from the Primogenitor's lesser impulses.",
+      "For reasons unknown, the Primogenitor eventually abandoned Athendria to wander other Planes of Existence, leaving behind potent residual magics that mortals—most notably the Ascendants—later tapped to ascend to true godhood."
+    ]
+  },
+  {
+    "slug": "tarragog",
+    "imageFolder": "tarragog",
+    "name": "Tarragog",
+    "shortName": "Tarragog",
+    "pantheon": "The Outsider Deities",
+    "domain": "Destruction & Primal Chaos",
+    "subdomains": "Monstrosity, Rampage, Ruin",
+    "artwork": [],
+    "summary": "A fearsome outsider deity of primal destruction and monstrous wrath within the cosmology of Athendria.",
+    "description": [
+      "Tarragog is an outsider deity associated with untamed monstrous power and primal devastation across Athendria's mythic cosmology."
     ]
   }
 ]

@@ -460,7 +460,7 @@ def build_character_subpage(char: dict, output_filename: str = None):
     homes = char.get("home", [])
     campaigns = char.get("campaigns", [])
     stats = (char.get("stats") or {}) if is_pc else {}
-    artwork = discover_grouped_images("Characters", slug, char.get("artwork", []), root_prefix="../")
+    artwork = discover_grouped_images("Characters", char.get("imageFolder") or slug, char.get("artwork", []), root_prefix="../")
     summary = char.get("summary", "")
     backstory_paras = char.get("backstory", [])
     notable_events = char.get("notableEvents", [])
@@ -698,7 +698,7 @@ def build_key_characters_hub(characters: list):
     cards_html = []
     for ch in characters:
         slug = ch["slug"]
-        artwork = discover_grouped_images("Characters", slug, ch.get("artwork", []), root_prefix="")
+        artwork = discover_grouped_images("Characters", ch.get("imageFolder") or slug, ch.get("artwork", []), root_prefix="")
         portrait = artwork[0]["src"] if artwork else ""
         archetype = ch.get("archetype", "Player Character")
         creature_type = ch.get("creatureType", "Humanoid")
@@ -793,7 +793,7 @@ def build_gods_section() -> list:
     for g in gods:
         slug = g["slug"]
         name = g["name"]
-        artwork = discover_grouped_images("Gods", slug, g.get("artwork", []), root_prefix="../")
+        artwork = discover_grouped_images("Gods", g.get("imageFolder") or slug, g.get("artwork", []), root_prefix="../")
         carousel_html = render_carousel(artwork, name)
 
         info_rows = [
@@ -853,7 +853,7 @@ def build_gods_section() -> list:
 
     cards_html = []
     for g in gods:
-        artwork = discover_grouped_images("Gods", g["slug"], g.get("artwork", []), root_prefix="")
+        artwork = discover_grouped_images("Gods", g.get("imageFolder") or g["slug"], g.get("artwork", []), root_prefix="")
         portrait = artwork[0]["src"] if artwork else ""
         cards_html.append(f"""
           <a class="char-card" href="gods/{g['slug']}.html" data-category="{html.escape(g['pantheon'], quote=True)}">
@@ -1011,7 +1011,7 @@ def build_magic_items_section() -> list:
     for it in items:
         slug = it["slug"]
         name = it["name"]
-        artwork = discover_grouped_images("Items", slug, it.get("artwork", []), root_prefix="../")
+        artwork = discover_grouped_images("Items", it.get("imageFolder") or slug, it.get("artwork", []), root_prefix="../")
         carousel_html = render_carousel(artwork, name)
 
         def _links(lst):
@@ -1088,7 +1088,7 @@ def build_magic_items_section() -> list:
 
     cards_html = []
     for it in items:
-        artwork = discover_grouped_images("Items", it["slug"], it.get("artwork", []), root_prefix="")
+        artwork = discover_grouped_images("Items", it.get("imageFolder") or it["slug"], it.get("artwork", []), root_prefix="")
         portrait = artwork[0]["src"] if artwork else ""
         camps = [c["label"] for c in it.get("campaigns", [])]
         tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)

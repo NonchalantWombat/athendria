@@ -1414,5 +1414,111 @@
     "notableEvents": [],
     "archetype": "Villain",
     "creatureType": "Dragon"
+  },
+  {
+    "slug": "demiurge",
+    "name": "Demiurge",
+    "shortName": "Demiurge",
+    "aliases": [
+      "Demiurge",
+      "Mr. D"
+    ],
+    "epithet": "Fiendish Sorcerer & Infernal Advocate",
+    "titles": [
+      "Mr. D",
+      "Infernal Advocate",
+      "Master of Planar Trade at Mount Strohlcairn"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Fiend",
+    "race": "Tiefling / Fiendish Sorcerer",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Planar Trade & Infernal Contracts",
+    "home": [
+      {
+        "label": "Ruins of Thaumdural, Mount Strohlcairn (Kamuin)",
+        "href": "kamuin.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      },
+      {
+        "label": "The Heroes of Harmstead",
+        "href": "heroes_of_harmstead_summary.html"
+      },
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Demiurge—also known as Mr. D—is a debonair, red-skinned tiefling and fiendish sorcerer who deals in fiery magical contracts, planar teleportation, and rare extraplanar trade across all three major eras of Athendria's campaigns.",
+    "backstory": [
+      "Following the Capable Crew's defeat of the Ancient Red Dragon Hemdorak atop volcanic Mount Strohlcairn, Demiurge established a base of operations among the lava-ringed ruins of Thaumdural, capitalizing on the open portal to the Plane of Fire to conduct lucrative planar trade.",
+      "Possessing an uncanny knowledge of Athendria's heroes and a calm, aristocratic demeanor, Demiurge operates through binding flame-sealed contracts—trading rare planar transit, sigils, and magical assistance in exchange for dangerous errands across the multiverse."
+    ],
+    "notableEvents": [
+      {
+        "title": "Contract with the Heroes of Harmstead",
+        "text": "Meeting the Gateholders at his mansion under the alias 'Mr. D', Demiurge offered to help locate their missing ally in exchange for signing a contract that burst into flame upon completion. He worked with Galaxea Elsinor for eight days to forge a tuning fork attuned to the Plane of Fire and provided (somewhat imprecise) teleportation services across Kamuin."
+      },
+      {
+        "title": "The Collector's Iron Jar & The Greymoore Gang",
+        "text": "Decades later, Demiurge struck a deal with Kazbiel Daetoris and the Greymoore Gang to retrieve a prized Iron Jar from the extraplanar hermit known as The Collector—requiring the party to survive an arena gauntlet against gelatinous cubes, a frost giant, a Nightwalker, and a Pit Fiend. In return, Demiurge honored his agreement by supplying Zephyr Cy with the teleportation circle sigil to Shelthalas."
+      }
+    ]
+  },
+  {
+    "slug": "razorjaw",
+    "name": "Razorjaw",
+    "shortName": "Razorjaw",
+    "aliases": [
+      "Razorjaw"
+    ],
+    "epithet": "Ancient Bronze Dragon of Notton",
+    "titles": [
+      "Ancient Bronze Dragon",
+      "Honorary Guardian of Notton"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Dragon",
+    "race": "Dragon (Ancient Bronze)",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Ally & Protector of Notton",
+    "home": [
+      {
+        "label": "Notton (Ebrea)",
+        "href": "ebrea.html#section-notton"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Notton Adventure",
+        "href": "notton_adventure_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Razorjaw is a proud, lightning-breathing Ancient Bronze Dragon missing his left horn who initially menaced Notton during the 1152 PC time loop after being drugged and deceived by Kaylen Yoblanna—before becoming an ally, granting Wyman the title of Thunder-Caller, and earning platinum replacement horns and a statue beside Notton's heroes.",
+    "backstory": [
+      "Generations before the Notton time loop, the town's Trio of Heroes—Syvliff the Wise, Argo the Brave, and Dervin—drove a young bronze dragon named Razorjaw out of his cave to establish the Grinding Guild and the town of Notton.",
+      "In 1152 PC, the Dark Elf sorceress Kaylen Yoblanna drugged Razorjaw, stole his left horn, and tricked the furious dragon into blaming the townsfolk of Notton—ensuring he would rain lightning upon the village each iteration of the festival day."
+    ],
+    "notableEvents": [
+      {
+        "title": "Slain Twice, Then Won Over by Song",
+        "text": "Across earlier time-loop iterations, Razorjaw killed Hal Darunia and Wyman in one loop and was slain by Hal—and again as a zombie dragon by Wyman—in another. In a later iteration, awakened innkeeper Runa sang a sailing ballad to Razorjaw and Belinda composed an ode in his honor, convincing the dragon to stand down. Wyman withstood Razorjaw's full lightning breath to earn the title of Thunder-Caller, and the trio brokered a deal for his remaining horn to power their escape from the loop."
+      },
+      {
+        "title": "Platinum Horns & Legacy in Notton",
+        "text": "After the Chronohedron was neutralized and Notton returned to Athendria, Razorjaw received two pure platinum replacement horns magically bonded to his skull and a gem-studded statue beside Notton's heroes, receiving annual offerings and visits from admiring townsfolk—and spending time with Wyman before Wyman set off to travel the world."
+      }
+    ]
   }
 ]
