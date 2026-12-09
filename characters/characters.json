@@ -1520,5 +1520,33 @@
         "text": "After the Chronohedron was neutralized and Notton returned to Athendria, Razorjaw received two pure platinum replacement horns magically bonded to his skull and a gem-studded statue beside Notton's heroes, receiving annual offerings and visits from admiring townsfolk—and spending time with Wyman before Wyman set off to travel the world."
       }
     ]
+  },
+  {
+    "slug": "yoltec",
+    "name": "Yoltec the Devourer",
+    "shortName": "Yoltec",
+    "aliases": [
+      "Yoltec the Devourer",
+      "Yoltec"
+    ],
+    "epithet": "The Devourer",
+    "titles": [
+      "The Devourer"
+    ],
+    "archetype": "Villain",
+    "creatureType": "Monstrosity",
+    "race": "Ancient Monstrosity",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Draconic / Monstrous Threat",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Yoltec the Devourer is a terrifying villainous entity of Athendria.",
+    "backstory": [
+      "Yoltec the Devourer is a dreaded foe known across Athendria's mythic lore."
+    ],
+    "notableEvents": []
   }
 ]

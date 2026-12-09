@@ -345,5 +345,192 @@
     "description": [
       "The Living Chains of Kovek are an arcane relic forged to bind, lash, and restrain foes with eerie semi-sentient precision."
     ]
+  },
+  {
+    "slug": "aspiration-and-dominion",
+    "name": "Aspiration and Dominion",
+    "aliases": [
+      "Aspiration and Dominion"
+    ],
+    "itemType": "Weapon (Paired Relics)",
+    "rarity": "Legendary",
+    "attunement": "Required",
+    "wielders": [],
+    "campaigns": [],
+    "artwork": [],
+    "summary": "Aspiration and Dominion is a legendary weapon (paired relics) of Athendria.",
+    "description": [
+      "Aspiration and Dominion is a notable magical relic from the realm of Athendria."
+    ]
+  },
+  {
+    "slug": "astromancy-archive",
+    "name": "Astromancy Archive",
+    "aliases": [
+      "Astromancy Archive"
+    ],
+    "itemType": "Wondrous Item (Tome / Archive)",
+    "rarity": "Very Rare",
+    "attunement": "Required",
+    "wielders": [],
+    "campaigns": [],
+    "artwork": [],
+    "summary": "Astromancy Archive is a very rare wondrous item (tome / archive) of Athendria.",
+    "description": [
+      "Astromancy Archive is a notable magical relic from the realm of Athendria."
+    ]
+  },
+  {
+    "slug": "blade-of-tharkos",
+    "name": "Blade of Tharkos",
+    "aliases": [
+      "Blade of Tharkos"
+    ],
+    "itemType": "Weapon (Sword)",
+    "rarity": "Legendary",
+    "attunement": "Required",
+    "wielders": [],
+    "campaigns": [],
+    "artwork": [],
+    "summary": "Blade of Tharkos is a legendary weapon (sword) of Athendria.",
+    "description": [
+      "Blade of Tharkos is a notable magical relic from the realm of Athendria."
+    ]
+  },
+  {
+    "slug": "cowl-of-the-winds",
+    "name": "Cowl of the Winds",
+    "aliases": [
+      "Cowl of the Winds"
+    ],
+    "itemType": "Wondrous Item (Hood / Cloak)",
+    "rarity": "Very Rare",
+    "attunement": "Required",
+    "wielders": [],
+    "campaigns": [],
+    "artwork": [],
+    "summary": "Cowl of the Winds is a very rare wondrous item (hood / cloak) of Athendria.",
+    "description": [
+      "Cowl of the Winds is a notable magical relic from the realm of Athendria."
+    ]
+  },
+  {
+    "slug": "dark-feather",
+    "name": "Dark Feather",
+    "aliases": [
+      "Dark Feather"
+    ],
+    "itemType": "Wondrous Item (Relic)",
+    "rarity": "Very Rare",
+    "attunement": "Required",
+    "wielders": [],
+    "campaigns": [],
+    "artwork": [],
+    "summary": "Dark Feather is a very rare wondrous item (relic) of Athendria.",
+    "description": [
+      "Dark Feather is a notable magical relic from the realm of Athendria."
+    ]
+  },
+  {
+    "slug": "fatesworn-dragonbone-bow",
+    "name": "Fatesworn Dragonbone Bow",
+    "aliases": [
+      "Fatesworn Dragonbone Bow"
+    ],
+    "itemType": "Weapon (Longbow)",
+    "rarity": "Legendary",
+    "attunement": "Required",
+    "wielders": [],
+    "campaigns": [],
+    "artwork": [],
+    "summary": "Fatesworn Dragonbone Bow is a legendary weapon (longbow) of Athendria.",
+    "description": [
+      "Fatesworn Dragonbone Bow is a notable magical relic from the realm of Athendria."
+    ]
+  },
+  {
+    "slug": "helm-of-hieroneus",
+    "name": "Helm of Hieroneous",
+    "aliases": [
+      "Helm of Hieroneous"
+    ],
+    "itemType": "Wondrous Item (Helm)",
+    "rarity": "Legendary",
+    "attunement": "Required",
+    "wielders": [],
+    "campaigns": [],
+    "artwork": [],
+    "summary": "Helm of Hieroneous is a legendary wondrous item (helm) of Athendria.",
+    "description": [
+      "Helm of Hieroneous is a notable magical relic from the realm of Athendria."
+    ]
+  },
+  {
+    "slug": "keyblade-of-the-sorceror-magus",
+    "name": "Keyblade of the Sorceror-Magus",
+    "aliases": [
+      "Keyblade of the Sorceror-Magus"
+    ],
+    "itemType": "Weapon (Arcane Keyblade)",
+    "rarity": "Legendary",
+    "attunement": "Required",
+    "wielders": [],
+    "campaigns": [],
+    "artwork": [],
+    "summary": "Keyblade of the Sorceror-Magus is a legendary weapon (arcane keyblade) of Athendria.",
+    "description": [
+      "Keyblade of the Sorceror-Magus is a notable magical relic from the realm of Athendria."
+    ]
+  },
+  {
+    "slug": "staff-of-mycorrhizal-mimicry",
+    "name": "Staff of Mycorrhizal Mimicry",
+    "aliases": [
+      "Staff of Mycorrhizal Mimicry"
+    ],
+    "itemType": "Staff",
+    "rarity": "Very Rare",
+    "attunement": "Required",
+    "wielders": [],
+    "campaigns": [],
+    "artwork": [],
+    "summary": "Staff of Mycorrhizal Mimicry is a very rare staff of Athendria.",
+    "description": [
+      "Staff of Mycorrhizal Mimicry is a notable magical relic from the realm of Athendria."
+    ]
+  },
+  {
+    "slug": "staff-of-withering",
+    "name": "Staff of Withering",
+    "aliases": [
+      "Staff of Withering"
+    ],
+    "itemType": "Staff",
+    "rarity": "Rare",
+    "attunement": "Required",
+    "wielders": [],
+    "campaigns": [],
+    "artwork": [],
+    "summary": "Staff of Withering is a rare staff of Athendria.",
+    "description": [
+      "Staff of Withering is a notable magical relic from the realm of Athendria."
+    ]
+  },
+  {
+    "slug": "thoughts-and-prayers",
+    "name": "Thoughts and Prayers",
+    "aliases": [
+      "Thoughts and Prayers"
+    ],
+    "itemType": "Weapon / Wondrous Relic",
+    "rarity": "Very Rare",
+    "attunement": "Required",
+    "wielders": [],
+    "campaigns": [],
+    "artwork": [],
+    "summary": "Thoughts and Prayers is a very rare weapon / wondrous relic of Athendria.",
+    "description": [
+      "Thoughts and Prayers is a notable magical relic from the realm of Athendria."
+    ]
   }
 ]

@@ -32,7 +32,7 @@ GODS_DIR = OUT_DIR / "gods"
 RACES_DIR = OUT_DIR / "races"
 ITEMS_DIR = OUT_DIR / "items"
 
-IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif"}
+IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 
 # Files intentionally excluded from modification for now
 FROZEN_FILES = {"heroes_of_harmstead_summary.html"}
@@ -336,8 +336,23 @@ def render_creature_badge(creature_type: str) -> str:
 # ==========================================================================
 
 def build_section_hubs():
-    # 1. Geography Hub
-    geo_body = """
+    # 1. Geography Hub (with World & Continent Maps gallery if available)
+    world_slides = []
+    for folder_slug, label_prefix in (("world", "World Map"), ("kamuin", "Kamuin Map"), ("ebrea", "Ebrea Map"), ("ikesh", "Ikesh Map")):
+        for item in discover_grouped_images("Maps", folder_slug, [], root_prefix=""):
+            world_slides.append({"src": item["src"], "caption": f"{label_prefix} — {item['caption']}"})
+    world_atlas_html = ""
+    if world_slides:
+        world_atlas_html = f"""
+        <section class="content-card">
+          <h2>World &amp; Continent Maps</h2>
+          <div class="locale-carousel" style="max-width:100%;">
+            {render_carousel(world_slides, "Athendria World Atlas")}
+          </div>
+        </section>
+        """
+
+    geo_body = f"""
       <section class="page-hero">
         <div class="page-kicker">Atlas of Athendria</div>
         <h1>Geography &amp; Continents</h1>
@@ -357,6 +372,7 @@ def build_section_hubs():
           <p>Dreary southern seas, the Reznor Dominion of Kellanora, Drakkengrad, Graymoore, and the Olmothian Deepwoods.</p>
         </a>
       </section>
+      {world_atlas_html}
     """
     (OUT_DIR / "geography.html").write_text(
         render_page("geography.html", "Geography", geo_body, [], no_sidebar=True),
@@ -1148,6 +1164,106 @@ def build_magic_items_section() -> list:
 # Cross-Page Navigation Sync, Auto-Linking, and Search Index
 # ==========================================================================
 
+LOCALE_SLUG_OVERRIDES = {
+    "tropics": "tropics-of-arabangan",
+    "isle-of-mists": "nangshi-monastery",
+    "iouns-oasis": "iowanas-oasis",
+    "blackstone": "blackstone-obelisk",
+    "highdrift": "highdrift-herd",
+    "godsgate": "godsgate-caldera",
+    "teyaco": "teyaco-mire",
+    "alder-conclave": "great-alder",
+    "burstpot": "burstpot-valley",
+    "ruins-of-thamdural": "ruins-of-thaumdural",
+    "stillwood": "stillwood-arboretum",
+    "the-basalt-sprawl": "basalt-sprawl",
+    "the-balmere-plateau": "balmere-plateau",
+    "the-rushing-channel": "rushing-channel",
+    "the-citadel-of-1000-pearls": "citadel-of-1000-pearls",
+}
+
+
+def sync_locale_and_faction_galleries():
+    """
+    Wire local Images/Locales/<slug>/ + Images/Maps/<slug>/ carousels into
+    ebrea.html, kamuin.html, and ikesh.html, and Images/Factions/<slug>/
+    emblems into guilds_of_athendria.html.
+    """
+    updated_locales = 0
+    for fn in ("ebrea.html", "kamuin.html", "ikesh.html"):
+        p = OUT_DIR / fn
+        if not p.exists():
+            continue
+        soup = BeautifulSoup(p.read_text(encoding="utf-8", errors="replace"), "html.parser")
+        changed = False
+        for li in soup.select("li.entry-card"):
+            h2 = li.find("h2")
+            if not h2:
+                continue
+            raw_id = (h2.get("id") or "").lower()
+            base_slug = raw_id[len("section-"):] if raw_id.startswith("section-") else slugify(h2.get_text(" "))
+            folder_slug = LOCALE_SLUG_OVERRIDES.get(base_slug, base_slug)
+
+            # Try both folder_slug and normalized heading slug
+            candidates = list(dict.fromkeys([folder_slug, base_slug, slugify(h2.get_text(" ").split("(")[0])]))
+            slides = []
+            seen_src = set()
+            for cand in candidates:
+                for item in discover_grouped_images("Locales", cand, [], root_prefix=""):
+                    if item["src"] not in seen_src:
+                        slides.append({"src": item["src"], "caption": f"Vista — {item['caption']}"})
+                        seen_src.add(item["src"])
+            for cand in candidates:
+                for item in discover_grouped_images("Maps", cand, [], root_prefix=""):
+                    if item["src"] not in seen_src:
+                        slides.append({"src": item["src"], "caption": f"Map — {item['caption']}"})
+                        seen_src.add(item["src"])
+
+            if not slides:
+                continue
+
+            # Remove previous injected carousel or direct fallback <img> children under li
+            for old_c in li.find_all("div", class_="locale-carousel", recursive=False):
+                old_c.decompose()
+            for old_img in li.find_all("img", recursive=False):
+                old_img.decompose()
+
+            wrapper_html = f'<div class="locale-carousel">{render_carousel(slides, h2.get_text(" ", strip=True))}</div>'
+            h2.insert_after(BeautifulSoup(wrapper_html, "html.parser").div)
+            updated_locales += 1
+            changed = True
+
+        if changed:
+            p.write_text(str(soup), encoding="utf-8")
+
+    updated_factions = 0
+    gp = OUT_DIR / "guilds_of_athendria.html"
+    if gp.exists():
+        soup = BeautifulSoup(gp.read_text(encoding="utf-8", errors="replace"), "html.parser")
+        changed = False
+        for li in soup.select("li.entry-card"):
+            h2 = li.find("h2")
+            if not h2:
+                continue
+            raw_id = (h2.get("id") or "").lower()
+            base_slug = raw_id[len("guild-"):] if raw_id.startswith("guild-") else slugify(h2.get_text(" "))
+            slides = discover_grouped_images("Factions", base_slug, [], root_prefix="")
+            if not slides:
+                continue
+            for old_c in li.find_all("div", class_="locale-carousel", recursive=False):
+                old_c.decompose()
+            for old_img in li.find_all("img", recursive=False):
+                old_img.decompose()
+            wrapper_html = f'<div class="locale-carousel faction-emblem-carousel">{render_carousel(slides, h2.get_text(" ", strip=True))}</div>'
+            h2.insert_after(BeautifulSoup(wrapper_html, "html.parser").div)
+            updated_factions += 1
+            changed = True
+        if changed:
+            gp.write_text(str(soup), encoding="utf-8")
+
+    return updated_locales, updated_factions
+
+
 def sync_navigation_and_home():
     """Update dropdown navigation on all non-frozen root pages and streamline index.html."""
     for html_path in sorted(OUT_DIR.glob("*.html")):
@@ -1421,12 +1537,14 @@ def main():
     items = build_magic_items_section()
     ensure_artwork_folders(characters, gods, races, items)
     sync_navigation_and_home()
+    loc_count, fac_count = sync_locale_and_faction_galleries()
     linked = auto_link_character_mentions(characters)
     indexed = rebuild_search_index()
 
     print(
         f"Built {len(characters)} characters (incl. PC/NPC templates), "
         f"{len(gods)} gods, {len(races)} races, {len(items)} magic items | "
+        f"{loc_count} locale galleries, {fac_count} faction emblems | "
         f"{linked} character cross-links | {indexed} indexed search entries."
     )
 

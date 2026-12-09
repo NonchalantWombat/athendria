@@ -1476,6 +1476,25 @@ tr:last-child td {
   font-weight: 600;
 }
 
+.locale-carousel {
+  max-width: 760px;
+  margin: 14px 0 18px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.faction-emblem-carousel {
+  max-width: 340px;
+  background: var(--surface-alt);
+}
+
+.faction-emblem-carousel .carousel-slide img {
+  padding: 16px;
+  background: #ffffff;
+}
+
 /* ---------- Infobox Data Table & Stat Grid ---------- */
 
 .infobox-table {

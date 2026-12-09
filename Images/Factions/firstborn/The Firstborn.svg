@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   version="1.1"
+   id="svg2"
+   width="500"
+   height="500"
+   viewBox="0 0 500 500"
+   sodipodi:docname="The Firstborn.svg"
+   inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20)"
+   inkscape:export-filename="C:\Users\nbira\AppData\Local\FoundryVTT\Data\worlds\athendria\Logos and Factions\The Firstborn.png"
+   inkscape:export-xdpi="96"
+   inkscape:export-ydpi="96"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs6" />
+  <sodipodi:namedview
+     id="namedview4"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:pageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:zoom="1.3826923"
+     inkscape:cx="267.9555"
+     inkscape:cy="171.76634"
+     inkscape:window-width="3440"
+     inkscape:window-height="1369"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="g8" />
+  <g
+     inkscape:groupmode="layer"
+     inkscape:label="Image"
+     id="g8">
+    <path
+       style="fill:#a80000;stroke:none;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;fill-opacity:1"
+       d="m 249.1516,36.522949 85.70236,134.158551 61.47427,126.56468 -0.72322,62.19749 -42.67038,75.93881 -74.49235,33.99165 -75.21558,-2.89291 -70.87621,-51.34909 -33.991658,-78.10849 20.250348,-87.51043 39.05424,-74.49235 39.77747,-71.59944 z"
+       id="path5533" />
+    <path
+       style="fill:#ce0000;stroke-width:10;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="M 267.83033,480.36129 C 351.489,473.30161 420.71297,388.78076 406.9553,305.12272 397.07635,256.30362 371.45447,212.55999 348.11089,169.1546 317.91168,115.72189 283.75071,64.653029 248.50595,14.446426 193.68588,94.427645 140.3829,176.68567 104.15342,267.01558 c -15.791761,38.18455 -16.800234,82.57676 1.19539,120.19744 25.59678,58.10011 87.9396,98.20378 151.82291,93.91445 3.55967,-0.14473 7.11483,-0.40042 10.65861,-0.76618 z"
+       id="path1649"
+       sodipodi:nodetypes="ssssssss" />
+    <ellipse
+       style="fill:#fffff7;fill-opacity:1;stroke:none;stroke-width:15;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;stop-color:#000000"
+       id="path7758"
+       cx="250.95967"
+       cy="336.66202"
+       rx="44.840057"
+       ry="100.1669" />
+    <path
+       id="path953"
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stop-color:#000000"
+       d="M 250.23632,207.56654 A 121.50208,121.50208 0 0 0 128.73437,329.06849 121.50208,121.50208 0 0 0 250.23632,450.57045 121.50208,121.50208 0 0 0 371.73828,329.06849 121.50208,121.50208 0 0 0 250.23632,207.56654 Z m -9.66992,35.85742 h 10 10 l 0.125,17 c 0.0691,9.35001 0.21313,18.08039 0.32032,19.40039 0.10719,1.32 0.23251,5.63962 0.27929,9.59961 l 0.0859,7.19922 14.38281,14.91797 14.38086,14.91797 -11.24804,30.2832 c -6.18677,16.65516 -14.87778,40.09203 -19.31446,52.08203 -4.43669,11.99 -8.28284,21.79883 -8.54492,21.79883 -0.26207,0 -1.2648,-2.06961 -2.23047,-4.59961 -4.07004,-10.66335 -12.54741,-33.03587 -19.01953,-50.19922 -3.81615,-10.12 -9.43171,-24.96711 -12.47852,-32.99218 -3.04681,-8.02509 -5.534,-14.8643 -5.52734,-15.19922 0.006,-0.33492 6.47813,-7.62899 14.38086,-16.20899 l 14.36914,-15.59961 0.0195,-26.20117 z" />
+  </g>
+</svg>
