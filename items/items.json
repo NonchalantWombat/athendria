@@ -283,7 +283,8 @@
         "Protective Beat Aura (30 ft radius): While carried and played, all allies within 30 ft are immune to Havoc Haze and gain a +2 bonus to all saving throws (does not apply to the wielder).",
         "Latent Resonance: Each time a spell is cast by playing a beat on the Tabor, it resonates with ancient Ascendant energy."
       ]
-    }
+    },
+    "imageFolder": "tabor-of-rhu-darok"
   },
   {
     "slug": "atlas-of-endless-horizons",

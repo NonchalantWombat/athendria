@@ -1900,5 +1900,1190 @@
       "Yoltec the Devourer is a dreaded foe known across Athendria's mythic lore."
     ],
     "notableEvents": []
+  },
+  {
+    "slug": "lucian-valerius",
+    "name": "Archbishop Lucian Valerius",
+    "shortName": "Lucian Valerius",
+    "aliases": [
+      "Archbishop Lucian Valerius",
+      "Lucian Valerius"
+    ],
+    "epithet": "High Cleric & Archbishop",
+    "titles": [
+      "Archbishop"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Ecclesiastical Hierarchy",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Archbishop Lucian Valerius is a prominent ecclesiastical figure within the religious orders of Athendria.",
+    "backstory": [
+      "Archbishop Lucian Valerius serves as a high-ranking religious leader in Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "stroboghast",
+    "name": "Archmage Stroboghast",
+    "shortName": "Stroboghast",
+    "aliases": [
+      "Archmage Stroboghast",
+      "Stroboghast"
+    ],
+    "epithet": "Archmage of Cultivation",
+    "titles": [
+      "Archmage of Cultivation",
+      "The Goat"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "United Magipalities (Calcimony)",
+    "home": [
+      {
+        "label": "Calcimony / United Magipalities (Ikesh)",
+        "href": "ikesh.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Archmage Stroboghast—known as the Archmage of Cultivation (and affectionately 'the Goat')—is a leading archmage of Calcimony in the United Magipalities.",
+    "backstory": [
+      "Residing in Calcimony, Stroboghast mentors mages such as Mistress Ebony and met virtually with the Greymoore Gang alongside Drakelord Djimon in the Crimson Keep."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "typhon",
+    "name": "Archmage Typhon",
+    "shortName": "Typhon",
+    "aliases": [
+      "Archmage Typhon",
+      "Typhon"
+    ],
+    "epithet": "Hobgoblin Archmage of Lysanor",
+    "titles": [
+      "Archmage of Lysanor"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Hobgoblin",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "United Magipalities (Lysanor)",
+    "home": [
+      {
+        "label": "Lysanor (Ikesh)",
+        "href": "ikesh.html#section-Lysanor"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Archmage Typhon is a brilliant hobgoblin wizard from Lysanor, former schoolmate of Zephyr Cy, and co-leader with Galaxea Elsinor of the expedition to pierce the Ceaseless Squall.",
+    "backstory": [
+      "An old academy classmate of Zephyr Cy from Lysanor, Typhon crossed paths with the Greymoore Gang in Arkalon while visiting family and later led a joint research expedition with Galaxea Elsinor to investigate the Ceaseless Squall over the Twilight Archipelago."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "vexyll",
+    "name": "Archmage Vexyll",
+    "shortName": "Vexyll",
+    "aliases": [
+      "Archmage Vexyll",
+      "Vexyll"
+    ],
+    "epithet": "Archmage of Vexyll's Pit",
+    "titles": [
+      "Archmage of Vexyll's Pit"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Halls of Antiquity / Vexyll's Pit",
+    "home": [
+      {
+        "label": "Vexyll's Pit",
+        "href": "ikesh.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      },
+      {
+        "label": "The Notton Adventure",
+        "href": "notton_adventure_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Archmage Vexyll is the enigmatic archmage associated with Vexyll's Pit and the Halls of Antiquity who later pointed Wyman toward the legendary druid Kevin.",
+    "backstory": [
+      "Ruler and namesake of Vexyll's Pit—home to the Halls of Antiquity employing archaeologist Kelly Seekerton—Archmage Vexyll later directed Wyman after the Notton time loop to a humble shed where he could study the secrets of the universe under Kevin."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "atlacoya",
+    "name": "Atlacoya",
+    "shortName": "Atlacoya",
+    "aliases": [
+      "Atlacoya"
+    ],
+    "epithet": "Notable Figure of Athendria",
+    "titles": [],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Atlacoya is a notable character from the lore of Athendria.",
+    "backstory": [
+      "Atlacoya is a figure of note within the world of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "bspf",
+    "name": "BSPF",
+    "shortName": "BSPF",
+    "aliases": [
+      "BSPF"
+    ],
+    "epithet": "Necromancer-Healer of the Refugee Camp",
+    "titles": [
+      "Bloodrinker"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Bladewitches & Refugee Aid",
+    "home": [
+      {
+        "label": "Ikesh",
+        "href": "ikesh.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "BSPF is an unconventional necromancer whom the Greymoore Gang met performing healing magic alongside the Bladewitches in a refugee camp during the Festival of Warmth.",
+    "backstory": [
+      "Working alongside the Bladewitches to heal and question displaced refugees during the Festival of Warmth, BSPF crossed paths with the Greymoore Gang and supplied Ser Primus with rare alchemical ingredients."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "brightclaw",
+    "name": "Brightclaw",
+    "shortName": "Brightclaw",
+    "aliases": [
+      "Brightclaw"
+    ],
+    "epithet": "Tabaxi Monk of the Order of Brotherhood",
+    "titles": [
+      "Monk of the Order of Brotherhood"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Tabaxi",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Order of Brotherhood",
+    "home": [],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Brightclaw is a genial tabaxi monk of the Order of Brotherhood who met the Greymoore Gang on the road and shared music with Ser Primus.",
+    "backstory": [
+      "Traveling across Ikesh as a monk of the Order of Brotherhood, Brightclaw crossed paths with the Greymoore Gang and jammed with Ser Primus during a welcome respite from their travels."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "captain-athendria",
+    "name": "Captain Athendria",
+    "shortName": "Captain Athendria",
+    "aliases": [
+      "Captain Athendria"
+    ],
+    "epithet": "Champion of the Realm",
+    "titles": [
+      "Captain Athendria"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Captain Athendria is a heroic figure bearing the mantle of the realm itself.",
+    "backstory": [
+      "Captain Athendria stands as a storied champion in the lore of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "sadler-rutland",
+    "name": "Captain Sadler Rutland",
+    "shortName": "Sadler Rutland",
+    "aliases": [
+      "Captain Sadler Rutland",
+      "Sadler Rutland"
+    ],
+    "epithet": "Tiefling Ship Captain",
+    "titles": [
+      "Captain"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Tiefling",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Independent Maritime Crew",
+    "home": [],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Captain Sadler Rutland is a gruff, hairy tiefling ship captain who sailed alongside his werebear cook Wilt Brownleaf and halfling engineer Shag Wenchum.",
+    "backstory": [
+      "Commanding a vessel with a colorful crew including werebear cook Wilt Brownleaf and engineer Shag Wenchum, Captain Sadler Rutland crossed paths with the Greymoore Gang during their voyages across Ikesh."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "wyatt-bentham",
+    "name": "Captain Wyatt Bentham",
+    "shortName": "Wyatt Bentham",
+    "aliases": [
+      "Captain Wyatt Bentham",
+      "Wyatt Bentham"
+    ],
+    "epithet": "Captain of the Felicidade",
+    "titles": [
+      "Captain of the Felicidade"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Maritime Captain (Kamuin)",
+    "home": [
+      {
+        "label": "Kamuin",
+        "href": "kamuin.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Captain Wyatt Bentham is the bold captain of the ship Felicidade, who ferried the Capable Crew straight into a raging sea storm.",
+    "backstory": [
+      "Stationed near Fort Lucerno and the Glittering Gate, Captain Wyatt Bentham took the Capable Crew aboard his vessel the Felicidade to sail toward a distant thunderstorm raging between two islands."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "katchrika",
+    "name": "Deaconess Katchrika",
+    "shortName": "Katchrika",
+    "aliases": [
+      "Deaconess Katchrika",
+      "Katchrika"
+    ],
+    "epithet": "Deaconess",
+    "titles": [
+      "Deaconess"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Religious Order",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Deaconess Katchrika is a notable cleric and deaconess within the setting of Athendria.",
+    "backstory": [
+      "Deaconess Katchrika holds the office of Deaconess within her order in Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "dudley",
+    "name": "Dudley",
+    "shortName": "Dudley",
+    "aliases": [
+      "Dudley"
+    ],
+    "epithet": "Notable NPC of Athendria",
+    "titles": [],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Dudley is a notable NPC from the campaigns of Athendria.",
+    "backstory": [
+      "Dudley is an NPC encountered in the world of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "esme",
+    "name": "Esme",
+    "shortName": "Esme",
+    "aliases": [
+      "Esme"
+    ],
+    "epithet": "Reformer of the Firstborn",
+    "titles": [
+      "Leader of the Firstborn"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "The Firstborn",
+    "home": [
+      {
+        "label": "Northern Kamuin",
+        "href": "kamuin.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Heroes of Harmstead",
+        "href": "heroes_of_harmstead_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Esme is a heavily scarred warrior who, alongside Visk, reformed the Firstborn from an anti-changeling cabal into a monster-hunting guild protecting the weak.",
+    "backstory": [
+      "Encountered by the Heroes of Harmstead in a hidden cavern base, Esme later joined with Visk to transform the Firstborn from a group dedicated to wiping out Changelings into a monster-hunting guild operating on the fringes of society to defend the vulnerable."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "gowron",
+    "name": "Gowron the Eruditious",
+    "shortName": "Gowron",
+    "aliases": [
+      "Gowron the Eruditious",
+      "Gowron"
+    ],
+    "epithet": "Orcish Scholar & Protolich",
+    "titles": [
+      "The Eruditious",
+      "Protolich"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Undead",
+    "race": "Orc (Protolich)",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Arcane Research & Alder Conclave Ally",
+    "home": [
+      {
+        "label": "Kamuin",
+        "href": "kamuin.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      },
+      {
+        "label": "The Heroes of Harmstead",
+        "href": "heroes_of_harmstead_summary.html"
+      },
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Gowron the Eruditious is an eccentric orcish PhD scholar turned protolich who aided the Capable Crew with necrotic research and later helped Archdruid Spinel attempt to reinforce Atrexalon's seal beneath the Great Alder.",
+    "backstory": [
+      "First met by the Capable Crew as an enthusiastic orcish PhD student fascinated by necrotic specimens and arcane energy, Gowron traded advice for rare samples like necrotic troll hands and ooblex goo.",
+      "Over the decades, Gowron became a protolich—the sole undead tolerated by Duchess Spinel—and even assisted Spinel and the Alder Conclave in attempting to reinforce Rhu'Darok's Sleep spell over the Dragon God Atrexalon."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "glavon-chentzy",
+    "name": "Inspector Glavon Chentzy",
+    "shortName": "Glavon Chentzy",
+    "aliases": [
+      "Inspector Glavon Chentzy",
+      "Glavon Chentzy"
+    ],
+    "epithet": "Inspector",
+    "titles": [
+      "Inspector"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Law Enforcement / Investigation",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Inspector Glavon Chentzy is a keen-eyed investigator operating within the cities of Athendria.",
+    "backstory": [
+      "Inspector Glavon Chentzy serves as an official investigator in Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "irvang",
+    "name": "Irvang",
+    "shortName": "Irvang",
+    "aliases": [
+      "Irvang"
+    ],
+    "epithet": "Enigmatic Figure of Athendria",
+    "titles": [],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Irvang is an enigmatic character from the world of Athendria.",
+    "backstory": [
+      "Irvang is a notable figure encountered in the lore of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "kaiju",
+    "name": "Kaiju",
+    "shortName": "Kaiju",
+    "aliases": [
+      "Kaiju"
+    ],
+    "epithet": "Half-Orc Druid of the League of Blue Steel",
+    "titles": [
+      "Member of the League of Blue Steel"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Half-Orc",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "League of Blue Steel",
+    "home": [
+      {
+        "label": "Ikesh / Underdark",
+        "href": "ikesh.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Kaiju is a wandering half-orc druid and member of the League of Blue Steel who got lost in the Underdark hunting corrupted crystalline creatures and helped the Greymoore Gang free enslaved captives.",
+    "backstory": [
+      "A druid affiliated with King Knotrick's League of Blue Steel, Kaiju became lost in the Underdark while tracking strange crystalline aberrations before joining the Greymoore Gang and Aunt Barraka to heal the wounded and aid freed slaves."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "kaleera-bekshan",
+    "name": "Kaleera Bekshan",
+    "shortName": "Kaleera Bekshan",
+    "aliases": [
+      "Kaleera Bekshan"
+    ],
+    "epithet": "Notable NPC of Athendria",
+    "titles": [],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Kaleera Bekshan is a notable figure from the campaigns of Athendria.",
+    "backstory": [
+      "Kaleera Bekshan is a character of note in the world of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "kevin",
+    "name": "Kevin",
+    "shortName": "Kevin",
+    "aliases": [
+      "Archdruid Kevin"
+    ],
+    "epithet": "Master Druid of the Humble Shed",
+    "titles": [
+      "Master Druid"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Independent Archdruid",
+    "home": [],
+    "campaigns": [
+      {
+        "label": "The Notton Adventure",
+        "href": "notton_adventure_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Kevin is one of the most powerful druids in all of Athendria, dwelling in an unassuming shed where Archmage Vexyll sent Wyman to learn the profound secrets of the universe.",
+    "backstory": [
+      "After the Notton time loop concluded and Wyman wandered the world studying how change takes root, Archmage Vexyll directed him to a humble shed to apprentice under Kevin—secretly one of the most powerful druids alive."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "xilocatle",
+    "name": "King Xilocatle",
+    "shortName": "King Xilocatle",
+    "aliases": [
+      "King Xilocatle",
+      "Xilocatle"
+    ],
+    "epithet": "Sovereign Monarch",
+    "titles": [
+      "King"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Royal Court",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "King Xilocatle is a royal sovereign within the realms of Athendria.",
+    "backstory": [
+      "King Xilocatle rules as a sovereign monarch in Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "libretto",
+    "name": "Libretto the Loquacious",
+    "shortName": "Libretto",
+    "aliases": [
+      "Libretto the Loquacious",
+      "Libretto"
+    ],
+    "epithet": "Halfling Bard & College Graduate",
+    "titles": [
+      "The Loquacious"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Halfling",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Bardic College",
+    "home": [
+      {
+        "label": "Ikesh",
+        "href": "ikesh.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Libretto the Loquacious is a charismatic halfling bard and college graduate whose lyrical skill impressed Ser Primus and led to lucrative jam sessions with the Greymoore Gang.",
+    "backstory": [
+      "A celebrated graduate of the bardic college, Libretto dazzled audiences with sharp wordplay and rhythm, bonding quickly with Ser Primus over musical craft and hosting the Greymoore Gang for dinner."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "lillith",
+    "name": "Lillith",
+    "shortName": "Lillith",
+    "aliases": [
+      "Lillith"
+    ],
+    "epithet": "Notable Figure of Athendria",
+    "titles": [],
+    "archetype": "NPC",
+    "creatureType": "Fiend",
+    "race": "Fiend / Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Lillith is a striking and mysterious figure in the lore of Athendria.",
+    "backstory": [
+      "Lillith is a notable character in the campaigns of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "velcatrex",
+    "name": "Lord Velcatrex",
+    "shortName": "Lord Velcatrex",
+    "aliases": [
+      "Lord Velcatrex",
+      "Velcatrex"
+    ],
+    "epithet": "Dark Lord",
+    "titles": [
+      "Lord"
+    ],
+    "archetype": "Villain",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Antagonist",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Lord Velcatrex is a formidable lord and adversary within the world of Athendria.",
+    "backstory": [
+      "Lord Velcatrex is a feared villainous figure in the lore of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "mr-nibbles",
+    "name": "Mr. Nibbles",
+    "shortName": "Mr. Nibbles",
+    "aliases": [
+      "Mr. Nibbles",
+      "Mr Nibbles"
+    ],
+    "epithet": "The Enigmatic Cat ('Mr. N')",
+    "titles": [
+      "Mr. N"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Beast",
+    "race": "Cat (Awakened / Magical)",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Independent",
+    "home": [
+      {
+        "label": "Ikesh",
+        "href": "ikesh.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Mr. Nibbles—initially believed by the Greymoore Gang to be an invisible contact named 'Mr. N'—is in fact the enigmatic cat sitting calmly on the table.",
+    "backstory": [
+      "When Dhamiria Goldfeather and Ser Primus pressed the mysterious 'Mr. N' about why he was invisible and so secretive, they realized the voice belonged to the cat sitting right on the table in front of them."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "noonwolf",
+    "name": "Noonwolf",
+    "shortName": "Noonwolf",
+    "aliases": [
+      "Noonwolf"
+    ],
+    "epithet": "Agent of the Noonwolves",
+    "titles": [
+      "Noonwolf"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid / Lycanthrope",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "The Noonwolves",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Noonwolf is a notable figure tied to the mysterious Noonwolves faction of Athendria.",
+    "backstory": [
+      "Noonwolf represents the enigmatic Noonwolves organization within Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "octavian",
+    "name": "Octavian",
+    "shortName": "Octavian",
+    "aliases": [
+      "Octavian"
+    ],
+    "epithet": "Notable NPC of Athendria",
+    "titles": [],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Octavian is a notable character from the campaigns of Athendria.",
+    "backstory": [
+      "Octavian is a figure of note within the world of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "old-silverhands",
+    "name": "Old Silverhands",
+    "shortName": "Old Silverhands",
+    "aliases": [
+      "Old Silverhands"
+    ],
+    "epithet": "Ancient Silver Dragon & Dwarven Wanderer",
+    "titles": [
+      "Brother of Byvorus",
+      "The Legendary Dwarf Wanderer"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Dragon",
+    "race": "Dragon (Ancient Silver)",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Protector of Southwestern Ikesh",
+    "home": [
+      {
+        "label": "Southwestern Ikesh",
+        "href": "ikesh.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Old Silverhands is a revered ancient silver dragon who walks Ikesh in the guise of a white-haired dwarf—the estranged brother of Byvorus the Gale-Eater who was later found frozen in crystal near the Great Alder.",
+    "backstory": [
+      "Once inseparable from his blue dragon brother Byvorus, Old Silverhands fled in despair when Byvorus murdered one of two reclusive Storm Giant sisters on the Twilight Archipelago, leaving Byvorus imprisoned in the Ceaseless Squall.",
+      "Revered by the silverfaced dwarves of Ikesh as a wandering legend, Old Silverhands later attempted to confront the crystalline Darkness of the Olmothian Deepwoods and was frozen in crystal at the Great Alder until Ser Primus and Zephyr Cy shattered the corruption."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "archibald",
+    "name": "Professor Archibald",
+    "shortName": "Professor Archibald",
+    "aliases": [
+      "Professor Archibald"
+    ],
+    "epithet": "Scholar & Professor",
+    "titles": [
+      "Professor"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Academic Institution",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Professor Archibald is a distinguished scholar and researcher of Athendria.",
+    "backstory": [
+      "Professor Archibald serves as an academic authority in the realms of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "renchax",
+    "name": "Renchax",
+    "shortName": "Renchax",
+    "aliases": [
+      "Renchax"
+    ],
+    "epithet": "Tabaxi Archdruid",
+    "titles": [
+      "Archdruid"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Tabaxi",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Druidic Circle (Kamuin)",
+    "home": [
+      {
+        "label": "Kamuin",
+        "href": "kamuin.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Renchax is a benevolent female tabaxi archdruid who aided a dragonborn family along the river and guided the Capable Crew through a hidden woodland pond portal into the Feywild.",
+    "backstory": [
+      "Encountered by the Capable Crew while assisting a dragonborn family near the river, Renchax shifted into the form of a deer to lead the party deep into the forest and through a still woodland pool that opened into the Feywild."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "shadequeen",
+    "name": "The Shade Queen",
+    "shortName": "The Shade Queen",
+    "aliases": [
+      "The Shade Queen",
+      "Shade Queen",
+      "Shadequeen"
+    ],
+    "epithet": "Sovereign Ruler of the Reznor Dominion",
+    "titles": [
+      "Shade Queen of the Reznor Dominion"
+    ],
+    "archetype": "Villain",
+    "creatureType": "Humanoid",
+    "race": "Dark Elf (Drow)",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "The Reznor Dominion",
+    "home": [
+      {
+        "label": "Shelthalas (Ikesh)",
+        "href": "ikesh.html#section-Shelthalas"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "The Shade Queen is the formidable drow sovereign of the expansionist Reznor Dominion in Shelthalas, whose ambitions sparked conflict with the Uryon Confederation and to whom Kazbiel's brother Yumenar surrendered Indra Daetoris.",
+    "backstory": [
+      "Ruling the Reznor Dominion from the shadowed towers of Shelthalas, the Shade Queen's expansionist policies fueled tensions and open conflict with the Uryon Confederation across Ikesh.",
+      "Following the defense of Nyumbani, the Greymoore Gang teleported Kazbiel's siblings and a beheaded draegloth directly to Shelthalas so Yumenar could turn Indra Daetoris over to the Shade Queen's judgment."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "silvermane",
+    "name": "Silvermane",
+    "shortName": "Silvermane",
+    "aliases": [
+      "Silvermane"
+    ],
+    "epithet": "Notable Figure of Athendria",
+    "titles": [],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Silvermane is a notable character from the lore of Athendria.",
+    "backstory": [
+      "Silvermane is a figure of note within the world of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "skreth",
+    "name": "Skreth the Sandpiercer",
+    "shortName": "Skreth",
+    "aliases": [
+      "Skreth the Sandpiercer",
+      "Skreth"
+    ],
+    "epithet": "The Sandpiercer",
+    "titles": [
+      "The Sandpiercer"
+    ],
+    "archetype": "Villain",
+    "creatureType": "Monstrosity",
+    "race": "Monstrosity / Desert Predator",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Desert Regions",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Skreth the Sandpiercer is a dreaded desert adversary known across the arid wastes of Athendria.",
+    "backstory": [
+      "Skreth the Sandpiercer is a fearsome desert threat in the lore of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "soliana-dragonslayer",
+    "name": "Soliana Dragonslayer",
+    "shortName": "Soliana",
+    "aliases": [
+      "Soliana Dragonslayer",
+      "Soliana"
+    ],
+    "epithet": "Operative of the Order of the Grasping Fist",
+    "titles": [
+      "Dragonslayer",
+      "Operative of the Grasp"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Order of the Grasping Fist",
+    "home": [
+      {
+        "label": "Avaricity / Ikesh",
+        "href": "kamuin.html#section-avaricity"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Soliana Dragonslayer is an imposing operative of Duke Janos's Order of the Grasping Fist who partnered with Otis to track fugitives across Ikesh.",
+    "backstory": [
+      "Approaching the Greymoore Gang alongside her partner Otis on behalf of the Order of the Grasping Fist, Soliana tasked them with watching for a wanted fugitive—though the party cheekily turned the bounty in to the Choice Cuts Corporation instead and slipped past Soliana's inspections."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "the-collector",
+    "name": "The Collector",
+    "shortName": "The Collector",
+    "aliases": [
+      "The Collector"
+    ],
+    "epithet": "Extraplanar Dao & Jar-Keeper",
+    "titles": [
+      "The Collector"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Elemental",
+    "race": "Dao (Genie)",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Independent Extraplanar Hermit",
+    "home": [
+      {
+        "label": "Extraplanar Lava Wastes",
+        "href": "index.html#the-multiverse"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "The Collector is a powerful Dao hermit who traps terrifying monsters inside enchanted iron jars and forced the Greymoore Gang to survive a three-wave arena gauntlet to earn one for Demiurge.",
+    "backstory": [
+      "Living atop a hill surrounded by lava pits, The Collector hoards captured creatures inside magical jars—including gelatinous cubes, frost giants, a Nightwalker, and a Pit Fiend.",
+      "Porkchop once stole an artifact from him in the past, and decades later the Greymoore Gang had to defeat all three waves of his arena gauntlet before an impressed Collector handed over an Iron Jar to fulfill their contract with Demiurge."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "uryon-the-first",
+    "name": "Uryon the First",
+    "shortName": "Uryon the First",
+    "aliases": [
+      "Uryon the First"
+    ],
+    "epithet": "Progenitor of the Uryons",
+    "titles": [
+      "The First Uryon"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Construct",
+    "race": "Uryon (Warforged)",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Uryon Confederation",
+    "home": [
+      {
+        "label": "New Uryopolis (Ikesh)",
+        "href": "ikesh.html#section-New-Uryopolis"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      },
+      {
+        "label": "The Notton Adventure",
+        "href": "notton_adventure_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Uryon the First is the legendary progenitor and namesake of the Uryon (Warforged) people and the Uryon Confederation.",
+    "backstory": [
+      "Honored as the first awakened construct of the Uryon lineage, Uryon the First stands at the origin of the Uryon Confederation's civilization in New Uryopolis and beyond."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "vivian",
+    "name": "Vivian",
+    "shortName": "Vivian",
+    "aliases": [
+      "Vivian"
+    ],
+    "epithet": "Herald of Her Master • Destroyer of Seabend",
+    "titles": [
+      "Herald of the Master"
+    ],
+    "archetype": "Villain",
+    "creatureType": "Humanoid",
+    "race": "Human",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Servant of the Master",
+    "home": [
+      {
+        "label": "Seabend (Ikesh — origin)",
+        "href": "ikesh.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Vivian is the tragic, rage-fueled young woman from the Prologue of The Greymoore Gang who grew up abused in a Seabend orphanage before falling under the sway of a monstrous 'Master' and unleashing him upon the Magistrate and citizens of Seabend.",
+    "backstory": [
+      "Raised in poverty and abuse under a cruel Matron Mother in a Seabend orphanage—and mocked for the mottled patches growing on her skin—Vivian wandered the northern Midlands nursing a coiled, quiet rage until her mysterious Master found her cleaning an empty tavern and sharpened her hatred into a dark vision.",
+      "On the 2nd of Isoldre, 1127 PC, Vivian marched back into Seabend's Magistrate house demanding fealty to her Master; when the Magistrate laughed and called the guards, Vivian closed her eyes and counted 453 heartbeats while her Master unfolded himself across the hall and silenced the entire city."
+    ],
+    "notableEvents": []
   }
 ]
