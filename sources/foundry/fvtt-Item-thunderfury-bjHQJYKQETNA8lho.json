@@ -1,0 +1,391 @@
+{
+  "name": "Thunderfury",
+  "type": "weapon",
+  "effects": [],
+  "system": {
+    "activities": {
+      "attackThunderfur": {
+        "type": "attack",
+        "_id": "attackThunderfur",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "special": "",
+          "override": true,
+          "concentration": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "recovery": [],
+          "spent": 0
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": true,
+          "critical": {
+            "bonus": ""
+          }
+        },
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      },
+      "attackRestAtWhDr": {
+        "name": "Restricted Attack: While drawn",
+        "type": "attack",
+        "_id": "attackRestAtWhDr",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "While drawn",
+          "value": ""
+        },
+        "duration": {
+          "value": "1",
+          "units": "minute",
+          "special": "",
+          "override": true,
+          "concentration": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "recovery": [],
+          "spent": 0
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "parts": [
+            {
+              "number": 1,
+              "denomination": 8,
+              "bonus": "",
+              "types": [
+                "lightning"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ],
+          "includeBase": false,
+          "critical": {
+            "bonus": ""
+          }
+        },
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "max": "2",
+      "recovery": [
+        {
+          "period": "dawn",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ],
+      "spent": 0
+    },
+    "description": {
+      "value": "<div class=\"ddb\">\n<div class=\"item-attunement\"><i>(Requires attunement by a Have the Blessing of Kord)</i></div><p>You have a +3 bonus to attack and damage rolls made with this magic weapon. It has a reach of 10 feet.</p>\n<p>The lightning crackling around this blade sheds bright light in a 20-foot radius and dim light for an additional 20 feet when the sword is drawn. You may use a bonus action to electrify the sword. While the sword is electrified, it deals an extra  [[/damage 1d8 type=lightning average=true]] damage to any target it hits.</p>\n<p>You may use a charge to cast <em>&amp;Reference[thunder]{Thunder} Step</em> as an action at will.</p>\n<p><strong>Razor Sharp:</strong> You can spend 1 minute sharpening this weapon. When you hit a creature for the first time after sharpening it, the weapon deals its maximum &amp;Reference[piercing]{piercing} or &amp;Reference[slashing]{slashing} damage to the target.</p>\n</div>",
+      "chat": ""
+    },
+    "identifier": "thunderfury",
+    "source": {
+      "page": "",
+      "license": "",
+      "custom": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 20,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "armor": {
+      "value": null
+    },
+    "cover": null,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "martialM",
+      "baseItem": "greatsword"
+    },
+    "ammunition": {},
+    "damage": {
+      "base": {
+        "number": 2,
+        "denomination": 6,
+        "bonus": "",
+        "types": [
+          "slashing"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        },
+        "modifiers": []
+      }
+    },
+    "magicalBonus": "3",
+    "mastery": "graze",
+    "properties": [
+      "hvy",
+      "two",
+      "mgc"
+    ],
+    "proficient": 1,
+    "range": {
+      "value": null,
+      "long": 0,
+      "units": "ft",
+      "reach": null
+    },
+    "rarities": [
+      "legendary"
+    ],
+    "crew": {
+      "value": []
+    },
+    "attuned": false,
+    "equipped": false
+  },
+  "flags": {
+    "ddbimporter": {
+      "originalName": "Thunderfury",
+      "version": "6.0.47",
+      "dndbeyond": {
+        "type": "Greatsword",
+        "avatarUrl": "https://www.dndbeyond.com/avatars/42438/870/638541765118879294.png",
+        "largeAvatarUrl": "https://www.dndbeyond.com/avatars/42438/871/638541765121289293.png",
+        "filterType": "Weapon",
+        "isConsumable": false,
+        "isContainer": false,
+        "isCustomItem": false,
+        "homebrew": true,
+        "isMonkWeapon": false,
+        "isPack": false,
+        "levelInfusionGranted": null,
+        "tags": [
+          "Damage",
+          "Combat"
+        ],
+        "sources": [],
+        "damage": {
+          "parts": []
+        },
+        "classFeatures": [],
+        "ability": "str",
+        "pictureUrl": "ddb-images/other/item-thunderfury.png"
+      },
+      "is2014": false,
+      "is2024": true,
+      "legacy": false,
+      "id": 1286004202,
+      "entityTypeId": 1439493548,
+      "containerEntityId": 113975537,
+      "containerEntityTypeId": 1581111423,
+      "definitionEntityTypeId": 112130694,
+      "definitionId": 880190,
+      "importId": "07PyYhpFKOI8EOpT",
+      "keepIcon": true
+    },
+    "infusions": {
+      "maps": [],
+      "applied": [],
+      "infused": false
+    },
+    "dnd5e": {
+      "last": {
+        "attackThunderfur": {
+          "attackMode": "twoHanded",
+          "damageType": {
+            "0": "slashing"
+          }
+        }
+      }
+    }
+  },
+  "img": "ddb-images/other/item-thunderfury.png",
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796905291330,
+    "modifiedTime": 1796905291337,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "Item.bjHQJYKQETNA8lho",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  }
+}

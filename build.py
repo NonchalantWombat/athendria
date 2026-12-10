@@ -477,7 +477,7 @@ def build_character_subpage(char: dict, output_filename: str = None):
     affiliation = char.get("affiliation", "")
     homes = char.get("home", [])
     campaigns = char.get("campaigns", [])
-    abilities = (char.get("abilities") or {}) if is_pc else {}
+    abilities = char.get("abilities") or {}
     notable_items = char.get("notableItems") or []
     profile = char.get("profile") or {}
     stats = (char.get("stats") or {}) if is_pc else {}
@@ -528,7 +528,7 @@ def build_character_subpage(char: dict, output_filename: str = None):
 
     # Snug Ability Scores strip placed right below the carousel and above Archetype
     ability_html = ""
-    if is_pc and abilities:
+    if abilities:
         ab_boxes = []
         for ab in ("STR", "DEX", "CON", "INT", "WIS", "CHA"):
             if ab in abilities and abilities[ab] is not None:

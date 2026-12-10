@@ -496,7 +496,7 @@
       "Founder of the Way of the Grasping Fist"
     ],
     "race": "Half-Elf",
-    "classBuild": "Monk / Warlock (Level 20)",
+    "classBuild": "Monk 14 (Way of Shadow) / Warlock 6 (The Fiend)",
     "deity": "Patron: Racknar (and ally to the Temple of Selune)",
     "affiliation": "The Capable Crew, Order of the Grasping Fist (The Grasp)",
     "home": [
@@ -523,7 +523,8 @@
       "Final Level": "Level 20",
       "Party Kill Count": "1,356 monsters slain (Capable Crew)",
       "Highest CR Slain": "Zeano (CR 27), Syvleth (CR 25), Hemdorak (CR 24)",
-      "Signature Gear": "Dragonsbane, Wide-Brimmed Hat & Red-and-Gold Vesture"
+      "Signature Gear": "Dragonsbane, Wide-Brimmed Hat & Red-and-Gold Vesture",
+      "Hit Points": "123 HP"
     },
     "artwork": [
       {
@@ -559,7 +560,35 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Charlatan",
+    "alignment": "True Neutral",
+    "abilities": {
+      "STR": 6,
+      "DEX": 22,
+      "CON": 13,
+      "INT": 12,
+      "WIS": 14,
+      "CHA": 14
+    },
+    "notableItems": [
+      {
+        "name": "Dragonsbane",
+        "href": "items/dragonsbane.html"
+      },
+      {
+        "name": "Biocularis Dissentis (Twin Staves of Aspiration and Dominion)",
+        "href": "items/aspiration-and-dominion.html"
+      },
+      {
+        "name": "Thoughts and Prayers",
+        "href": "items/thoughts-and-prayers.html"
+      },
+      "Belt of Stone Giant Strength",
+      "Ring of Fire Elemental Command",
+      "Studded Leather +2",
+      "Cloak of Protection"
+    ]
   },
   {
     "slug": "spinel",
@@ -575,6 +604,7 @@
     ],
     "epithet": "Earth Genasi Druid/Cleric • Arbiter of Balance",
     "titles": [
+      "The Crystal Bullwark",
       "Knight of the Realm",
       "Duchess Spinel the Compassionate and Wise",
       "Lady Spinel, Arbiter of Balance",
@@ -582,7 +612,7 @@
       "Champion of the Earthmother"
     ],
     "race": "Earth Genasi",
-    "classBuild": "Druid / Cleric (Level 20)",
+    "classBuild": "Druid 18 (Circle of the Land — Mountain) / Cleric 2 (Arcana Domain)",
     "deity": "Raina / Melora (The Earthmother)",
     "affiliation": "The Capable Crew, The Alder Conclave",
     "home": [
@@ -613,7 +643,8 @@
       "Final Level": "Level 20",
       "Party Kill Count": "1,356 monsters slain (Capable Crew)",
       "Highest CR Slain": "Zeano (CR 27), The Kraken (CR 23)",
-      "Signature Gear": "The Vermillion Staff (awakened by Raina)"
+      "Signature Gear": "The Vermillion Staff (awakened by Raina)",
+      "Hit Points": "183 HP"
     },
     "artwork": [
       {
@@ -645,7 +676,29 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Outlander",
+    "alignment": "True Neutral",
+    "abilities": {
+      "STR": 12,
+      "DEX": 13,
+      "CON": 18,
+      "INT": 10,
+      "WIS": 20,
+      "CHA": 10
+    },
+    "notableItems": [
+      {
+        "name": "Vermillion, Nature's Wrath",
+        "href": "items/vermillion-staff.html"
+      },
+      "Robe of Stars",
+      "Scimitar of Speed",
+      "Adamantine Breastplate",
+      "Velkian Mage Garb",
+      "Shield +1",
+      "Immovable Rod"
+    ]
   },
   {
     "slug": "abdiel",
@@ -658,6 +711,7 @@
     ],
     "epithet": "Fallen Aasimar Shadow Sorcerer • Wielder of Unhallowed Necrofire",
     "titles": [
+      "The Burning Shadow",
       "Knight of the Realm",
       "Sir Abdiel Lutair",
       "Nameless",
@@ -665,7 +719,7 @@
       "Wielder of the Unhallowed Necrofire"
     ],
     "race": "Fallen Aasimar",
-    "classBuild": "Shadow Sorcerer (Level 20)",
+    "classBuild": "Sorcerer 20 (Shadow Magic)",
     "deity": "Celestial lineage (son of the Solar Azazel)",
     "affiliation": "The Capable Crew",
     "home": [
@@ -688,7 +742,8 @@
       "Final Level": "Level 20",
       "Party Kill Count": "1,356 monsters slain (Capable Crew)",
       "Highest CR Slain": "Zeano (CR 27), Syvleth (CR 25), Hemdorak (CR 24)",
-      "Signature Gear": "Featureless Porcelain Mask, Shadow-Touched Cloak"
+      "Signature Gear": "Featureless Porcelain Mask, Shadow-Touched Cloak",
+      "Hit Points": "142 HP"
     },
     "artwork": [
       {
@@ -716,7 +771,25 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Haunted One",
+    "alignment": "True Neutral",
+    "abilities": {
+      "STR": 8,
+      "DEX": 14,
+      "CON": 16,
+      "INT": 14,
+      "WIS": 10,
+      "CHA": 24
+    },
+    "notableItems": [
+      "Staff of Fire",
+      "Staff of Charming",
+      "Ioun Stone of Mastery",
+      "Wand of the War Mage +2",
+      "Broom of Flying",
+      "Pearl of Power"
+    ]
   },
   {
     "slug": "knotrick",
@@ -733,6 +806,7 @@
     ],
     "epithet": "Orc Barbarian Blacksmith • First Urkian Diplomat & Founder of the League of Blue Steel",
     "titles": [
+      "Knotrick the Hammer",
       "King Knotrick the Brave",
       "Knight of the Realm",
       "Duke Notrick, the Creative and Strong",
@@ -741,7 +815,7 @@
       "First Urkian Diplomat"
     ],
     "race": "Kamui Orc",
-    "classBuild": "Barbarian / Master Blacksmith (Level 20)",
+    "classBuild": "Barbarian 20 (Path of the Zealot)",
     "deity": "Kordon / Kord (allied with the Temple of Kord)",
     "affiliation": "The Capable Crew, Sovereign City of Urk, League of Blue Steel",
     "home": [
@@ -764,7 +838,8 @@
       "Final Level": "Level 20",
       "Party Kill Count": "1,356 monsters slain (Capable Crew)",
       "Highest CR Slain": "Zeano (CR 27), Hemdorak (CR 24)",
-      "Signature Gear": "Thunderfury (forged from Red Cardium), Masterwork Smithing Tools"
+      "Signature Gear": "Thunderfury (forged from Red Cardium), Masterwork Smithing Tools",
+      "Hit Points": "305 HP"
     },
     "artwork": [
       {
@@ -792,7 +867,28 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Folk Hero",
+    "alignment": "True Neutral",
+    "abilities": {
+      "STR": 24,
+      "DEX": 14,
+      "CON": 26,
+      "INT": 10,
+      "WIS": 8,
+      "CHA": 12
+    },
+    "notableItems": [
+      {
+        "name": "Thunderfury",
+        "href": "items/thunderfury.html"
+      },
+      "Crystal Ball of Telepathy",
+      "Cloak of Protection",
+      "Helm of Comprehending Languages",
+      "Ring of Feather Falling",
+      "Wand of Magic Missiles"
+    ]
   },
   {
     "slug": "dhamiria",
@@ -1777,14 +1873,15 @@
     ],
     "epithet": "Fiendish Sorcerer & Infernal Advocate",
     "titles": [
+      "Infernal Counsel",
       "Mr. D",
       "Infernal Advocate",
       "Master of Planar Trade at Mount Strohlcairn"
     ],
     "archetype": "NPC",
     "creatureType": "Fiend",
-    "race": "Tiefling / Fiendish Sorcerer",
-    "classBuild": "",
+    "race": "Tiefling",
+    "classBuild": "Sorcerer 20 (Draconic Bloodline)",
     "deity": "",
     "affiliation": "Planar Trade & Infernal Contracts",
     "home": [
@@ -1823,6 +1920,22 @@
         "title": "The Collector's Iron Jar & The Greymoore Gang",
         "text": "Decades later, Demiurge struck a deal with Kazbiel Daetoris and the Greymoore Gang to retrieve a prized Iron Jar from the extraplanar hermit known as The Collector—requiring the party to survive an arena gauntlet against gelatinous cubes, a frost giant, a Nightwalker, and a Pit Fiend. In return, Demiurge honored his agreement by supplying Zephyr Cy with the teleportation circle sigil to Shelthalas."
       }
+    ],
+    "background": "Noble",
+    "alignment": "True Neutral",
+    "abilities": {
+      "STR": 8,
+      "DEX": 14,
+      "CON": 14,
+      "INT": 13,
+      "WIS": 10,
+      "CHA": 20
+    },
+    "notableItems": [
+      "Wand of the War Mage +3",
+      "Ring of Mind Shielding",
+      "Lifewell Tattoo",
+      "Outer Essence Shard (Evil)"
     ]
   },
   {
@@ -2151,12 +2264,13 @@
     ],
     "epithet": "Champion of the Realm",
     "titles": [
+      "Peerless Heroine",
       "Captain Athendria"
     ],
     "archetype": "NPC",
     "creatureType": "Humanoid",
-    "race": "Humanoid",
-    "classBuild": "",
+    "race": "Half-Orc",
+    "classBuild": "Fighter 11 (Battle Master) / Rogue 9 (Inquisitive)",
     "deity": "",
     "affiliation": "Athendria",
     "home": [],
@@ -2167,7 +2281,25 @@
     "backstory": [
       "Captain Athendria stands as a storied champion in the lore of Athendria."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "background": "City Watch / Investigator",
+    "alignment": "True Neutral",
+    "abilities": {
+      "STR": 8,
+      "DEX": 20,
+      "CON": 20,
+      "INT": 12,
+      "WIS": 18,
+      "CHA": 14
+    },
+    "notableItems": [
+      "Returning Shield +2",
+      "Shield +2",
+      "Belt of Stone Giant Strength",
+      "Studded Leather +2",
+      "Amulet of Health",
+      "Gloves of Swimming and Climbing"
+    ]
   },
   {
     "slug": "sadler-rutland",
@@ -2302,12 +2434,13 @@
     ],
     "epithet": "Reformer of the Firstborn",
     "titles": [
+      "Eldest of the Firstborn",
       "Leader of the Firstborn"
     ],
     "archetype": "NPC",
     "creatureType": "Humanoid",
-    "race": "Humanoid",
-    "classBuild": "",
+    "race": "High Elf",
+    "classBuild": "Blood Hunter 20 (Order of the Profane Soul)",
     "deity": "",
     "affiliation": "The Firstborn",
     "home": [
@@ -2328,7 +2461,23 @@
     "backstory": [
       "Encountered by the Heroes of Harmstead in a hidden cavern base, Esme later joined with Visk to transform the Firstborn from a group dedicated to wiping out Changelings into a monster-hunting guild operating on the fringes of society to defend the vulnerable."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "background": "Soldier",
+    "alignment": "True Neutral",
+    "abilities": {
+      "STR": 20,
+      "DEX": 18,
+      "CON": 14,
+      "INT": 18,
+      "WIS": 8,
+      "CHA": 12
+    },
+    "notableItems": [
+      "Defender Scimitar",
+      "Shield of Missile Attraction",
+      "Armor of Fire Resistance (Scale Mail)",
+      "Light Crossbow"
+    ]
   },
   {
     "slug": "gowron",
@@ -2340,13 +2489,14 @@
     ],
     "epithet": "Orcish Scholar & Protolich",
     "titles": [
+      "Undead Erudite",
       "The Eruditious",
       "Protolich"
     ],
     "archetype": "NPC",
     "creatureType": "Undead",
     "race": "Orc (Protolich)",
-    "classBuild": "",
+    "classBuild": "Wizard 20 (School of Necromancy)",
     "deity": "",
     "affiliation": "Arcane Research & Alder Conclave Ally",
     "home": [
@@ -2376,7 +2526,23 @@
       "First met by the Capable Crew as an enthusiastic orcish PhD student fascinated by necrotic specimens and arcane energy, Gowron traded advice for rare samples like necrotic troll hands and ooblex goo.",
       "Over the decades, Gowron became a protolich—the sole undead tolerated by Duchess Spinel—and even assisted Spinel and the Alder Conclave in attempting to reinforce Rhu'Darok's Sleep spell over the Dragon God Atrexalon."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "background": "Sage",
+    "alignment": "True Neutral",
+    "abilities": {
+      "STR": 8,
+      "DEX": 16,
+      "CON": 14,
+      "INT": 20,
+      "WIS": 11,
+      "CHA": 12
+    },
+    "notableItems": [
+      "Staff of Power",
+      "Staff of Defense",
+      "Ring of Protection",
+      "Cloak of Protection"
+    ]
   },
   {
     "slug": "glavon-chentzy",
@@ -2982,8 +3148,8 @@
     ],
     "archetype": "NPC",
     "creatureType": "Elemental",
-    "race": "Dao (Genie)",
-    "classBuild": "",
+    "race": "Fire Genasi",
+    "classBuild": "Ranger 15 (Beast Master) / Wizard 5 (School of Conjuration)",
     "deity": "",
     "affiliation": "Independent Extraplanar Hermit",
     "home": [
@@ -3005,7 +3171,24 @@
       "Living atop a hill surrounded by lava pits, The Collector hoards captured creatures inside magical jars—including gelatinous cubes, frost giants, a Nightwalker, and a Pit Fiend.",
       "Porkchop once stole an artifact from him in the past, and decades later the Greymoore Gang had to defeat all three waves of his arena gauntlet before an impressed Collector handed over an Iron Jar to fulfill their contract with Demiurge."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "background": "Soldier",
+    "alignment": "True Neutral",
+    "abilities": {
+      "STR": 8,
+      "DEX": 18,
+      "CON": 14,
+      "INT": 18,
+      "WIS": 14,
+      "CHA": 10
+    },
+    "notableItems": [
+      "Iron Flask (×3)",
+      "Crystal Scimitar",
+      "Armor of Cold Resistance (Studded Leather)",
+      "Shield",
+      "Longbow"
+    ]
   },
   {
     "slug": "uryon-the-first",
@@ -3083,6 +3266,59 @@
     "backstory": [
       "Raised in poverty and abuse under a cruel Matron Mother in a Seabend orphanage—and mocked for the mottled patches growing on her skin—Vivian wandered the northern Midlands nursing a coiled, quiet rage until her mysterious Master found her cleaning an empty tavern and sharpened her hatred into a dark vision.",
       "On the 2nd of Isoldre, 1127 PC, Vivian marched back into Seabend's Magistrate house demanding fealty to her Master; when the Magistrate laughed and called the guards, Vivian closed her eyes and counted 453 heartbeats while her Master unfolded himself across the hall and silenced the entire city."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "brillin-corkas",
+    "name": "Brillin Corkas",
+    "shortName": "Brillin Corkas",
+    "aliases": [
+      "Brillin Corkas",
+      "Corkas"
+    ],
+    "epithet": "Forest Gnome Armorer Artificer • Tinker Savant",
+    "titles": [
+      "Tinker Savant"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Forest Gnome",
+    "classBuild": "Artificer 20 (Armorer)",
+    "background": "Sage",
+    "alignment": "True Neutral",
+    "deity": "",
+    "affiliation": "Independent Artificer / Inventor",
+    "home": [],
+    "campaigns": [
+      {
+        "label": "The Heroes of Harmstead",
+        "href": "heroes_of_harmstead_summary.html"
+      }
+    ],
+    "abilities": {
+      "STR": 21,
+      "DEX": 15,
+      "CON": 19,
+      "INT": 19,
+      "WIS": 10,
+      "CHA": 12
+    },
+    "stats": {},
+    "notableItems": [
+      "Automatic Rifle (Infusion)",
+      "Plate Armor (Infusion)",
+      "Shield (Infusion)",
+      "Boots (Infusion)",
+      "Wand of the War Mage +3",
+      "Belt of Hill Giant Strength (Infusion)",
+      "Amulet of Health (Infusion)"
+    ],
+    "artwork": [],
+    "summary": "Brillin Corkas—known as the Tinker Savant—is a brilliant, reckless Level 20 Forest Gnome Armorer Artificer whose past dealings in New Uryopolis left radical warforged deeply hostile toward outsiders.",
+    "backstory": [
+      "A master gnome artificer clad in heavily infused plate armor and wielding an infused automatic rifle, Brillin Corkas wandered Athendria chasing arcane technology and rare specimens.",
+      "Months before Chad Broheart arrived in New Uryopolis during the Heroes of Harmstead campaign, Corkas's disruptive visit soured relations with local warforged dissidents, fueling their hostility toward outsiders."
     ],
     "notableEvents": []
   }

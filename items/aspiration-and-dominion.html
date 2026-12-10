@@ -1,136 +1,127 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aspiration and Dominion — Athendria Wiki</title>
-  <link rel="stylesheet" href="../assets/style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Biocularis Dissentis (Twin Staves of Aspiration and Dominion) — Athendria Wiki</title>
+<link href="../assets/style.css" rel="stylesheet"/>
 </head>
 <body>
 <header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="../index.html">
-      <span class="brand-mark">A</span>
-      <span>Athendria</span>
-    </a>
-    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
-      <a class="nav-link" href="../index.html">Home</a>
-              <div class="nav-group">
-                <a class="nav-link" href="../geography.html">Geography <span class="nav-caret" aria-hidden="true">▾</span></a>
-                <div class="nav-dropdown">
-                  <a class="" href="../ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="" href="../kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="" href="../ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a>
-                </div>
-              </div>
-            
-              <div class="nav-group">
-                <a class="nav-link active" href="../lore.html">Lore <span class="nav-caret" aria-hidden="true">▾</span></a>
-                <div class="nav-dropdown">
-                  <a class="" href="../key_characters.html">Key Characters</a><a class="" href="../gods_of_athendria.html">Gods &amp; Deities</a><a class="" href="../races_of_athendria.html">Races &amp; Ancestries</a><a class="active" href="../magic_items.html">Magic Items</a><div class="nav-dropdown-divider"></div><a class="" href="../history_of_athendria.html">Recorded History</a><a class="" href="../guilds_of_athendria.html">Guilds &amp; Kingdoms</a>
-                </div>
-              </div>
-            
-              <div class="nav-group">
-                <a class="nav-link" href="../campaigns.html">Campaigns <span class="nav-caret" aria-hidden="true">▾</span></a>
-                <div class="nav-dropdown">
-                  <a class="" href="../capable_crew_summary.html">The Capable Crew</a><a class="" href="../heroes_of_harmstead_summary.html">The Heroes of Harmstead</a><a class="" href="../greymoore_gang_summary.html">The Greymoore Gang</a><a class="" href="../notton_adventure_summary.html">The Notton Adventure</a>
-                </div>
-              </div>
-            
-    </nav>
-    <div class="header-actions">
-      <div class="search-box">
-        <form id="globalSearchForm" class="search-form" action="../search.html" method="get" role="search">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="globalSearchInput" class="search-input" type="search" name="q" placeholder="Search Athendria…" autocomplete="off" aria-label="Search Athendria wiki">
-          <span class="search-kbd" aria-hidden="true">/</span>
-        </form>
-        <div id="searchDropdown" class="search-dropdown" role="listbox" aria-label="Search suggestions"></div>
-      </div>
-      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
-    </div>
-  </div>
+<div class="header-inner">
+<a class="brand" href="../index.html">
+<span class="brand-mark">A</span>
+<span>Athendria</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" id="navToggle">☰</button>
+<nav aria-label="Primary navigation" class="site-nav" id="siteNav">
+<a class="nav-link" href="../index.html">Home</a>
+<div class="nav-group">
+<a class="nav-link" href="../geography.html">Geography <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="../ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="" href="../kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="" href="../ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a>
+</div>
+</div>
+<div class="nav-group">
+<a class="nav-link active" href="../lore.html">Lore <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="../key_characters.html">Key Characters</a><a class="" href="../gods_of_athendria.html">Gods &amp; Deities</a><a class="" href="../races_of_athendria.html">Races &amp; Ancestries</a><a class="active" href="../magic_items.html">Magic Items</a><div class="nav-dropdown-divider"></div><a class="" href="../history_of_athendria.html">Recorded History</a><a class="" href="../guilds_of_athendria.html">Guilds &amp; Kingdoms</a>
+</div>
+</div>
+<div class="nav-group">
+<a class="nav-link" href="../campaigns.html">Campaigns <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="../capable_crew_summary.html">The Capable Crew</a><a class="" href="../heroes_of_harmstead_summary.html">The Heroes of Harmstead</a><a class="" href="../greymoore_gang_summary.html">The Greymoore Gang</a><a class="" href="../notton_adventure_summary.html">The Notton Adventure</a>
+</div>
+</div>
+</nav>
+<div class="header-actions">
+<div class="search-box">
+<form action="../search.html" class="search-form" id="globalSearchForm" method="get" role="search">
+<span aria-hidden="true" class="search-icon">⌕</span>
+<input aria-label="Search Athendria wiki" autocomplete="off" class="search-input" id="globalSearchInput" name="q" placeholder="Search Athendria…" type="search"/>
+<span aria-hidden="true" class="search-kbd">/</span>
+</form>
+<div aria-label="Search suggestions" class="search-dropdown" id="searchDropdown" role="listbox"></div>
+</div>
+<button aria-label="Toggle dark mode" class="theme-toggle" id="themeToggle" type="button">☾</button>
+</div>
+</div>
 </header>
 <div class="page-shell">
-  <aside class="toc-sidebar" aria-label="On this page">
-  <div class="toc-title">On This Page</div>
-  <ul class="toc-list">
-    <li><a href="#summary">Summary</a></li><li><a href="#history">History &amp; Lore</a></li>
-  </ul>
+<aside aria-label="On this page" class="toc-sidebar">
+<div class="toc-title">On This Page</div>
+<ul class="toc-list">
+<li><a href="#summary">Summary</a></li><li><a href="#mechanics">Mechanics, Damage &amp; Abilities</a></li><li><a href="#history">History &amp; Lore</a></li>
+</ul>
 </aside>
-  <main class="main-content">
-    
-          <nav class="breadcrumb" aria-label="Breadcrumb">
-            <a href="../index.html">Home</a>
-            <span aria-hidden="true">/</span>
-            <a href="../lore.html">Lore</a>
-            <span aria-hidden="true">/</span>
-            <a href="../magic_items.html">Magic Items</a>
-            <span aria-hidden="true">/</span>
-            <span>Aspiration and Dominion</span>
-          </nav>
-          <div class="wiki-layout">
-            <div class="wiki-article">
-              <section id="overview" class="page-hero">
-                <div class="page-kicker">Lore &bull; Legendary</div>
-                <h1>Aspiration and Dominion</h1>
-                <p class="page-subtitle">Weapon (Paired Relics)</p>
-              </section>
-              <section id="summary" class="content-card">
-                <h2>Summary</h2>
-                <p>Aspiration and Dominion is a legendary weapon (paired relics) of Athendria.</p>
-              </section>
-              
-              <section id="history" class="content-card">
-                <h2>History &amp; Lore</h2>
-                <p>Aspiration and Dominion is a notable magical relic from the realm of Athendria.</p>
-              </section>
-            </div>
-            
-          <aside class="wiki-infobox" aria-label="Aspiration and Dominion quick facts">
-            <div class="infobox-header">
-              <h2>Aspiration and Dominion</h2>
-              <p>Legendary Weapon (Paired Relics)</p>
-            </div>
-            
-      <div class="carousel" data-carousel>
-        <div class="carousel-viewport">
-          <div class="carousel-slide active"><img src="../Images/Items/aspiration-and-dominion/Aspiration and Dominion.webp" alt="Aspiration And Dominion" data-caption="Aspiration And Dominion" loading="lazy"></div>
-          
-        </div>
-        <div class="carousel-footer">
-          <div class="carousel-caption">Aspiration And Dominion</div>
-          <div class="carousel-controls">
-            <div class="carousel-dots"><button type="button" class="carousel-dot active" aria-label="View artwork 1"></button></div>
-            <span class="carousel-counter">1 / 1</span>
-          </div>
-        </div>
-      </div>
-    
-            <table class="infobox-table"><tbody><tr><th>Type</th><td>Weapon (Paired Relics)</td></tr><tr><th>Rarity</th><td>Legendary</td></tr><tr><th>Attunement</th><td>Required</td></tr></tbody></table>
-          </aside>
-        
-          </div>
-        
-  </main>
+<main class="main-content">
+<nav aria-label="Breadcrumb" class="breadcrumb">
+<a href="../index.html">Home</a>
+<span aria-hidden="true">/</span>
+<a href="../lore.html">Lore</a>
+<span aria-hidden="true">/</span>
+<a href="../magic_items.html">Magic Items</a>
+<span aria-hidden="true">/</span>
+<span>Biocularis Dissentis (Twin Staves of Aspiration and Dominion)</span>
+</nav>
+<div class="wiki-layout">
+<div class="wiki-article">
+<section class="page-hero" id="overview">
+<div class="page-kicker">Lore • Artifact</div>
+<h1>Biocularis Dissentis (Twin Staves of Aspiration and Dominion)</h1>
+<p class="page-subtitle">Weapon (Magical Quarterstaff)</p>
+</section>
+<section class="content-card" id="summary">
+<h2>Summary</h2>
+<p>Looted from the corpse of Sable le Rouge, the legendary Arcana Cleric of the Velkian Dissidents, this +3 quarterstaff houses the eyes of a Celestial and a Demon, granting 60-foot Truesight and daily protective spells.</p>
+</section>
+<section class="content-card" id="mechanics">
+<h2>Mechanics, Damage &amp; Abilities</h2>
+<div class="stat-grid"><div class="stat-tile"><div class="stat-label">Magic Bonus</div><div class="stat-value">+3 to attack and damage rolls</div></div><div class="stat-tile"><div class="stat-label">Base Damage</div><div class="stat-value">1d8 + 3 + mod bludgeoning (versatile)</div></div><div class="stat-tile"><div class="stat-label">Charges &amp; Recovery</div><div class="stat-value">3 daily spells (1 each per long rest)</div></div></div>
+<h3>Spells &amp; Activations</h3><ul><li>Aid — cast at 4th level for 15 temporary HP (1 / day)</li><li>Beacon of Hope (1 / day)</li><li>Death Ward (1 / day)</li></ul>
+<h3>Properties &amp; Functions</h3><ul><li>Dual Sight: Grants Truesight out to a range of 60 feet while attuned.</li></ul>
+</section>
+<section class="content-card" id="history">
+<h2>History &amp; Lore</h2>
+<p>Recovered by the Capable Crew from the fallen Velkian Dissident arch-cleric Sable le Rouge and wielded by <a class="char-link" href="../characters/janos.html" title="View Duke Janos Dragonslayer character wiki">Duke Janos Dragonslayer</a>, Biocularis Dissentis—also known as the Twin Staves of Aspiration and Dominion—fuses the opposing essences of a Celestial eye and a Demon eye within a single masterwork quarterstaff.</p>
+</section>
 </div>
-
-<div id="imageLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
-  <div class="lightbox-inner">
-    <img id="lightboxImg" src="" alt="">
-    <div id="lightboxCaption" class="lightbox-caption"></div>
-  </div>
+<aside aria-label="Biocularis Dissentis (Twin Staves of Aspiration and Dominion) quick facts" class="wiki-infobox">
+<div class="infobox-header">
+<h2>Biocularis Dissentis (Twin Staves of Aspiration and Dominion)</h2>
+<p>Artifact Weapon (Magical Quarterstaff)</p>
 </div>
-
-<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
-
+<div class="carousel" data-carousel="">
+<div class="carousel-viewport">
+<div class="carousel-slide active"><img alt="Aspiration And Dominion" data-caption="Aspiration And Dominion" loading="lazy" src="../Images/Items/aspiration-and-dominion/Aspiration and Dominion.webp"/></div>
+</div>
+<div class="carousel-footer">
+<div class="carousel-caption">Aspiration And Dominion</div>
+<div class="carousel-controls">
+<div class="carousel-dots"><button aria-label="View artwork 1" class="carousel-dot active" type="button"></button></div>
+<span class="carousel-counter">1 / 1</span>
+</div>
+</div>
+</div>
+<table class="infobox-table"><tbody><tr><th>Type</th><td>Weapon (Magical Quarterstaff)</td></tr><tr><th>Rarity</th><td>Artifact</td></tr><tr><th>Attunement</th><td>Required (1 hour of practice)</td></tr><tr><th>Magic Bonus</th><td>+3 to attack and damage rolls</td></tr><tr><th>Damage</th><td>1d8 + 3 + mod bludgeoning (versatile)</td></tr><tr><th>Properties</th><td>Versatile, Magical, 60 ft Truesight</td></tr><tr><th>Charges</th><td>3 daily spells (1 each per long rest)</td></tr><tr><th>Weight</th><td>4 lb</td></tr><tr><th>Notable Wielders</th><td><a href="../characters/janos.html">Duke Janos Dragonslayer</a></td></tr><tr><th>Campaigns</th><td><a href="../capable_crew_summary.html">The Capable Crew</a></td></tr></tbody></table>
+</aside>
+</div>
+</main>
+</div>
+<div aria-label="Image preview" aria-modal="true" class="lightbox" id="imageLightbox" role="dialog">
+<div class="lightbox-inner">
+<img alt="" id="lightboxImg" src=""/>
+<div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+</div>
+<button aria-label="Back to top" class="back-to-top" id="backToTop" title="Back to top" type="button">↑</button>
 <footer class="site-footer">
-  <div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference &middot; <a href="../geography.html">Geography</a> &middot; <a href="../lore.html">Lore</a> &middot; <a href="../campaigns.html">Campaigns</a> &middot; <a href="../search.html">Search</a></div>
+<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="../geography.html">Geography</a> · <a href="../lore.html">Lore</a> · <a href="../campaigns.html">Campaigns</a> · <a href="../search.html">Search</a></div>
 </footer>
-
 <script>window.ATHENDRIA_ROOT_PREFIX = "../";</script>
 <script src="../assets/search-index.js"></script>
-
 <script src="../assets/app.js"></script>
 </body>
 </html>

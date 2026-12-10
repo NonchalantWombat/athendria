@@ -1,0 +1,370 @@
+{
+  "name": "Biocularis Dissentis (Twin Staves of Aspiration and Dominion)",
+  "type": "weapon",
+  "effects": [
+    {
+      "img": "ddb-images/other/item/weapon/2024--biocularis-dissentis.png",
+      "name": "Biocularis Dissentis",
+      "statuses": [],
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "tint": "#ffffff",
+      "transfer": true,
+      "disabled": false,
+      "flags": {
+        "dae": {
+          "transfer": true,
+          "stackable": "noneNameOnly"
+        },
+        "ddbimporter": {
+          "disabled": false,
+          "passive": true,
+          "itemId": 1505487003,
+          "itemEntityTypeId": 1439493548
+        },
+        "midi-qol": {
+          "forceCEOff": true
+        },
+        "core": {}
+      },
+      "description": "<div class=\"item-attunement\"><i>(Requires attunement by a practicing with it for one hour.)</i></div><p>Looted from the corpse of Sable le Rouge, the legendary &amp;Reference[arc]{arcana} cleric of the Velkian Dissidents, this magical quarterstaff contains the eyes of a Celestial and a Demon. Its strange &amp;Reference[nat]{nature} imparts specific bonuses and spells.</p>\n<p>You have a +3 bonus to attack and damage rolls made with this magic weapon.</p>\n<p>While attuned, you may cast the following spells each once per day with it: Aid (cast at level 4 for 15 temp HP), Beacon of Hope, Death Ward</p>\n<p>It grants &amp;Reference[truesight]{Truesight}, out to 60 feet.</p>\n<p> </p>",
+      "_id": "SBpXOcdr6kqUsFQF",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.attributes.senses.truesight",
+            "value": 60,
+            "priority": 20,
+            "type": "add",
+            "phase": "initial",
+            "_id": "A96IF5lx79wgUOOH",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "magical": true,
+        "origin": {
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "item": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "origin": null,
+      "sort": 0,
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796905307603,
+        "modifiedTime": 1796905307603,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "start": {
+        "combat": null,
+        "round": null,
+        "time": 30036182670,
+        "turn": null,
+        "combatant": null,
+        "initiative": null
+      },
+      "showIcon": 1,
+      "folder": null
+    }
+  ],
+  "system": {
+    "activities": {
+      "attackBiocuDisse": {
+        "type": "attack",
+        "_id": "attackBiocuDisse",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": true
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "day",
+          "special": "",
+          "override": true,
+          "concentration": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "recovery": [],
+          "spent": 0
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": true,
+          "critical": {
+            "bonus": ""
+          }
+        },
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "max": "3",
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll"
+        }
+      ],
+      "spent": 0
+    },
+    "description": {
+      "value": "<div class=\"ddb\">\n<div class=\"item-attunement\"><i>(Requires attunement by a practicing with it for one hour.)</i></div><p>Looted from the corpse of Sable le Rouge, the legendary &amp;Reference[arc]{arcana} cleric of the Velkian Dissidents, this magical quarterstaff contains the eyes of a Celestial and a Demon. Its strange &amp;Reference[nat]{nature} imparts specific bonuses and spells.</p>\n<p>You have a +3 bonus to attack and damage rolls made with this magic weapon.</p>\n<p>While attuned, you may cast the following spells each once per day with it: Aid (cast at level 4 for 15 temp HP), Beacon of Hope, Death Ward</p>\n<p>It grants &amp;Reference[truesight]{Truesight}, out to 60 feet.</p>\n<p> </p>\n</div>",
+      "chat": ""
+    },
+    "identifier": "biocularis-dissentis",
+    "source": {
+      "book": "",
+      "page": "",
+      "license": "",
+      "custom": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 4,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "cover": null,
+    "type": {
+      "value": "simpleM",
+      "baseItem": "quarterstaff"
+    },
+    "ammunition": {},
+    "armor": {
+      "value": null
+    },
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 8,
+        "bonus": "",
+        "types": [
+          "bludgeoning"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        },
+        "modifiers": [],
+        "bonus": ""
+      }
+    },
+    "magicalBonus": "3",
+    "mastery": "topple",
+    "properties": [
+      "mgc",
+      "ver"
+    ],
+    "proficient": 1,
+    "range": {
+      "value": 5,
+      "long": 0,
+      "units": "ft",
+      "reach": null
+    },
+    "rarities": [
+      "legendary"
+    ],
+    "crew": {
+      "value": []
+    },
+    "attuned": false,
+    "equipped": false
+  },
+  "flags": {
+    "ddbimporter": {
+      "originalName": "Biocularis Dissentis",
+      "version": "6.0.87",
+      "dndbeyond": {
+        "type": "Quarterstaff",
+        "avatarUrl": "https://www.dndbeyond.com/avatars/44193/98/638616958600431890.png",
+        "largeAvatarUrl": "https://www.dndbeyond.com/avatars/44193/100/638616958603841879.png",
+        "filterType": "Weapon",
+        "isConsumable": false,
+        "isContainer": false,
+        "isCustomItem": false,
+        "homebrew": true,
+        "isMonkWeapon": true,
+        "isPack": false,
+        "levelInfusionGranted": null,
+        "tags": [
+          "Damage",
+          "Combat"
+        ],
+        "sources": [],
+        "damage": {
+          "parts": []
+        },
+        "classFeatures": [
+          "monkWeapon"
+        ],
+        "ability": "str",
+        "pictureUrl": "ddb-images/other/item/weapon/2024--biocularis-dissentis-large.png"
+      },
+      "is2014": false,
+      "is2024": true,
+      "legacy": false,
+      "id": 1505487003,
+      "entityTypeId": 1439493548,
+      "containerEntityId": 132062367,
+      "containerEntityTypeId": 1581111423,
+      "definitionEntityTypeId": 112130694,
+      "definitionId": 7693443,
+      "defaultAdditionalActivities": {
+        "enabled": true,
+        "data": {}
+      },
+      "effectsApplied": true,
+      "importId": "itejsu3fLJjeviRs",
+      "keepIcon": true
+    },
+    "infusions": {
+      "maps": [],
+      "applied": [],
+      "infused": false
+    },
+    "dae": {
+      "alwaysActive": false,
+      "activeEquipped": true
+    },
+    "midi-qol": {
+      "forceCEOff": true
+    },
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "img": "ddb-images/other/item/weapon/2024--biocularis-dissentis.png",
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796905307603,
+    "modifiedTime": 1796905370224,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "Item.nOBh6ms5vVuhC42k",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  }
+}

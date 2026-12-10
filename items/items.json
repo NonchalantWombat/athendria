@@ -7,7 +7,7 @@
     ],
     "itemType": "Weapon (Legendary Greatsword)",
     "rarity": "Legendary",
-    "attunement": "Required",
+    "attunement": "Required (Must hold the Blessing of Kord)",
     "wielders": [
       {
         "label": "King Knotrick the Brave",
@@ -28,16 +28,23 @@
     ],
     "mechanics": {
       "bonus": "+3 to attack and damage rolls",
-      "damage": "2d6 + 3 + mod slashing",
-      "extraDamage": "Electrify (+1d8 lightning on critical / electrify)",
+      "damage": "2d6 + 3 + mod slashing (10 ft reach)",
+      "extraDamage": "+1d8 lightning damage while electrified",
       "properties": [
         "Heavy",
         "Two-Handed",
+        "Reach (10 ft)",
         "Magical"
       ],
-      "weight": "6 lb",
+      "charges": "2 charges (regains all at dawn — Thunder Step)",
+      "weight": "20 lb",
+      "spells": [
+        "Thunder Step (1 charge, Action — cast at will while charges remain)"
+      ],
       "features": [
-        "Electrify: Channels crackling lightning energy through the Red Cardium blade, dealing bonus 1d8 lightning damage on electrifying/critical strikes."
+        "Crackling Aura: Sheds bright light in a 20-foot radius and dim light for an additional 20 feet whenever drawn.",
+        "Electrify (Bonus Action): Energize the blade with crackling lightning, dealing an extra 1d8 lightning damage on every hit.",
+        "Razor Sharp: Spend 1 minute sharpening the blade; the next hit dealt after sharpening deals maximum slashing damage."
       ]
     }
   },
@@ -75,13 +82,15 @@
   },
   {
     "slug": "vermillion-staff",
-    "name": "The Vermillion Staff",
+    "name": "Vermillion, Nature's Wrath (Exalted)",
     "aliases": [
-      "Vermillion Staff"
+      "Vermillion, Nature's Wrath",
+      "Vermillion Staff",
+      "Vermillion Vengeance"
     ],
-    "itemType": "Staff",
+    "itemType": "Weapon / Staff (Exalted Quarterstaff)",
     "rarity": "Artifact",
-    "attunement": "Required (Druid or Cleric of Raina)",
+    "attunement": "Required (Druid)",
     "wielders": [
       {
         "label": "Duchess Spinel",
@@ -95,11 +104,33 @@
       }
     ],
     "artwork": [],
-    "summary": "The sacred druidic staff of Duchess Spinel, blessed and awakened to its full divine potential by Raina, the Earthmother, following the Capable Crew's defeat of the Kraken.",
+    "summary": "The Exalted sacred staff of Duchess Spinel, blooming with mystic runes and a luminescent ruby—granting +3 to weapon and spell attacks, Divine Intervention, at-will Pass without Trace, Tree Form, and 12 charges of nature spells.",
     "description": [
       "Carried by Duchess Spinel throughout her service as the Arbiter of Balance, the Vermillion Staff channels the primal restorative forces of nature.",
       "Impressed by Spinel's devotion to the natural order, Raina the Earthmother unlocked the staff's full power after the Capable Crew slew the Kraken, empowering Spinel to mend ravaged lands and oppose undead corruption across Athendria."
-    ]
+    ],
+    "mechanics": {
+      "bonus": "+3 to attack, damage, and spell attack rolls",
+      "damage": "1d6 + 3 + mod bludgeoning (1d8 + 3 versatile)",
+      "properties": [
+        "Versatile",
+        "Magical",
+        "Exalted Relic"
+      ],
+      "charges": "12 charges (regains 1d8 + 4 daily at dawn)",
+      "spells": [
+        "At Will (0 charges): Pass without Trace",
+        "1 charge: Animal Friendship, Speak with Animals",
+        "2 charges: Barkskin, Locate Animals or Plants",
+        "3 charges: Speak with Plants",
+        "5 charges: Awaken",
+        "6 charges: Wall of Thorns"
+      ],
+      "features": [
+        "Divine Intervention: Call upon the Nature Goddess as an action (percentile roll <= total level; succeeds automatically at Level 20; 7-day cooldown on success or long rest on failure).",
+        "Tree Form (1 charge, Action): Plant one end in fertile earth to transform the staff into a healthy 60-foot-tall tree with a 5-foot trunk and 20-foot canopy; touch and speak the command word as an action to revert it."
+      ]
+    }
   },
   {
     "slug": "fists-of-hextor",
@@ -476,20 +507,51 @@
   },
   {
     "slug": "aspiration-and-dominion",
-    "name": "Aspiration and Dominion",
+    "name": "Biocularis Dissentis (Twin Staves of Aspiration and Dominion)",
     "aliases": [
+      "Biocularis Dissentis",
+      "Twin Staves of Aspiration and Dominion",
       "Aspiration and Dominion"
     ],
-    "itemType": "Weapon (Paired Relics)",
-    "rarity": "Legendary",
-    "attunement": "Required",
-    "wielders": [],
-    "campaigns": [],
+    "itemType": "Weapon (Magical Quarterstaff)",
+    "rarity": "Artifact",
+    "attunement": "Required (1 hour of practice)",
+    "wielders": [
+      {
+        "label": "Duke Janos Dragonslayer",
+        "href": "characters/janos.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
     "artwork": [],
-    "summary": "Aspiration and Dominion is a legendary weapon (paired relics) of Athendria.",
+    "summary": "Looted from the corpse of Sable le Rouge, the legendary Arcana Cleric of the Velkian Dissidents, this +3 quarterstaff houses the eyes of a Celestial and a Demon, granting 60-foot Truesight and daily protective spells.",
     "description": [
-      "Aspiration and Dominion is a notable magical relic from the realm of Athendria."
-    ]
+      "Recovered by the Capable Crew from the fallen Velkian Dissident arch-cleric Sable le Rouge and wielded by Duke Janos Dragonslayer, Biocularis Dissentis—also known as the Twin Staves of Aspiration and Dominion—fuses the opposing essences of a Celestial eye and a Demon eye within a single masterwork quarterstaff."
+    ],
+    "mechanics": {
+      "bonus": "+3 to attack and damage rolls",
+      "damage": "1d8 + 3 + mod bludgeoning (versatile)",
+      "properties": [
+        "Versatile",
+        "Magical",
+        "60 ft Truesight"
+      ],
+      "charges": "3 daily spells (1 each per long rest)",
+      "weight": "4 lb",
+      "spells": [
+        "Aid — cast at 4th level for 15 temporary HP (1 / day)",
+        "Beacon of Hope (1 / day)",
+        "Death Ward (1 / day)"
+      ],
+      "features": [
+        "Dual Sight: Grants Truesight out to a range of 60 feet while attuned."
+      ]
+    }
   },
   {
     "slug": "astromancy-archive",
@@ -772,8 +834,18 @@
     "itemType": "Weapon (Monk Unarmed / Paired Relics)",
     "rarity": "Very Rare",
     "attunement": "None",
-    "wielders": [],
-    "campaigns": [],
+    "wielders": [
+      {
+        "label": "Duke Janos Dragonslayer",
+        "href": "characters/janos.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
     "artwork": [],
     "summary": "Thoughts and Prayers is a very rare weapon / wondrous relic of Athendria.",
     "description": [
