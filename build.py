@@ -471,10 +471,15 @@ def build_character_subpage(char: dict, output_filename: str = None):
     is_pc = archetype.strip().lower() == "player character"
     race = char.get("race", "Unknown")
     class_build = char.get("classBuild", "")
+    alignment = char.get("alignment", "")
+    background = char.get("background", "")
     deity = char.get("deity", "")
     affiliation = char.get("affiliation", "")
     homes = char.get("home", [])
     campaigns = char.get("campaigns", [])
+    abilities = (char.get("abilities") or {}) if is_pc else {}
+    notable_items = char.get("notableItems") or []
+    profile = char.get("profile") or {}
     stats = (char.get("stats") or {}) if is_pc else {}
     artwork = discover_grouped_images("Characters", char.get("imageFolder") or slug, char.get("artwork", []), root_prefix="../")
     summary = char.get("summary", "")
@@ -503,6 +508,10 @@ def build_character_subpage(char: dict, output_filename: str = None):
     info_rows.append(("Race", html.escape(race)))
     if class_build:
         info_rows.append(("Class / Build", html.escape(class_build)))
+    if background:
+        info_rows.append(("Background", html.escape(background)))
+    if alignment:
+        info_rows.append(("Alignment", html.escape(alignment)))
     if deity:
         info_rows.append(("Deity / Patron", html.escape(deity)))
     if affiliation:
@@ -533,7 +542,21 @@ def build_character_subpage(char: dict, output_filename: str = None):
       </aside>
     """
 
-    # Stats section ONLY for Player Characters (NPCs and Villains omit stats)
+    # Ability Scores & Campaign Stats ONLY for Player Characters (NPCs and Villains omit stats)
+    ability_html = ""
+    if is_pc and abilities:
+        ab_boxes = []
+        for ab in ("STR", "DEX", "CON", "INT", "WIS", "CHA"):
+            if ab in abilities and abilities[ab] is not None:
+                val = int(abilities[ab])
+                mod = (val - 10) // 2
+                mod_str = f"+{mod}" if mod >= 0 else str(mod)
+                ab_boxes.append(
+                    f'<div class="ability-box"><span class="ability-name">{ab}</span><span class="ability-score">{val}</span><span class="ability-mod">{mod_str}</span></div>'
+                )
+        if ab_boxes:
+            ability_html = f'<div class="ability-grid" aria-label="Core Ability Scores">{"".join(ab_boxes)}</div>'
+
     stat_tiles = []
     if is_pc:
         stat_tiles = [
@@ -543,12 +566,46 @@ def build_character_subpage(char: dict, output_filename: str = None):
         ]
     stats_section = f"""
       <section id="stats" class="content-card">
-        <h2>Campaign Statistics &amp; Feats</h2>
-        <div class="stat-grid">
-          {''.join(stat_tiles)}
-        </div>
+        <h2>Core Ability Scores &amp; Statistics</h2>
+        {ability_html}
+        {f'<div class="stat-grid">{"".join(stat_tiles)}</div>' if stat_tiles else ''}
       </section>
-    """ if stat_tiles else ""
+    """ if (ability_html or stat_tiles) else ""
+
+    # Notable Items & Equipment section
+    items_lis = []
+    for it in notable_items:
+        if isinstance(it, dict):
+            lbl = html.escape(it["name"])
+            href = it.get("href", "")
+            items_lis.append(f'<li><a href="../{html.escape(href, quote=True)}">{lbl}</a></li>' if href else f"<li>{lbl}</li>")
+        else:
+            items_lis.append(f"<li>{html.escape(str(it))}</li>")
+    notable_items_section = f"""
+      <section id="notable-items" class="content-card">
+        <h2>Notable Items &amp; Equipment</h2>
+        <ul>{''.join(items_lis)}</ul>
+      </section>
+    """ if items_lis else ""
+
+    # Appearance & Personality section
+    profile_parts = []
+    for key, label in (
+        ("appearance", "Appearance"),
+        ("traits", "Personality Traits"),
+        ("ideals", "Ideals"),
+        ("bonds", "Bonds"),
+        ("flaws", "Flaws"),
+    ):
+        val = (profile.get(key) or "").strip()
+        if val:
+            profile_parts.append(f'<div class="trait-item"><strong>{label}:</strong> {html.escape(val)}</div>')
+    profile_section = f"""
+      <section id="personality" class="content-card">
+        <h2>Appearance &amp; Personality</h2>
+        <div class="trait-list">{''.join(profile_parts)}</div>
+      </section>
+    """ if profile_parts else ""
 
     backstory_html = "".join(f"<p>{html.escape(p)}</p>" for p in backstory_paras)
     events_html = "".join(
@@ -612,8 +669,10 @@ def build_character_subpage(char: dict, output_filename: str = None):
             {backstory_html}
           </section>
 
+          {profile_section}
           {events_section}
           {stats_section}
+          {notable_items_section}
           {appearances_section}
         </div>
         {infobox_html}
@@ -624,10 +683,14 @@ def build_character_subpage(char: dict, output_filename: str = None):
         ("summary", "Summary", False),
         ("backstory", "Backstory & Lore", False),
     ]
+    if profile_parts:
+        toc.append(("personality", "Appearance & Personality", False))
     if events_html:
         toc.append(("notable-events", "Notable Events & Deeds", False))
-    if stat_tiles:
-        toc.append(("stats", "Campaign Statistics & Feats", False))
+    if ability_html or stat_tiles:
+        toc.append(("stats", "Core Ability Scores & Statistics", False))
+    if items_lis:
+        toc.append(("notable-items", "Notable Items & Equipment", False))
     if appearances_items:
         toc.append(("appearances", "Campaigns & Related Pages", False))
 
@@ -1328,18 +1391,25 @@ def auto_link_character_mentions(characters: list):
     if not characters:
         return 0
 
-    alias_pairs = []
-    for ch in characters:
-        slug = ch["slug"]
-        for alias in ch.get("aliases", [ch["name"]]):
-            alias_pairs.append((alias, slug, ch["name"]))
-    alias_pairs.sort(key=lambda x: len(x[0]), reverse=True)
+    def build_matcher(page_key: str):
+        pairs = []
+        for ch in characters:
+            slug = ch["slug"]
+            aliases = list(ch.get("aliases", [ch["name"]]))
+            scoped = ch.get("scopedAliases") or {}
+            if page_key in scoped:
+                aliases.extend(scoped[page_key])
+            for alias in aliases:
+                pairs.append((alias, slug, ch["name"]))
+        pairs.sort(key=lambda x: len(x[0]), reverse=True)
+        a2i = {a.lower(): (slug, full_name) for a, slug, full_name in pairs}
+        pat = re.compile(r"\b(" + "|".join(re.escape(a) for a, _, _ in pairs) + r")\b")
+        return pat, a2i
 
-    alias_to_info = {a.lower(): (slug, full_name) for a, slug, full_name in alias_pairs}
-    pattern = re.compile(r"\b(" + "|".join(re.escape(a) for a, _, _ in alias_pairs) + r")\b")
     skip_tags = {"a", "script", "style", "code", "pre", "h1", "h2", "h3", "h4", "h5", "h6", "title"}
 
-    def process_file(html_path: Path, href_prefix: str, own_slug: str = ""):
+    def process_file(html_path: Path, href_prefix: str, page_key: str, own_slug: str = ""):
+        pattern, alias_to_info = build_matcher(page_key)
         soup = BeautifulSoup(html_path.read_text(encoding="utf-8", errors="replace"), "html.parser")
         main_el = soup.find("main", class_="main-content")
         if not main_el:
@@ -1413,17 +1483,17 @@ def auto_link_character_mentions(characters: list):
     for html_path in sorted(OUT_DIR.glob("*.html")):
         if html_path.name in skip_root:
             continue
-        total_links += process_file(html_path, "characters/")
+        total_links += process_file(html_path, "characters/", page_key=html_path.name)
 
     for char_path in sorted(CHARACTERS_DIR.glob("*.html")):
         if char_path.name.startswith("_template"):
             continue
-        total_links += process_file(char_path, "", own_slug=char_path.stem)
+        total_links += process_file(char_path, "", page_key=f"characters/{char_path.name}", own_slug=char_path.stem)
 
     for sub_dir in (GODS_DIR, RACES_DIR, ITEMS_DIR):
         if sub_dir.exists():
             for sub_path in sorted(sub_dir.glob("*.html")):
-                total_links += process_file(sub_path, "../characters/")
+                total_links += process_file(sub_path, "../characters/", page_key=f"{sub_dir.name}/{sub_path.name}")
 
     return total_links
 

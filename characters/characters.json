@@ -10,6 +10,7 @@
     ],
     "epithet": "The Stormherald • Water Genasi Tempest Cleric",
     "titles": [
+      "The Rising Tide",
       "Lady Galaxea Elsinor",
       "The Stormherald",
       "Hero of Harmstead",
@@ -17,7 +18,7 @@
       "Slayer of the Blood Queen of Yoria"
     ],
     "race": "Water Genasi (Elven heritage)",
-    "classBuild": "Tempest Domain Cleric",
+    "classBuild": "Cleric 20 (Tempest Domain)",
     "deity": "Aegir / Aegira (God of the Deep Ocean)",
     "affiliation": "The Heroes of Harmstead (The Gateholders), Estellar Academy",
     "home": [
@@ -42,7 +43,9 @@
       "Most Kills in 1 Round": "87 enemies",
       "Player Deaths": "0",
       "Highest CR Slain": "The Blood Queen (CR 30)",
-      "Signature Gear": "Awakened Trident of Aegir, Elsinor Mace & Shield"
+      "Signature Gear": "Awakened Trident of Aegir, Elsinor Mace & Shield",
+      "Final Level": "Level 20",
+      "Hit Points": "143 HP"
     },
     "artwork": [
       {
@@ -85,7 +88,38 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Acolyte",
+    "alignment": "Neutral Good",
+    "abilities": {
+      "STR": 14,
+      "DEX": 12,
+      "CON": 15,
+      "INT": 19,
+      "WIS": 20,
+      "CHA": 10
+    },
+    "notableItems": [
+      {
+        "name": "Trident of Aegir (Exalted)",
+        "href": "items/trident-of-aegir.html"
+      },
+      "Enhanced Scale Mail",
+      "Shield +2",
+      "Headband of Intellect",
+      "Cloak of the Manta Ray",
+      "Boots of Elvenkind",
+      "Remorhaz Underarmor",
+      "Sea Dragon Tattoo",
+      "Ring of Message"
+    ],
+    "profile": {
+      "appearance": "Female, 6'0\", 180 lbs, age 37. Seafoam-green skin, turquoise hair, and dark blue eyes.",
+      "traits": "I can find common ground between the fiercest enemies, empathizing with them and always working toward peace. I see omens in every event and action. The gods try to speak to us, we just need to listen.",
+      "ideals": "Aspiration. I seek to prove myself worthy of my god's favor by matching my actions against his or her teachings.",
+      "bonds": "Everything I do is for the common people.",
+      "flaws": "My piety sometimes leads me to blindly trust those that profess faith in my god."
+    }
   },
   {
     "slug": "chad",
@@ -106,7 +140,7 @@
       "Champion of Heironeous"
     ],
     "race": "Half-Orc",
-    "classBuild": "Oath of Brotherhood Paladin",
+    "classBuild": "Paladin 20 (Oath of Brotherhood)",
     "deity": "Heironeous (The Brother)",
     "affiliation": "The Heroes of Harmstead (The Gateholders), Order of Heironeous (Betarho Omega)",
     "home": [
@@ -135,7 +169,9 @@
       "Max Round Damage": "212 Radiant/Slashing",
       "Player Deaths": "3.5 (3 deaths + Void Card)",
       "Deck of Many Things": "3 cards drawn (party record)",
-      "Signature Gear": "Blessed Sunblade, Pure Silver Armor, Steed (Brorse)"
+      "Signature Gear": "Blessed Sunblade, Pure Silver Armor, Steed (Brorse)",
+      "Final Level": "Level 20",
+      "Hit Points": "164 HP"
     },
     "artwork": [
       {
@@ -173,7 +209,34 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Order of Heironeous",
+    "alignment": "Lawful Good",
+    "abilities": {
+      "STR": 24,
+      "DEX": 12,
+      "CON": 14,
+      "INT": 9,
+      "WIS": 10,
+      "CHA": 18
+    },
+    "notableItems": [
+      {
+        "name": "Hilt of Heironeous",
+        "href": "items/hiltofhieroneus.html"
+      },
+      "Dancing Axe of the Giants",
+      "Ring of Earth Elemental Command",
+      "Rod of Absorption",
+      "Ring of Warmth",
+      "Javelin"
+    ],
+    "profile": {
+      "appearance": "Male, 6'5\", 240 lbs, age 20. Greenish-tan skin, brown hair, and brown eyes.",
+      "traits": "I can find common ground between the fiercest enemies, empathizing with them and always working toward peace. Nothing can shake my optimistic attitude.",
+      "ideals": "Charity, Faith, and Aspiration — always helping those in need, trusting Heironeous to guide his actions, and proving himself worthy of his deity's favor.",
+      "bonds": "I will do anything to protect the temple where I served. Everything I do is for the common people."
+    }
   },
   {
     "slug": "porkchop",
@@ -184,13 +247,14 @@
     ],
     "epithet": "Feral Shifter Arcane Rogue • Proprietor of Pork & Cork",
     "titles": [
+      "The Affluent",
       "Hero of Harmstead",
       "Gateholder",
       "Proprietor of Pork & Cork",
       "Savior of the Lost Shifters of Arborea"
     ],
     "race": "Feral Shifter",
-    "classBuild": "Arcane Trickster Rogue",
+    "classBuild": "Rogue 20 (Arcane Trickster)",
     "deity": "Malune (Selune & Malar)",
     "affiliation": "The Heroes of Harmstead (The Gateholders), Pork & Cork / Pork & Fork",
     "home": [
@@ -219,7 +283,9 @@
       "Max Speed": "460 ft/s (314 mph)",
       "Max Stealth Roll": "45 (with Pass Without Trace)",
       "Player Deaths": "1",
-      "Signature Gear": "Crimson Talon (Magic Kukri), Stone Cat Tablet, Fire Dagger"
+      "Signature Gear": "Crimson Talon (Magic Kukri), Stone Cat Tablet, Fire Dagger",
+      "Final Level": "Level 20",
+      "Hit Points": "143 HP"
     },
     "artwork": [
       {
@@ -261,7 +327,36 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Street Urchin",
+    "alignment": "True Neutral",
+    "abilities": {
+      "STR": 14,
+      "DEX": 20,
+      "CON": 14,
+      "INT": 19,
+      "WIS": 8,
+      "CHA": 14
+    },
+    "notableItems": [
+      {
+        "name": "Crimson Talon",
+        "href": "items/crimson-talon.html"
+      },
+      "Boots of Speed",
+      "Harness of Arachnida",
+      "Ring of Spell Turning",
+      "Rod of Absorption",
+      "Helm of Teleportation",
+      "Crystal Ball of True Seeing",
+      "Ioun Stone of Fortitude",
+      "Ioun Stone of Leadership",
+      "Ioun Stone of Mastery",
+      "Abyss Ring",
+      "Hat of Disguise",
+      "Ring of Warmth",
+      "Ring of Fire Resistance"
+    ]
   },
   {
     "slug": "thuzzal",
@@ -279,7 +374,7 @@
       "Former Imperial Corporal"
     ],
     "race": "Changeling",
-    "classBuild": "Bow-Wielding Fighter",
+    "classBuild": "Fighter 20 (Arcane Champion)",
     "deity": "None (formerly marked by the fey trickster Ragnadod)",
     "affiliation": "The Heroes of Harmstead (The Gateholders), Pork & Fork",
     "home": [
@@ -305,7 +400,9 @@
       "Max Attacks / Round": "9 attacks",
       "Max Saving Throw": "37 (Strength)",
       "Player Deaths": "1",
-      "Signature Gear": "Fey-Enchanted Gnomish Longbow, Chef's Tools"
+      "Signature Gear": "Fey-Enchanted Gnomish Longbow, Chef's Tools",
+      "Final Level": "Level 20",
+      "Hit Points": "135 HP"
     },
     "artwork": [
       {
@@ -343,7 +440,34 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Soldier",
+    "alignment": "Lawful Neutral",
+    "abilities": {
+      "STR": 12,
+      "DEX": 20,
+      "CON": 14,
+      "INT": 14,
+      "WIS": 10,
+      "CHA": 10
+    },
+    "notableItems": [
+      "Fey-Touched Longbow",
+      "Vorpal Scimitar",
+      "Gnomish Minigun",
+      "Longbow Blades",
+      "Belt of Fire Giant Strength",
+      "Ring of Spell Storing",
+      "Ring of Spell Turning",
+      "Ring of Misty Step"
+    ],
+    "profile": {
+      "appearance": "Male, 6'0\", 200 lbs, age 30. Pale featureless white skin, no hair, and brown eyes.",
+      "traits": "Quiet loner.",
+      "ideals": "Treat those how you want to be treated. Independence: When people follow orders blindly, they embrace a kind of tyranny.",
+      "bonds": "I'll never forget the crushing defeat my company suffered or the enemies who dealt it.",
+      "flaws": "My hatred of my enemies is blind and unreasoning."
+    }
   },
   {
     "slug": "janos",
@@ -965,6 +1089,20 @@
     "aliases": [
       "Ruby McKinnley"
     ],
+    "scopedAliases": {
+      "notton_adventure_summary.html": [
+        "Ruby"
+      ],
+      "characters/hal.html": [
+        "Ruby"
+      ],
+      "characters/wyman.html": [
+        "Ruby"
+      ],
+      "characters/razorjaw.html": [
+        "Ruby"
+      ]
+    },
     "epithet": "Human Artificer • Breaker of the Notton Time Loop",
     "titles": [
       "Hero of Notton",
@@ -972,7 +1110,7 @@
       "Breaker of the Time Loop"
     ],
     "race": "Human",
-    "classBuild": "Artificer (Armorer — Level 5)",
+    "classBuild": "Artificer 5 (Armorer)",
     "deity": "Iowana (Goddess of Wisdom & Intelligence)",
     "affiliation": "The Heroes of Notton, Chantry of the Seven, Uryon Confederation (Delegate)",
     "home": [
@@ -990,7 +1128,8 @@
     "stats": {
       "Progression": "Level 0 → Level 5 (11 Time-Loop Iterations)",
       "Campaign Length": "24 Sessions (Year 1152 PC)",
-      "Signature Gear": "Dreadnaught Arcane Armor, Repeating Shot Pistol, Wand of the War Mage +1, Talking Doll, Armor of Gleaming"
+      "Signature Gear": "Dreadnaught Arcane Armor, Repeating Shot Pistol, Wand of the War Mage +1, Talking Doll, Armor of Gleaming",
+      "Level": "Level 5"
     },
     "artwork": [
       {
@@ -1017,7 +1156,27 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Sage",
+    "abilities": {
+      "STR": 10,
+      "DEX": 8,
+      "CON": 15,
+      "INT": 17,
+      "WIS": 11,
+      "CHA": 15
+    },
+    "notableItems": [
+      "Dreadnaught: Force Demolisher",
+      "Plate Armor (Dreadnaught Arcane Armor)",
+      "Boots of Levitation",
+      "Eyes of Minute Seeing",
+      "Chime of Opening",
+      "Dagger"
+    ],
+    "profile": {
+      "appearance": "22-year-old woman with long, straight red hair pulled back with stray strands escaping, pale skin with light freckles, pale blue eyes, and a wide, kind smile. Wears reading glasses and simple, sturdy dark grey Chantry apprentice robes."
+    }
   },
   {
     "slug": "hal",
@@ -1026,14 +1185,28 @@
     "aliases": [
       "Hal Darunia"
     ],
+    "scopedAliases": {
+      "notton_adventure_summary.html": [
+        "Hal"
+      ],
+      "characters/ruby.html": [
+        "Hal"
+      ],
+      "characters/wyman.html": [
+        "Hal"
+      ],
+      "characters/razorjaw.html": [
+        "Hal"
+      ]
+    },
     "epithet": "Elf Fighter • Anchor-Bearer & Sharpshooter of Notton",
     "titles": [
       "Hero of Notton",
       "Anchor-Bearer of the Pocketwatch",
       "Dragonslayer of Notton"
     ],
-    "race": "Elf",
-    "classBuild": "Fighter (Sharpshooter — Level 5)",
+    "race": "High Elf",
+    "classBuild": "Fighter 5 (Battle Master)",
     "deity": "None",
     "affiliation": "The Heroes of Notton",
     "home": [
@@ -1051,7 +1224,8 @@
     "stats": {
       "Progression": "Level 0 → Level 5 (11 Time-Loop Iterations)",
       "Campaign Length": "24 Sessions (Year 1152 PC)",
-      "Signature Gear": "Unit 4235's Monster Sniper Rifle, Ruby's Repeating Shot Pistol, +1 Mithral Plate Armor, Jimmathy's Pocketwatch, Lasso"
+      "Signature Gear": "Unit 4235's Monster Sniper Rifle, Ruby's Repeating Shot Pistol, +1 Mithral Plate Armor, Jimmathy's Pocketwatch, Lasso",
+      "Level": "Level 5"
     },
     "artwork": [
       {
@@ -1078,7 +1252,28 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Farmer",
+    "abilities": {
+      "STR": 12,
+      "DEX": 18,
+      "CON": 14,
+      "INT": 8,
+      "WIS": 17,
+      "CHA": 8
+    },
+    "notableItems": [
+      "Unit 4235's Sniper Rifle",
+      "Musket",
+      "Pistol",
+      "Bowie Knife",
+      "Vicious Dagger",
+      "Sir Kevin's Armor (+1 Mithral Plate)",
+      "Timothy's Pocketwatch",
+      "Headband of Intellect",
+      "Amulet of Health",
+      "Ring of Free Action"
+    ]
   },
   {
     "slug": "wyman",
@@ -1094,7 +1289,7 @@
       "Slayer of the Zombie Dragon"
     ],
     "race": "Dwarf",
-    "classBuild": "Sorcerer (Level 5)",
+    "classBuild": "Sorcerer 5 (Spellfire Sorcery)",
     "deity": "None (arcane storm & draconic awakening)",
     "affiliation": "The Heroes of Notton, Grinding Guild (formerly)",
     "home": [
@@ -1113,7 +1308,8 @@
       "Progression": "Level 0 → Level 5 (11 Time-Loop Iterations)",
       "Campaign Length": "24 Sessions (Year 1152 PC)",
       "Draconic Boons": "Draconic Flight, Lightning Resistance, Dragon's Terror",
-      "Signature Magic": "Purple Lightning, Circle Magic, Tremorsense, Cloud of Daggers, Fly"
+      "Signature Magic": "Purple Lightning, Circle Magic, Tremorsense, Cloud of Daggers, Fly",
+      "Level": "Level 5"
     },
     "artwork": [
       {
@@ -1140,7 +1336,31 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Wayfarer",
+    "alignment": "Chaotic Good",
+    "abilities": {
+      "STR": 10,
+      "DEX": 15,
+      "CON": 14,
+      "INT": 8,
+      "WIS": 12,
+      "CHA": 18
+    },
+    "notableItems": [
+      "Cloak of Protection",
+      "Wand of Magic Missiles",
+      "Arcane Focus Crystal",
+      "Spear",
+      "Light Hammer",
+      "Dagger"
+    ],
+    "profile": {
+      "traits": "The best way to get me to do something is to tell me I can't do it.",
+      "ideals": "Generosity: My talents were given to me so that I could use them to benefit the world. Independence: I am a free spirit—no one tells me what to do.",
+      "bonds": "I need to be noticed... If I'm not laughing with other folks, what's the point?",
+      "flaws": "I'll say anything to avoid having to do extra work."
+    }
   },
   {
     "slug": "hemdorak",

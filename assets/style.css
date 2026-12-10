@@ -1556,6 +1556,76 @@ tr:last-child td {
   color: var(--heading);
 }
 
+/* ---------- D&D Core Ability Score Bar ---------- */
+
+.ability-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0 20px;
+}
+
+.ability-box {
+  background: var(--surface-alt);
+  border: 1px solid var(--border-strong);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 10px 6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.ability-name {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+}
+
+.ability-score {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--heading);
+  line-height: 1.15;
+}
+
+.ability-mod {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.trait-list {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.trait-item {
+  background: var(--surface-alt);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  padding: 10px 14px;
+  font-size: 0.94rem;
+}
+
+.trait-item strong {
+  color: var(--heading);
+}
+
+@media (max-width: 640px) {
+  .ability-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 /* Inline auto-linked character mentions */
 a.char-link {
   color: var(--accent);
