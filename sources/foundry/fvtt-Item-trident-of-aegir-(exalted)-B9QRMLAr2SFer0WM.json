@@ -1,0 +1,287 @@
+{
+  "name": "Trident of Aegir (Exalted)",
+  "type": "weapon",
+  "system": {
+    "description": {
+      "value": "<p>You gain a +4 to attack and damage rolls made with this magic weapon. While you are attuned to this weapon, when you hit a creature underwater, the creature takes an extra 3d8 lightning damage.</p>\n<p>It has 10 charges. While you carry it, you can use an action and expend 1 charge to cast <strong></strong><strong>dominate beast</strong> from it on a beast that has an innate swimming speed. You may also use 1 charge to cast the cantrip <strong>shocking grasp</strong>.</p>\n<p>You may use 2 charges to cast <strong>Forked Lightning</strong> at 2nd level.</p>\n<p>You may use 3 charges to cast <strong>Lightning Bolt</strong> ,<strong> <strong>Storm Sphere , </strong></strong>or<strong><strong> Elemental Weapon.</strong></strong></p>\n<p>You may use 4 charges to cast <strong><strong><strong><strong>Chain Lightning.</strong></strong></strong></strong></p>\n<p><strong><strong>Shocking Grasp, Forked Lightning, </strong></strong><strong><strong>Lightning Bolt, or Chain Lightning </strong></strong>may be cast as a<strong><strong> bonus action after you hit a creature with a melee attack. </strong></strong></p>\n<p>The trident regains 1d10 expended charges daily at dawn.</p><div class=\"item-attunement\"><i>Requires attunement by a Be the chosen follower of Aegir, and spend 1 day practicing with it.</i></div>",
+      "chat": ""
+    },
+    "source": {
+      "rules": "2014",
+      "revision": 1
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 4,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "identified": true,
+    "cover": null,
+    "range": {
+      "value": 20,
+      "long": 60,
+      "units": "ft",
+      "reach": null
+    },
+    "uses": {
+      "max": "10",
+      "recovery": [
+        {
+          "period": "day",
+          "type": "recoverAll"
+        }
+      ],
+      "spent": 0
+    },
+    "damage": {
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "bonus": "",
+        "types": [],
+        "custom": {
+          "enabled": true,
+          "formula": "1d8[piercing] + 4 + @mod"
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      },
+      "base": {
+        "number": null,
+        "denomination": null,
+        "bonus": "",
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": true,
+          "formula": "1d6[piercing] + @mod + 4"
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      }
+    },
+    "armor": {
+      "value": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "properties": [
+      "thr",
+      "ver",
+      "mgc"
+    ],
+    "proficient": 1,
+    "identifier": "trident-of-aegir-exalted",
+    "unidentified": {
+      "description": "Trident"
+    },
+    "type": {
+      "value": "martialM",
+      "baseItem": "trident"
+    },
+    "activities": {
+      "dnd5eactivity000": {
+        "_id": "dnd5eactivity000",
+        "type": "attack",
+        "activation": {
+          "type": "action",
+          "value": 1,
+          "condition": "",
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "concentration": false,
+          "value": "",
+          "units": "inst",
+          "special": "",
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "value": "20",
+          "units": "ft",
+          "special": "",
+          "override": false
+        },
+        "target": {
+          "template": {
+            "count": "",
+            "contiguous": false,
+            "type": "",
+            "size": "",
+            "width": "",
+            "height": "",
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "count": "",
+            "type": "",
+            "choice": false,
+            "special": ""
+          },
+          "prompt": true,
+          "override": false
+        },
+        "uses": {
+          "max": "",
+          "recovery": [],
+          "spent": 0
+        },
+        "attack": {
+          "ability": "str",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "sort": 0,
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        },
+        "img": null,
+        "behaviors": []
+      }
+    },
+    "container": null,
+    "ammunition": {},
+    "crew": {
+      "value": []
+    },
+    "rarities": [
+      "legendary"
+    ],
+    "attuned": false,
+    "equipped": false
+  },
+  "flags": {
+    "ddbimporter": {
+      "dndbeyond": {
+        "type": "Trident",
+        "damage": {
+          "parts": []
+        },
+        "classFeatures": [],
+        "restrictions": [],
+        "filterType": "Weapon",
+        "isConsumable": false,
+        "isContainer": false,
+        "isCustomItem": false,
+        "isHomebrew": true,
+        "isMonkWeapon": false,
+        "isPack": false,
+        "levelInfusionGranted": null,
+        "tags": [
+          "Damage",
+          "Control",
+          "Combat"
+        ],
+        "sources": []
+      },
+      "id": 469547109,
+      "entityTypeId": 1439493548,
+      "containerEntityId": 11889684,
+      "containerEntityTypeId": 1581111423,
+      "definitionEntityTypeId": 112130694,
+      "definitionId": 2786639,
+      "originalName": "Trident of Aegir (Exalted)",
+      "version": "3.6.0",
+      "importId": "NcGwjqAgIN32RX2B"
+    },
+    "infusions": {
+      "maps": [],
+      "applied": [],
+      "infused": false
+    },
+    "dnd5e": {
+      "last": {
+        "dnd5eactivity000": {
+          "damageType": {
+            "0": "piercing"
+          }
+        }
+      },
+      "migratedUses": 6
+    }
+  },
+  "effects": [],
+  "img": "icons/weapons/polearms/trident-ornate-red.webp",
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": "Compendium.nicks-local-shared-content.nicks-local-shared-actors.Actor.EUcSsLkfBQjWVt25.Item.odVg8EOyH5ekpCTM",
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796872473155,
+    "modifiedTime": 1796872473170,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "Item.B9QRMLAr2SFer0WM",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  }
+}

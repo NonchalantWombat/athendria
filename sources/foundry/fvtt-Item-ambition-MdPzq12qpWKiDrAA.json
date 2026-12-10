@@ -1,0 +1,347 @@
+{
+  "name": "Ambition",
+  "type": "weapon",
+  "system": {
+    "activities": {
+      "attackAttackIIII": {
+        "type": "attack",
+        "_id": "attackAttackIIII",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "special": "",
+          "concentration": false,
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": null,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": []
+        },
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      },
+      "attackRestAtWhFl": {
+        "name": "Restricted Attack: While Flaming",
+        "type": "attack",
+        "_id": "attackRestAtWhFl",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "chatFlavor": "While Flaming",
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "special": "",
+          "concentration": false,
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": null,
+          "recovery": []
+        },
+        "attack": {
+          "ability": "",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": false,
+          "parts": [
+            {
+              "number": 5,
+              "denomination": 6,
+              "bonus": "",
+              "types": [
+                "fire"
+              ],
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "scaling": {
+                "mode": "",
+                "number": null,
+                "formula": ""
+              },
+              "modifiers": []
+            }
+          ]
+        },
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": null,
+      "recovery": []
+    },
+    "description": {
+      "value": "<div class=\"ddb\">\n<div class=\"item-attunement\"><i>(Requires attunement by a being a warlock affiliated with Devils)</i></div><p>You have +3 to attacks and damage rolls with this magic weapon.</p>\n<p>You can use a bonus action to speak this magic sword's command word, causing flames to erupt from the blade. These flames shed bright light in a 15-foot radius and dim light for an additional 15 feet. While the sword is ablaze, it deals an extra  [[/damage 5d6 type=fire average=true]] damage to any target it hits. The flames last until you use a bonus action to speak the command word again or until you drop or sheathe the sword.<br><br>The sword has awakened fully as a result of extensive use. Within the hilt, a singular golden eye occasionally opens and watches you and the combat around you.</p>\n<hr>\n<p> </p>\n<p>Having awakened the spell-casting potential of Ambition, you may cast the following spells while attuned to it, each costing a different number of charges:<br><br> Create Bonfire  (at will)<br> Scorching Ray  - (at will)<br> Aganazzar's Scorcher  - (at will)<br> &amp;Reference[fire]{Fire} Shield  - 1<br> &amp;Reference[elemental]{Elemental} Bane  - 2<br> Investiture of Flame  - 2<br> &amp;Reference[fire]{Fire} Storm  - 3<br> Delayed Blast Fireball  - 3<br> Incendiary Cloud  - 4</p>\n<hr>\n<p> </p>\n<p>Visible in faint infernal runes on the side of the blade show the following statements (Updated 4/15, 2023):</p>\n<ol>\n<li><em><strong>Legendary - </strong></em><strong>Incinerate all enmity.</strong> (Slay 30 creatures with &amp;Reference[fire]{fire} magic) (Complete).</li>\n<li><strong><em>Legendary </em></strong>- <strong>Slay the strongest of those who oppose you. </strong>(Slay 3 creatures of CR 10+ with this sword) (Complete).</li>\n<li><em><strong>Legendary </strong></em><strong>- Burn a path forward:</strong> (Cast Fireball 20 times) (20/20) (Complete).</li>\n<li><em><strong>Legendary </strong></em>- <strong>Crush obstacles without reserve.</strong> (Deal 300 damage at once) (Complete).</li>\n</ol>\n</div>",
+      "chat": ""
+    },
+    "identifier": "ambition",
+    "source": {
+      "page": "",
+      "license": "",
+      "custom": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 3,
+      "units": "lb"
+    },
+    "price": {
+      "value": 50000,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "attuned": false,
+    "equipped": false,
+    "armor": {
+      "value": null
+    },
+    "cover": null,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "martialM",
+      "baseItem": "longsword"
+    },
+    "ammunition": {},
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 8,
+        "bonus": "",
+        "types": [
+          "slashing"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        },
+        "modifiers": []
+      }
+    },
+    "magicalBonus": "3",
+    "mastery": "sap",
+    "properties": [
+      "ver",
+      "mgc"
+    ],
+    "proficient": null,
+    "range": {
+      "value": null,
+      "long": 0,
+      "units": "ft",
+      "reach": null
+    },
+    "rarities": [
+      "legendary"
+    ],
+    "crew": {
+      "value": []
+    }
+  },
+  "flags": {
+    "ddbimporter": {
+      "originalName": "Ambition",
+      "version": "6.0.3",
+      "dndbeyond": {
+        "type": "Longsword",
+        "avatarUrl": "https://www.dndbeyond.com/avatars/31430/441/638088361359822068.png",
+        "largeAvatarUrl": "https://www.dndbeyond.com/avatars/31430/442/638088361361702067.png",
+        "filterType": "Weapon",
+        "isConsumable": false,
+        "isContainer": false,
+        "isCustomItem": false,
+        "homebrew": true,
+        "isMonkWeapon": false,
+        "isPack": false,
+        "levelInfusionGranted": null,
+        "tags": [
+          "Damage",
+          "Combat",
+          "Warding"
+        ],
+        "sources": [],
+        "damage": {
+          "parts": []
+        },
+        "classFeatures": [],
+        "ability": "str",
+        "pictureUrl": "ddb-images/other/item-ambition.png"
+      },
+      "is2014": false,
+      "is2024": true,
+      "id": 0,
+      "entityTypeId": 0,
+      "definitionEntityTypeId": 112130694,
+      "definitionId": 4221638,
+      "keepIcon": true,
+      "price": {
+        "xgte": true,
+        "value": 50000
+      }
+    }
+  },
+  "effects": [],
+  "img": "ddb-images/other/item-ambition.png",
+  "folder": "pu8XLlk76Y7y5HjM",
+  "_stats": {
+    "compendiumSource": "Compendium.nicks-local-shared-content.nicks-local-shared-items.Item.MdPzq12qpWKiDrAA",
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796873511103,
+    "modifiedTime": 1796873511103,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "Item.MdPzq12qpWKiDrAA",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

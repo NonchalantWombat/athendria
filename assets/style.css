@@ -1558,6 +1558,43 @@ tr:last-child td {
 
 /* ---------- D&D Core Ability Score Bar ---------- */
 
+/* ---------- Snug Ability Score Strip inside Wiki Infobox ---------- */
+
+.infobox-abilities {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  background: var(--surface-alt);
+  border-bottom: 1px solid var(--border);
+}
+
+.infobox-abilities .ability-box {
+  background: transparent;
+  border: none;
+  border-right: 1px solid var(--border);
+  border-radius: 0;
+  padding: 7px 2px;
+  gap: 1px;
+}
+
+.infobox-abilities .ability-box:last-child {
+  border-right: none;
+}
+
+.infobox-abilities .ability-name {
+  font-size: 0.64rem;
+  letter-spacing: 0.05em;
+}
+
+.infobox-abilities .ability-score {
+  font-size: 1.08rem;
+  line-height: 1.1;
+}
+
+.infobox-abilities .ability-mod {
+  font-size: 0.7rem;
+  padding: 0 5px;
+}
+
 .ability-grid {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));

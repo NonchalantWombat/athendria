@@ -1,0 +1,372 @@
+{
+  "name": "Hilt of Hieroneous",
+  "type": "weapon",
+  "img": "worlds/adventures-in-athendria/Art/Worldbuilding/Magic%20Items/The%20Hilt%20of%20Hieroneus_3k.webp",
+  "system": {
+    "activities": {
+      "t0rGoStZmZKd8US1": {
+        "_id": "t0rGoStZmZKd8US1",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": []
+        },
+        "attack": {
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {}
+        },
+        "damage": {
+          "critical": {},
+          "includeBase": true,
+          "parts": []
+        },
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      },
+      "eGjA41dv7EXlnDmx": {
+        "type": "damage",
+        "_id": "eGjA41dv7EXlnDmx",
+        "sort": 0,
+        "activation": {
+          "type": "",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "Roll Other damage: [2d20] Against Undead or Fiend Targets",
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "type": "",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false,
+            "count": "",
+            "type": "",
+            "special": "Undead or Fiends"
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "damage": {
+          "critical": {
+            "allow": true,
+            "bonus": ""
+          },
+          "parts": [
+            {
+              "custom": {
+                "enabled": true,
+                "formula": "2d20[Against Undead or Fiend Targets]"
+              },
+              "number": null,
+              "denomination": 0,
+              "bonus": "",
+              "types": [
+                "radiant"
+              ],
+              "scaling": {
+                "number": 1
+              },
+              "modifiers": []
+            }
+          ]
+        },
+        "name": "Damage to Undead or Fiends",
+        "img": "systems/dnd5e/icons/svg/activity/enchant.svg",
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      },
+      "zSLSpIbuuCON4g03": {
+        "type": "check",
+        "_id": "zSLSpIbuuCON4g03",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": [
+            {
+              "type": "activityUses",
+              "value": "1",
+              "scaling": {}
+            }
+          ]
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "override": true,
+          "value": "120",
+          "units": "ft",
+          "special": ""
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "type": "",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false,
+            "count": "",
+            "type": "enemy",
+            "special": "Any creature of evil alignment"
+          },
+          "override": false,
+          "prompt": false
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": "3"
+        },
+        "check": {
+          "associated": [],
+          "dc": {
+            "calculation": "",
+            "formula": "20"
+          },
+          "ability": "dex",
+          "visible": true
+        },
+        "name": "Banish Evil",
+        "img": "systems/dnd5e/icons/svg/activity/check.svg",
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": ""
+    },
+    "description": {
+      "value": "<p>Requires attunement by a Paladin of Good Alignment.</p><p>This item appears to be a greatsword hilt made of silver and gold inlay. The cross-guard resembles two flexing arms, displaying prominent muscles.</p><p>While grasping the hilt, you can use a bonus action to cause a blade of pure radiance to spring into existence, or to make the blade disappear. If you are proficient with greatswords, you are proficient with the Hilt of Heironeous.</p><p>You gain a +3 bonus to attack rolls, damage rolls, and spell attack rolls you make while attuned to this magic weapon.</p><p>This weapon deals radiant damage instead of slashing damage. <br><br>The sword's luminous blade emits bright light in a 20-foot radius and dim light for an additional 20 feet. The light is sunlight. While the blade persists, you can use an action to expand or reduce its radius of bright and dim light by 5 feet each, to a maximum of 30 feet of each or a minimum of 5 feet of each.</p><p>This sword is a mighty symbol of goodness. A creature that is neither good nor evil in Alignment takes 6d6 radiant damage upon willingly touching the hilt. An evil creature takes 8d6 radiant damage upon willingly touching the hilt. Either sort of creature takes the damage again each time it ends its turn holding or carrying the hilt.</p><p><strong>Burn the Unholy.</strong> When you hit a fiend or an undead with it, that creature takes an extra 2d20 radiant damage.<br><br><strong>Banish Evil</strong>. The sword has 5 charges. You may use an action to expend 1 charge from it and choose one creature you can see on the ground within 120 feet of you. If the target is of evil Alignment, a flaming fissure opens under it. The target must succeed on a DC 20 Dexterity saving throw or fall into the fissure and be destroyed, leaving no remains. The fissure then closes, leaving no trace of its existence. When you expend the last charge, the Hilt of Heironeous loses this ability.</p><div><p>Requires attunement by a Spend a half hour practicing with it.</p></div>",
+      "chat": ""
+    },
+    "identifier": "new-item",
+    "source": {
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identified": true,
+    "unidentified": {
+      "description": "<p>A mighty two-handed blade is over four feet long an almost five inches wide. This weapon requires extensive martial training but those proficient in its use are formidable warriors.</p>",
+      "name": "Unidentified Greatsword"
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 3,
+      "units": "lb"
+    },
+    "price": {
+      "value": 10000,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "attuned": true,
+    "equipped": false,
+    "armor": {
+      "value": null
+    },
+    "cover": null,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "martialM",
+      "baseItem": "greatsword"
+    },
+    "ammunition": {},
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": 0,
+        "types": [
+          "radiant"
+        ],
+        "custom": {
+          "enabled": true,
+          "formula": "2d6r<=2 + @mod"
+        },
+        "scaling": {
+          "number": 1
+        },
+        "bonus": "",
+        "modifiers": []
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        },
+        "modifiers": []
+      }
+    },
+    "magicalBonus": "3",
+    "properties": [
+      "mgc",
+      "two"
+    ],
+    "proficient": 1,
+    "range": {
+      "value": null,
+      "long": null,
+      "reach": null,
+      "units": "ft"
+    },
+    "mastery": "cleave",
+    "rarities": [
+      "legendary"
+    ],
+    "crew": {
+      "value": []
+    }
+  },
+  "effects": [],
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Compendium.nicks-local-shared-content.nicks-local-shared-items.Item.8ca1ck9Azs0WHtGd",
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796872396644,
+    "modifiedTime": 1796872473170,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "Item.8ca1ck9Azs0WHtGd",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  }
+}

@@ -1,0 +1,378 @@
+{
+  "name": "Thoughts and Prayers",
+  "type": "weapon",
+  "img": "worlds/adventures-in-athendria/Art/Worldbuilding/Magic%20Items/Thoughts%20and%20Prayers.png",
+  "system": {
+    "activities": {
+      "WP5qHJRXZIyl5skQ": {
+        "_id": "WP5qHJRXZIyl5skQ",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false,
+          "condition": ""
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "chatFlavor": "",
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "type": "",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false,
+            "count": "1",
+            "type": "creature",
+            "special": ""
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "spent": 0,
+          "recovery": [],
+          "max": ""
+        },
+        "attack": {
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": "unarmed"
+          },
+          "ability": "str",
+          "bonus": ""
+        },
+        "damage": {
+          "critical": {
+            "bonus": ""
+          },
+          "includeBase": true,
+          "parts": [
+            {
+              "custom": {
+                "enabled": false,
+                "formula": ""
+              },
+              "number": 1,
+              "denomination": 4,
+              "bonus": "",
+              "types": [
+                "radiant",
+                "necrotic"
+              ],
+              "scaling": {
+                "number": 1
+              },
+              "modifiers": []
+            }
+          ]
+        },
+        "name": "",
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "spent": 0,
+      "recovery": [],
+      "max": ""
+    },
+    "description": {
+      "value": "",
+      "chat": ""
+    },
+    "identifier": "unarmed-strike",
+    "source": {
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "",
+    "armor": {
+      "value": null
+    },
+    "cover": null,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "natural",
+      "baseItem": ""
+    },
+    "ammunition": {},
+    "damage": {
+      "base": {
+        "number": null,
+        "denomination": 0,
+        "types": [
+          "bludgeoning",
+          "force"
+        ],
+        "custom": {
+          "enabled": true,
+          "formula": "1@scale.monk.die + @mod"
+        },
+        "scaling": {
+          "number": 1
+        },
+        "bonus": "",
+        "modifiers": []
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        },
+        "modifiers": []
+      }
+    },
+    "properties": [],
+    "proficient": 1,
+    "range": {
+      "value": null,
+      "long": null,
+      "reach": null,
+      "units": "ft"
+    },
+    "mastery": "",
+    "attuned": false,
+    "equipped": false,
+    "rarities": [],
+    "crew": {
+      "value": []
+    },
+    "magicalBonus": ""
+  },
+  "effects": [
+    {
+      "type": "enchantment",
+      "name": "Unarmed Strike +2",
+      "img": "icons/equipment/wrist/wrap-wide-cloth-green.webp",
+      "disabled": false,
+      "_id": "yA0jA0rEk8jaE24v",
+      "system": {
+        "changes": [
+          {
+            "key": "name",
+            "value": {},
+            "priority": null,
+            "type": "override",
+            "phase": "initial",
+            "_id": "2BNp2TEdWrmHeCE2",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.magicalBonus",
+            "value": 2,
+            "priority": null,
+            "type": "upgrade",
+            "phase": "initial",
+            "_id": "5odW3j9kqNFQzOg6",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.properties",
+            "value": "mgc",
+            "priority": null,
+            "type": "add",
+            "phase": "initial",
+            "_id": "VYRYgzMjDugfX47i",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.rarity",
+            "value": "uncommon",
+            "priority": null,
+            "type": "override",
+            "phase": "initial",
+            "_id": "RPpJMxsLLDqPDFUw",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.damage.base.types",
+            "value": "force",
+            "priority": null,
+            "type": "add",
+            "phase": "initial",
+            "_id": "J0W87C3wrLHpaEU2",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.price.value",
+            "value": 400,
+            "priority": null,
+            "type": "add",
+            "phase": "initial",
+            "_id": "PXQcQXHTVogvBLXV",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "system.price.denomination",
+            "value": "gp",
+            "priority": null,
+            "type": "override",
+            "phase": "initial",
+            "_id": "95hN0MoYoaM3Zf5o",
+            "conditions": "{}",
+            "replacement": ""
+          },
+          {
+            "key": "",
+            "value": "",
+            "priority": null,
+            "type": "add",
+            "phase": "initial",
+            "_id": "jSblbk30aVBeG1fH",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "origin": {
+          "item": "Compendium.dnd-dungeon-masters-guide.equipment.Item.dmgWrapsOfUnarme",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "magical": true,
+        "rider": {
+          "activities": [],
+          "effects": [],
+          "items": []
+        }
+      },
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "origin": null,
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.dnd-dungeon-masters-guide.equipment.Item.dmgWrapsOfUnarme.ActiveEffect.uto5nEO3BVmaBnpf",
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796872409082,
+        "modifiedTime": 1796872409082,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "start": {
+        "combat": null,
+        "round": null,
+        "time": 30036182670,
+        "turn": null,
+        "combatant": null,
+        "initiative": null
+      },
+      "showIcon": 1,
+      "folder": null
+    }
+  ],
+  "folder": null,
+  "flags": {
+    "dnd5e": {
+      "riders": {
+        "activity": [],
+        "effect": []
+      },
+      "last": {
+        "WP5qHJRXZIyl5skQ": {
+          "attackMode": "oneHanded",
+          "damageType": {
+            "0": "bludgeoning"
+          }
+        }
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": "Compendium.nicks-local-shared-content.nicks-local-shared-items.Item.puhPeqjgGghbohOT",
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796872409082,
+    "modifiedTime": 1796872583586,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "Item.Z6xQg53bhUt5woAW",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "ownership": {
+    "default": 0
+  }
+}

@@ -5,7 +5,7 @@
     "aliases": [
       "Thunderfury"
     ],
-    "itemType": "Weapon (Legendary Blade)",
+    "itemType": "Weapon (Legendary Greatsword)",
     "rarity": "Legendary",
     "attunement": "Required",
     "wielders": [
@@ -25,7 +25,21 @@
     "description": [
       "After the Capable Crew slew the Ancient Red Dragon Hemdorak atop volcanic Mount Strohlcairn in a pool of magma, Notrick the Brave burrowed into the wyrm's chest and extracted its heart to harvest a rare supply of Red Cardium.",
       "Combined with other exotic alloys and elemental reagents gathered across Athendria, that Red Cardium was forged into the legendary blade known as Thunderfury—a testament to both Notrick's mastery of metallurgy and the Capable Crew's triumph over dragonkind."
-    ]
+    ],
+    "mechanics": {
+      "bonus": "+3 to attack and damage rolls",
+      "damage": "2d6 + 3 + mod slashing",
+      "extraDamage": "Electrify (+1d8 lightning on critical / electrify)",
+      "properties": [
+        "Heavy",
+        "Two-Handed",
+        "Magical"
+      ],
+      "weight": "6 lb",
+      "features": [
+        "Electrify: Channels crackling lightning energy through the Red Cardium blade, dealing bonus 1d8 lightning damage on electrifying/critical strikes."
+      ]
+    }
   },
   {
     "slug": "dragonsbane",
@@ -125,13 +139,15 @@
   },
   {
     "slug": "trident-of-aegir",
-    "name": "Awakened Trident of Aegir",
+    "name": "Trident of Aegir (Exalted)",
     "aliases": [
+      "Trident of Aegir (Exalted)",
+      "Awakened Trident of Aegir",
       "Trident of Aegir"
     ],
-    "itemType": "Weapon (Trident)",
-    "rarity": "Legendary",
-    "attunement": "Required (Cleric of Aegir)",
+    "itemType": "Weapon (Exalted Trident)",
+    "rarity": "Artifact",
+    "attunement": "Required (Chosen follower of Aegir; 1 day practice)",
     "wielders": [
       {
         "label": "Galaxea Elsinor",
@@ -149,7 +165,29 @@
     "description": [
       "Channeling the authority of the ancient ocean deity Aegir, the trident enabled Galaxea Elsinor to ward off crocodiles in the Tropics of Arabangan and unlock the hidden underwater passage to a sunken temple.",
       "After Galaxea cleansed the Arabangan shrine and answered the Couatl's riddles at the steaming mountain temple outside Kellanora, Aegir spoke to her directly and awakened the trident to its fullest storm-forged strength."
-    ]
+    ],
+    "mechanics": {
+      "bonus": "+4 to attack and damage rolls",
+      "damage": "1d6 + 4 + mod piercing (1d8 + 4 + mod versatile)",
+      "extraDamage": "+3d8 lightning damage underwater",
+      "properties": [
+        "Thrown",
+        "Versatile",
+        "Magical"
+      ],
+      "charges": "10 charges (regains 1d10 daily at dawn)",
+      "weight": "4 lb",
+      "spells": [
+        "1 charge: Dominate Beast (on a beast with an innate swimming speed) or Shocking Grasp",
+        "2 charges: Forked Lightning (2nd level)",
+        "3 charges: Lightning Bolt, Storm Sphere, or Elemental Weapon",
+        "4 charges: Chain Lightning"
+      ],
+      "features": [
+        "Underwater Surge: When hitting a creature underwater, deals an extra 3d8 lightning damage.",
+        "Tempest Follow-Up: Shocking Grasp, Forked Lightning, Lightning Bolt, or Chain Lightning may be cast as a bonus action immediately after hitting a creature with a melee attack."
+      ]
+    }
   },
   {
     "slug": "crimson-talon",
@@ -158,7 +196,7 @@
       "Crimson Talon"
     ],
     "itemType": "Weapon (Magic Kukri)",
-    "rarity": "Very Rare",
+    "rarity": "Legendary",
     "attunement": "Required",
     "wielders": [
       {
@@ -177,17 +215,38 @@
     "description": [
       "Following Porkchop's daring evacuation of the lost Shifter tribe from Arborea through a collapsing Velki portal, village leader Crag presented her with the Crimson Talon in gratitude as the tribe settled safely near Crooked Rock."
     ],
-    "imageFolder": "crimsontalon"
+    "imageFolder": "crimsontalon",
+    "mechanics": {
+      "bonus": "+3 to attack and damage rolls",
+      "damage": "1d6 + mod piercing",
+      "extraDamage": "1d6 necrotic per wound stack (start of turn)",
+      "properties": [
+        "Finesse",
+        "Light",
+        "Magical"
+      ],
+      "charges": "3 charges (regains all at dawn)",
+      "weight": "2 lb",
+      "spells": [
+        "Pass without Trace (1 charge)",
+        "Blink (2 charges)"
+      ],
+      "features": [
+        "Max HP Reduction: Hit points lost to Crimson Talon's damage can only be regained through a short or long rest—not by magic, regeneration, or any other means (constructs unaffected).",
+        "Wounding Strike: Once per turn on a hit against a non-construct, inflict a bleeding wound. At the start of each of the target's turns, it takes 1d6 necrotic damage per wound stack until it succeeds on a DC 17 Constitution saving throw or a creature within 5 feet uses an action to succeed on a DC 17 Wisdom (Medicine) check."
+      ]
+    }
   },
   {
     "slug": "tabor-of-rhudarok",
-    "name": "Tabor of Rhu'Darok",
+    "name": "Tabor of Rhu'Darok (Supercharged)",
     "aliases": [
+      "Tabor of Rhu'Darok (Supercharged)",
       "Tabor of Rhu'Darok"
     ],
     "itemType": "Wondrous Item (Mythical Drum)",
     "rarity": "Artifact",
-    "attunement": "Required",
+    "attunement": "Required (1 full day meditating on the secrets of the Tabor)",
     "wielders": [
       {
         "label": "Ser Primus",
@@ -205,7 +264,26 @@
     "description": [
       "Once belonging to Rhu'Darok—the legendary bard who cast Sleep at 10th level to put the Dragon God Atrexalon into a millennia-long slumber—the Tabor resonates with ancient counter-magic.",
       "Beating the Tabor allowed Ser Primus and Zephyr Cy to push through the mind-numbing havoc haze of the Deepwoods and dispel the corrupted druidic ritual at the Great Alder, freeing the trapped druids while inadvertently breaking the ancient Sleep spell keeping Atrexalon bound."
-    ]
+    ],
+    "mechanics": {
+      "properties": [
+        "Magical",
+        "30 ft Protective Aura"
+      ],
+      "charges": "6 charges (regains 1d6 daily at dawn)",
+      "spells": [
+        "1 charge: Protection from Evil and Good (1st level)",
+        "2 charges: Thunderwave (6th level, expanded to a 40-foot cube)",
+        "2 charges: Nathair's Mischief (2nd level)",
+        "3 charges: Protection from Energy (3rd level)",
+        "3 charges: Atrexalon's Stride (3rd level)",
+        "4 charges: Raulothim's Psychic Lance (4th level)"
+      ],
+      "features": [
+        "Protective Beat Aura (30 ft radius): While carried and played, all allies within 30 ft are immune to Havoc Haze and gain a +2 bonus to all saving throws (does not apply to the wielder).",
+        "Latent Resonance: Each time a spell is cast by playing a beat on the Tabor, it resonates with ancient Ascendant energy."
+      ]
+    }
   },
   {
     "slug": "atlas-of-endless-horizons",
@@ -304,11 +382,12 @@
     "name": "Hilt of Hieroneous",
     "aliases": [
       "Hilt of Hieroneous",
+      "Hilt of Heironeous",
       "Hilt of Hieroneus"
     ],
-    "itemType": "Weapon (Sunbladed Greatsword Hilt)",
-    "rarity": "Legendary",
-    "attunement": "Required (Paladin of Heironeous)",
+    "itemType": "Weapon (Radiant Greatsword Hilt)",
+    "rarity": "Artifact",
+    "attunement": "Required (Paladin of Good Alignment; 30 minutes practice)",
     "wielders": [
       {
         "label": "Chad Broheart",
@@ -326,25 +405,73 @@
     "description": [
       "Uncovered by Chad Broheart while digging through an ice cave during the Heroes of Harmstead campaign, the Hilt of Hieroneous ignited as a radiant Sunbladed Greatsword upon attunement.",
       "After Chad recovered the 5th Fist of Hexamanus in New Uryopolis and freed Little Bro, Heironeous appeared to him in a vision and blessed the Sunblade with heightened divine power—allowing Chad to banish a Beholder in battle. Following Chad's passing, his greatsword hilt and armor were placed on display in the inner sanctum beside his bronze statue as a symbol of justice and brotherhood."
-    ]
+    ],
+    "mechanics": {
+      "bonus": "+3 to attack, damage, and spell attack rolls",
+      "damage": "2d6 (reroll 1s & 2s) + mod radiant",
+      "extraDamage": "+2d20 radiant vs. Fiends & Undead",
+      "properties": [
+        "Two-Handed",
+        "Magical",
+        "Sunlight Aura"
+      ],
+      "charges": "5 charges (Banish Evil; non-regenerating)",
+      "weight": "3 lb",
+      "spells": [
+        "Banish Evil (1 charge, Action): Target an evil creature on the ground within 120 ft. A flaming fissure opens beneath it—DC 20 Dexterity saving throw or fall in and be destroyed, leaving no remains. Loses this ability when all 5 charges are expended."
+      ],
+      "features": [
+        "Blade of Pure Radiance: Bonus action to ignite or dismiss a greatsword blade of pure sunlight (deals radiant instead of slashing damage; grants proficiency to anyone proficient with greatswords).",
+        "Sunlight Aura: Emits 20 ft bright sunlight and 20 ft dim light (adjustable ±5 ft as an action between 5 ft and 30 ft).",
+        "Symbol of Goodness: Neutral creatures take 6d6 radiant damage upon willingly touching or ending their turn holding the hilt; evil creatures take 8d6 radiant damage.",
+        "Burn the Unholy: Deals an extra 2d20 radiant damage whenever it hits a fiend or undead."
+      ]
+    }
   },
   {
     "slug": "chainsofkovek",
     "imageFolder": "chainsofkovek",
     "name": "Living Chains of Kovek",
     "aliases": [
-      "Living Chains of Kovek"
+      "Living Chains of Kovek",
+      "Chains of Kovek"
     ],
-    "itemType": "Weapon / Wondrous Item (Animated Chains)",
+    "itemType": "Weapon (Enchanted Chains)",
     "rarity": "Very Rare",
-    "attunement": "Required",
-    "wielders": [],
-    "campaigns": [],
+    "attunement": "Required (short rest blood-bonding ritual)",
+    "wielders": [
+      {
+        "label": "Dhamiria Goldfeather",
+        "href": "characters/dhamiria.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
     "artwork": [],
     "summary": "A set of enchanted, animate chains imbued with a relentless binding will, known across Athendria as the Living Chains of Kovek.",
     "description": [
       "The Living Chains of Kovek are an arcane relic forged to bind, lash, and restrain foes with eerie semi-sentient precision."
-    ]
+    ],
+    "mechanics": {
+      "damage": "1d4 + mod piercing",
+      "properties": [
+        "Finesse",
+        "Light",
+        "Thrown",
+        "Magical"
+      ],
+      "weight": "10 lb",
+      "features": [
+        "Multiattack & Bonus Action: Can make melee or ranged attacks with the chains either as part of a Multiattack action or as a bonus action.",
+        "Fire Resistance: Grants resistance to fire damage while attuned.",
+        "Living Anchor: On a hit, the chains can stick and anchor to the target (allowing distant melee attacks against them) or to any solid object Large or smaller.",
+        "Binding Maneuvers (on hit vs. creature up to one size larger): Choose one — contested Strength check to Grapple; contested Strength check to Restrain an already grappled target; contested Strength check to knock Prone; or DC 15 Strength check to pull yourself within 5 ft of the anchor (up to 120 ft away, ignoring size limits)."
+      ]
+    }
   },
   {
     "slug": "aspiration-and-dominion",
@@ -365,20 +492,48 @@
   },
   {
     "slug": "astromancy-archive",
-    "name": "Astromancy Archive",
+    "name": "Astronomicon (Astromancy Archive)",
     "aliases": [
+      "Astronomicon",
       "Astromancy Archive"
     ],
-    "itemType": "Wondrous Item (Tome / Archive)",
-    "rarity": "Very Rare",
-    "attunement": "Required",
-    "wielders": [],
-    "campaigns": [],
+    "itemType": "Wondrous Item (Arcane Spellbook)",
+    "rarity": "Artifact",
+    "attunement": "Required (Wizard)",
+    "wielders": [
+      {
+        "label": "Zephyr Cy",
+        "href": "characters/zephyr.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
     "artwork": [],
-    "summary": "Astromancy Archive is a very rare wondrous item (tome / archive) of Athendria.",
+    "summary": "An ancient astromantic spellbook attuned to Zephyr Cy, granting access to seventeen powerful teleportation and divination spells plus reactive teleportation, subtle casting, and fate-bending d6 rolls.",
     "description": [
       "Astromancy Archive is a notable magical relic from the realm of Athendria."
-    ]
+    ],
+    "mechanics": {
+      "properties": [
+        "Magical",
+        "Arcane Spellbook"
+      ],
+      "charges": "4 charges (regains 1d4 daily at dawn)",
+      "weight": "1 lb",
+      "spells": [
+        "Planar & Teleportation: Misty Step, Dimension Door, Teleportation Circle, Word of Recall, Arcane Gate, Plane Shift, Gate",
+        "Divination & Telepathy: Mage Hand, Mind Sliver, Mind Spike, Augury, Locate Object, Locate Creature, Divination, Rary's Telepathic Bond, Find the Path, Foresight"
+      ],
+      "features": [
+        "Evasive Blink (1 charge, Reaction): When hit by an attack, teleport up to 10 ft to an unoccupied space you can see; if out of range, the attack misses.",
+        "Subtle Astromancy (1 charge): Cast a wizard spell without verbal, somatic, or material components up to 100 gp.",
+        "Twist of Fate (1 charge, Reaction): When a creature within 30 ft makes an attack roll, ability check, or saving throw, force it to add or subtract 1d6 after seeing the roll."
+      ]
+    }
   },
   {
     "slug": "blade-of-tharkos",
@@ -416,37 +571,99 @@
   },
   {
     "slug": "dark-feather",
-    "name": "Dark Feather",
+    "name": "Dark Feather (Unleashed)",
     "aliases": [
+      "Dark Feather (Unleashed)",
       "Dark Feather"
     ],
-    "itemType": "Wondrous Item (Relic)",
-    "rarity": "Very Rare",
-    "attunement": "Required",
-    "wielders": [],
-    "campaigns": [],
+    "itemType": "Weapon (Glaive / Feather Scythe)",
+    "rarity": "Artifact",
+    "attunement": "Required (Follower of the Raven Queen; 1 day practice)",
+    "wielders": [
+      {
+        "label": "Dhamiria Goldfeather",
+        "href": "characters/dhamiria.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
     "artwork": [],
-    "summary": "Dark Feather is a very rare wondrous item (relic) of Athendria.",
+    "summary": "Dhamiria Goldfeather's sacred +3 Raven Queen glaive that transforms on command into a +5 scythe of flowing feathers with black raven wings and devastating Hit-Dice-fueled radiant or necrotic strikes.",
     "description": [
       "Dark Feather is a notable magical relic from the realm of Athendria."
-    ]
+    ],
+    "mechanics": {
+      "bonus": "+3 (+5 while transformed)",
+      "damage": "1d10 + 3 + mod slashing",
+      "extraDamage": "Spend up to 8 Hit Dice + CON mod (radiant or necrotic) while transformed",
+      "properties": [
+        "Heavy",
+        "Reach",
+        "Two-Handed",
+        "Magical"
+      ],
+      "charges": "6 transformations (regains all on long rest)",
+      "weight": "10 lb",
+      "features": [
+        "Veil's Ward: Any character making death saving throws within 10 feet of Dark Feather does so with advantage.",
+        "Unleashed Scythe (Bonus Action): Transform Dark Feather into a +5 scythe of flowing feathers and sprout black raven wings granting a 60 ft fly speed until the start of your next turn.",
+        "Blood of the Veil: On a hit while transformed, expend up to 8 available Hit Dice, roll them, add your Constitution modifier, and deal that total as bonus radiant or necrotic damage."
+      ]
+    }
   },
   {
     "slug": "fatesworn-dragonbone-bow",
-    "name": "Fatesworn Dragonbone Bow",
+    "name": "Fatesworn / Fey-Touched Dragonbone Bow",
     "aliases": [
-      "Fatesworn Dragonbone Bow"
+      "Fatesworn Dragonbone Bow",
+      "Fey-Touched Dragonbone Bow",
+      "Fey-Touched Longbow",
+      "Gnomish Longbow"
     ],
-    "itemType": "Weapon (Longbow)",
+    "itemType": "Weapon (Longbow with Attached Blades)",
     "rarity": "Legendary",
     "attunement": "Required",
-    "wielders": [],
-    "campaigns": [],
+    "wielders": [
+      {
+        "label": "Thuzzal",
+        "href": "characters/thuzzal.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Heroes of Harmstead",
+        "href": "heroes_of_harmstead_summary.html"
+      }
+    ],
     "artwork": [],
-    "summary": "Fatesworn Dragonbone Bow is a legendary weapon (longbow) of Athendria.",
+    "summary": "A legendary +3 dragonbone longbow enchanted with fey power by Prince Fenthrir on behalf of Queen Titania for Thuzzal—fitted with melee dragonbone blades, an Oathbow-style Sworn Enemy strike, and once-per-dawn high-level martial spells.",
     "description": [
       "Fatesworn Dragonbone Bow is a notable magical relic from the realm of Athendria."
-    ]
+    ],
+    "mechanics": {
+      "bonus": "+3 to attack and damage rolls",
+      "damage": "1d8 + 3 + mod piercing (longbow) / 1d6 (attached Dragonbone Blades)",
+      "extraDamage": "+3d6 piercing (with advantage) vs. Sworn Enemy",
+      "properties": [
+        "Magical",
+        "Two-Handed",
+        "Swear Oath",
+        "Attached Blades"
+      ],
+      "charges": "1 / dawn spell activation",
+      "weight": "15 lb",
+      "spells": [
+        "Once per dawn: cast either Conjure Volley or Steel Wind Strike (using the attached dragonbone blades as the melee weapon for Steel Wind Strike)."
+      ],
+      "features": [
+        "Swear Oath: Designate a Sworn Enemy to gain advantage on attack rolls and deal an extra 3d6 piercing damage on hits.",
+        "Dragonbone Blades: Can be used in melee to strike with the attached 1d6 dragonbone blades."
+      ]
+    }
   },
   {
     "slug": "helm-of-hieroneus",
@@ -467,20 +684,49 @@
   },
   {
     "slug": "keyblade-of-the-sorceror-magus",
-    "name": "Keyblade of the Sorceror-Magus",
+    "name": "Key of the Sorceror-Magus (+2)",
     "aliases": [
+      "Key of the Sorceror-Magus",
       "Keyblade of the Sorceror-Magus"
     ],
-    "itemType": "Weapon (Arcane Keyblade)",
+    "itemType": "Weapon (+2 Rune-Engraved Shortsword)",
     "rarity": "Legendary",
-    "attunement": "Required",
-    "wielders": [],
-    "campaigns": [],
+    "attunement": "Designated by the sword's spirit (transfers willingly or upon death)",
+    "wielders": [
+      {
+        "label": "Zephyr Cy",
+        "href": "characters/zephyr.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
     "artwork": [],
-    "summary": "Keyblade of the Sorceror-Magus is a legendary weapon (arcane keyblade) of Athendria.",
+    "summary": "A rune-engraved +2 shortsword wielded by Zephyr Cy that casts Arcane Lock and Arcanist's Magic Aura and serves as the sole key to the Astral Gateway beneath Stjarnaheim.",
     "description": [
-      "Keyblade of the Sorceror-Magus is a notable magical relic from the realm of Athendria."
-    ]
+      "This rune-engraved decorative sword functions as a +2 shortsword and binds itself to a chosen Sorcerer-Magus—a designation that can only pass willingly or upon the wielder's death.",
+      "Its true purpose is to activate the ancient Astral Gateway within the Ascendant Complex deep in the bowels of Stjarnaheim."
+    ],
+    "mechanics": {
+      "bonus": "+2 to attack and damage rolls",
+      "damage": "1d6 + 2 + mod piercing (shortsword)",
+      "properties": [
+        "Finesse",
+        "Light",
+        "Magical"
+      ],
+      "charges": "2 uses (1 each per long rest)",
+      "spells": [
+        "Arcane Lock (1 / long rest)",
+        "Arcanist's Magic Aura (1 / long rest)"
+      ],
+      "features": [
+        "Astral Key: Activates the Astral Gateway inside the Ascendant Complex beneath Stjarnaheim (usable only by the sword's designated Sorcerer-Magus)."
+      ]
+    }
   },
   {
     "slug": "staff-of-mycorrhizal-mimicry",
@@ -522,15 +768,72 @@
     "aliases": [
       "Thoughts and Prayers"
     ],
-    "itemType": "Weapon / Wondrous Relic",
+    "itemType": "Weapon (Monk Unarmed / Paired Relics)",
     "rarity": "Very Rare",
-    "attunement": "Required",
+    "attunement": "None",
     "wielders": [],
     "campaigns": [],
     "artwork": [],
     "summary": "Thoughts and Prayers is a very rare weapon / wondrous relic of Athendria.",
     "description": [
       "Thoughts and Prayers is a notable magical relic from the realm of Athendria."
-    ]
+    ],
+    "mechanics": {
+      "damage": "1 × Martial Arts Die + mod bludgeoning/force",
+      "extraDamage": "+1d4 radiant or necrotic",
+      "features": [
+        "Scales with the wielder's Monk Martial Arts die, infusing unarmed strikes with bludgeoning/force impact and bonus 1d4 radiant or necrotic damage."
+      ]
+    }
+  },
+  {
+    "slug": "ambition",
+    "name": "Ambition",
+    "aliases": [
+      "Ambition"
+    ],
+    "itemType": "Weapon (Infernal Longsword)",
+    "rarity": "Artifact",
+    "attunement": "Required (Warlock affiliated with Devils)",
+    "wielders": [
+      {
+        "label": "Kazbiel Daetoris",
+        "href": "characters/kazbiel.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "artwork": [],
+    "summary": "Kazbiel Daetoris's awakened +3 infernal flame-wreathed longsword, bearing a watchful golden eye in its hilt and unleashing devastating fire magic.",
+    "description": [
+      "Summoned from the fiery tattoo on Kazbiel Daetoris's chest as a jagged blade of blue metal wreathed in flame, Ambition fully awakened through extensive battle.",
+      "Within its hilt, a singular golden eye occasionally opens to observe Kazbiel and the battlefield around him, while faint infernal runes glow along the side of the blade."
+    ],
+    "mechanics": {
+      "bonus": "+3 to attack and damage rolls",
+      "damage": "1d8 + 3 + mod slashing (versatile)",
+      "extraDamage": "+5d6 fire damage while ablaze",
+      "properties": [
+        "Versatile",
+        "Magical",
+        "Infernal Awakening"
+      ],
+      "weight": "3 lb",
+      "spells": [
+        "At Will: Create Bonfire, Scorching Ray, Aganazzar's Scorcher",
+        "1 charge: Fire Shield",
+        "2 charges: Elemental Bane, Investiture of Flame",
+        "3 charges: Fire Storm, Delayed Blast Fireball",
+        "4 charges: Incendiary Cloud"
+      ],
+      "features": [
+        "Infernal Ignition: Bonus action to speak the command word and erupt the blade in flame, shedding 15 ft bright light and 15 ft dim light and dealing an extra 5d6 fire damage on every hit until dismissed, dropped, or sheathed.",
+        "Awakened Eye: A singular golden eye in the hilt occasionally opens to watch the wielder and combat."
+      ]
+    }
   }
 ]

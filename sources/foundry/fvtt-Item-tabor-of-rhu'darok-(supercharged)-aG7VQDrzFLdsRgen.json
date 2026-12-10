@@ -1,0 +1,137 @@
+{
+  "name": "Tabor of Rhu'Darok (Supercharged)",
+  "type": "equipment",
+  "system": {
+    "description": {
+      "value": "<p>While you carry it and play a beat on it, it emanates a protective field in a 30 foot radius. Creatures within that region are immune to the effects of <em>Havoc Haze</em>, and gain a +2 bonus to saving throws (this does not apply to the wielder of the Tabor).</p>\n<p>The Tabor has 6 charges.</p>\n<p>You may use an action and expend 1 charge to cast <strong>Protection from Evil and Good</strong><strong></strong> at 1st level.<strong><br></strong></p>\n<p>You may use an action and expend 2 charges to cast <strong>Thunderwave</strong> at 6th level, with the Area of Effect increased to a 40 feet cube.</p>\n<p>You may use an action and expend 2 charges to cast <strong>Nathair's Mischief</strong> at 2nd level.</p>\n<p>You may use an action and expend 3 charges to cast <strong>Protection from Energy</strong> at 3rd level.</p>\n<p>You may use an action and expend 3 charges to cast <strong>Atrexalon's Stride</strong> at 3rd level.</p>\n<p>You may use an action and expend 4 charges to cast <strong></strong><strong>Raulothim's Psychic Lance</strong> at 4th level.<strong><br></strong></p>\n<p>The Tabor regains 1d6 expended charges daily at dawn. Each time you cast a spell by playing a beat on the Tabor, it seems to resonate with latent energy...</p><div class=\"item-attunement\"><i>Requires attunement by a Spend 1 whole day meditating on the secrets of the Tabor.</i></div>",
+      "chat": ""
+    },
+    "source": {
+      "revision": 1,
+      "rules": "2014"
+    },
+    "quantity": 1,
+    "weight": {
+      "value": 0,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "identified": true,
+    "cover": null,
+    "uses": {
+      "max": "6",
+      "recovery": [
+        {
+          "period": "day",
+          "type": "recoverAll"
+        }
+      ],
+      "spent": 0
+    },
+    "armor": {
+      "value": null,
+      "dex": null
+    },
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "speed": {
+      "value": null,
+      "conditions": "",
+      "units": "ft"
+    },
+    "strength": 0,
+    "proficient": 1,
+    "unidentified": {
+      "description": "Wondrous item"
+    },
+    "type": {
+      "value": "trinket",
+      "baseItem": ""
+    },
+    "activities": {},
+    "identifier": "tabor-of-rhudarok-supercharged",
+    "container": null,
+    "properties": [],
+    "crew": {
+      "value": []
+    },
+    "rarities": [
+      "legendary"
+    ],
+    "attuned": false,
+    "equipped": false
+  },
+  "flags": {
+    "ddbimporter": {
+      "dndbeyond": {
+        "type": "Wondrous item",
+        "avatarUrl": "https://www.dndbeyond.com/avatars/27135/598/637930741309369337.jpeg",
+        "largeAvatarUrl": "https://www.dndbeyond.com/avatars/27135/599/637930741311049335.jpeg",
+        "filterType": "Wondrous item",
+        "isConsumable": false,
+        "isContainer": false,
+        "isCustomItem": false,
+        "isHomebrew": true,
+        "isMonkWeapon": false,
+        "isPack": false,
+        "levelInfusionGranted": null,
+        "tags": [
+          "Damage",
+          "Control",
+          "Combat"
+        ],
+        "sources": [],
+        "pictureUrl": "ddb-images/other/item-Tabor-of-Rhu-Darok-Supercharged-.jpeg"
+      },
+      "id": 908236412,
+      "entityTypeId": 1439493548,
+      "containerEntityId": 46876595,
+      "containerEntityTypeId": 1581111423,
+      "definitionEntityTypeId": 112130694,
+      "definitionId": 5254634,
+      "originalName": "Tabor of Rhu'Darok (Supercharged)",
+      "version": "3.6.0",
+      "importId": "GtfskOEoTtwP9TVW",
+      "keepIcon": true
+    },
+    "infusions": {
+      "maps": [],
+      "applied": [],
+      "infused": false
+    },
+    "dnd5e": {
+      "migratedUses": 6
+    }
+  },
+  "effects": [],
+  "img": "ddb-images/other/item-Tabor-of-Rhu-Darok-Supercharged-.jpeg",
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796873194933,
+    "modifiedTime": 1796873194941,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "Item.aG7VQDrzFLdsRgen",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  }
+}

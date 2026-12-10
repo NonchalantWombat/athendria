@@ -1,0 +1,263 @@
+{
+  "folder": null,
+  "name": "Living Chains of Kovek",
+  "type": "weapon",
+  "img": "worlds/adventures-in-athendria/Art/Worldbuilding/Magic%20Items/Living_Chains_of_Kovek.webp",
+  "system": {
+    "activities": {
+      "vCP8CbGbNWU2TBWQ": {
+        "_id": "vCP8CbGbNWU2TBWQ",
+        "type": "attack",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "scaling": {
+            "allowed": false
+          },
+          "spellSlot": true,
+          "targets": []
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "units": "inst",
+          "concentration": false,
+          "override": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "recovery": [],
+          "spent": 0
+        },
+        "attack": {
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {}
+        },
+        "damage": {
+          "critical": {},
+          "includeBase": true,
+          "parts": []
+        },
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "recovery": [],
+      "max": "",
+      "spent": 0
+    },
+    "description": {
+      "value": "<div><div><p>(Requires attunement by a Spend a short rest experimenting with the chains, feeding them from your blood until they bond with you)</p></div><p>The Living Chains of Kovek are enchanted to overwhelm, bind, and suffocate your enemies. You can make a melee or ranged attack with them either as part of a multiattack action or as a bonus action.</p><p>This magical item grants resistance to &amp;Reference[fire]{fire}.</p><p>On a hit with the chains, after dealing damage, you can choose to have the chains stick and anchor to the target. While the chains are attached to your target, you can choose to make melee attacks with the chains on them from a distance. You can also have the chains anchor to a solid object that is Large or smaller.</p><p>Each time you deal damage to a creature with the chains, you can choose from the following list of options that can affect the target creature if they are at maximum one size class larger than you, or smaller:</p><ul><li>The creature makes a contested grapple check  [[/check str format=long]]. On a failure, they are &amp;Reference[grappled]{grappled} by the chains.</li><li>If the creature is already &amp;Reference[grappled]{grappled}, make another contested grapple check  [[/check str format=long]]. On a failure, they are &amp;Reference[restrained]{restrained}.</li><li>Make a contested [[/check str format=long]]. On a failure, they are knocked &amp;Reference[prone]{prone}.</li><li>Make a [[/check str format=long]] (DC 15). On a success, you move to within 5 feet of the anchor (from a maximum of 120 feet away, and this ignores the size class limitation).</li></ul></div>",
+      "chat": ""
+    },
+    "identifier": "new-item",
+    "source": {
+      "revision": 1,
+      "rules": "2024"
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 10,
+      "units": "lb"
+    },
+    "price": {
+      "value": 8000,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "armor": {
+      "value": null
+    },
+    "cover": null,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "simpleM",
+      "baseItem": "dagger"
+    },
+    "ammunition": {},
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 4,
+        "types": [
+          "piercing"
+        ],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        },
+        "bonus": "",
+        "modifiers": []
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        },
+        "modifiers": []
+      }
+    },
+    "properties": [
+      "fin",
+      "lgt",
+      "mgc",
+      "thr"
+    ],
+    "proficient": null,
+    "range": {
+      "value": 20,
+      "long": 40,
+      "reach": null,
+      "units": "ft"
+    },
+    "mastery": "nick",
+    "rarities": [
+      "veryRare"
+    ],
+    "crew": {
+      "value": []
+    },
+    "attuned": false,
+    "equipped": false
+  },
+  "effects": [
+    {
+      "name": "Living Chains of Kovek",
+      "img": "worlds/adventures-in-athendria/Art/Worldbuilding/Magic%20Items/Living_Chains_of_Kovek.webp",
+      "origin": null,
+      "_id": "oEbrzpZc5ohmmAcp",
+      "type": "base",
+      "system": {
+        "changes": [
+          {
+            "key": "system.traits.dr.value",
+            "value": "fire",
+            "priority": null,
+            "type": "add",
+            "phase": "initial",
+            "_id": "JSLArbl4fErRkvYr",
+            "conditions": "{}",
+            "replacement": ""
+          }
+        ],
+        "magical": true,
+        "origin": {
+          "item": "Item.X1OAxN50NlEK9NjS",
+          "actor": null,
+          "behavior": null,
+          "effect": null,
+          "message": null
+        },
+        "conditions": "{}",
+        "rider": {
+          "statuses": []
+        }
+      },
+      "disabled": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "description": "",
+      "tint": "#ffffff",
+      "transfer": true,
+      "statuses": [],
+      "sort": 0,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "6.1.2",
+        "createdTime": 1796873148636,
+        "modifiedTime": 1796873148636,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "start": {
+        "combat": null,
+        "round": null,
+        "time": 30036182670,
+        "turn": null,
+        "combatant": null,
+        "initiative": null
+      },
+      "showIcon": 1,
+      "folder": null
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Item.X1OAxN50NlEK9NjS",
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796873148636,
+    "modifiedTime": 1796873148643,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "Item.dNcqSZ8iRT5Ha6eg",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  }
+}

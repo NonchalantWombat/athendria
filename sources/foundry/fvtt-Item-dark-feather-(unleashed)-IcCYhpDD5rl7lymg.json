@@ -1,0 +1,273 @@
+{
+  "name": "Dark Feather (Unleashed)",
+  "type": "weapon",
+  "effects": [],
+  "system": {
+    "activities": {
+      "attackDarkFeaUnl": {
+        "type": "attack",
+        "_id": "attackDarkFeaUnl",
+        "sort": 0,
+        "activation": {
+          "type": "action",
+          "value": null,
+          "override": false
+        },
+        "consumption": {
+          "targets": [
+            {
+              "type": "itemUses",
+              "target": "",
+              "value": "1",
+              "scaling": {
+                "mode": "",
+                "formula": ""
+              }
+            }
+          ],
+          "scaling": {
+            "allowed": false,
+            "max": ""
+          },
+          "spellSlot": true
+        },
+        "description": {
+          "value": ""
+        },
+        "duration": {
+          "value": "",
+          "units": "turn",
+          "special": "",
+          "override": true,
+          "concentration": false,
+          "expiry": null
+        },
+        "effects": [],
+        "range": {
+          "override": false,
+          "units": "self"
+        },
+        "target": {
+          "template": {
+            "contiguous": false,
+            "units": "ft",
+            "stationary": false
+          },
+          "affects": {
+            "choice": false
+          },
+          "override": false,
+          "prompt": true
+        },
+        "uses": {
+          "recovery": [],
+          "spent": 0
+        },
+        "attack": {
+          "ability": "str",
+          "bonus": "",
+          "critical": {
+            "threshold": null
+          },
+          "flat": false,
+          "type": {
+            "value": "melee",
+            "classification": "weapon"
+          }
+        },
+        "damage": {
+          "parts": [],
+          "includeBase": true,
+          "critical": {
+            "bonus": ""
+          }
+        },
+        "img": null,
+        "behaviors": [],
+        "flags": {},
+        "visibility": {
+          "level": {},
+          "requireAttunement": false,
+          "requireIdentification": false,
+          "requireMagic": false
+        }
+      }
+    },
+    "uses": {
+      "max": "6",
+      "recovery": [
+        {
+          "period": "lr",
+          "type": "recoverAll",
+          "formula": ""
+        }
+      ],
+      "spent": 0
+    },
+    "description": {
+      "value": "<div class=\"ddb\">\n<div class=\"item-attunement\"><i>(Requires attunement by a Practice with the weapon for 1 day, and be a follower of the Raven Queen)</i></div><p>You have a +3 bonus to attack and damage rolls made with this magic weapon.</p>\n<p>If a character makes death saving throws while within 10 feet of Dark Feather, they do so with advantage.</p>\n<p>As a bonus action on your turn, the wielder can speak <strong>Dark Feather'</strong>s command word, causing it to transform into a scythe formed of flowing feathers until the start of your next turn. While transformed in this way, it becomes a +5 magic weapon, and the wielder sprouts black raven wings from their back, granting them a 60 foot fly speed until the start of their next turn.</p>\n<p>Whenever the wielder hits a creature with an attack while the <strong>Dark Feather</strong> is transformed, they can spend any of their available hit dice (maximum of 8 dice at once). Roll the dice, add your constitution modifier, and add this total to the weapon's damage, dealing that much damage on top of the weapon's base damage (choosing &amp;Reference[radiant]{radiant} or &amp;Reference[necrotic]{necrotic} on the hit). You must have at least one available hit dice to do so, and all the dice used in this way are consumed by it.</p>\n<p>This transformation can be used a number of times equal to your proficiency bonus.</p>\n</div>",
+      "chat": ""
+    },
+    "identifier": "dark-feather-unleashed",
+    "source": {
+      "page": "",
+      "license": "",
+      "custom": "",
+      "rules": "2024",
+      "revision": 1
+    },
+    "identified": true,
+    "unidentified": {
+      "description": ""
+    },
+    "container": null,
+    "quantity": 1,
+    "weight": {
+      "value": 10,
+      "units": "lb"
+    },
+    "price": {
+      "value": 0,
+      "denomination": "gp"
+    },
+    "attunement": "required",
+    "armor": {
+      "value": null
+    },
+    "cover": null,
+    "hp": {
+      "value": null,
+      "max": null,
+      "dt": null,
+      "conditions": ""
+    },
+    "type": {
+      "value": "martialM",
+      "baseItem": "glaive"
+    },
+    "ammunition": {},
+    "damage": {
+      "base": {
+        "number": 1,
+        "denomination": 10,
+        "bonus": "",
+        "types": [
+          "slashing"
+        ],
+        "custom": {
+          "enabled": false,
+          "formula": ""
+        },
+        "scaling": {
+          "mode": "",
+          "number": null,
+          "formula": ""
+        },
+        "modifiers": []
+      },
+      "versatile": {
+        "number": null,
+        "denomination": null,
+        "types": [],
+        "custom": {
+          "enabled": false
+        },
+        "scaling": {
+          "number": 1
+        },
+        "modifiers": []
+      }
+    },
+    "magicalBonus": "3",
+    "mastery": "graze",
+    "properties": [
+      "hvy",
+      "rch",
+      "two",
+      "mgc"
+    ],
+    "proficient": 1,
+    "range": {
+      "value": null,
+      "long": 0,
+      "units": "ft",
+      "reach": null
+    },
+    "rarities": [
+      "legendary"
+    ],
+    "crew": {
+      "value": []
+    },
+    "attuned": false,
+    "equipped": false
+  },
+  "flags": {
+    "ddbimporter": {
+      "originalName": "Dark Feather (Unleashed)",
+      "version": "6.0.39",
+      "dndbeyond": {
+        "type": "Glaive",
+        "avatarUrl": "https://www.dndbeyond.com/avatars/30845/224/638064181816861415.png",
+        "largeAvatarUrl": "https://www.dndbeyond.com/avatars/30845/225/638064181819331417.png",
+        "filterType": "Weapon",
+        "isConsumable": false,
+        "isContainer": false,
+        "isCustomItem": false,
+        "homebrew": true,
+        "isMonkWeapon": false,
+        "isPack": false,
+        "levelInfusionGranted": null,
+        "tags": [
+          "Damage",
+          "Combat"
+        ],
+        "sources": [],
+        "damage": {
+          "parts": []
+        },
+        "classFeatures": [],
+        "ability": "str",
+        "pictureUrl": "ddb-images/other/item-dark-feather-unleashed.png"
+      },
+      "is2014": false,
+      "is2024": true,
+      "legacy": false,
+      "id": 996019366,
+      "entityTypeId": 1439493548,
+      "containerEntityId": 46876382,
+      "containerEntityTypeId": 1581111423,
+      "definitionEntityTypeId": 112130694,
+      "definitionId": 3310385,
+      "importId": "h9z6fsVoQDoOlhh9",
+      "keepIcon": true
+    },
+    "infusions": {
+      "maps": [],
+      "applied": [],
+      "infused": false
+    }
+  },
+  "img": "ddb-images/other/item-dark-feather-unleashed.png",
+  "folder": null,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.371",
+    "systemId": "dnd5e",
+    "systemVersion": "6.1.2",
+    "createdTime": 1796873145742,
+    "modifiedTime": 1796873145751,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "Item.IcCYhpDD5rl7lymg",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  }
+}

@@ -526,23 +526,7 @@ def build_character_subpage(char: dict, output_filename: str = None):
     rows_html = "".join(f"<tr><th>{k}</th><td>{v}</td></tr>" for k, v in info_rows)
     badges_html = f'<div class="infobox-labels">{render_archetype_badge(archetype)}{render_creature_badge(creature_type)}</div>'
 
-    infobox_html = f"""
-      <aside class="wiki-infobox" aria-label="{html.escape(name)} quick facts">
-        <div class="infobox-header">
-          <h2>{html.escape(name)}</h2>
-          {f'<p>{html.escape(epithet)}</p>' if epithet else ''}
-          {badges_html}
-        </div>
-        {carousel_html}
-        <table class="infobox-table">
-          <tbody>
-            {rows_html}
-          </tbody>
-        </table>
-      </aside>
-    """
-
-    # Ability Scores & Campaign Stats ONLY for Player Characters (NPCs and Villains omit stats)
+    # Snug Ability Scores strip placed right below the carousel and above Archetype
     ability_html = ""
     if is_pc and abilities:
         ab_boxes = []
@@ -555,8 +539,26 @@ def build_character_subpage(char: dict, output_filename: str = None):
                     f'<div class="ability-box"><span class="ability-name">{ab}</span><span class="ability-score">{val}</span><span class="ability-mod">{mod_str}</span></div>'
                 )
         if ab_boxes:
-            ability_html = f'<div class="ability-grid" aria-label="Core Ability Scores">{"".join(ab_boxes)}</div>'
+            ability_html = f'<div class="infobox-abilities" aria-label="Core Ability Scores">{"".join(ab_boxes)}</div>'
 
+    infobox_html = f"""
+      <aside class="wiki-infobox" aria-label="{html.escape(name)} quick facts">
+        <div class="infobox-header">
+          <h2>{html.escape(name)}</h2>
+          {f'<p>{html.escape(epithet)}</p>' if epithet else ''}
+          {badges_html}
+        </div>
+        {carousel_html}
+        {ability_html}
+        <table class="infobox-table">
+          <tbody>
+            {rows_html}
+          </tbody>
+        </table>
+      </aside>
+    """
+
+    # Campaign Stats ONLY for Player Characters (NPCs and Villains omit stats)
     stat_tiles = []
     if is_pc:
         stat_tiles = [
@@ -566,11 +568,10 @@ def build_character_subpage(char: dict, output_filename: str = None):
         ]
     stats_section = f"""
       <section id="stats" class="content-card">
-        <h2>Core Ability Scores &amp; Statistics</h2>
-        {ability_html}
-        {f'<div class="stat-grid">{"".join(stat_tiles)}</div>' if stat_tiles else ''}
+        <h2>Campaign Statistics &amp; Feats</h2>
+        <div class="stat-grid">{"".join(stat_tiles)}</div>
       </section>
-    """ if (ability_html or stat_tiles) else ""
+    """ if stat_tiles else ""
 
     # Notable Items & Equipment section
     items_lis = []
@@ -687,8 +688,8 @@ def build_character_subpage(char: dict, output_filename: str = None):
         toc.append(("personality", "Appearance & Personality", False))
     if events_html:
         toc.append(("notable-events", "Notable Events & Deeds", False))
-    if ability_html or stat_tiles:
-        toc.append(("stats", "Core Ability Scores & Statistics", False))
+    if stat_tiles:
+        toc.append(("stats", "Campaign Statistics & Feats", False))
     if items_lis:
         toc.append(("notable-items", "Notable Items & Equipment", False))
     if appearances_items:
@@ -1104,6 +1105,17 @@ def build_magic_items_section() -> list:
             ("Rarity", html.escape(it.get("rarity", "Rare"))),
             ("Attunement", html.escape(it.get("attunement", "None"))),
         ]
+        mech = it.get("mechanics") or {}
+        if mech.get("bonus"):
+            info_rows.append(("Magic Bonus", html.escape(mech["bonus"])))
+        if mech.get("damage"):
+            info_rows.append(("Damage", html.escape(mech["damage"])))
+        if mech.get("properties"):
+            info_rows.append(("Properties", html.escape(", ".join(mech["properties"]))))
+        if mech.get("charges"):
+            info_rows.append(("Charges", html.escape(mech["charges"])))
+        if mech.get("weight"):
+            info_rows.append(("Weight", html.escape(mech["weight"])))
         if it.get("wielders"):
             info_rows.append(("Notable Wielders", _links(it["wielders"])))
         if it.get("campaigns"):
@@ -1120,6 +1132,31 @@ def build_magic_items_section() -> list:
             <table class="infobox-table"><tbody>{rows_html}</tbody></table>
           </aside>
         """
+
+        # Mechanics, Spells & Features section (from FoundryVTT item data)
+        mech_tiles = []
+        for mk, mlbl in (("bonus", "Magic Bonus"), ("damage", "Base Damage"), ("extraDamage", "Special Damage"), ("charges", "Charges & Recovery")):
+            if mech.get(mk):
+                mech_tiles.append(
+                    f'<div class="stat-tile"><div class="stat-label">{mlbl}</div><div class="stat-value">{html.escape(mech[mk])}</div></div>'
+                )
+        spells_html = ""
+        if mech.get("spells"):
+            sp_lis = "".join(f"<li>{html.escape(sp)}</li>" for sp in mech["spells"])
+            spells_html = f"<h3>Spells &amp; Activations</h3><ul>{sp_lis}</ul>"
+        features_html = ""
+        if mech.get("features"):
+            feat_lis = "".join(f"<li>{html.escape(ft)}</li>" for ft in mech["features"])
+            features_html = f"<h3>Properties &amp; Functions</h3><ul>{feat_lis}</ul>"
+
+        mechanics_section = f"""
+          <section id="mechanics" class="content-card">
+            <h2>Mechanics, Damage &amp; Abilities</h2>
+            {f'<div class="stat-grid">{"".join(mech_tiles)}</div>' if mech_tiles else ''}
+            {spells_html}
+            {features_html}
+          </section>
+        """ if (mech_tiles or spells_html or features_html) else ""
 
         desc_html = "".join(f"<p>{html.escape(p)}</p>" for p in it.get("description", []))
         body_html = f"""
@@ -1143,6 +1180,7 @@ def build_magic_items_section() -> list:
                 <h2>Summary</h2>
                 <p>{html.escape(it.get("summary", ""))}</p>
               </section>
+              {mechanics_section}
               <section id="history" class="content-card">
                 <h2>History &amp; Lore</h2>
                 {desc_html}
@@ -1151,7 +1189,11 @@ def build_magic_items_section() -> list:
             {infobox_html}
           </div>
         """
-        out = render_page("magic_items.html", name, body_html, [("summary", "Summary", False), ("history", "History & Lore", False)], root_prefix="../")
+        item_toc = [("summary", "Summary", False)]
+        if mechanics_section:
+            item_toc.append(("mechanics", "Mechanics, Damage & Abilities", False))
+        item_toc.append(("history", "History & Lore", False))
+        out = render_page("magic_items.html", name, body_html, item_toc, root_prefix="../")
         (ITEMS_DIR / f"{slug}.html").write_text(out, encoding="utf-8")
 
     rarity_chips = ['<button type="button" class="filter-chip active" data-category-filter="">All Rarities</button>']
@@ -1498,6 +1540,113 @@ def auto_link_character_mentions(characters: list):
     return total_links
 
 
+def auto_link_item_mentions(items: list):
+    """Hyperlink magic item mentions across non-frozen root pages and wiki subpages."""
+    if not items:
+        return 0
+
+    pairs = []
+    for it in items:
+        slug = it["slug"]
+        for alias in it.get("aliases", [it["name"]]):
+            if len(alias.strip()) >= 4:
+                pairs.append((alias.strip(), slug, it["name"]))
+    pairs.sort(key=lambda x: len(x[0]), reverse=True)
+    if not pairs:
+        return 0
+
+    alias_to_info = {a.lower(): (slug, full_name) for a, slug, full_name in pairs}
+    pattern = re.compile(r"\b(" + "|".join(re.escape(a) for a, _, _ in pairs) + r")\b", flags=re.I)
+    skip_tags = {"a", "script", "style", "code", "pre", "h1", "h2", "h3", "h4", "h5", "h6", "title"}
+
+    def process_file(html_path: Path, href_prefix: str, own_slug: str = ""):
+        soup = BeautifulSoup(html_path.read_text(encoding="utf-8", errors="replace"), "html.parser")
+        main_el = soup.find("main", class_="main-content")
+        if not main_el:
+            return 0
+
+        for old_a in main_el.find_all("a", class_="item-link"):
+            old_a.unwrap()
+
+        links_added = 0
+        text_nodes = [
+            node for node in main_el.descendants
+            if isinstance(node, NavigableString) and str(node).strip()
+        ]
+        for node in text_nodes:
+            blocked = False
+            for parent in node.parents:
+                if not isinstance(parent, Tag):
+                    continue
+                if parent.name in skip_tags:
+                    blocked = True
+                    break
+                p_classes = set(parent.get("class") or [])
+                if p_classes & {"breadcrumb", "infobox-header", "page-hero", "carousel-caption", "char-grid", "quick-grid"}:
+                    blocked = True
+                    break
+            if blocked:
+                continue
+
+            raw_str = str(node)
+            if not pattern.search(raw_str):
+                continue
+
+            parts = []
+            last_end = 0
+            changed = False
+            for m in pattern.finditer(raw_str):
+                matched_text = m.group(0)
+                slug, full_name = alias_to_info[matched_text.lower()]
+                if slug == own_slug:
+                    continue
+                if m.start() > last_end:
+                    parts.append(NavigableString(raw_str[last_end:m.start()]))
+                a_tag = soup.new_tag(
+                    "a",
+                    href=f"{href_prefix}{slug}.html",
+                    attrs={"class": "char-link item-link", "title": f"View {full_name} magic item wiki"},
+                )
+                a_tag.string = matched_text
+                parts.append(a_tag)
+                last_end = m.end()
+                changed = True
+                links_added += 1
+
+            if changed:
+                if last_end < len(raw_str):
+                    parts.append(NavigableString(raw_str[last_end:]))
+                first = parts[0]
+                node.replace_with(first)
+                cur = first
+                for p in parts[1:]:
+                    cur.insert_after(p)
+                    cur = p
+
+        if links_added:
+            html_path.write_text(str(soup), encoding="utf-8")
+        return links_added
+
+    total_links = 0
+    skip_root = FROZEN_FILES | {"search.html", "key_characters.html", "gods_of_athendria.html", "races_of_athendria.html", "magic_items.html", "geography.html", "lore.html", "campaigns.html"}
+    for html_path in sorted(OUT_DIR.glob("*.html")):
+        if html_path.name in skip_root:
+            continue
+        total_links += process_file(html_path, "items/")
+
+    for sub_dir in (CHARACTERS_DIR, GODS_DIR, RACES_DIR):
+        if sub_dir.exists():
+            for sub_path in sorted(sub_dir.glob("*.html")):
+                if sub_path.name.startswith("_template"):
+                    continue
+                total_links += process_file(sub_path, "../items/")
+
+    for item_path in sorted(ITEMS_DIR.glob("*.html")):
+        total_links += process_file(item_path, "", own_slug=item_path.stem)
+
+    return total_links
+
+
 def rebuild_search_index():
     """Index all HTML pages across root, characters/, gods/, races/, and items/."""
     entries = []
@@ -1609,13 +1758,14 @@ def main():
     sync_navigation_and_home()
     loc_count, fac_count = sync_locale_and_faction_galleries()
     linked = auto_link_character_mentions(characters)
+    item_linked = auto_link_item_mentions(items)
     indexed = rebuild_search_index()
 
     print(
         f"Built {len(characters)} characters (incl. PC/NPC templates), "
         f"{len(gods)} gods, {len(races)} races, {len(items)} magic items | "
         f"{loc_count} locale galleries, {fac_count} faction emblems | "
-        f"{linked} character cross-links | {indexed} indexed search entries."
+        f"{linked} character cross-links, {item_linked} item cross-links | {indexed} indexed search entries."
     )
 
 

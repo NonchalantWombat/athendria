@@ -452,7 +452,10 @@
       "CHA": 10
     },
     "notableItems": [
-      "Fey-Touched Longbow",
+      {
+        "name": "Fey-Touched Dragonbone Bow",
+        "href": "items/fatesworn-dragonbone-bow.html"
+      },
       "Vorpal Scimitar",
       "Gnomish Minigun",
       "Longbow Blades",
@@ -806,8 +809,8 @@
       "Warrior of the Kubiri Tribe",
       "Member of the Greymoore Gang"
     ],
-    "race": "Dark Elf (Drow — Kubiri Tribe)",
-    "classBuild": "Martial Glaive Warrior",
+    "race": "Drow (The Kubiri Tribe)",
+    "classBuild": "Barbarian 15 (Ancestral Guardian) / Rogue 5 (Phantom)",
     "deity": "Raven Queen / Kubiri Veil Traditions",
     "affiliation": "The Greymoore Gang, The Kubiri Tribe (Raven's Wing Sepulchre)",
     "home": [
@@ -827,9 +830,10 @@
       }
     ],
     "stats": {
-      "Campaign Level": "Level 13+",
       "Notable Mount / Ally": "Mittens",
-      "Signature Gear": "Raven-Feathered Glaive, Siphon Glaive (later purged of curse)"
+      "Signature Gear": "Raven-Feathered Glaive, Siphon Glaive (later purged of curse)",
+      "Final Level": "Level 20",
+      "Hit Points": "255 HP"
     },
     "artwork": [
       {
@@ -861,7 +865,39 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Tribal Warrior",
+    "alignment": "Lawful Good",
+    "abilities": {
+      "STR": 20,
+      "DEX": 14,
+      "CON": 18,
+      "INT": 14,
+      "WIS": 16,
+      "CHA": 10
+    },
+    "notableItems": [
+      {
+        "name": "Dark Feather (Unleashed)",
+        "href": "items/dark-feather.html"
+      },
+      {
+        "name": "Living Chains of Kovek",
+        "href": "items/chainsofkovek.html"
+      },
+      "Drake Hide Crest (Blue, Black, Green, Red, and White)",
+      "Bracers of Defense",
+      "Dagger of Venom",
+      "Necklace of Adaptation",
+      "Storm Boomerang",
+      "Stone of Stealth",
+      "Floatstone Boots",
+      "Ring of Acid Resistance",
+      "Rope of Climbing"
+    ],
+    "profile": {
+      "appearance": "Female, 6'0\", 200 lbs, age 32. Dark grey purple-tinged skin, silver-white hair, light violet eyes, and traditional Kubiri tattoos covering her left arm depicting the story of her ancestors arising from the mountains. Devout follower of the Raven Queen."
+    }
   },
   {
     "slug": "kazbiel",
@@ -874,11 +910,12 @@
     ],
     "epithet": "Drow Noble Exile • Arcanist & Winged Duelist",
     "titles": [
+      "The Great Negotiator",
       "Scion of House Daetoris",
       "Member of the Greymoore Gang"
     ],
-    "race": "Dark Elf (Drow — House Daetoris)",
-    "classBuild": "Spellblade / Warlock-Arcanist",
+    "race": "Aasimar (Drow — House Daetoris)",
+    "classBuild": "Warlock 17 (The Celestial — Fiendish Echoes) / Paladin 3 (Oath of Redemption)",
     "deity": "None (defied Duchess Daetoris's demonic pacts)",
     "affiliation": "The Greymoore Gang, House Daetoris (estranged)",
     "home": [
@@ -898,9 +935,10 @@
       }
     ],
     "stats": {
-      "Campaign Level": "Level 13+",
       "Familiar": "Zehruut",
-      "Signature Gear": "Blue-Flame Sword, Flaming Blue Wings"
+      "Signature Gear": "Blue-Flame Sword, Flaming Blue Wings",
+      "Final Level": "Level 20",
+      "Hit Points": "166 HP"
     },
     "artwork": [
       {
@@ -936,7 +974,38 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Noble",
+    "alignment": "Neutral Good",
+    "abilities": {
+      "STR": 15,
+      "DEX": 12,
+      "CON": 16,
+      "INT": 14,
+      "WIS": 12,
+      "CHA": 20
+    },
+    "notableItems": [
+      {
+        "name": "Ambition",
+        "href": "items/ambition.html"
+      },
+      "Crystal Longsword",
+      "Battering Shield +1",
+      "Scale Floatstone Half Plate",
+      "Necklace of Prayer Beads",
+      "Tattoo of Counterspell (Runic Circle)",
+      "Gauntlets of Ogre Power",
+      "Drake Hide Crest (Blue, Black, Green, Red, and White)",
+      "Boon of the Ice Soul"
+    ],
+    "profile": {
+      "appearance": "Male, 6'1\", 175 lbs (born 6/7/1105). Faintly luminescent cerulean eyes, pointed grey ears, and black hair.",
+      "traits": "My favor, once lost, is lost forever. Despite my noble birth, I do not place myself above other folk. We all have the same blood.",
+      "ideals": "Noble Obligation: It is my duty to protect and care for the people beneath me. Independence: I must prove that I can handle myself without the coddling of my family.",
+      "bonds": "I will face any challenge to win the approval of my family.",
+      "flaws": "By my words and actions, I often bring shame to my family. I hide a truly scandalous secret that could ruin my family forever."
+    }
   },
   {
     "slug": "ser",
@@ -947,12 +1016,13 @@
     ],
     "epithet": "Firbolg Nature-Caster • Wielder of the Tabor of Rhu'Darok",
     "titles": [
+      "Psych-Weaver",
       "Wielder of the Tabor of Rhu'Darok",
       "Dispeller of the Deepwoods Darkness",
       "Member of the Greymoore Gang"
     ],
     "race": "Firbolg",
-    "classBuild": "Nature / Bardic-Druidic Caster",
+    "classBuild": "Bard 20 (College of Creation)",
     "deity": "Melora / The Natural Order of the Olmothian Woods",
     "affiliation": "The Greymoore Gang, Oakheart",
     "home": [
@@ -972,8 +1042,9 @@
       }
     ],
     "stats": {
-      "Campaign Level": "Level 13+",
-      "Signature Gear": "The Mythical Tabor of Rhu'Darok"
+      "Signature Gear": "The Mythical Tabor of Rhu'Darok",
+      "Final Level": "Level 20",
+      "Hit Points": "143 HP"
     },
     "artwork": [
       {
@@ -1005,7 +1076,40 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Sage",
+    "alignment": "Neutral Good",
+    "abilities": {
+      "STR": 12,
+      "DEX": 10,
+      "CON": 15,
+      "INT": 10,
+      "WIS": 16,
+      "CHA": 20
+    },
+    "notableItems": [
+      {
+        "name": "Tabor of Rhu'Darok (Supercharged)",
+        "href": "items/tabor-of-rhudarok.html"
+      },
+      "Rhythm-Maker's Drum +1",
+      "Dragon Vessel (Stirring)",
+      "Tattoo of Draconic Transformation (Atrexalon's Face)",
+      "Blessing of Tempest, the Horse God",
+      "Mithral Floatstone Half Plate",
+      "Epic Boon — Wielder of High Magic",
+      "Drake Hide Crest (Blue, Black, Green, Red, and White)",
+      "Wand of Polymorph",
+      "Wand of Frostbite",
+      "Ring of Cold Resistance",
+      "Pendant of Dwarvenkind",
+      "Gem of Brightness"
+    ],
+    "profile": {
+      "traits": "I'm used to helping out those who aren't as smart as I am, and I patiently explain anything and everything to others.",
+      "ideals": "Beauty: What is beautiful points us beyond itself toward what is true.",
+      "flaws": "Most people scream and run when they see a demon. I stop and take notes on its anatomy."
+    }
   },
   {
     "slug": "zephyr",
@@ -1017,12 +1121,13 @@
     ],
     "epithet": "Human Wizard • Aeromancy Enthusiast & Keeper of the Atlas of Endless Horizons",
     "titles": [
+      "Astromancer Supreme",
       "Wizard Extraordinaire & Aeromancy Enthusiast",
       "Keeper of the Atlas of Endless Horizons",
       "Member of the Greymoore Gang"
     ],
     "race": "Human",
-    "classBuild": "Wizard (Aeromancy / Conjuration & Evocation)",
+    "classBuild": "Wizard 20 (Conjurer)",
     "deity": "None (arcane scholar)",
     "affiliation": "The Greymoore Gang",
     "home": [
@@ -1042,9 +1147,10 @@
       }
     ],
     "stats": {
-      "Campaign Level": "Level 13+",
       "Signature Summons": "Invisibelle (Unseen Servant), Tourbillion (Elemental)",
-      "Signature Gear": "Atlas of Endless Horizons (Möbius Spellbook), Long Orange Scarf, Wand of Polymorph"
+      "Signature Gear": "Atlas of Endless Horizons (Möbius Spellbook), Long Orange Scarf, Wand of Polymorph",
+      "Final Level": "Level 20",
+      "Hit Points": "122 HP"
     },
     "artwork": [
       {
@@ -1080,7 +1186,33 @@
       }
     ],
     "archetype": "Player Character",
-    "creatureType": "Humanoid"
+    "creatureType": "Humanoid",
+    "background": "Sage",
+    "abilities": {
+      "STR": 10,
+      "DEX": 14,
+      "CON": 14,
+      "INT": 20,
+      "WIS": 14,
+      "CHA": 13
+    },
+    "notableItems": [
+      {
+        "name": "Astronomicon (Astromancy Archive)",
+        "href": "items/astromancy-archive.html"
+      },
+      {
+        "name": "Key of the Sorceror-Magus (+2)",
+        "href": "items/keyblade-of-the-sorceror-magus.html"
+      },
+      {
+        "name": "Atlas of Endless Horizons",
+        "href": "items/atlas-of-endless-horizons.html"
+      },
+      "Thariune's Robes",
+      "Ring of Warmth",
+      "Breathing Bubble"
+    ]
   },
   {
     "slug": "ruby",

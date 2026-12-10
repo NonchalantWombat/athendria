@@ -1,180 +1,151 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ruby McKinnley — Athendria Wiki</title>
-  <link rel="stylesheet" href="../assets/style.css">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ruby McKinnley — Athendria Wiki</title>
+<link href="../assets/style.css" rel="stylesheet"/>
 </head>
 <body>
 <header class="site-header">
-  <div class="header-inner">
-    <a class="brand" href="../index.html">
-      <span class="brand-mark">A</span>
-      <span>Athendria</span>
-    </a>
-    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
-      <a class="nav-link" href="../index.html">Home</a>
-              <div class="nav-group">
-                <a class="nav-link" href="../geography.html">Geography <span class="nav-caret" aria-hidden="true">▾</span></a>
-                <div class="nav-dropdown">
-                  <a class="" href="../ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="" href="../kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="" href="../ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a>
-                </div>
-              </div>
-            
-              <div class="nav-group">
-                <a class="nav-link active" href="../lore.html">Lore <span class="nav-caret" aria-hidden="true">▾</span></a>
-                <div class="nav-dropdown">
-                  <a class="active" href="../key_characters.html">Key Characters</a><a class="" href="../gods_of_athendria.html">Gods &amp; Deities</a><a class="" href="../races_of_athendria.html">Races &amp; Ancestries</a><a class="" href="../magic_items.html">Magic Items</a><div class="nav-dropdown-divider"></div><a class="" href="../history_of_athendria.html">Recorded History</a><a class="" href="../guilds_of_athendria.html">Guilds &amp; Kingdoms</a>
-                </div>
-              </div>
-            
-              <div class="nav-group">
-                <a class="nav-link" href="../campaigns.html">Campaigns <span class="nav-caret" aria-hidden="true">▾</span></a>
-                <div class="nav-dropdown">
-                  <a class="" href="../capable_crew_summary.html">The Capable Crew</a><a class="" href="../heroes_of_harmstead_summary.html">The Heroes of Harmstead</a><a class="" href="../greymoore_gang_summary.html">The Greymoore Gang</a><a class="" href="../notton_adventure_summary.html">The Notton Adventure</a>
-                </div>
-              </div>
-            
-    </nav>
-    <div class="header-actions">
-      <div class="search-box">
-        <form id="globalSearchForm" class="search-form" action="../search.html" method="get" role="search">
-          <span class="search-icon" aria-hidden="true">⌕</span>
-          <input id="globalSearchInput" class="search-input" type="search" name="q" placeholder="Search Athendria…" autocomplete="off" aria-label="Search Athendria wiki">
-          <span class="search-kbd" aria-hidden="true">/</span>
-        </form>
-        <div id="searchDropdown" class="search-dropdown" role="listbox" aria-label="Search suggestions"></div>
-      </div>
-      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
-    </div>
-  </div>
+<div class="header-inner">
+<a class="brand" href="../index.html">
+<span class="brand-mark">A</span>
+<span>Athendria</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" id="navToggle">☰</button>
+<nav aria-label="Primary navigation" class="site-nav" id="siteNav">
+<a class="nav-link" href="../index.html">Home</a>
+<div class="nav-group">
+<a class="nav-link" href="../geography.html">Geography <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="../ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="" href="../kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="" href="../ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a>
+</div>
+</div>
+<div class="nav-group">
+<a class="nav-link active" href="../lore.html">Lore <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="active" href="../key_characters.html">Key Characters</a><a class="" href="../gods_of_athendria.html">Gods &amp; Deities</a><a class="" href="../races_of_athendria.html">Races &amp; Ancestries</a><a class="" href="../magic_items.html">Magic Items</a><div class="nav-dropdown-divider"></div><a class="" href="../history_of_athendria.html">Recorded History</a><a class="" href="../guilds_of_athendria.html">Guilds &amp; Kingdoms</a>
+</div>
+</div>
+<div class="nav-group">
+<a class="nav-link" href="../campaigns.html">Campaigns <span aria-hidden="true" class="nav-caret">▾</span></a>
+<div class="nav-dropdown">
+<a class="" href="../capable_crew_summary.html">The Capable Crew</a><a class="" href="../heroes_of_harmstead_summary.html">The Heroes of Harmstead</a><a class="" href="../greymoore_gang_summary.html">The Greymoore Gang</a><a class="" href="../notton_adventure_summary.html">The Notton Adventure</a>
+</div>
+</div>
+</nav>
+<div class="header-actions">
+<div class="search-box">
+<form action="../search.html" class="search-form" id="globalSearchForm" method="get" role="search">
+<span aria-hidden="true" class="search-icon">⌕</span>
+<input aria-label="Search Athendria wiki" autocomplete="off" class="search-input" id="globalSearchInput" name="q" placeholder="Search Athendria…" type="search"/>
+<span aria-hidden="true" class="search-kbd">/</span>
+</form>
+<div aria-label="Search suggestions" class="search-dropdown" id="searchDropdown" role="listbox"></div>
+</div>
+<button aria-label="Toggle dark mode" class="theme-toggle" id="themeToggle" type="button">☾</button>
+</div>
+</div>
 </header>
 <div class="page-shell">
-  <aside class="toc-sidebar" aria-label="On this page">
-  <div class="toc-title">On This Page</div>
-  <ul class="toc-list">
-    <li><a href="#summary">Summary</a></li><li><a href="#backstory">Backstory &amp; Lore</a></li><li><a href="#personality">Appearance &amp; Personality</a></li><li><a href="#notable-events">Notable Events &amp; Deeds</a></li><li><a href="#stats">Core Ability Scores &amp; Statistics</a></li><li><a href="#notable-items">Notable Items &amp; Equipment</a></li><li><a href="#appearances">Campaigns &amp; Related Pages</a></li>
-  </ul>
+<aside aria-label="On this page" class="toc-sidebar">
+<div class="toc-title">On This Page</div>
+<ul class="toc-list">
+<li><a href="#summary">Summary</a></li><li><a href="#backstory">Backstory &amp; Lore</a></li><li><a href="#personality">Appearance &amp; Personality</a></li><li><a href="#notable-events">Notable Events &amp; Deeds</a></li><li><a href="#stats">Campaign Statistics &amp; Feats</a></li><li><a href="#notable-items">Notable Items &amp; Equipment</a></li><li><a href="#appearances">Campaigns &amp; Related Pages</a></li>
+</ul>
 </aside>
-  <main class="main-content">
-    
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="../index.html">Home</a>
-        <span aria-hidden="true">/</span>
-        <a href="../lore.html">Lore</a>
-        <span aria-hidden="true">/</span>
-        <a href="../key_characters.html">Key Characters</a>
-        <span aria-hidden="true">/</span>
-        <span>Ruby McKinnley</span>
-      </nav>
-
-      <div class="wiki-layout">
-        <div class="wiki-article">
-          <section id="overview" class="page-hero">
-            <div class="page-kicker">Player Character • Humanoid</div>
-            <h1>Ruby McKinnley</h1>
-            <p class="page-subtitle">Human Artificer • Breaker of the Notton Time Loop</p>
-          </section>
-
-          <section id="summary" class="content-card">
-            <h2>Summary</h2>
-            <p>Ruby McKinnley is a brilliant, inventive Human Artificer and devoted follower of Iowana who rose from a humble Chantry apprentice in Notton to crack the secrets of the Chronohedron time loop, hack ancient Uryon constructs, and serve as an unprecedented organic delegate to the xenophobic Uryon Confederation.</p>
-          </section>
-
-          <section id="backstory" class="content-card">
-            <h2>Backstory &amp; Lore</h2>
-            <p>The youngest of seven children from a humble, blue-collar family in Notton, Ruby McKinnley was apprenticed to the Chantry of the Seven so her sharp intellect and boundless curiosity could flourish. A devoted follower of Iowana (the goddess of wisdom and intelligence), she spent her quiet days before the time loop taking meals at the Chantry, browsing oddities at Chadwick&#x27;s General Store, chatting with the eccentric goblin alchemist Dr. Flabben, and attempting to decode the guttural language of the migrating Garglemaws.</p>
-          </section>
-
-          
-      <section id="personality" class="content-card">
-        <h2>Appearance &amp; Personality</h2>
-        <div class="trait-list"><div class="trait-item"><strong>Appearance:</strong> 22-year-old woman with long, straight red hair pulled back with stray strands escaping, pale skin with light freckles, pale blue eyes, and a wide, kind smile. Wears reading glasses and simple, sturdy dark grey Chantry apprentice robes.</div></div>
-      </section>
-    
-          
-      <section id="notable-events" class="content-card">
-        <h2>Notable Events &amp; Deeds</h2>
-        <h3>Hacking the Uryons &amp; Bottling Noon Well Water</h3><p>Across eleven iterations of the Garglemaw Festival day, Ruby&#x27;s ingenuity repeatedly broke the loop open: she reprogrammed the prototype Uryon constructs in the Triglaff Family Crypt, impersonated the devil Mazenoth the Profane to outwit the Goliath cultist Gawp, and proved that glowing noon well water could be bottled, splashed, and served in drinks to awaken townsfolk and preserve potions across resets.</p><h3>Rewiring the Time Battery &amp; Shattering the Loop</h3><p>Crafting Dreadnaught Arcane Armor and a Repeating Shot Pistol along the way, Ruby rewired the subterranean Time Battery beneath Triglaff Manor to supercharge Jimmathy&#x27;s pocketwatch—allowing the trio to confront the Dark Elf sorceress Kaylen Yoblanna outside of time and restore Notton to Athendria.</p><h3>Delegate to the Uryon Confederation</h3><p>Following the loop&#x27;s end, Ruby served for a year as an organic delegate to the notoriously xenophobic Uryon Confederation, discovering that Uryon consciousness is born from soul-energy crystals mined underground—where she glimpsed an unsettlingly familiar glowing light trapped inside a crystal. Returning to Notton, she studied glyphcraft under Triglaff and built a booming business crafting non-sentient magical home security constructs.</p>
-      </section>
-    
-          
-      <section id="stats" class="content-card">
-        <h2>Core Ability Scores &amp; Statistics</h2>
-        <div class="ability-grid" aria-label="Core Ability Scores"><div class="ability-box"><span class="ability-name">STR</span><span class="ability-score">10</span><span class="ability-mod">+0</span></div><div class="ability-box"><span class="ability-name">DEX</span><span class="ability-score">8</span><span class="ability-mod">-1</span></div><div class="ability-box"><span class="ability-name">CON</span><span class="ability-score">15</span><span class="ability-mod">+2</span></div><div class="ability-box"><span class="ability-name">INT</span><span class="ability-score">17</span><span class="ability-mod">+3</span></div><div class="ability-box"><span class="ability-name">WIS</span><span class="ability-score">11</span><span class="ability-mod">+0</span></div><div class="ability-box"><span class="ability-name">CHA</span><span class="ability-score">15</span><span class="ability-mod">+2</span></div></div>
-        <div class="stat-grid"><div class="stat-tile"><div class="stat-label">Progression</div><div class="stat-value">Level 0 → Level 5 (11 Time-Loop Iterations)</div></div><div class="stat-tile"><div class="stat-label">Campaign Length</div><div class="stat-value">24 Sessions (Year 1152 PC)</div></div><div class="stat-tile"><div class="stat-label">Level</div><div class="stat-value">Level 5</div></div></div>
-      </section>
-    
-          
-      <section id="notable-items" class="content-card">
-        <h2>Notable Items &amp; Equipment</h2>
-        <ul><li>Dreadnaught: Force Demolisher</li><li>Plate Armor (Dreadnaught Arcane Armor)</li><li>Boots of Levitation</li><li>Eyes of Minute Seeing</li><li>Chime of Opening</li><li>Dagger</li></ul>
-      </section>
-    
-          
-      <section id="appearances" class="content-card">
-        <h2>Campaigns &amp; Related Pages</h2>
-        <ul>
-          <li><a href="../notton_adventure_summary.html">The Notton Adventure</a></li><li>Location: <a href="../ebrea.html#section-notton">Notton (Ebrea)</a></li>
-        </ul>
-      </section>
-    
-        </div>
-        
-      <aside class="wiki-infobox" aria-label="Ruby McKinnley quick facts">
-        <div class="infobox-header">
-          <h2>Ruby McKinnley</h2>
-          <p>Human Artificer • Breaker of the Notton Time Loop</p>
-          <div class="infobox-labels"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
-        </div>
-        
-      <div class="carousel" data-carousel>
-        <div class="carousel-viewport">
-          <div class="carousel-slide active"><img src="../Images/Characters/ruby/Ruby (Level 5).webp" alt="Ruby (Level 5)" data-caption="Ruby (Level 5)" loading="lazy"></div><div class="carousel-slide"><img src="../Images/Characters/ruby/Ruby_Armored.webp" alt="Ruby Armored" data-caption="Ruby Armored" loading="lazy"></div>
-          
-          <button type="button" class="carousel-btn prev" aria-label="Previous artwork">‹</button>
-          <button type="button" class="carousel-btn next" aria-label="Next artwork">›</button>
-        
-        </div>
-        <div class="carousel-footer">
-          <div class="carousel-caption">Ruby (Level 5)</div>
-          <div class="carousel-controls">
-            <div class="carousel-dots"><button type="button" class="carousel-dot active" aria-label="View artwork 1"></button><button type="button" class="carousel-dot" aria-label="View artwork 2"></button></div>
-            <span class="carousel-counter">1 / 2</span>
-          </div>
-        </div>
-      </div>
-    
-        <table class="infobox-table">
-          <tbody>
-            <tr><th>Archetype</th><td>Player Character</td></tr><tr><th>Creature Type</th><td>Humanoid</td></tr><tr><th>Titles</th><td>Hero of Notton<br>Organic Delegate to the Uryon Confederation<br>Breaker of the Time Loop</td></tr><tr><th>Race</th><td>Human</td></tr><tr><th>Class / Build</th><td>Artificer 5 (Armorer)</td></tr><tr><th>Background</th><td>Sage</td></tr><tr><th>Deity / Patron</th><td>Iowana (Goddess of Wisdom &amp; Intelligence)</td></tr><tr><th>Affiliation</th><td>The Heroes of Notton, Chantry of the Seven, Uryon Confederation (Delegate)</td></tr><tr><th>Home / Residence</th><td><a href="../ebrea.html#section-notton">Notton (Ebrea)</a></td></tr><tr><th>Campaigns</th><td><a href="../notton_adventure_summary.html">The Notton Adventure</a></td></tr><tr><th>Signature Gear</th><td>Dreadnaught Arcane Armor, Repeating Shot Pistol, Wand of the War Mage +1, Talking Doll, Armor of Gleaming</td></tr>
-          </tbody>
-        </table>
-      </aside>
-    
-      </div>
-    
-  </main>
+<main class="main-content">
+<nav aria-label="Breadcrumb" class="breadcrumb">
+<a href="../index.html">Home</a>
+<span aria-hidden="true">/</span>
+<a href="../lore.html">Lore</a>
+<span aria-hidden="true">/</span>
+<a href="../key_characters.html">Key Characters</a>
+<span aria-hidden="true">/</span>
+<span>Ruby McKinnley</span>
+</nav>
+<div class="wiki-layout">
+<div class="wiki-article">
+<section class="page-hero" id="overview">
+<div class="page-kicker">Player Character • Humanoid</div>
+<h1>Ruby McKinnley</h1>
+<p class="page-subtitle">Human Artificer • Breaker of the Notton Time Loop</p>
+</section>
+<section class="content-card" id="summary">
+<h2>Summary</h2>
+<p>Ruby McKinnley is a brilliant, inventive Human Artificer and devoted follower of Iowana who rose from a humble Chantry apprentice in Notton to crack the secrets of the <a class="char-link item-link" href="../items/chronohedron.html" title="View The Chronohedron magic item wiki">Chronohedron</a> time loop, hack ancient Uryon constructs, and serve as an unprecedented organic delegate to the xenophobic Uryon Confederation.</p>
+</section>
+<section class="content-card" id="backstory">
+<h2>Backstory &amp; Lore</h2>
+<p>The youngest of seven children from a humble, blue-collar family in Notton, Ruby McKinnley was apprenticed to the Chantry of the Seven so her sharp intellect and boundless curiosity could flourish. A devoted follower of Iowana (the goddess of wisdom and intelligence), she spent her quiet days before the time loop taking meals at the Chantry, browsing oddities at Chadwick's General Store, chatting with the eccentric goblin alchemist Dr. Flabben, and attempting to decode the guttural language of the migrating Garglemaws.</p>
+</section>
+<section class="content-card" id="personality">
+<h2>Appearance &amp; Personality</h2>
+<div class="trait-list"><div class="trait-item"><strong>Appearance:</strong> 22-year-old woman with long, straight red hair pulled back with stray strands escaping, pale skin with light freckles, pale blue eyes, and a wide, kind smile. Wears reading glasses and simple, sturdy dark grey Chantry apprentice robes.</div></div>
+</section>
+<section class="content-card" id="notable-events">
+<h2>Notable Events &amp; Deeds</h2>
+<h3>Hacking the Uryons &amp; Bottling Noon Well Water</h3><p>Across eleven iterations of the Garglemaw Festival day, Ruby's ingenuity repeatedly broke the loop open: she reprogrammed the prototype Uryon constructs in the Triglaff Family Crypt, impersonated the devil Mazenoth the Profane to outwit the Goliath cultist Gawp, and proved that glowing noon well water could be bottled, splashed, and served in drinks to awaken townsfolk and preserve potions across resets.</p><h3>Rewiring the Time Battery &amp; Shattering the Loop</h3><p>Crafting Dreadnaught Arcane Armor and a Repeating Shot Pistol along the way, Ruby rewired the subterranean Time Battery beneath Triglaff Manor to supercharge Jimmathy's pocketwatch—allowing the trio to confront the Dark Elf sorceress Kaylen Yoblanna outside of time and restore Notton to Athendria.</p><h3>Delegate to the Uryon Confederation</h3><p>Following the loop's end, Ruby served for a year as an organic delegate to the notoriously xenophobic Uryon Confederation, discovering that Uryon consciousness is born from soul-energy crystals mined underground—where she glimpsed an unsettlingly familiar glowing light trapped inside a crystal. Returning to Notton, she studied glyphcraft under Triglaff and built a booming business crafting non-sentient magical home security constructs.</p>
+</section>
+<section class="content-card" id="stats">
+<h2>Campaign Statistics &amp; Feats</h2>
+<div class="stat-grid"><div class="stat-tile"><div class="stat-label">Progression</div><div class="stat-value">Level 0 → Level 5 (11 Time-Loop Iterations)</div></div><div class="stat-tile"><div class="stat-label">Campaign Length</div><div class="stat-value">24 Sessions (Year 1152 PC)</div></div><div class="stat-tile"><div class="stat-label">Level</div><div class="stat-value">Level 5</div></div></div>
+</section>
+<section class="content-card" id="notable-items">
+<h2>Notable Items &amp; Equipment</h2>
+<ul><li>Dreadnaught: Force Demolisher</li><li>Plate Armor (Dreadnaught Arcane Armor)</li><li>Boots of Levitation</li><li>Eyes of Minute Seeing</li><li>Chime of Opening</li><li>Dagger</li></ul>
+</section>
+<section class="content-card" id="appearances">
+<h2>Campaigns &amp; Related Pages</h2>
+<ul>
+<li><a href="../notton_adventure_summary.html">The Notton Adventure</a></li><li>Location: <a href="../ebrea.html#section-notton">Notton (Ebrea)</a></li>
+</ul>
+</section>
 </div>
-
-<div id="imageLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
-  <div class="lightbox-inner">
-    <img id="lightboxImg" src="" alt="">
-    <div id="lightboxCaption" class="lightbox-caption"></div>
-  </div>
+<aside aria-label="Ruby McKinnley quick facts" class="wiki-infobox">
+<div class="infobox-header">
+<h2>Ruby McKinnley</h2>
+<p>Human Artificer • Breaker of the Notton Time Loop</p>
+<div class="infobox-labels"><span class="char-label-badge player-character">Player Character</span><span class="char-label-badge creature">Humanoid</span></div>
 </div>
-
-<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
-
+<div class="carousel" data-carousel="">
+<div class="carousel-viewport">
+<div class="carousel-slide active"><img alt="Ruby (Level 5)" data-caption="Ruby (Level 5)" loading="lazy" src="../Images/Characters/ruby/Ruby (Level 5).webp"/></div><div class="carousel-slide"><img alt="Ruby Armored" data-caption="Ruby Armored" loading="lazy" src="../Images/Characters/ruby/Ruby_Armored.webp"/></div>
+<button aria-label="Previous artwork" class="carousel-btn prev" type="button">‹</button>
+<button aria-label="Next artwork" class="carousel-btn next" type="button">›</button>
+</div>
+<div class="carousel-footer">
+<div class="carousel-caption">Ruby (Level 5)</div>
+<div class="carousel-controls">
+<div class="carousel-dots"><button aria-label="View artwork 1" class="carousel-dot active" type="button"></button><button aria-label="View artwork 2" class="carousel-dot" type="button"></button></div>
+<span class="carousel-counter">1 / 2</span>
+</div>
+</div>
+</div>
+<div aria-label="Core Ability Scores" class="infobox-abilities"><div class="ability-box"><span class="ability-name">STR</span><span class="ability-score">10</span><span class="ability-mod">+0</span></div><div class="ability-box"><span class="ability-name">DEX</span><span class="ability-score">8</span><span class="ability-mod">-1</span></div><div class="ability-box"><span class="ability-name">CON</span><span class="ability-score">15</span><span class="ability-mod">+2</span></div><div class="ability-box"><span class="ability-name">INT</span><span class="ability-score">17</span><span class="ability-mod">+3</span></div><div class="ability-box"><span class="ability-name">WIS</span><span class="ability-score">11</span><span class="ability-mod">+0</span></div><div class="ability-box"><span class="ability-name">CHA</span><span class="ability-score">15</span><span class="ability-mod">+2</span></div></div>
+<table class="infobox-table">
+<tbody>
+<tr><th>Archetype</th><td>Player Character</td></tr><tr><th>Creature Type</th><td>Humanoid</td></tr><tr><th>Titles</th><td>Hero of Notton<br/>Organic Delegate to the Uryon Confederation<br/>Breaker of the Time Loop</td></tr><tr><th>Race</th><td>Human</td></tr><tr><th>Class / Build</th><td>Artificer 5 (Armorer)</td></tr><tr><th>Background</th><td>Sage</td></tr><tr><th>Deity / Patron</th><td>Iowana (Goddess of Wisdom &amp; Intelligence)</td></tr><tr><th>Affiliation</th><td>The Heroes of Notton, Chantry of the Seven, Uryon Confederation (Delegate)</td></tr><tr><th>Home / Residence</th><td><a href="../ebrea.html#section-notton">Notton (Ebrea)</a></td></tr><tr><th>Campaigns</th><td><a href="../notton_adventure_summary.html">The Notton Adventure</a></td></tr><tr><th>Signature Gear</th><td>Dreadnaught Arcane Armor, Repeating Shot Pistol, Wand of the War Mage +1, Talking Doll, Armor of Gleaming</td></tr>
+</tbody>
+</table>
+</aside>
+</div>
+</main>
+</div>
+<div aria-label="Image preview" aria-modal="true" class="lightbox" id="imageLightbox" role="dialog">
+<div class="lightbox-inner">
+<img alt="" id="lightboxImg" src=""/>
+<div class="lightbox-caption" id="lightboxCaption"></div>
+</div>
+</div>
+<button aria-label="Back to top" class="back-to-top" id="backToTop" title="Back to top" type="button">↑</button>
 <footer class="site-footer">
-  <div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference &middot; <a href="../geography.html">Geography</a> &middot; <a href="../lore.html">Lore</a> &middot; <a href="../campaigns.html">Campaigns</a> &middot; <a href="../search.html">Search</a></div>
+<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="../geography.html">Geography</a> · <a href="../lore.html">Lore</a> · <a href="../campaigns.html">Campaigns</a> · <a href="../search.html">Search</a></div>
 </footer>
-
 <script>window.ATHENDRIA_ROOT_PREFIX = "../";</script>
 <script src="../assets/search-index.js"></script>
-
 <script src="../assets/app.js"></script>
 </body>
 </html>
