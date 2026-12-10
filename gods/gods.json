@@ -452,5 +452,20 @@
     "description": [
       "Tarragog is an outsider deity associated with untamed monstrous power and primal devastation across Athendria's mythic cosmology."
     ]
+  },
+  {
+    "slug": "blue-duke",
+    "imageFolder": "blue-duke",
+    "name": "The Blue Duke",
+    "shortName": "The Blue Duke",
+    "pantheon": "The Outsider Deities",
+    "domain": "Ambition & Infernal Bargains",
+    "subdomains": "Pacts, Intrigue, Dolorvasculo",
+    "artwork": [],
+    "summary": "An inscrutable infernal/extraplanar lord whose designs reach into Athendria through Kazbiel Daetoris, the familiar Zehruut, and the mysterious Dolorvasculo.",
+    "description": [
+      "The Blue Duke is an enigmatic and powerful extraplanar patron whose true motives remain closely guarded. Operating through intermediaries such as Zehruut, he placed increasing pressure on Kazbiel Daetoris during the Greymoore Gang campaign to charge and collect Dolorvasculo.",
+      "His influence is respected even among seasoned planar dealmakers like Demiurge, who sought a good word with the Blue Duke when negotiating contracts with the Greymoore Gang."
+    ]
   }
 ]

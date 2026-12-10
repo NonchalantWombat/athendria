@@ -3321,5 +3321,49 @@
       "Months before Chad Broheart arrived in New Uryopolis during the Heroes of Harmstead campaign, Corkas's disruptive visit soured relations with local warforged dissidents, fueling their hostility toward outsiders."
     ],
     "notableEvents": []
+  },
+  {
+    "slug": "mittens",
+    "name": "Sir Mittens",
+    "shortName": "Mittens",
+    "aliases": [
+      "Sir Mittens",
+      "Mittens"
+    ],
+    "epithet": "Awakened Moorbounder • Companion of the Greymoore Gang",
+    "titles": [
+      "Sir Mittens",
+      "Steed of Dhamiria Goldfeather"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Monstrosity",
+    "race": "Moorbounder (Awakened)",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "The Greymoore Gang",
+    "home": [
+      {
+        "label": "Graymoore (Ikesh — origin)",
+        "href": "ikesh.html#section-Graymoore"
+      },
+      {
+        "label": "The Perilous Peryton (Airship)",
+        "href": "ikesh.html#section-Drakkengrad"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Sir Mittens is a rare, aggressive feline Moorbounder adopted from Stablemaster Thrulda in Graymoore by Dhamiria Goldfeather and Ser Primus, later awakened into a fiercely loyal companion of the Greymoore Gang.",
+    "backstory": [
+      "Originally a juvenile moorbounder kept for sale at Stablemaster Thrulda's stables in Graymoore, Mittens immediately caught the eye of Dhamiria Goldfeather and Ser Primus. After bribing the fierce beast with meat until he warmed up to them, the pair purchased him and Dhamiria patiently trained him to hunt and respond to commands.",
+      "Later awakened with true sapience, Sir Mittens accompanied Kazbiel Daetoris and Dhamiria to Kellanora, where he carried Dhamiria and her father Amani through back alleys and leaped cleanly over the city walls into the pine forests during their daring escape from House Daetoris."
+    ],
+    "notableEvents": []
   }
 ]
