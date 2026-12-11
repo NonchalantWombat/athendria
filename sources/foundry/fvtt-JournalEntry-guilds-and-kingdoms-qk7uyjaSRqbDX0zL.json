@@ -1,0 +1,1089 @@
+{
+  "name": "Guilds and Kingdoms",
+  "pages": [
+    {
+      "name": "Choice Cuts Corp",
+      "type": "text",
+      "_id": "dTtlJ2dttVjzHnzX",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/The%20Choice%20Cuts%20Corporation.png\" /></p>\n<p>The <em><strong>Choice Cuts Corporation (CCC)</strong></em> is a moneylending and banking guild. Established in Lutetia decades ago, the CCC now spans most major cities. Respected and relied upon by governments and large organizations, the CCC is known for somewhat predatory practices with its loaning practices. Debtors to the CCC are often recruited and forced to go adventuring to pay off their debt. These sad individuals are known as<strong><em> indentured adventurors</em></strong>.</p>\n<p>The CCC is a premium money-exchange, often giving the best rates for selling gemstones, and occasionally magical items that have high utility. At the CCC, individuals can also do the following:</p>\n<ul>\n<li><span style=\"font-family:var(--font-primary);font-size:0.875rem\">Purchase specific gemstones of a specific value for spells or crafting</span></li>\n<li>Issue lines of credit with specifc interest rates:\n<ul>\n<li>15% MPR with a 250 GP Limit</li>\n<li>20% MPR with a 500 GP Limit</li>\n<li>25% MPR with a 1000 GP Limit</li>\n</ul>\n</li>\n<li>The CCC can also give short term or long term loans\n<ul>\n<li>Loan Amount x 10% x Number of Months (short term, max of 2000 GP)</li>\n<li>Loan Amount x  5% x Number of Months (long term, max of 8000 GP)</li>\n</ul>\n</li>\n<li>For both, debtors must pay monthly amount + interest each month, or accrue debt. If the amount of debt surpasses 30% of the capital investment, the debtor forfeits their independence and enters a contract with the CCC to work until their capital losses are paid off, and they may then keep the excess wealth gathered while adventuring.</li>\n</ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1745668411288,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Order of the Grasping Fist",
+      "type": "text",
+      "_id": "jIftsxn1GSQx1r6u",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/The%20Order%20of%20the%20Grasping%20Fist.png\" /></p>\n<p>A relatively recent addition to the guilds of Athendria, the <em><strong>Way of the Grasping Fist</strong></em>, often shortened to <em><strong>The Grasp</strong></em>, is a agnostic monastic order of monks focused on physical training and self-enrichment. Founded by <em>Duke Janos Dragonslayer</em> in the year 1075 P.C., The Grasp is located in the small trading city known as <strong>Avaricity</strong>. The Grasp is known for its inclusiveness, welcoming any into its ranks, regardless of prior history or existing conditions (even extending to those cursed with lycanthropy, fleeing the law, or the disabled.)</p>\n<p>Joining the Grasp requires several extensive years of training, passing through several ranks of achievement before becoming a fully-fledged member. Each acolyte is encouraged to find their own style and approach to life, but are taught the core principles of the Grasp along the way:</p>\n<h2 id=\"10tenetsofthewayofthegraspingfist\">10 Tenets of the Way of the Grasping Fist</h2>\n<ol>\n<li>Wealth leads to success, success leads to happiness, happiness leads to enlightenment.</li>\n<li>Rewards are nice, nice people give rewards, earn rewards by helping nice people.</li>\n<li>When other people have more money, other people give YOU more money.</li>\n<li>Realize your desires by reaching out and grasping them. Do not allow your desires to grasp you.</li>\n<li>While recognition and notice are admirable goals, they often make other goals difficult. Apply and seek recognition and notice judiciously.</li>\n<li>Before you have wealth, one exists in a dark place. Similarly, before you have victory, one must coexist with dark places.</li>\n<li>The gleam of gold and glory is often grasped by deeds done in darkness with discretion.</li>\n<li>When you grasp your dreams, make of your hand a fist, and hold your treasures tightly. They cannot always be replaced.</li>\n<li>The face is a flexible tool, built for deception and honesty both. The fist is an unyielding one, built for battle. Grasp the value of both.</li>\n<li>Comrades cannot be replaced. Grasp these treasures the closest, and bring the fist to any who would dare take them from you.</li>\n</ol>\n<h2 id=\"goalsandcharacteristicsoftheorder\">Goals and Characteristics of the Order</h2>\n<ul>\n<li>Generate an order of monks that seek fame and fortune. Mostly fortune.</li>\n<li>Realize the way of the grasping fist. Achieve greatness and wealth, they lead to enlightenment.</li>\n<li>Encourage the growth of wealth in all those around them.</li>\n<li>Respect those who aid the order and value friendships closely.</li>\n<li>Religiously, worship the guidance of Janos, praise the support of Selune (for her temple) but otherwise choose as you please.</li>\n<li>Advanced members will serve as mercenaries/guards/agents of wealthy or wealth seeking individuals to bring monetary gain to themselves and the monkastery.</li>\n<li>Younger members will seek out new followers and explain the ideology of the order.</li>\n<li>New members will pay a small entrance fee and then spend time learning the tenets and training.</li>\n<li>Master members will train other members and arrange for the expansion of monkastery property and acquisition of contracts.</li>\n<li>The monkastery will work closely with the priesthood of Selune, their original and greatest benefactors.</li>\n<li>Lycanthropy will not be \"encouraged\" but will be accepted.</li>\n<li>Expansion into other mercantile endeavors will be smiled upon and encouraged.</li>\n</ul>\n<h2 id=\"garbandtoolsofthegrasp\">Garb and Tools of the Grasp</h2>\n<p>All members of the Grasp must adhere to a loose dress code. The general attire consists of dark clothes with red and gold accents, as well as a characteristic wide-brimmed hat, the hallmark vesture of the order.</p>\n<p>Common training in fighting styles of the Grasp involve hand-to-hand combat, as well as extensive training with polearms and other martial weapons. Once an acolyte has progressed far enough, they are allowed to pick a fighting style and weapon type they most identify with to gain mastery over.</p>\n<h2 id=\"organizationalstructure\">Organizational Structure</h2>\n<p>At the top, there is but one leader: <em><strong>Duke Janos Dragonslayer</strong></em>. While very old, this half-elf man still possesses a poise and aura of intimidation that make anyone think twice about crossing him. A legendary hero of the realm, Janos once saved thousands of lives with other heroes in decades past. Now, he leads the Grasp with his shrewd business acumen and charismatic style.</p>\n<p>Below Janos, there are five <em><strong>Brokers</strong></em>. Each Broker has nearly as much influence as Janos, and they travel the world establishing airship trade routes, starting new branches of the Grasp, and soliciting opportunities to advance the goals of the Grasp.</p>\n<p>There are dozens of <em><strong>Transactors</strong></em> beneath them, each masters of their art, and proven graduates of the Grasp. This rank is typically the most likely to be obtained by an acolyte who dedicates themselves to decades of study and advancement within the Grasp.</p>\n<p>The rank and file members of the Grasp are organized into groups of five, known as a <em><strong>Clutch</strong></em>, with each sub-member known as a <em><strong>Knuckle</strong></em>. Each member is assigned to a Clutch in a specific role, determined by the number of Knuckle they receive (first through fifth). Clutches have various unofficial rankings and descriptions, and are more relatively ranked based on their achievements and performance. Each of the five knuckles has a specific role, defined as the following:</p>\n<ul>\n<li><strong>First Knuckle (Middle): Leader and Diplomacy</strong></li>\n<li><strong>Second Knuckle (Ring): Combat Specialist and Physical Training</strong></li>\n<li><strong>Third Knuckle (Index): Chef and Acquisitions Specialist</strong></li>\n<li><strong>Fourth Knuckle (Pinky): Medic and Utility Magic</strong></li>\n<li><strong>Fifth Knuckle (Thumb): Bruiser and Advanced Negotiations</strong></li>\n</ul>\n<p>For instance, an acolyte named Otis who has been with the Grasp for several years and is currently actively deployed with a specific Clutch, may identify themselves as: <strong>Otis</strong>, <strong>Fifth Knuckle</strong> of the <strong>Emerald Clutch</strong>, on deployment to the city of Drakkengrad for developing new trade routes in collaboration with the Wind Trade Union.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {
+        "core": {
+          "sheetClass": ""
+        }
+      },
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1745668505409,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Brotherhood of Hieroneous",
+      "type": "text",
+      "_id": "Iq32GEuNNfAY8nos",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Brotherhood%20of%20Hieroneous.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1698069316830,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "League of Blue Steel",
+      "type": "text",
+      "_id": "2R6dRLdZKNxUY6kE",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/League%20of%20Blue%20Steel.png\" alt=\"\" /></p>\n<p>The <em><strong>League of Blue Steel</strong></em> is a monster hunting guild. Their headquarters are in the Orc city of Urk in midwestern Kamuin. They have guildhalls in every major city, and are well known for the trade and solicitation of monster hunting.</p>\n<p>Anyone off the street may participate in publically available quests, often posted by locals who need help with pests or odd occurances. Once someone has contributed enough of substance to the guild, they are initiated with a talisman crafted from their recent kills.</p>\n<p>As initaites rise through the ranks, they are granted access to more dangerous, rare, and well-paying hunts based on their experience.</p>\n<p>The ranking heirarchy within the guild is as follows:</p>\n<ol>\n<li><strong data-start=\"161\" data-end=\"174\">Hunter</strong> – New members trusted with missions against common threats.</li>\n<li><strong data-start=\"251\" data-end=\"264\" data-is-only-node>Slayer</strong> – Experienced hunters renowned for taking down dangerous and rare creatures.</li>\n<li><strong data-start=\"344\" data-end=\"357\">Warden</strong> – Elite members who lead hunts, protect territories, and train lower ranks.</li>\n<li><strong data-start=\"436\" data-end=\"450\">Paragon</strong> – Legendary hunters who embody the guild’s ideals and take on world-shaking threats.</li>\n</ol>\n<p>Listed quests are often ranked from 1 to 5 stars, and each star correlates to the appropriate level of difficulty and anticipated rank necessary to complete it.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 225000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1745668521728,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Reznor Dominion",
+      "type": "text",
+      "_id": "NrXKHfaptVDu1yHR",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/The%20Reznor%20Dominion.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1698069269601,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Velki Enclave",
+      "type": "text",
+      "_id": "Cx4qXjfvbG6NIVi7",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/The%20Velki%20Enclave.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1698069269601,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Sovereign Nation of Bulghraz",
+      "type": "text",
+      "_id": "O3W22uqobUndy7QA",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Order%20of%20the%20Gilded%20Rose.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1698069269601,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "United Magipalities",
+      "type": "text",
+      "_id": "ZtmX9by2J7wEncl8",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Magipalities.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1698070388296,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Alder Conclave",
+      "type": "text",
+      "_id": "hoztsqiM4rrTUuTU",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Alder%20Conclave.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1699901849774,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Rustbuckets",
+      "type": "text",
+      "_id": "LMqDW43HzNy91sQA",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Rustbuckets.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1743459225944,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Midlands",
+      "type": "text",
+      "_id": "XHFGkSxtAe6yESKi",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Drakengrad.png\" width=\"500\" /><p></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1699901941262,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Uryon Confederation",
+      "type": "text",
+      "_id": "TOboqi4wlJgf9go5",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Uryon%20Confederation.png\" width=\"500\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1702901638260,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Brilliant Bastion",
+      "type": "text",
+      "_id": "MlurT0ulnIWLzz40",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/The%20Brilliant%20Bastion.png\" width=\"500\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1702901649477,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Breathless Assassins",
+      "type": "text",
+      "_id": "zkWekTozhMtVD256",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/The%20Breathless.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1698069269601,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Thought Thieves",
+      "type": "text",
+      "_id": "uF7I1WV3esm0BgeW",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Thought%20Theives.png\" width=\"500\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1699901924254,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Society of the Discerning Eye",
+      "type": "text",
+      "_id": "1nFUjjUOE1RDzj8Y",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/The%20Order%20of%20the%20Discerning%20Eye.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1698069269601,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Firstborn",
+      "type": "text",
+      "_id": "ukAyDzoYaz0HmkCf",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Firstborn.png\" width=\"500\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1702901674485,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Uthorim, Elven Capitol",
+      "type": "text",
+      "_id": "wW6sC7x53QGz4SLP",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/The%20Elven%20Capitol%20of%20Uthorim.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 2000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1698069269601,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2100000,
+      "name": "Occularis Exaltaris",
+      "type": "text",
+      "_id": "0PRqXObwUUCsP735",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/The%20Exaltus%20Occularis.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1698069269601,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 237500,
+      "name": "Order of Lock and Key",
+      "type": "text",
+      "_id": "BmVcPOoJMa8BM7NV",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/OrderOfLockAndKey.png\" /></p>\n<p>As an inter-deific monastic collection of paladins and clerics who serve the Greater Good, the <em><strong>Order of Lock and Key</strong></em> exists within the Nangshi Monastery as a group dedicated to preserving peace and sealing away evil artifacts and monsters from across the multiverse. </p>\n<p>The monastery serves as a sort of multicultural city, where many live and revere multiple gods. Only the most zealous and devoted of the order are granted the rank of Hierophant, and given dominion over the protection of artifacts diametrically opposed to their diety of choice.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": 1694266490936,
+        "modifiedTime": 1745668541389,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 243750,
+      "name": "Jade Lotus Arsenal",
+      "type": "text",
+      "_id": "RmYRDpoIh9nNBwe6",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img style=\"display:block;margin-left:auto;margin-right:auto\" src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Jade%20Lotus%20Arsenal.png\" /></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": 1694266548849,
+        "modifiedTime": 1745668565587,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 250000,
+      "name": "Order of the Humble Palm",
+      "type": "text",
+      "_id": "OvxEczsLVgCSwbWd",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Mendicant%20Sages.png\" /></p>\n<p>Mendicant Sages, follow the Empty Path</p>\n<p>Channel the collective psionic beggars to avatar state and do good</p>\n<p>Vengeful mendicant spirit saving the world</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": 1694266563875,
+        "modifiedTime": 1723117492571,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2400000,
+      "name": "Blood of the Lion",
+      "type": "text",
+      "_id": "2F0pWaccka320nDg",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Blood%20of%20the%20Lion.png\" />"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": 1694266787718,
+        "modifiedTime": 1698071185148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2500000,
+      "name": "Cult of the Ox and Yoke",
+      "type": "text",
+      "_id": "V5cMlCJOGGIahT3Q",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Cult%20of%20the%20Ox%20and%20Yoke.png\" width=\"500\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": 1694266798689,
+        "modifiedTime": 1699901887713,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2600000,
+      "name": "Cult of the Creamlord",
+      "type": "text",
+      "_id": "ZxQUoCqSD9OIlTT4",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Cult%20of%20the%20Cream%20Lord.png\" width=\"500\" />"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": 1694266812558,
+        "modifiedTime": 1699901898633,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2700000,
+      "name": "Opus Tenebris",
+      "type": "text",
+      "_id": "VFEoUHZ0JN5a3vgg",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 2,
+        "markdown": "# Opus Tenebris: Thieves Guild\n\n- Duskblade\n- Darkblade\n- Gloomblade\n- Ebonblade"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": 1694266859850,
+        "modifiedTime": 1719141941140,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2800000,
+      "name": "Union",
+      "type": "text",
+      "_id": "AGMCU482UFMcEFT3",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><strong>The Great Minds of Yith-</strong> Alien beings of a dying elder world, the minds of the Yith are far older than their bodily forms. They were refugees of a doomed reality, and so fled into the bodies of others when the world was young. Their original primeval civilization has long since collapsed, but their minds survive on, hidden within their stolen puppet forms. Their society prized itself on knowledge. All Minds Burn</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": 1694266905678,
+        "modifiedTime": 1698069269601,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1450000,
+      "name": "Crimson Cloaks",
+      "type": "text",
+      "_id": "RI68bmPInJ3qD4Lw",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Crimson_Cloaks.png\" width=\"500\" />"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.1",
+        "coreVersion": "13.344",
+        "createdTime": 1702901708900,
+        "modifiedTime": 1702901724110,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    }
+  ],
+  "folder": "3fPq11D96opJ7FZh",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "2.4.1",
+    "coreVersion": "13.344",
+    "createdTime": 1662222492441,
+    "modifiedTime": 1725711778272,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.qk7uyjaSRqbDX0zL",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "categories": []
+}

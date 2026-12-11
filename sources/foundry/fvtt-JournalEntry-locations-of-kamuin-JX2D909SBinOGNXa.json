@@ -1,0 +1,1817 @@
+{
+  "folder": "8pqy38VlmcHweHXw",
+  "name": "Locations of Kamuin",
+  "pages": [
+    {
+      "name": "Brightshore",
+      "type": "text",
+      "_id": "Iy6dRdxPgXRpwqgU",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Brightshore.png\" alt=\"\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Brightshore.jpg\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1741991600716,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Lutetia",
+      "type": "text",
+      "_id": "Ooguu9Rk7uegMGLy",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Lutetia_Dec_2020.jpg\"><hr><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Lutetia_Nov_13_2026.png\"><hr><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Lutetia.png\">",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "14.370",
+        "createdTime": 1794610186139,
+        "modifiedTime": 1794610213525,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Frostford",
+      "type": "text",
+      "_id": "gkvPV7coww6cY1nZ",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Frostford_June19.jpg\" alt=\"\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Frostford.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1741991675899,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Khenwood",
+      "type": "text",
+      "_id": "nhOLU05WAS7qHK9v",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Khenwood.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Urk",
+      "type": "text",
+      "_id": "vj4ZeUQ46hHoTvwt",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Urk.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Gnomeopolis",
+      "type": "text",
+      "_id": "MmcYCXrn9d1ryy7E",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Gnomeopolis.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Avaricity",
+      "type": "text",
+      "_id": "ivse6OfEefSweOhU",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Avaricity.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Burnsley",
+      "type": "text",
+      "_id": "OAJ1LpxhYfLqQQiA",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Burnsley.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Tortoise Bay",
+      "type": "text",
+      "_id": "s7ri3zsTL3OFILdu",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Tortoise%20Bay.jpg\" alt=\"\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Tortoise%20Bay.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742045099457,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Brooksburg",
+      "type": "text",
+      "_id": "IsBDWs4zp4mV2WZR",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Brooksburg_Nov_4_2020.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Uthorim",
+      "type": "text",
+      "_id": "60RQa97AwBDaP4KN",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Uthorim_July28_2020.jpg\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Uthorim.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742421355983,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Crooked Rock",
+      "type": "text",
+      "_id": "PvGw0vGahxSsTWF3",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Crooked%20Rock.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Grozmirlun",
+      "type": "text",
+      "_id": "K9y8CvBwhMImRPsD",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Grozmirlun.jpg\" /><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Grozmirlun.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1700401199944,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Oakdale",
+      "type": "text",
+      "_id": "Ae1I9S0U6rSEIiye",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Oakdale_Final.jpg\" /><h2>People of Oakdale</h2><h3>Lady McDelmont:</h3><ul><li><p>Human old lady in a wheelchair, loves tea and complaining about her old age, as well as her late husband Harvey </p></li><li><p>Suggests that Darla is sus, and she saw her digging a fresh grave yesterday, almost as if she was anticipating a body</p></li><li><p>Is hanging chains on the walls.</p></li></ul><h3>Old Ms. Hazelford:</h3><ul><li><p>Halfling middle-aged woman, lives alone on the edge of town, cares for her many chickens</p></li><li><p>Doesn't speak. She knows something about everything and will try to sketch it if pressured/convinced.</p></li><li><p>Draws a book, and a shovel, and a house</p></li><li><p>She has the second book, covered in mud. She found both in the swamp, and gave one to Lady McDelmont</p></li></ul><h3>Lance:</h3><ul><li><p>Sulking, broody black haired human man, young</p></li><li><p>Suspicious, refuses to let people in his house and avoids talking</p></li><li><p>Likes to knit, is an agoraphobe. Upon prodding he revels he saw chains crawling through the woods at night, like snakes</p></li></ul><h3>Daryl:</h3><ul><li><p>Hobgoblin hermit, lives in a tent on the edge of the swamp</p></li><li><p>Often sees a dark shape dragging things into the swamp</p></li><li><p>Viewed as a crazy person from huffing too many swamp fumes</p></li></ul><h3>Darla:</h3><ul><li><p>The Cryptkeeper, a solidary dwarven woman with white hair.</p></li><li><p>She is bothered by the Constable who thinks she's hot.</p></li></ul><h3>Rock Peterson:</h3><ul><li><p>Human owner of the Flirting Friar, seems relatively nice. Has glasses.</p></li><li><p>Revealed that his wife died a year ago sadly from cancer, and he had buried her in the graveyard.</p></li><li><p>Her grave is empty upon investigation of the scene, which Darla notes.</p></li></ul><h3>Constable Oddan:</h3><ul><li><p>Dwarven middle-aged man with glasses, tries to keep everyone calm upon finding the body. Has the hots for Darla.</p></li><li><p>Mr. Bill Bradworth</p></li><li><p>Hapless older human man with glasses with a wife named Sally, and two children named Carol and Catherine.</p></li><li><p>Clueless and unhelpful, can sell some basic supplies/healing potions.</p></li></ul><h3>Mr. Ragworn:</h3><ul><li><p>Found dead behind a tree off the square, near his business. His body is covered in bruises, like he was crushed to death. </p></li></ul><h3>Mayor Cormak:</h3><ul><li><p>A blustering halfling woman with tight, pulled up grey hair and very business—like.</p></li></ul><h3>Mr. Gruffson:</h3><ul><li><p>A bulky halfling smith with glasses, with bulging biceps and mutton chops.</p></li><li><p>He makes various things, but complains of his chains being stolen.</p></li></ul><h3>The Swamp Dryad:</h3><ul><li><p>Abrasive, uncooperative. Wants either fancy stuff, toys, or info.</p></li></ul><h3>Rue Peterson:</h3><ul><li><p>Died over a year ago while excavating the wine cellar for the Tavern.</p></li></ul><h3>Baz'goban, the Chain Devil:</h3><ul><li><p>The Patron of \"St. Shudworth,\" a necromancer who managed bind him to the basement under the tavern. He possessed Rue, and destroying both books will release her and him, to be properly destroyed.</p></li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Freeport",
+      "type": "text",
+      "_id": "SBjiibrgOmwGShDe",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Freeport_Nov_4_2020.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Moduli",
+      "type": "text",
+      "_id": "Nsc5Bzgs7CEpPk9I",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Mouduli.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Golden Crossroads",
+      "type": "text",
+      "_id": "gajjHqe3Nwsx5zLv",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/The%20Golden%20Crossroads.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Skulldura",
+      "type": "text",
+      "_id": "9MK3LNnti4QF6yRe",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Skulldura2.jpg\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Skulldura.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1723461504345,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Shifter's Respite",
+      "type": "text",
+      "_id": "1Ls2B3GoPBKF6AYS",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Shifter's%20Respite.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Swarthmore",
+      "type": "text",
+      "_id": "yXwchn1rm4MwEq75",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Swarthmore.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Lubdin",
+      "type": "text",
+      "_id": "ulPIAodxqjeVWl1o",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Lubdin.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187148,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Rimehold",
+      "type": "text",
+      "_id": "Hhc4vk1P0WeSH3qH",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Rimehold.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269267979,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Killifyn Wilds",
+      "type": "text",
+      "_id": "Ys1Od3PPXVXvhd1e",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Killifyn%20Wilds.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742045128118,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Balmere Plateau",
+      "type": "text",
+      "_id": "XHffqdeqylT5VBqo",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Balmere%20Plateau.png\" alt=\"\"><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Balmere%20Plateau.jpg\">",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "14.370",
+        "createdTime": 1795134456642,
+        "modifiedTime": 1795134456642,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 100000,
+      "name": "Kelinor Run",
+      "type": "text",
+      "_id": "ZMJBPNMKCXEx7Ysb",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Kelinor%20Run.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742131845377,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 300000,
+      "name": "Ironwood Grove",
+      "type": "text",
+      "_id": "7Y89g3IkUiYvIj5e",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Ironwood%20Grove.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269267979,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 500000,
+      "name": "Cuvel's Slough",
+      "type": "text",
+      "_id": "xKB7Db3mmNx3nWD1",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Cuvel%27s%20Slough.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269267979,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 600000,
+      "name": "The Rushing Channel",
+      "type": "text",
+      "_id": "61BEtnJNS4q5yxmD",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Rushing%20Channel.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1693854565851,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 700000,
+      "name": "Dun Thurim",
+      "type": "text",
+      "_id": "qIEkNwADxVzzc3Qy",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Dun%20Thurim.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1723461605863,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1100000,
+      "name": "Allfather's Back",
+      "type": "image",
+      "_id": "xU1LSsoyUJV6bVk2",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Allfathers%20Back.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1722822397504,
+        "modifiedTime": 1722822409405,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1200000,
+      "name": "Dworroubo",
+      "type": "image",
+      "_id": "QnFMFUtiDXk6UmOw",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Dworroubo.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1722822439377,
+        "modifiedTime": 1725218984723,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1300000,
+      "name": "Attawich Loch",
+      "type": "text",
+      "_id": "LVGKnvudyHbYElv7",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Attawich%20Loch.png\" alt=\"\" /></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1723461651231,
+        "modifiedTime": 1742421405218,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1400000,
+      "name": "Ruins of Dalmore",
+      "type": "image",
+      "_id": "jpSVLyoepRnCDT3O",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "The Remote Ruins of Dalmore"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Ruins%20of%20Dalmore.jpeg",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1741869587491,
+        "modifiedTime": 1741869621096,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1500000,
+      "name": "Gelgari Coast",
+      "type": "image",
+      "_id": "waVKwJW9mqryntM3",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "The Pristine West Coast of Gelgari"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Gelgari%20Coastline.jpeg",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1741869712564,
+        "modifiedTime": 1741869742418,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1600000,
+      "name": "Lanbour Coast",
+      "type": "image",
+      "_id": "C5OqR7UChI1OMtaq",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Lanbour%20Coast.jpeg",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1741991240290,
+        "modifiedTime": 1741991327696,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1700000,
+      "name": "Basalt Sea Caves",
+      "type": "image",
+      "_id": "F5CXA65ZXc7nKy8G",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Basalt%20Caves.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1741991534609,
+        "modifiedTime": 1741991546103,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1800000,
+      "name": "Stillwood Arboretum",
+      "type": "image",
+      "_id": "dkiCLQMNKS90e2te",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Located deep in the Lanbour Tundra, the Stillwood Arborteum rests as a refuge to the world-weary. Owned and managed by the Master Cultivator, Primus Ser, this retreat presents opportunities to those battered by the world's troubles to relax and seek spiritual healing."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Stillwood%20Arboretum.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742131876063,
+        "modifiedTime": 1742131883039,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1900000,
+      "name": "Trudging Flatlands",
+      "type": "image",
+      "_id": "xIiPQCsElOcCCP3g",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Endless Fields of Mud and Warm Mist"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Trudging%20Flatlands.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742469788575,
+        "modifiedTime": 1742469820338,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2000000,
+      "name": "Watcher's Pass",
+      "type": "image",
+      "_id": "NdEEvoJSaVV0zOVh",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Watcher%27s%20Pass.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742469941516,
+        "modifiedTime": 1742469957392,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2100000,
+      "name": "Westward Rill",
+      "type": "image",
+      "_id": "IwLE8bjufqCA9MyD",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Westward%20Rill.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742470083413,
+        "modifiedTime": 1742470091976,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2200000,
+      "name": "Marblesnap Mountains",
+      "type": "image",
+      "_id": "OpJkLIN7ZrAbAx1b",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Marblesnap%20Mountains.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742470164919,
+        "modifiedTime": 1742470172718,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2300000,
+      "name": "Lanbour Tundra",
+      "type": "image",
+      "_id": "cYtDVWadmBrcCjlb",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Lanbour%20Tundra.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783682699170,
+        "modifiedTime": 1783682717971,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 2400000,
+      "name": "Basalt Sprawl",
+      "type": "image",
+      "_id": "7VD5wPJk5cU5fx26",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Basalt%20Sprawl.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783682775211,
+        "modifiedTime": 1783682780786,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 2500000,
+      "name": "The Ruins of Thamdural",
+      "type": "image",
+      "_id": "qRVCDhMPu0J1ldhM",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "The once-great ruins of Thamdural, ancient empire of the Dragonborn..."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Ruins_of_Thamdural.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783770557551,
+        "modifiedTime": 1783770587808,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 2700000,
+      "name": "Delemont",
+      "type": "image",
+      "_id": "kIp9iOYYM8mU9rMC",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Delemont.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1785374944580,
+        "modifiedTime": 1785374985835,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 2800000,
+      "name": "Ilmanthyr",
+      "type": "image",
+      "_id": "0QrKSJxgRp0QHNkb",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Ilmanthyr.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1785375383002,
+        "modifiedTime": 1785375394514,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 2900000,
+      "name": "Spinmouth Bay",
+      "type": "image",
+      "_id": "KQ0Tc9HkU03FdCpr",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Spinmouth_Bay.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1785375805444,
+        "modifiedTime": 1785375825964,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {
+    "core": {
+      "viewMode": 2
+    }
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "2.4.0",
+    "coreVersion": "13.344",
+    "createdTime": 1662222988830,
+    "modifiedTime": 1742036861884,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.JX2D909SBinOGNXa",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "categories": []
+}

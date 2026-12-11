@@ -1,0 +1,67 @@
+{
+  "name": "Underdark Notes",
+  "folder": "3fPq11D96opJ7FZh",
+  "flags": {
+    "core": {}
+  },
+  "pages": [
+    {
+      "name": "Underdark Notes",
+      "type": "text",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "text": {
+        "format": 1,
+        "content": "<h2>Underdark Travel:</h2>\n<p>- Travel is slow.</p>\n<p>- Mounted Fast: 10 mpd -5 to Perception checks, no foraging allowed</p>\n<p>- Fast: 8 mpd, -5 to Perception checks, no foraging allowed</p>\n<p>- Normal: 6 mpd</p>\n<p>- Slow: 4 mpd, Improved foraging, stealth optional</p>\n<p> </p>\n<h2>Underdark Travel Times:</h2>\n<p>- Passive Perception notices threats, but only if they can see it and aren't doing something else</p>\n<p>- Include surprise rounds for noticing threats</p>\n<p> </p>\n<h2>Navigating:</h2>\n<p>- Each time the party starts to navigate (after short or long rest), make a DC 10 Survival Check.</p>\n<p>- +5 or -5 Based on travel speed.</p>\n<p>- Failure means wandering in a random direction for 1d6 hours until make a new check.</p>\n<p> </p>\n<h2>Mapping:</h2>\n<p>- A player not navigating can actively map progress through the underdark</p>\n<p> </p>\n<h2>Forgaing/Food:</h2>\n<p>- Players and mounts need food and water</p>\n<p>- Foraging checks are DC 15 to 20 Survival</p>\n<p>- Identifying Fungus is DC 15 Nature</p>\n<p>- Eating dubious food or monster parts may require CON saves, resulting in Madness Levels or throwing up, resulting in more hunger.</p>\n<p> </p>\n<h2>Madness (DMG Table):</h2>\n<p>Triggered by misc criteria, usually relating to Havoc Haze, withnessing crazy things, or eating weird food. Staying within a Hazoc Haze-suffused area longer than 8 hours straight also results in rolls. Madness can stack, meaning a player with level 3 that fails a roll can also acquire an additional level 1 on top. Dispel Magic, Remove Curse, etc can help with these effects.</p>\n<p> </p>\n<p>Reference this table for the effects: https://roll20.net/compendium/dnd5e/Madness#content</p>\n<p> </p>\n<p>- Level 1: short term madness (1d10 minutes)</p>\n<p>- Level 2: long term madness (1d10 x 10 hours)</p>\n<p>- Level 3: Indefinite madness (lasts until cured)</p>\n<p> </p>\n<h2>Havoc (Shimmer) Haze:</h2>\n<p>- Mysterious haze that fills regions of the underdark, providing dim illumination, and misc magic alterning effects</p>\n<p>- Most prominiently, spellcasting requires a d20 roll for Wild Magic</p>\n<p> </p>\n<h2>The Underdrow, living in the ancient drow stronghold of Gaelgaroth (Queen's Nest):</h2>\n<ul>\n<li>Deepqueen Bladia Zolagon of Gaelgaroth, the Mouth of the Dark Mother, the Crawling Queen of the Darkened Lands, Ruler of the Shadowed Realms\n<ul>\n<li>Her opponent is Levrae Tlin'orzza (she will fight and win)</li>\n</ul>\n</li>\n<li>The Deepqueen every 3 years must fight to the death against the next most promising Candidate (like bees).</li>\n<li>Male drow are a lesser class and relegated to manual labor</li>\n<li>Demons prowl the city of Gaelgaroth in service to the Queen</li>\n<li>The city is shaped like a bowl, with rivers flowing into the center, and the outskirts being dangerous and high on the walls</li>\n<li>It is lit by tall growing mushrooms (Zurkhwood with Nighlights on them)</li>\n</ul>"
+      },
+      "_id": "yUqlAwqI4KdNk0WN",
+      "image": {},
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": null,
+        "systemVersion": null,
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "2.3.1",
+    "coreVersion": "13.344",
+    "createdTime": 1696206205667,
+    "modifiedTime": 1699191689642,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "compendiumSource": "Compendium.nicks-local-shared-content.nicks-local-shared-journals.JournalEntry.jFOQ7CvJOWsTw26O",
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.mhueiUmm37NqI10i",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "categories": []
+}

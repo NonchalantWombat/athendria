@@ -1,0 +1,472 @@
+{
+  "name": "Characters of Athendria",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "The Capable Crew",
+      "type": "text",
+      "_id": "JvSsobbayLP9hmd6",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Duke Janos Dragonslayer, Aspect of Avarice</h2><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Capable%20Crew/Janos_Horned_AI.png\"><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Capable%20Crew/Janos.png\" alt=\"\"><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Capable%20Crew/janos%20final.png\"><h2>Lady Spinel, the Crystal Bullwark</h2><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Capable%20Crew/Spinel_AI.png\" alt=\"\"><h2>Abdiel (Nameless), the Burning Shadow</h2><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Capable%20Crew/Abdiel_New.png\" alt=\"\"><h2>King Knotrick, the Hammer</h2><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Capable%20Crew/notrick%20final.png\"><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Capable%20Crew/Notrick_The_Brave.png\" alt=\"\"><p> </p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.368",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724195599862,
+        "modifiedTime": 1790865136625,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 200000,
+      "name": "The Heroes of Harmstead",
+      "type": "text",
+      "_id": "e03kuBn2mfScO9i0",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Galaxea Elsinor, the Rising Tide</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Heroes%20of%20Harmstead/Galaxea/Galaxea.png\" alt=\"\" /></p>\n<h2>Porkchop, the Affluent</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Heroes%20of%20Harmstead/Porkchop/Porkchop_Art.png\" alt=\"\" /></p>\n<h2>St. Chadwick Broheart</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Heroes%20of%20Harmstead/Chad/Chad_Broheart_Mellow.png\" alt=\"\" /></p>\n<h2>Thuzzal, the Fey Archer</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Heroes%20of%20Harmstead/Thuzzal/Thuzzal_V2.png\" alt=\"\" /></p>\n<h2>Demiurge, the Infernal Counsel</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Heroes%20of%20Harmstead/Demiurge/Demiurge.jpg\" alt=\"\" /></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724195751958,
+        "modifiedTime": 1724929319379,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 300000,
+      "name": "The Greymoore Gang",
+      "type": "text",
+      "_id": "VZGqHqTYQThr7EaG",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Dhamiria, Arbiter of the Veil</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Greymoore%20Gang/Dhamiria/Kubiri_Drow.png\" alt=\"\" /></p>\n<h2>Kazbiel, the Great Negotiator</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Greymoore%20Gang/Kaz/Kazbiel_Daetoris_Art.png\" alt=\"\" /></p>\n<h2>Ser, The Drummer of Fate</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Greymoore%20Gang/Ser/Ser.png\" alt=\"\" /></p>\n<h2>Zephyr, Astromancer Supreme</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Greymoore%20Gang/Zephyr/Archmage%20Zephyr_NB.png\" alt=\"\" /></p>\n<p> </p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724195978727,
+        "modifiedTime": 1724929344115,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 400000,
+      "name": "The Order of the Grasping Fist",
+      "type": "text",
+      "_id": "2KWBOudtWWY1wqS8",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Soliana Dragonslayer, the High Broker</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Soliana_Dragonslayer.png\" alt=\"\" /></p>\n<h2>Captain Sadler Rutland</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Admiral_Rutland.png\" alt=\"\" /></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724196164739,
+        "modifiedTime": 1743350871968,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 500000,
+      "name": "The Petals of the Gilded Rose",
+      "type": "text",
+      "_id": "tWnCdwYmLrIRWI52",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Dame Symone</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/The%20Gilded%20Petals/Dame%20Symone.png\" alt=\"\" /></p>\n<p>Dame Ova</p>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/The%20Gilded%20Petals/Ova_2.png\" alt=\"\" /></p>\n<p>Dame Rohesia</p>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/The%20Gilded%20Petals/Dame%20Rohesia.png\" alt=\"\" /></p>\n<p>Sir Godfrey the Gorgeous</p>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/The%20Gilded%20Petals/Sir%20Godfrey.webp\" alt=\"\" /></p>\n<p>Sir Maynard</p>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/The%20Gilded%20Petals/Sir%20Maynard.png\" alt=\"\" /></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724196301186,
+        "modifiedTime": 1732278252445,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 600000,
+      "name": "Power Brokers",
+      "type": "text",
+      "_id": "NpK61QILviTN3yP6",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Mr. N (Nibbles)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Mr.%20N_NB.png\" alt=\"\" /></p>\n<h2>Captain Wyatt Bentham, of the Tortoise Alliance</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Captain%20Wyatt%20Bentham.png\" alt=\"\" /></p>\n<h2>Esme, Eldest of the Firstborn</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Esme.png\" alt=\"\" /></p>\n<h2>Gowron, Undead Erudite</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Gowron.png\" alt=\"\" /></p>\n<h2>Captain Athendria</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Captain%20Athendria.png\" alt=\"\" /></p>\n<h2>Uryon the First</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Uryon%20the%20First.png\" alt=\"\" /></p>\n<h2>The Shadequeen, Alvarelle Reznora</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/The%20Shadequeens%20Court.png\" alt=\"\" /></p>\n<h2>The Collector</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Collector.png\" alt=\"\" /></p>\n<h2>Hush / Chef Ceasar Rocco</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Players/Heroes%20of%20Harmstead/Thuzzal/Hush_NB.png\" alt=\"\" /></p>\n<h2>Libretto, the Loquacious</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Libretto%20the%20Loquatious.png\" alt=\"\" /></p>\n<h2>Sumia Silvertail</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Sumia_Silvertail.png\" alt=\"\" /></p>\n<h2>Queen Kaleera Bekshan</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Queen%20Kaleera%20Bekshan.png\" alt=\"\" /></p>\n<h2>Lillith</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Lillith.webp\" alt=\"\" /></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724196481185,
+        "modifiedTime": 1742301085289,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 700000,
+      "name": "The Archmages of the Magipalities",
+      "type": "text",
+      "_id": "Zfyzmz8tANRSH0XC",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h4 data-anchor=\"the-archmages-of-the-magipalities-are-united-in-seeing-over-thei\">The Archmages of the Magipalities are united in seeing over their domain. Their shared symbol is the chimera, with each representing an aspect of the mythical beast. They specialize in different schools of magic, and oversee all matters within the Magipalities.</h4>\n<h2>Typhon, Archmage of Astromancy (The Peryton)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Archmage%20Typhon.png\" alt=\"\" /></p>\n<p>Typhon specializes in Conjuration, Evocation, and Divination.</p>\n<h2>Vexyll, Archmage of Antiquity (The Snake)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Archmage_Vexyll.png\" alt=\"\" /></p>\n<p>Vexyll specializes in Abjuration, Illusion, and Chronomancy.</p>\n<h2>Stroboghast, Archmage of Cultivation (The Goat)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Archmage%20Stroboghast.png\" alt=\"\" /></p>\n<p>Stroboghast specializes in Transmutation, Enchantment, and Necromancy.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724196980936,
+        "modifiedTime": 1742300985233,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 800000,
+      "name": "Villians (Past and Present)",
+      "type": "text",
+      "_id": "VaQ8be9kjHQzWFtG",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>The Ox</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Villians/The%20Ox%20Final.webp\" alt=\"\" /></p>\n<h2>Osfire Danmo, Charlatan High Broker</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Villians/Osfire%20Danmo.png\" alt=\"\" /></p>\n<h2>Archmage Thariune, the Lion</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Villians/Archmage%20Thariune%20(RIP).png\" alt=\"\" /></p>\n<h2>Vivian, Arcane Battery</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Villians/VivianNoBackground.png\" alt=\"\" /></p>\n<h2>Octavian, the Faithless</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Octavian_Revealed.jpg\" alt=\"\" /></p>\n<h2>Atrexalon, the Sightless</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Gods/Atrexalon.png\" alt=\"\" /></p>\n<h2>Llolth, the Spider Queen</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Gods/The%20Queen%20That%20Crawls.png\" alt=\"\" /></p>\n<h2>Hexamanus, the Strife Lord</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Gods/Hexamanus.jpg\" alt=\"\" /></p>\n<h2>Shar</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Gods/Shar.png\" alt=\"\" /></p>\n<h2>The Blue Duke</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Gods/Blue%20Duke%202.png\" alt=\"\" /></p>\n<p> </p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724197248522,
+        "modifiedTime": 1724628658283,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 900000,
+      "name": "The Drakelords",
+      "type": "text",
+      "_id": "RytY4M3e9kgtEqz8",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2><img src=\"worlds/adventures-in-athendria/Art/Characters/Heroforge%20Renders/The%20Drakelords.png\" alt=\"\" /></h2>\n<h2>Djimon, the Red</h2>\n<h2>Rolar, the Blue</h2>\n<h2>Shasa, the Black</h2>\n<h2>Tyre, the Green</h2>\n<h2>Bekuss, the White</h2>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724197658608,
+        "modifiedTime": 1724197713813,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1000000,
+      "name": "Misc NPCs",
+      "type": "text",
+      "_id": "2970t8oxoLYuqUnK",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Behnja'min the Burrito Baron</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Benjamin.png\" alt=\"\" width=\"488\" height=\"512\" /></p>\n<p>Behnja'min, the Burrito Baron, resides in the bustling city streets of Crystallia where he skillfully wraps his famous tacos and burritos for the local denizens. Rumor has it his food may impart lingering benefits, but there is also a small chance you may receive the poisoned condition if you accept trying some of his more experimental dishes.</p>\n<h2>Lord Velcatrex</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Lord_Velcatrex.png\" alt=\"\" /></p>\n<h2>Kevin</h2>\n<h2><img src=\"worlds/adventures-in-athendria/Art/Characters/Kevin.png\" alt=\"\" /></h2>\n<h2>Ducalli the Vitrumancer</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Ducali%20the%20Vitrumancer.png\" alt=\"\" /></p>\n<h2>Khaigu</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Kaiju.png\" alt=\"\" /></p>\n<h2>Deaconess Katrichka</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Deaconess%20Katchrika.webp\" alt=\"\" /></p>\n<h2>Brightclaw</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Brightclaw_NB.png\" alt=\"\" /></p>\n<h2>Braddogotyr</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Old/Brad_NB.png\" alt=\"\" /></p>\n<h2 data-anchor=\"bloodrinker-slaughterkiller-painbringer-fearmaker-the-third-(bsp\">Bloodrinker Slaughterkiller Painbringer Fearmaker the Third (BSPF Jr.)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/BSPF.png\" alt=\"\" /></p>\n<h2>The Kneecapper</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/The%20Kneecapper.png\" alt=\"\" /></p>\n<h2>Opal</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Opal.png\" alt=\"\" /></p>\n<h2>Kargna, Thorncursed</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Kargna_NB.png\" alt=\"\" /></p>\n<h2>Odurk Sparkvein</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Odurk_Sparkvein.png\" alt=\"\" /></p>\n<h2>The Noonwolf</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Noonwolf.png\" alt=\"\" /></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724197812976,
+        "modifiedTime": 1747307423883,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1000000,
+      "name": "The Emerald Clutch",
+      "type": "text",
+      "_id": "eS8NYgci8tW3Hk19",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Emerald Clutch of the Grasping Fist</span></h1><img src=\"worlds/adventures-in-athendria/Art/Characters/Order%20of%20the%20Grasping%20Fist/The%20Emerald%20Clutch.webp\" /><h2><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Vallen 'First Knuckle' Harth</span></h2><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Role: Leader and face of the Emerald Clutch.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Appearance: A well-groomed human with slick black hair, a sharp jawline, and piercing eyes. He wears the black uniform of the Grasp, accented with red and gold, and a circlet that denotes his leadership status.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Quirk: He has a charm that can defuse tense situations; however, his competitive streak often lands the Clutch in challenges.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Relation: As the leader, Vallen is the decision-maker and often consults with his Clutch before actions. His diplomatic approach has earned him the respect of his peers.</span></p><h2><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Kira 'Second Knuckle' Blackforge</span></h2><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Role: Combat Specialist and Weapons Expert.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Appearance: A muscular dwarf woman, her hair and beard braided with red and gold ribbons, Kira's presence is as commanding as her skill with the hammer. Quirk: She can often be found repairing or crafting weapons, always with a fiery spark in her eyes.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Relation: Kira's protective nature makes her the unofficial guardian of the Clutch, and her expertise is relied upon for the group's defense.</span></p><h2><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Tobin 'Third Knuckle' Fleetfoot</span></h2><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Role: Scout and Acquisitions Specialist.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Appearance: A lanky halfling with a constant grin, his attire is tailored for stealth but maintains the Grasp's colors. His boots, notably, are silent on any surface.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Quirk: An uncanny ability to find objects of value in the most unlikely places.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Relation: Tobin is the resource finder for the Clutch. His knack for acquiring goods makes him indispensable, especially when the Clutch needs specific items quickly.</span></p><h2><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Aelar 'Fourth Knuckle' Lightheart</span></h2><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Role: Medic and Support Magic.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Appearance: An elf with gentle eyes, his hair tied in a knot, with robes that have gold thread depicting healing runes. He carries a staff with a red crystal atop.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Quirk: Always has a kind word and a healing salve ready, and his laughter is said to have curative properties.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Relation: Aelar is the heart of the Clutch, offering both physical healing and moral support. His comrades trust him implicitly with their lives.</span></p><h2><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Brunda 'Fifth Knuckle' Ironclaw</span></h2><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Role: Enforcer and Intimidator.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Appearance: A towering half-orc with scars crisscrossing her arms, her presence is often enough to quell potential conflicts.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Her black gear is reinforced with red steel. Quirk: Despite her fierce exterior, she's a gentle giant at heart, with a secret love for poetry.</span></p><p><span class=\"x1lliihq x1plvlek xryxfnj x1n2onr6 x193iq5w xeuugli x13faqbe x1vvkbs x1s928wv xhkezso x1gmr53x x1cpjm7i x1fgarty x1943h6x x1xmvt09 x6prxxf x1fcty0u x14ctfv xudqn12 x3x7a5m xq9mrsl\" dir=\"auto\" style=\"line-height:var(--base-line-clamp-line-height);--base-line-clamp-line-height:19.9995px\">Relation: Brunda's strength and intimidating demeanor make her a natural enforcer. However, her gentle soul has earned her the affectionate nickname \"the Iron Flower\" within the Clutch.</span></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "JournalEntry.CJAF2DaRVvffp2uZ.JournalEntryPage.eS8NYgci8tW3Hk19",
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724198258948,
+        "modifiedTime": 1724198258948,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1100000,
+      "name": "Locke",
+      "type": "text",
+      "_id": "0IW5rt2vjDH3GPDh",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Characters/The%20Rustbuckets/Locke_Artwork_NoBackground.png\" alt=\"\" width=\"545\" height=\"779\" /></p>\n<p> </p>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/The%20Rustbuckets/Clipe_clipdrop-background-removal.png\" alt=\"\" /></p>\n<p> </p>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/The%20Rustbuckets/Sledge.png\" alt=\"\" /></p>\n<p> </p>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/The%20Rustbuckets/Hooke.png\" alt=\"\" /></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.9",
+        "createdTime": 1746752943518,
+        "modifiedTime": 1746753128403,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    }
+  ],
+  "folder": "3fPq11D96opJ7FZh",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.344",
+    "systemId": "dnd5e",
+    "systemVersion": "3.3.1",
+    "createdTime": 1724195590148,
+    "modifiedTime": 1724198289247,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.iaMKTsAbb6SdJtjq",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "categories": []
+}

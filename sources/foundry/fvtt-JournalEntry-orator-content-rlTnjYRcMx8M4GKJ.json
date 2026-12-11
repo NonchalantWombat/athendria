@@ -1,0 +1,176 @@
+{
+  "folder": "gIYW2Vw8u08FcFBW",
+  "name": "Orator Content",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Prologue",
+      "type": "text",
+      "_id": "vO7YVbrB5lKkUqLo",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><em>Here in the mists, all is still. Dense foliage and ferns sit motionless, shrouded by fog. The sounds and calls of countless frogs and insects echo through the dim scene. The smell of still water, humidity, decaying plants, and marsh fill the air. The plants and animals here care not for the busy world beyond this remote island, as nothing that ever comes here stays for long.</em></p>\n<p><em>Then, a flash of purple light briefly illuminates the dim, dense mist. A pressure wave emenates from the origin of the light, pushing back the fog momentarily. The harsh and vivid hue momentarily catches the retroreflective eyes on many of the predatory beasts that live comfortably here, and they turn their attention to this newly revealed, and otherwise unassuming patch of undergrowth.</em></p>\n<p><em>As the light fades, a woman stumbles out of it, falling into the mud and mulch. She staggers and catches herself on some tree roots, blinking in surprise. Her long black hair, streaked with white, is in dissarray.</em></p>\n<p><em>As she gets back to her feet, she studies the scene around her with wide eyes, straining to make out features in the dense mist. It swirls back into place, revealing nothing beyond a few feet away, with only the nearby ferns and undergrowth faintly swaying from the recent disturbance. </em></p>\n<p><em>The woman grimaces, clutching her heavily pregnant abdomen, as the child within prepares for its arrival. She knows he will come soon, but now is not the time. She fumbles at necklace dangling around her neck, and opens the clasp on an ornate golden locket. Within, a dial spins momentarily, before settling with the indicator pointing off to her right. She turns and looks in that direction, and the dial settles directly upwards, showing her the way.</em></p>\n<p><em>As she begins to walk resolutely forward, her robes trailing in the mud, she grits her teeth against the pain of the increasingly urgent signals coming from her child. As the nearby pack of wolves catch her scent, they signal to the others with a series of howls to begin a hunt. Aware of the danger, she picks up her pace, jogging in the direction of the dial. She knows her window of opportunity to reach the doorway is short, and she pushes herself like she never has before to make it in time. As the mists swallow her lonely figure, stalking beasts follow silently in her wake, waiting for a moment of weakness. The disturbances complete, the fog settles back into still and heavy blanket over this patch of mud and overgrowth, now changed only by the presence of the heavy footprints, and scorch marks left by the arrival, and passing, of the woman and her pursuers.</em></p>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Isle%20of%20Mists.png\" alt=\"\" /></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "JournalEntry.dQpFIGRcgVaP9EYt.JournalEntryPage.vO7YVbrB5lKkUqLo",
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.9",
+        "createdTime": 1745668779661,
+        "modifiedTime": 1746357531299,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 300000,
+      "name": "The Trial",
+      "type": "text",
+      "_id": "HqP3DM9SxtuHnLco",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>The Trial of Octavian</h1>\n<p><em>Octavian stands, motionless, locked into a neutral standing position of meditation, poised atop the tallest spire of the monastery. Above, around, and beyond, the nebulae and arcane mists of the Astral Sea swirl in their chaotic dance. A gentle breeze stirs, lifting a lock of hair off of his sunken cheeks, causing him to open his eyes and contemplate. Today is the last day of his initiation trial, the day he finally joins the Order of Lock and key. He has stood in this exact spot, looking out over the grounds of the Monastery for the past 5 days. He has not moved from this spot, nor has he eaten food or consumed water. Each slow, shallow breath hurts his chest; the hunger was excruciating at first, but that was easily eclipsed by the thirst. Even as his body screams in protest at this cruel treatment, he stands motionless, moved only by the wind. Today is the last day of his trial, and he will not fail. Today is his 16th birthday.</em></p>\n<p><em>A few hours later, the grand monks of the order ascend the stairs around the spire, rising to meet Octavian in his vigil, and pass judgement. Seven there are, each representing one of the dieties of goodness who protect the realms from harm. The seven arrange themselves around this small outcropping, standing around Octavian. Octavian does not move, react, or otherwise acknowldege their arrival. He merely waits for their judgemnet.</em></p>\n<p><em>A woman, with dark brown skin, white hair and simple robes, steps forward. Around her neck she wears an amulet of Iowana. She speaks: \"Today, we acknowldege Octavian's progress, and judge his worthiness in joining out ranks. He has completed his trials, and now stands firm before us. I shall pass my judgement first: I deem him worthy, for his mind is sharp and willing, and he shows great promise.\"</em></p>\n<p><em>She steps back, and the man next to her strides forward. His chiseled muscles and massive form tower over Octavian. He states \"Kordon will always accept those with strength. Octavian has a depth of will is equal to his strength of body. He is ready.\"</em></p>\n<p><em>One by one, the other elders step forward, stating their approval and the approval of the gods for his initiation. Through it all, Octavian does not react. He merely Is.</em></p>\n<p><em>Lastly, the smallest of the elders, an ancient halfing man with a bald head covered in ornate tattoos, and a well-kept but long and white beard, shuffles forward. He stops directly in front of Octavian, looking up at him. Waiting.</em></p>\n<p><em>Octavian turns his eyes downward, to meet the gaze of this elder. He sees the amulet of Hieroneus dangling beneath the elder's fragile neck. As they lock eyes, the elder holds his gaze for a long time. Seconds pass. Maybe a full minute, he gazes into Octavian, looking for something. Within himself, Octavian feels a surge of panic. He does not react however; he is in complete control. After a moment longer, the elder averts his gaze. He turns away, and merely says, \"He is not ready.\"</em></p>\n<p><em>The elders look at each other, and nod, accepting this final failure. They turn and leave Octavian, walking in silence back down the stairs to the lower levels of Monastery. Octavian has not passed his trial, and he must wait another year before he can attempt it again. As Octavian slowly, painfully, sits down atop the tower, the very picture of calm acceptance, he feels the panic within himself combust into hate.</em></p>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Nangshi%20Monastery.png\" alt=\"\" /></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "JournalEntry.dQpFIGRcgVaP9EYt.JournalEntryPage.HqP3DM9SxtuHnLco",
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.9",
+        "createdTime": 1745668781209,
+        "modifiedTime": 1746357531299,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 200000,
+      "name": "Octavian's Training",
+      "type": "text",
+      "_id": "dDwHnBnmE39ZTgI8",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.9",
+        "createdTime": 1746357528706,
+        "modifiedTime": 1746357531299,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 400000,
+      "name": "The Choice",
+      "type": "text",
+      "_id": "xYJJYip56pp57Gyp",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.9",
+        "createdTime": 1746357539203,
+        "modifiedTime": 1746357540130,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    }
+  ],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.344",
+    "systemId": "dnd5e",
+    "systemVersion": "4.3.9",
+    "createdTime": 1745668776627,
+    "modifiedTime": 1745668776627,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.rlTnjYRcMx8M4GKJ",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "categories": []
+}

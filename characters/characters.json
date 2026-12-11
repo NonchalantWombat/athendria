@@ -367,6 +367,7 @@
     ],
     "epithet": "Changeling Bow Fighter • Chef & Co-Founder of Pork & Fork",
     "titles": [
+      "The Fey Archer",
       "Hero of Harmstead",
       "Gateholder",
       "Champion of the Seelie Court",
@@ -487,6 +488,7 @@
     ],
     "epithet": "Half-Elf Monk/Warlock • Founder of the Way of the Grasping Fist",
     "titles": [
+      "Aspect of Avarice",
       "Knight of the Realm",
       "Duke Janos the Ambitious and Incorrigible",
       "Lord Janos the Avaricious",
@@ -543,7 +545,12 @@
     "summary": "Duke Janos Dragonslayer is a charismatic Half-Elf Monk/Warlock, legendary hero of the Capable Crew, and founder of the monastic order known as the Way of the Grasping Fist. Rising from a street con-artist in Lutetia who accidentally summoned a pyramid-scheme patron into reality, Janos slew ancient dragons, aided the Gateholders in the Abyss, and built a wealthy, inclusive order of monks in Avaricity.",
     "backstory": [
       "Originally a poor half-elf running scams and lifting purses on the streets of Lutetia alongside street performers, Janos first stumbled onto his destiny when he encountered a suspicious \"recruitment and investment\" scheme masquerading as a church for a fabricated god named Racknar. Gifted a cheap wire talisman and promised endless wealth if he recruited others, Janos initially scoffed at the pyramid scheme—yet kept the talisman in his tattered robe.",
-      "Setting out into Kamuin and joining the Capable Crew in Frostford in 1075 PC, Janos playfully promoted Racknar until one night the literal embodiment of the made-up deity appeared before him, offering a real pact and granting him warlock powers. Blending street-smart deception, martial arts, and arcane might, Janos quickly became one of the realm's most daring—and shamelessly ambitious—adventurers."
+      "Setting out into Kamuin and joining the Capable Crew in Frostford in 1075 PC, Janos playfully promoted Racknar until one night the literal embodiment of the made-up deity appeared before him, offering a real pact and granting him warlock powers. Blending street-smart deception, martial arts, and arcane might, Janos quickly became one of the realm's most daring—and shamelessly ambitious—adventurers.",
+      "While not much is known about the early life of the infamous Duke Janos Dragonslayer, what has been confirmed is that he was born and raised in the rural village of Oakdale in the forested region of western Kamuin known as the Verdance. His parents passed at a young age, and he made his way to the capital city of Lutetia, where he quickly made a living running scams and hustling on the streets. This lifestyle eventually got him jailed in his late 20s, and he spent a couple decades within the capital prison. It was there that he learned his unique style of martial arts, the Way of the Grasping Fist.",
+      "When he was eventually let go, he immediately resumed a life of running cons and attempting to build a name for himself. He had a small following of fellow rogues, who he relied on to keep his small enterprise running. One such character was a halfling criminal named Osfire Danmo, and would-be cleric who relied on some innate healing capabilities to run scams around healing potions. Together, Janos and Osfire founded the Cult of Racknar, a made-up religion around a fictional diety.",
+      "During this time, Janos became aware of a potential reward posted by the Steward of the neighboring city of Frostford, to aid with defeating goblin gangs on the southern highway heading deep into the Verdance.",
+      "Entrusting his growing enterprise into the conniving hands of Osfire Danmo, Janos headed to Frostford to attempt to earn some gold to aid in his ambitions. Little did he know that he would meet other would-be adventurors there, and set him on a path to fame, wealth and glory....",
+      "After his adventures as a hero in the Capable Crew, Janos went on to expand and develop the Order of the Grasping Fist as well as the trade city of Avaricity , which grew in size and influence many times over over the subsequent decades. By the time of his death, Duke Janos Dragonslayer was married to Parvanah McNelly (a tavern wench he met in Frostford), had a daughter who had taken over the family business known as Soliana Dragonslayer, and lived in an opulant mansion on the outskirts of Avaricity. He is a legendary hero known across the world, and the Dragonslayer line was established as the head of the Order as well as the keepers of Dragonsbane , the legendary dragon-slaying sword Janos had recovered from the Isle of Dread deep within the Plane of Water. Janos brokered many profitable agreements with global trade and shipping companies, including the Wind Trade Union from Ikesh, as well as the moneylending guild, the Choice Cuts Corporation (CCC). Janos was an innovator in early adoption of airships for global trade, and his mercenaries from the Order often defended and guided airship trade (for a fee). Janos passed at an old age in the comfort of this home, and his soul descended to the gilded halls of the hellish city of Minarous, where he serves as the Duke of Mammon , a high-ranking devil in service to the Nine Hells."
     ],
     "notableEvents": [
       {
@@ -1112,6 +1119,7 @@
     ],
     "epithet": "Firbolg Nature-Caster • Wielder of the Tabor of Rhu'Darok",
     "titles": [
+      "The Drummer of Fate",
       "Psych-Weaver",
       "Wielder of the Tabor of Rhu'Darok",
       "Dispeller of the Deepwoods Darkness",
@@ -2052,6 +2060,7 @@
     ],
     "epithet": "Archmage of Cultivation",
     "titles": [
+      "Archmage of Cultivation (The Goat)",
       "Archmage of Cultivation",
       "The Goat"
     ],
@@ -2091,6 +2100,7 @@
     ],
     "epithet": "Hobgoblin Archmage of Lysanor",
     "titles": [
+      "Archmage of Astromancy (The Peryton)",
       "Archmage of Lysanor"
     ],
     "archetype": "NPC",
@@ -2129,6 +2139,7 @@
     ],
     "epithet": "Archmage of Vexyll's Pit",
     "titles": [
+      "Archmage of Antiquity (The Snake)",
       "Archmage of Vexyll's Pit"
     ],
     "archetype": "NPC",
@@ -2177,7 +2188,12 @@
     "deity": "",
     "affiliation": "Athendria",
     "home": [],
-    "campaigns": [],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
     "stats": {},
     "artwork": [],
     "summary": "Atlacoya is a notable character from the lore of Athendria.",
@@ -2344,6 +2360,7 @@
     ],
     "epithet": "Captain of the Felicidade",
     "titles": [
+      "Captain of the Tortoise Alliance",
       "Captain of the Felicidade"
     ],
     "archetype": "NPC",
@@ -2408,15 +2425,27 @@
       "Dudley"
     ],
     "epithet": "Notable NPC of Athendria",
-    "titles": [],
+    "titles": [
+      "Leader of Crystallia"
+    ],
     "archetype": "NPC",
     "creatureType": "Humanoid",
     "race": "Humanoid",
     "classBuild": "",
     "deity": "",
     "affiliation": "Athendria",
-    "home": [],
-    "campaigns": [],
+    "home": [
+      {
+        "label": "Crystallia (Ebrea)",
+        "href": "ebrea.html#section-crystallia"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
     "stats": {},
     "artwork": [],
     "summary": "Dudley is a notable NPC from the campaigns of Athendria.",
@@ -2554,6 +2583,7 @@
     ],
     "epithet": "Inspector",
     "titles": [
+      "Leader of Crystallia",
       "Inspector"
     ],
     "archetype": "NPC",
@@ -2562,8 +2592,18 @@
     "classBuild": "",
     "deity": "",
     "affiliation": "Law Enforcement / Investigation",
-    "home": [],
-    "campaigns": [],
+    "home": [
+      {
+        "label": "Crystallia (Ebrea)",
+        "href": "ebrea.html#section-crystallia"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
     "stats": {},
     "artwork": [],
     "summary": "Inspector Glavon Chentzy is a keen-eyed investigator operating within the cities of Athendria.",
@@ -2642,15 +2682,28 @@
       "Kaleera Bekshan"
     ],
     "epithet": "Notable NPC of Athendria",
-    "titles": [],
+    "titles": [
+      "Leader of Crystallia",
+      "Queen Kaleera Bekshan"
+    ],
     "archetype": "NPC",
     "creatureType": "Humanoid",
     "race": "Humanoid",
     "classBuild": "",
     "deity": "",
     "affiliation": "Athendria",
-    "home": [],
-    "campaigns": [],
+    "home": [
+      {
+        "label": "Crystallia (Ebrea)",
+        "href": "ebrea.html#section-crystallia"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
     "stats": {},
     "artwork": [],
     "summary": "Kaleera Bekshan is a notable figure from the campaigns of Athendria.",
@@ -2701,6 +2754,7 @@
     ],
     "epithet": "Sovereign Monarch",
     "titles": [
+      "Emperor Xilocatle",
       "King"
     ],
     "archetype": "NPC",
@@ -2710,7 +2764,12 @@
     "deity": "",
     "affiliation": "Royal Court",
     "home": [],
-    "campaigns": [],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
     "stats": {},
     "artwork": [],
     "summary": "King Xilocatle is a royal sovereign within the realms of Athendria.",
@@ -2827,11 +2886,11 @@
     "race": "Cat (Awakened / Magical)",
     "classBuild": "",
     "deity": "",
-    "affiliation": "Independent",
+    "affiliation": "The Thought Thieves (Lysanor)",
     "home": [
       {
-        "label": "Ikesh",
-        "href": "ikesh.html"
+        "label": "Lysanor (Ikesh)",
+        "href": "ikesh.html#section-Lysanor"
       }
     ],
     "campaigns": [
@@ -2844,7 +2903,8 @@
     "artwork": [],
     "summary": "Mr. Nibbles—initially believed by the Greymoore Gang to be an invisible contact named 'Mr. N'—is in fact the enigmatic cat sitting calmly on the table.",
     "backstory": [
-      "When Dhamiria Goldfeather and Ser Primus pressed the mysterious 'Mr. N' about why he was invisible and so secretive, they realized the voice belonged to the cat sitting right on the table in front of them."
+      "When Dhamiria Goldfeather and Ser Primus pressed the mysterious 'Mr. N' about why he was invisible and so secretive, they realized the voice belonged to the cat sitting right on the table in front of them.",
+      "In Lysanor, Mr. Nibbles leads the Thought Thieves—a secretive syndicate of psychic criminals who infiltrate minds to steal secrets, disguise themselves, and broker high-commission contracts."
     ],
     "notableEvents": []
   },
@@ -2877,24 +2937,32 @@
   },
   {
     "slug": "octavian",
-    "name": "Octavian",
+    "name": "Octavian, the Faithless",
     "shortName": "Octavian",
     "aliases": [
+      "Octavian, the Faithless",
       "Octavian"
     ],
-    "epithet": "Notable NPC of Athendria",
-    "titles": [],
-    "archetype": "NPC",
+    "epithet": "The Faithless",
+    "titles": [
+      "The Faithless"
+    ],
+    "archetype": "Villain",
     "creatureType": "Humanoid",
     "race": "Humanoid",
     "classBuild": "",
     "deity": "",
     "affiliation": "Athendria",
     "home": [],
-    "campaigns": [],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
     "stats": {},
     "artwork": [],
-    "summary": "Octavian is a notable character from the campaigns of Athendria.",
+    "summary": "Octavian, the Faithless is a pivotal figure in the Adventure of Ven Menagium, undergoing the grueling Trial of Octavian chronicled in the Orator's Notes.",
     "backstory": [
       "Octavian is a figure of note within the world of Athendria."
     ],
@@ -2956,8 +3024,18 @@
     "classBuild": "",
     "deity": "",
     "affiliation": "Academic Institution",
-    "home": [],
-    "campaigns": [],
+    "home": [
+      {
+        "label": "Crystallia (Ebrea)",
+        "href": "ebrea.html#section-crystallia"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
     "stats": {},
     "artwork": [],
     "summary": "Professor Archibald is a distinguished scholar and researcher of Athendria.",
@@ -3005,16 +3083,21 @@
   },
   {
     "slug": "shadequeen",
-    "name": "The Shade Queen",
+    "name": "Shadequeen Alvarelle Reznora",
     "shortName": "The Shade Queen",
     "aliases": [
       "The Shade Queen",
       "Shade Queen",
-      "Shadequeen"
+      "Shadequeen",
+      "Alvarelle Reznora",
+      "Shadequeen Alvarelle Reznora"
     ],
     "epithet": "Sovereign Ruler of the Reznor Dominion",
     "titles": [
-      "Shade Queen of the Reznor Dominion"
+      "Shade Queen of the Reznor Dominion",
+      "Her Royal Holiness",
+      "First and Last Dancer of the Lands Above",
+      "She Who Tames the Griffon's Wrath"
     ],
     "archetype": "Villain",
     "creatureType": "Humanoid",
@@ -3087,7 +3170,12 @@
     "deity": "",
     "affiliation": "Desert Regions",
     "home": [],
-    "campaigns": [],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
     "stats": {},
     "artwork": [],
     "summary": "Skreth the Sandpiercer is a dreaded desert adversary known across the arid wastes of Athendria.",
@@ -3106,6 +3194,7 @@
     ],
     "epithet": "Operative of the Order of the Grasping Fist",
     "titles": [
+      "The High Broker",
       "Dragonslayer",
       "Operative of the Grasp"
     ],
@@ -3240,6 +3329,7 @@
     ],
     "epithet": "Herald of Her Master • Destroyer of Seabend",
     "titles": [
+      "Arcane Battery",
       "Herald of the Master"
     ],
     "archetype": "Villain",

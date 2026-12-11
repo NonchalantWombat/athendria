@@ -1,0 +1,176 @@
+{
+  "name": "Ancestries of Athendria",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Common Ancestries",
+      "type": "text",
+      "_id": "LCHJINyc8e99SYDc",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Humans</h2>\n<p><strong><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Humans.webp\" alt=\"\" /></strong></p>\n<hr />\n<blockquote>\n<p><strong>Average Lifespan</strong>: Up to a century</p>\n<p><strong>Average Height</strong>: 5 to a little over 6 feet</p>\n<p><strong>Description:</strong> Humans are notably diverse and widespread across the world, present in most cities and towns. Their physical diversity is unparalleled, with skin shades ranging from nearly black to very pale, and hair colors that include black, blond, curly, kinky, or straight. This diversity extends to their cultures and traditions, varying widely across different lands. Their adaptability and ambition have led them to settle in various environments, where they build lasting cities and kingdoms. Despite their relatively short lifespan, humans have a profound impact on the world through their culture, which outlives individual members by centuries. They embody a mix of adaptability and tradition, with some individuals showing traces of nonhuman ancestries such as elf or orc. Humans are characterized by their drive to live fully in the present while also planning for the future, aiming to leave a lasting legacy. This mindset, combined with their adaptability and opportunistic nature, makes them well-suited to the adventurous life, always staying alert to changing political and social dynamics.</p>\n</blockquote>\n<hr />\n<h2>Elves (Arboreal and Deep)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Arboreal_Elves.webp\" alt=\"\" /></p>\n<hr />\n<blockquote>\n<p><strong>Average Lifespan</strong>: Up to and over 300 years</p>\n<p><strong>Average Height:</strong> Under 6 feet to just under 7 feet</p>\n<p><strong>Description:</strong> Elves are beings of unearthly grace and beauty, standing out with their fine features and elegant forms. Their physical appearance transcends the typical human range, incorporating skin tones of copper, bronze, and bluish-white, with hair that may be green or blue, and eyes resembling liquid gold or silver. Elves are lighter and more slender than humans, with both genders being roughly the same height and males only slightly heavier than females. They express a preference for elegant, brightly colored clothing and simple yet exquisite jewelry. Elves possess a timeless perspective, viewing the world and its events through the lens of their extensive lifespans. This longevity grants them a broad outlook, often leading them to approach situations with amusement or curiosity rather than excitement or greed. They tend to maintain a distance from petty concerns, yet they can become intensely focused and relentless when pursuing their goals, whether it's an adventure, mastering a new skill, or creating art. Elves form friendships and enmities slowly but are just as slow to forget them. Their responses range from disdain for minor insults to vengeance for serious affronts.</p>\n</blockquote>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Dark_Elves_V2.webp\" alt=\"\" /></p>\n<hr />\n<blockquote>\n<p>Dark Elves, or Drow, are a mysterious and enigmatic branch of the elven family, deeply intertwined with the magic of the Underdark. This subterranean realm, filled with both wonders and horrors, shapes them into beings who thrive in shadows, wielding innate magical abilities that allow them to manipulate light and darkness to their will. Drow are distinguished by their striking white hair and an array of grayish skin tones, setting them apart visually from their surface-dwelling kin.</p>\n</blockquote>\n<hr />\n<h2>Dwarves (Mountain, Hill, and Deep)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Dwarves.webp\" alt=\"\" /></p>\n<hr />\n<blockquote>\n<p><strong>Average Lifespan:</strong> Up to 200 years</p>\n<p><strong>Average Height</strong>: 4'3\"–4'9\" (1.3–1.45 meters)</p>\n<p><strong>Description</strong>: Dwarves are a sturdy and robust race, known for their compact stature and remarkable resilience. Despite their shorter height, they possess a bulk comparable to humans, with weights ranging from 160–220 lbs (73–100 kg). Male dwarves are known for their thick facial hair, which plays a significant cultural role, including the display of social status. Interestingly, both male and female dwarves naturally grow facial hair, though it is a common practice among shield dwarf females to shave their beards to align with the beauty standards of human societies. Dwarven hair is typically dark, though blond or red is not uncommon among shield dwarves, and gold dwarves take particular care in grooming their facial hair, often adding ornaments and perfumes.</p>\n<p>Dwarves reach adulthood around the age of 50, maturing and aging at a pace that allows them to remain vigorous well past 150 years. They are known for their strong, hardy nature, reflecting the stone from which they claim to have been carved. Dwarven society values traditions, wisdom, and the inspiration of ancestral heroes, regardless of subrace. They are also recognized for their stubbornness, cynicism, and loyalty, traits that, while making them slow to trust, result in formidable friendships and a fierce sense of justice.</p>\n<p>Adventuring dwarves may be driven by a variety of motivations, from avarice and the love of beauty to a desire to do right by their clan or the thrill of excitement. Despite their reasons for wandering, dwarves retain a deep connection to their heritage, aiming to bring honor to their clan and people through their deeds. Their careful, deliberate nature and serious disposition set them apart from other races, making them dependable friends and allies who are known to harbor grudges but also to stand steadfastly by those they consider worthy of their trust.</p>\n</blockquote>\n<hr />\n<h2>Stoutlings (Gnomes, Lightfoots, and Strongarms)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Stoutlings.webp\" alt=\"\" /></p>\n<hr />\n<h2>Orcs (Kamui and Ebrean)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Orcs_V2.webp\" alt=\"\" /></p>\n<hr />\n<blockquote>\n<p><strong>Average Lifespan</strong>: Comparable to humans, though due to frequent conflict, they tend to trend toward shorter lifespans</p>\n<p><strong>Average Height</strong>: Roughly the same size as humans, though typically larger</p>\n<p><strong>Description</strong>: Orcs are a diverse and formidable race, known for their robust and muscular builds. They possess greenish skin and coarse black hair, with distinctive low foreheads, reddish eyes, and porcine faces featuring large lower canines reminiscent of boar tusks. Their wolf-like, pointed ears add to their fearsome appearance. Despite the variety among subraces, these physical traits are common across the orcish spectrum, making them easily recognizable. </p>\n<p><strong>Kamui Orcs</strong>: Centralized to the rolling Crast Hills, these orcs are known for their smithing prowess. Typically green-skinned with prominent tusks.</p>\n<p><strong>Ebrean Orcs</strong>: Grey skin with small tusks, red and brown hair. Located in southern Ebrea, main cities are Thrigrun and Ugrul.</p>\n</blockquote>\n<hr />\n<h2>Goblinoids (Goblins, Hobgoblins, and Bugbears)</h2>\n<h3>Goblins (Cinderskins, Bluebrows, Shrubbin):</h3>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Goblins.webp\" alt=\"\" /></p>\n<hr />\n<p><strong>Average Lifespan</strong>: Typically live to around 60-70 years</p>\n<p><strong>Average Height</strong>: 3′4″‒3′8″ (1‒1.1 m)</p>\n<p><strong>Description</strong>: Goblinoids, a collective term encompassing several subraces including goblins, are small, numerous, and widely spread throughout various terrains, often favoring underground lairs. They are typically under the dominance of other goblinoid races, such as hobgoblins, which may have even created goblins for specific roles like scouting and infiltration. Goblins are characterized by their flat faces, broad noses, sloped back foreheads, pointed ears, small sharp fangs, and eye colors ranging from red to blue to green.</p>\n<p>Goblins dress in dark, soiled leathers, reflecting their poor hygiene and mirroring the color palette of their skin. They are known for their short temper, greed, and difficulty in acting altruistically, often taking pleasure in revenge. From a young age, goblins are taught to be self-reliant, aggressive, and ruthless, adopting a survivalist mindset that prioritizes eliminating rivals.</p>\n<p>Despite their reputation for being dim-witted or evil, not all goblins fit this stereotype. Some have risen above their base instincts to become heroes accepted by more traditionally \"good\" races. These goblins, often becoming rogues or fighters, find that serving good can ultimately be more rewarding than succumbing to their innate tendencies toward temper and greed. This path, however, is challenging due to the cultural and social pressures from their own kind.</p>\n<hr />\n<h3>Hobgoblins and Bugbears</h3>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Hobgoblins_Bugbears.webp\" alt=\"\" /></p>\n<hr />\n<p><strong>Average Lifespan</strong>: Comparable to humans</p>\n<p><strong>Average Height</strong>: 5′‒6′ (1.5‒1.8 m)</p>\n<p><strong>Average Weight</strong>: 150‒200 lb (68‒91 kg)</p>\n<p><strong>Description</strong>: Hobgoblins are larger, stronger, smarter, and more menacing forms of goblinoids, positioned between goblins and bugbears in terms of physical prowess and power. They are recognized for their orange to reddish-brown skin and dark hair, which varies from dark brown and gray to orange and red. Distinguished by their aggressive nature, discipline, physical durability, and a tendency towards cruelty, hobgoblins are formidable adversaries and leaders within goblinoid communities.</p>\n<p>Hobgoblin society is the most industrious and organized among goblinoids, often ruling over goblins and bugbears in hierarchically structured communities. This organization is a testament to their more civilized nature, compared to the savagery typically associated with goblins or the brute force of bugbears. They are commonly found in leadership positions within goblinoid communities, where their disciplined nature and martial prowess allow them to command respect and obedience.</p>\n<p>Hobgoblins’ vindictive nature makes them quick to retaliate against any perceived slights, yet those who manage to overcome their baser instincts can prove themselves to be more than mere creatures of aggression. These individuals showcase the potential for hobgoblins to transcend their stereotype as mere villains, embodying the complexity and depth that exists within all sentient beings.</p>\n<p><strong>Bugbear Average Lifespan</strong>: 40-50 years</p>\n<p><strong>Bugbear Height</strong>: 5′‒6′ (1.5‒1.8 m)</p>\n<p><strong>Bugbear Average Weight</strong>: 200‒300 lb</p>\n<p><strong>Description:</strong> Bugbears stand out among goblinoids as the most powerful, physically imposing, and menacing. They surpass goblins in size, strength, and intelligence, and even though hobgoblins are known for their organization and martial prowess, bugbears exceed them in raw physical power. Bugbears are known for their aggressive nature, cruelty, physical durability, and a surprising level of discipline when compared to their goblin counterparts. This combination of traits makes them formidable opponents in combat and feared leaders within goblinoid communities. While hobgoblin societies are the most civilized among goblinoids, largely due to their industrious nature, bugbears are capable of taking control of these communities through sheer strength. In such cases, the leadership typically falls to the strongest bugbear, who may assume the role of warchief.</p>\n<p>The social structure of bugbears within goblinoid society reflects their position as the apex predators among their kin. They are often found in command of goblins, and sometimes hobgoblins, in communities where their strength and ferocity are unrivaled. Despite the general perception of goblinoids as evil, there are instances of bugbears, like other goblinoids, escaping this cruel and harsh society to lead lives of virtue. Those who manage to overcome their nature and serve good rather than evil find themselves met with cautious praise and acceptance from the outside world.</p>\n<p>Bugbears' relationship with other creatures, including wolves, worgs, and various breeds of drakes, highlights their mastery over and breeding of these beings, suggesting a deep-seated tradition of domination and control. This aspect of bugbear culture, alongside their formidable presence, underscores their role as both predators and protectors within the complex hierarchy of goblinoid races.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724153656148,
+        "modifiedTime": 1724929138953,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 200000,
+      "name": "Uncommon Ancestries",
+      "type": "text",
+      "_id": "YUXJujj0gztVtLlS",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Dragonborn (Chromatic, Metallic, Gemstone)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Dragonborn_Chromatic.webp\" alt=\"\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Dragonborn_Metallic.webp\" alt=\"\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Dragonborn_Gemstone_V2.webp\" alt=\"\" /></p>\n<hr />\n<p>Dragonborn come in a wide array of colors and bodytypes. Recently, Piebald Dragonborn have begun to emerge, hybridizing the various types after decades of interbreeding in a well-connected world.</p>\n<p> </p>\n<h2>Giantfolk (Firbolgs, Oxenfolk, Goliaths)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Firbolgs.webp\" alt=\"\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Oxenfolk.webp\" alt=\"\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Half_Giants.webp\" alt=\"\" /></p>\n<hr />\n<h2>Reptilians (Turtlefolk, Lizardfolk, Kobolds)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Reptilia_V2.webp\" alt=\"\" /></p>\n<hr />\n<h2>Pantheri (Catfolk, Lionfolk)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Pantheri.webp\" alt=\"\" /></p>\n<p> </p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724154476762,
+        "modifiedTime": 1740235666922,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 300000,
+      "name": "Rare Ancestries",
+      "type": "text",
+      "_id": "dq3df4gm2KirNxFM",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Uryons (Infrastructure, Combat, Service Designations)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Warforged.webp\" alt=\"\" /></p>\n<hr />\n<h2>Avia (Birdfolk) (Skybound, Striders)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Birdfolk_V2.webp\" alt=\"\" /></p>\n<hr />\n<h2>Serpentia (Yuan-Ti)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Yuan%20Ti.webp\" alt=\"\" /></p>\n<hr />\n<h2>Shifters (Swiftstride, Longtooth, Beasthide)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Shifters.webp\" alt=\"\" /></p>\n<hr />\n<h2>Aquaan (Tritons, Merfolk, Octarians)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Aquatica.webp\" alt=\"\" /></p>\n<hr />\n<h2>Fae-Touched (Changelings, Satyrs, Eladrin)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Faetouched.webp\" alt=\"\" /></p>\n<hr />\n<h2>Ascendants (The Progenitors)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Ascendants_V2.webp\" alt=\"\" /></p>\n<hr />\n<p> </p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724154825235,
+        "modifiedTime": 1724155706778,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 400000,
+      "name": "Hybrid Ancestries",
+      "type": "text",
+      "_id": "6qxG1F9OhS2qNcVM",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<blockquote>\n<p>Many of the races of Athendria are descended from a progenitor race, the <strong>Ascendants</strong>. Due to this shared ancestry, pairings and offspring occur (uncommonly) between the various races (human, elven, dwarven, half-giant, smallfolk, and goblinoids.) For a half-breed race, take traits from both the parent races to develop a hybrid.</p>\n</blockquote>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Halfbreeds.webp\" alt=\"\" /></p>\n<hr />\n<h2>Plane-touched (Blightbloods, Blessed)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Hellblood.webp\" alt=\"\" /></p>\n<hr />\n<blockquote>\n<p>The Blightbloods come in two varieties, infernal or demonic. They come in any color or hue of the rainbow.</p>\n</blockquote>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Angelborn_V2.webp\" alt=\"\" /></p>\n<hr />\n<blockquote>\n<p>The Blessed are touched in some way by the outer planes, angels, and dieties.</p>\n</blockquote>\n<h2>Elementara (Earth, Fire, Water, Air)</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Races/Elementarons.webp\" alt=\"\" /></p>\n<p> </p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1724155704141,
+        "modifiedTime": 1724155958927,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    }
+  ],
+  "folder": "3fPq11D96opJ7FZh",
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.344",
+    "systemId": "dnd5e",
+    "systemVersion": "3.3.1",
+    "createdTime": 1724153646542,
+    "modifiedTime": 1741550630576,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.Hu5nfoLzFn3G3Lv3",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "categories": []
+}

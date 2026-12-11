@@ -1,0 +1,1849 @@
+{
+  "folder": "8pqy38VlmcHweHXw",
+  "name": "Locations of Ikesh",
+  "pages": [
+    {
+      "name": "Arkalon",
+      "type": "text",
+      "_id": "39VdA1uHx9jOYpfU",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Arkalon.jpg\" /></p>\n<hr />\n<h2>NPCs:</h2>\n<ul>\n<li>Drakelord Shasa, the Black: (scarred hobgoblin in black plate mail wielding a giant hammer)</li>\n<li><strong>Jet </strong>(Older hobgoblin matron) She houses various mounts such as worgs, moorbounders, a giant riding lizard, a giant goat, and has a giant pet snake.</li>\n<li><strong>Blackfang </strong>(Muscular hobgonlin man with shaved side head and slicked back hair) blacksmith who makes Arkalonian weapons and armor</li>\n<li><strong>Sable</strong> (Middle Aged Salt-Pepper) Proprietor of Grate Expectations</li>\n<li><strong>Mistriss Ebony</strong> (Young, heavy makeup hobgoblin) Dramatic Seamstriss who makes magic clothes at Darkcloak</li>\n<li><strong>The Elders</strong> (a group of 5 old mystics who have insight on various things)</li>\n</ul>\n<h1>Shopping:</h1>\n<ul>\n<li><strong>Grate Expectations (Tavern with good view of the Swamp)</strong></li>\n<li><strong>Darkcloak</strong> (Magic Clothes Shop)</li>\n<li><strong>Blackfang's Smithy</strong></li>\n<li><strong>Trade Quag</strong> (General purpose goods)</li>\n<li><strong>Jet's Kennel</strong> (Exotic Mounts)</li>\n</ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742131987904,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Roxton",
+      "type": "text",
+      "_id": "OIUr8jWI16hus3UK",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Roxton_Sept28.jpg\" /><h2><strong>Locations:</strong></h2><p><strong>Emerald Garrison:</strong></p><ul><li>Green drakes are like trained hounds, some of the members have two</li><li>The Captain of the Guard is loyal to Tyre, and no one else. Basically a gang-leader</li></ul><p><strong>Drakkeep Tyre:</strong></p><ul><li>Heavily fortified stone keep</li><li>Isolated from the town</li><li>Surrounded by tradesmen and shady characters selling wares</li><li>Home to <strong>@UUID[JournalEntry.LqMgQtnh1bXVqkpF.JournalEntryPage.ovBXd35F8bkE9LzR#drakelord-tyre,-the-green]{Drakelord Tyre, the Green}</strong></li><li>In the dense alleyways around the base of the Keep, you can find the<strong> Proving Pit</strong></li></ul><p><strong>Refugee Camp:</strong></p><ul><li>Filled with people who fled Laudron and Seabend</li><li>Those in the camp all manifest strange, weak psychic abilities</li></ul><p><strong>Muddy Elf Tavern:</strong></p><ul><li>People get thrown through a fine stained glass window, which magically reforms after. Its part of the attraction.</li><li>\"The Finest Defenestration in Ikesh\"</li></ul><p><strong>Uppercut:</strong></p><ul><li>Fine hairstyling and clothing modification</li><li>Hairstylist Vennick is scary, a buff half-orc man covered in tattoos</li></ul><p><strong>The Butter Churn:</strong></p><ul><li>Known for legendary green drake butter</li><li>Cow's milk with a frew drops of green drake venom in it, known to be mildly euphoric in tiny doses</li><li>A delicacy in foreign towns</li></ul><p><strong>Shady Stables:</strong></p><ul><li>Known for the illicit backalley races they run, occassionally with pit fighting of green drakes</li><li>Nasty lot who run it, but potentially lucrative if you have good luck</li></ul><p><strong>Floral Laurels:</strong></p><ul><li>Run by BSPF, has exceptionally well-nurtured plants</li><li>Investigating reveals he digs up dead things and rapdily decomposes them as fertilizer</li><li>He is frequently visited by the Bladewitches for herbs and friendly conversation about his art</li></ul><h2><strong>The Gangs of Roxton:</strong></h2><ol><li><p><em>The Acidfangs</em></p><ul><li><em>Nubtail (tabaxi rogue dude) leads the Acidfangs.</em></li></ul></li><li><p><em>The Emeralds</em></p><ul><li><em>Captain Lurk (hobgoblin wizard man) leads the Emeralds.</em></li></ul></li><li><p><em>The Greenscales</em></p><ul><li><em>Currently led by Karol, a little-known gangster who just recently took power.</em></li></ul></li></ol>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1700230017923,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Drakkengrad",
+      "type": "text",
+      "_id": "NupzUiinFLH409AX",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Drakkengrad.jpg\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Drakkengrad.png\" alt=\"\" /></p>\n<h2>Geography:</h2>\n<ul>\n<li>Arid, scrubby hilly region</li>\n<li>City built around a lake that exits to a large river, out to the sea for sea trade</li>\n<li>Well-defended by land and river</li>\n<li>Built from the reddish stone that comprises the Tawny Hills</li>\n<li>Depends upon extensive agriculture to prop it up, aqueducts from the lake</li>\n<li>Modern tech: Airships, and the Red Drake Riders (Vermillion Riders) are equipped with Shingianese Rifles</li>\n<li>There is a large quarry nearby to extract the stone for the city</li>\n<li>Airships and seaships arrive to trade from around the world</li>\n</ul>\n<p> </p>\n<h2>Represented Nations in the Trade District:</h2>\n<ul>\n<li>The Kingdom of Uthor</li>\n<li>The Magipalities</li>\n<li>The Birandullian Empire</li>\n<li>The Kingdoms of Groz</li>\n<li>Xuanya</li>\n<li>Moduli</li>\n<li>Crystallia </li>\n<li>Freeport (Docana)</li>\n<li>Aeracrest</li>\n</ul>\n<p> </p>\n<h2>Guilds:</h2>\n<ul>\n<li>The Order of the Grasping Fist</li>\n<li>The League of Blue Steel</li>\n<li>The Choice Cuts Corporation</li>\n<li>The Vintner's Guild (Brewing Guild)</li>\n<li>The Ruby Masons (Artisan Guild)</li>\n<li>The Wind Trade Union (Trade Guild)</li>\n<li>The Rustbuckets (Thieves Guild, hidden presence out of New Uryopolis)</li>\n</ul>\n<p> </p>\n<p><strong>Vintner's Guild:</strong></p>\n<ul>\n<li style=\"list-style-type:none\">\n<p>Their brews are exceptional, and are partially funded by the Brew Kings of Groz</p>\n<ol>\n<li>They will hear of Rutgar the Ready, and maybe Khouzallir, as two notable dwarves who stop in now and then and have insight into Groz-related things</li>\n<li>Admission into their ranks requires demonstrating a novel method, brew, or new fermentation process</li>\n<li>Closed doors, exclusive</li>\n<li>Have to provide evidence of a new brew, that isn't purely derivative of other methods</li>\n<li>Magic brewing techniques are encouraged</li>\n<li>It has to also be delicious</li>\n</ol>\n</li>\n</ul>\n<p> </p>\n<h2>Taverns:</h2>\n<ul>\n<li>The Skinny Bachelor Pub</li>\n<li>The Vengeful Puppet Parlor</li>\n<li>The Tacky Turkey Inn</li>\n<li>The Drunken Drake Tavern</li>\n<li>The Gray Canary Pub</li>\n</ul>\n<p> </p>\n<h3>Prices:</h3>\n<ul>\n<li>3x gold per day per mount</li>\n<li>5x per night per room</li>\n</ul>\n<p> </p>\n<h2>Temples:</h2>\n<ul>\n<li>The Raven's Wing Sepulchre (The Raven Queen)</li>\n<li>The Gavel (Kord)</li>\n<li>Treetop Grove (Melora)</li>\n<li>The Basilica of the Dawn (Pelor)</li>\n<li>The Great Cog (Erathis)</li>\n<li>The Justicar's Bastion (Bahamut)</li>\n<li>The Archives of Ioun (Ioun)</li>\n<li>The Field of Brothers (Hieroneous)</li>\n</ul>\n<p> </p>\n<h2>Groztown:</h2>\n<p>Overflowing with ales and brewing, this cultural center is populated by dwarven immigrants from the Kingdom of Groz and other dwarven homelands</p>\n<p> </p>\n<h2>Crystalton:</h2>\n<ul>\n<li>Tabaxi, Aarakokra, and Lizardfolk subcultures from Crystallia mix here</li>\n<li>Heavily Spiced meats, popular for dining</li>\n</ul>\n<p> </p>\n<h2>Nobility:</h2>\n<p>A few noble families own Red Drakes and expensive estates on the north side of town. They often mix with the high class folk for red drake fashion shows, treating them like rare dog breeds.</p>\n<ul>\n<li>Boldfellows</li>\n<li>Darpasses</li>\n<li>Eaglefords</li>\n</ul>\n<p> </p>\n<h2>Tourist Destinations:</h2>\n<p>Pentapark</p>\n<p>The Crimson Palace</p>\n<p>Crystalton</p>\n<p>Groztown</p>\n<p>Rare Eats Bistro</p>\n<p>The Religious Ward</p>\n<p>Vermillion Barracks</p>\n<p>The Night District</p>\n<p>Redmaw Landing</p>\n<p>The Trade Commons</p>\n<p>Commemoration Plaza</p>\n<p> </p>\n<h1>Food and Drink in Groztown and Crystalton</h1>\n<ul>\n<li>Ethnic subcultures of dwarves, tabaxi, and lizardfolk</li>\n<li>\n<p>Crystalton's best dishes (found at <strong>Rare Eats Bistro</strong>) are:</p>\n<ul>\n<li>Kushari (rice, macaroni and spiced lentils in a tomato sauce)</li>\n<li>Quiche Lorraine (egg pie)</li>\n<li>Steak frites (</li>\n<li>Ta’meya (Fried fava bean balls with spices and sauce</li>\n</ul>\n</li>\n</ul>\n<p> </p>\n<h2>Groztown's Best Ales:</h2>\n<ul>\n<li class=\"_3gqTEjt4x9UIIpWiro7YXz\" style=\"margin:0.4em 1em;padding:0px;border:0px;font:inherit;vertical-align:baseline\">\n<p class=\"_1qeIAgB0cPwnLhDF9XSiJM\" style=\"margin-top:0px;margin-bottom:0px;padding:0px;border:0px;font:inherit;vertical-align:baseline\"><span style=\"font-family:inherit\"><strong>Axegrinder Ale.</strong></span> Brewed by Dorim's Axes and More.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Color:</em></span> Reddish brown ranging to blood red in some lights.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Scent:</em></span> A strong floral meadow covered in the dew.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Taste:</em></span> Slightly sour on the way down with a sweaty finish.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on dwarves:</em></span> Mild increase in belligerence and tendency to take offense to a slight.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on non-dwarves:</em></span> Good spirits despite the bitterness of life.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on trolls:</em></span> Blind rage.</p>\n</li>\n<li class=\"_3gqTEjt4x9UIIpWiro7YXz\" style=\"margin:0.4em 1em;padding:0px;border:0px;font:inherit;vertical-align:baseline\">\n<p class=\"_1qeIAgB0cPwnLhDF9XSiJM\" style=\"margin-top:0px;margin-bottom:0px;padding:0px;border:0px;font:inherit;vertical-align:baseline\"><span style=\"font-family:inherit\"><strong>Blackhoard Porter.</strong></span> Brewed by The Blackhoard Bank &amp; Trust.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Color:</em></span> Very dark, nearly black brown, catching just a hint of light that passes through it.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Scent:</em></span> Smoky cloves and fresh-cut ashwood.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Taste:</em></span> Like burnt coffee stirred with smoked pine.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on dwarves:</em></span> Sharing sad tales about lost treasure, especially \"the one that got away.\"<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on non-dwarves:</em></span> Joyful drowsiness.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on giants:</em></span> Increased avarice.</p>\n</li>\n<li class=\"_3gqTEjt4x9UIIpWiro7YXz\" style=\"margin:0.4em 1em;padding:0px;border:0px;font:inherit;vertical-align:baseline\">\n<p class=\"_1qeIAgB0cPwnLhDF9XSiJM\" style=\"margin-top:0px;margin-bottom:0px;padding:0px;border:0px;font:inherit;vertical-align:baseline\"><span style=\"font-family:inherit\"><strong>Bitterbeard Ale.</strong></span> Brewed at the Bootbuckle Inn.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Color:</em></span> Translucent gold with a clean white foam.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Scent:</em></span> Bright fresh springtime wildflower meadows.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Taste:</em></span> Pungently bitter with hints of citrus.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on dwarves:</em></span> Brooding over hated foes, especially \"the one that got away.\"<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on non-dwarves:</em></span> A pleasant evening followed by a poor night's sleep.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on goblinoids:</em></span> Focused, cold anger.</p>\n</li>\n<li class=\"_3gqTEjt4x9UIIpWiro7YXz\" style=\"margin:0.4em 1em;padding:0px;border:0px;font:inherit;vertical-align:baseline\">\n<p class=\"_1qeIAgB0cPwnLhDF9XSiJM\" style=\"margin-top:0px;margin-bottom:0px;padding:0px;border:0px;font:inherit;vertical-align:baseline\"><span style=\"font-family:inherit\"><strong>Forgefire Hard Cider.</strong></span> Brewed by Forgefire Weapons Co.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Color:</em></span> Clear golden brown, like a lightly toasted marshmallow.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Scent:</em></span> Warm cinnamon.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Taste:</em></span> Sour apple start that finishes with notes of ginger and nutmeg.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on dwarves:</em></span> Shame for drinking cider.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on non-dwarves:</em></span> A feeling of coziness, particularly for dwarvish friends.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on giants:</em></span> Red hot rage.</p>\n</li>\n<li class=\"_3gqTEjt4x9UIIpWiro7YXz\" style=\"margin:0.4em 1em;padding:0px;border:0px;font:inherit;vertical-align:baseline\">\n<p class=\"_1qeIAgB0cPwnLhDF9XSiJM\" style=\"margin-top:0px;margin-bottom:0px;padding:0px;border:0px;font:inherit;vertical-align:baseline\"><span style=\"font-family:inherit\"><strong>Gildrik's Crystal Lager.</strong></span> Brewed by Gildrik &amp; Sons, Gemcutters.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Color:</em></span> Light, fluid, and full of bubbles.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Scent:</em></span> It almost smells like beer.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Taste:</em></span> Nearly like water.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on dwarves:</em></span> Lots of belching and flatulence.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on non-dwarves:</em></span> None, this stuff isn't very strong.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on goblinoids:</em></span> Thirst quenched.</p>\n</li>\n<li class=\"_3gqTEjt4x9UIIpWiro7YXz\" style=\"margin:0.4em 1em;padding:0px;border:0px;font:inherit;vertical-align:baseline\">\n<p class=\"_1qeIAgB0cPwnLhDF9XSiJM\" style=\"margin-top:0px;margin-bottom:0px;padding:0px;border:0px;font:inherit;vertical-align:baseline\"><span style=\"font-family:inherit\"><strong>Hobard's Hophammer Ale.</strong></span> Brewed by Hobard the Armorer.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Color:</em></span> Yellow with visible particulate matter that ranges from pale brown to white in color.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Scent:</em></span> Fresh-baked bread.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Taste:</em></span> Like a mouthful of mushrooms with a zippy hops finish.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on dwarves:</em></span> Rousing songs and raucous laughter.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on non-dwarves:</em></span> A near certainty that one can speak fluent Dwarvish.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on trolls:</em></span> White hot rage.</p>\n</li>\n<li class=\"_3gqTEjt4x9UIIpWiro7YXz\" style=\"margin:0.4em 1em;padding:0px;border:0px;font:inherit;vertical-align:baseline\">\n<p class=\"_1qeIAgB0cPwnLhDF9XSiJM\" style=\"margin-top:0px;margin-bottom:0px;padding:0px;border:0px;font:inherit;vertical-align:baseline\"><span style=\"font-family:inherit\"><strong>Rockbiter Porter.</strong></span> Brewed at the Hog's Tail Tavern.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Color:</em></span> Dark muddy brown, nearly opaque.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Scent:</em></span> A rich autumnal feast.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Taste:</em></span> Creamy roasted toffee with a hint of mustiness.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on dwarves:</em></span> Instills a sense of confidence in one's strength.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on non-dwarves:</em></span> The feeling of a full stomach.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on kobolds:</em></span> Frequent expressions of unmerited sarcasm.</p>\n</li>\n<li class=\"_3gqTEjt4x9UIIpWiro7YXz\" style=\"margin:0.4em 1em;padding:0px;border:0px;font:inherit;vertical-align:baseline\">\n<p class=\"_1qeIAgB0cPwnLhDF9XSiJM\" style=\"margin-top:0px;margin-bottom:0px;padding:0px;border:0px;font:inherit;vertical-align:baseline\"><span style=\"font-family:inherit\"><strong>Stinkeye Rye Ale.</strong></span> Brewed by the Pigeon &amp; Pony Pub.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Color:</em></span> Reddish brown with a thick head.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Scent:</em></span> Lemon juice and sour grapes, with a hint of young oak.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Taste:</em></span> A little bitter, a little acidic, definitely toxic.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on dwarves:</em></span> Suspicion that your companions are out to steal your belongings.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on non-dwarves:</em></span> Realization that your companions may be, in fact, dwarves.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on trolls:</em></span> Suspicion that you are, in fact, a troll.</p>\n</li>\n<li class=\"_3gqTEjt4x9UIIpWiro7YXz\" style=\"margin:0.4em 1em;padding:0px;border:0px;font:inherit;vertical-align:baseline\">\n<p class=\"_1qeIAgB0cPwnLhDF9XSiJM\" style=\"margin-top:0px;margin-bottom:0px;padding:0px;border:0px;font:inherit;vertical-align:baseline\"><span style=\"font-family:inherit\"><strong>Stoneground Wheat Ale.</strong></span> Brewed by Morgrin's Stone-Oven Bakery.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Color:</em></span> Opaque whitish yellow with a long-lasting effervescence.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Scent:</em></span> Grassy fields and damp rocks.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Taste:</em></span> Like a malty biscuit.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on dwarves:</em></span> The satisfaction after eating a full meal.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on non-dwarves:</em></span> The uncomfortable feeling after eating a holiday feast.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on kobolds:</em></span> Calculating, cold anger.</p>\n</li>\n<li class=\"_3gqTEjt4x9UIIpWiro7YXz\" style=\"margin:0.4em 1em;padding:0px;border:0px;font:inherit;vertical-align:baseline\">\n<p class=\"_1qeIAgB0cPwnLhDF9XSiJM\" style=\"margin-top:0px;margin-bottom:0px;padding:0px;border:0px;font:inherit;vertical-align:baseline\"><span style=\"font-family:inherit\"><strong>Under-the-Mountain Gold Ale.</strong></span> Brewed by Under-the-Mountain Mining Outfitters.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Color:</em></span> Light brown with a crisp effervescence.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Scent:</em></span> Fresh raiinfall, bananas, and a hint of spice.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Taste:</em></span> Earthy and crisp, with a mild refreshing finish.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on dwarves:</em></span> Easily distracted and fascinated by shiny objects and sparkly jewelery.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on non-dwarves:</em></span> Increases the receptiveness to offers of barter.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on goblinoids:</em></span> The munchies.</p>\n</li>\n<li class=\"_3gqTEjt4x9UIIpWiro7YXz\" style=\"margin:0.4em 1em;padding:0px;border:0px;font:inherit;vertical-align:baseline\">\n<p class=\"_1qeIAgB0cPwnLhDF9XSiJM\" style=\"margin-top:0px;margin-bottom:0px;padding:0px;border:0px;font:inherit;vertical-align:baseline\"><span style=\"font-family:inherit\"><strong>Under-the-Mountain Black Iron Ale.</strong></span> Brewed by Under-the-Mountain Mining Outfitters.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Color:</em></span> Bubbly muddy brown with oversized bubbles and very little head.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Scent:</em></span> Horse sweat, fresh hay, and night-time strolls.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Taste:</em></span> Oats and barley fresh from a clay oven.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on dwarves:</em></span> Instills overconfidence in one's own physical strength.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on non-dwarves:</em></span> Instills overconfidence in one's capacity to drink.<br /><span style=\"font-family:inherit\"><em class=\"_7s4syPYtk5hfUIjySXcRE\" style=\"margin:0px;padding:0px;border:0px;font-variant:inherit;font-weight:inherit;font-stretch:inherit;font-size:inherit;line-height:inherit;font-family:inherit;vertical-align:baseline\">Effect on kobolds:</em></span> A propensity to take foolish risks.</p>\n</li>\n</ul>\n<p> </p>\n<h2>Vintner's Guild's Best Wines:</h2>\n<h3><strong>Red Wines:</strong></h3>\n<ul>\n<li>Arabellan Dry: A very dry wine best served at cellar temperatures.</li>\n<li>Berduskan Dark: A dark, heavy, sweet, and burning wine, high in alcohol content.</li>\n<li>Blood Wine: A heavy deep red wine from Aglarond, rumored to come from vines possessed by the spirits of cruel dead.</li>\n<li>Elverquisst: Ruby-colored, \"distilled from sunshine and rare summer fruits\", and flecked with gold.</li>\n<li>Exeltis Ice Wine: A rare wine of valued vintage that was considered a rarity by  DR.</li>\n<li>Fire Wine: A thick and dark wine made in the Old Empires.</li>\n<li>Jasmarim Shadow: A legendarily rare and expensive wine from the Vintner's Keep outside of Luskan.</li>\n<li>Lathander's red: A red wine brewed by the priests of Lathander in Dagger Falls.</li>\n<li>Red Dragon Crush: A fine wine produced in Barovia, one of the Domains of Dread in the Shadowfell.</li>\n<li>Rootweal: A red wine from the forests of the Yuirwood in Aglarond.</li>\n<li>Saerloonian Special Vat: A pale red wine that left a tingle on the tongue.</li>\n<li>Thayan Red: An expensive sweet and fruity wine from Thay.</li>\n<li>Trulit &amp; Greegon's claret: a red wine that was a common trade good that passed harbors of Daggerford.</li>\n<li>Utterdark: An extremely dark wine from Cormyr.</li>\n<li>Westgate Ruby: A bold, slightly acidic wine.</li>\n</ul>\n<p><strong>White Wines:</strong></p>\n<ul>\n<li>Goldenfields white wine: a light wine exported from Mistledale.</li>\n<li>Moktessa: A wine that could only be found in Dambrath.</li>\n<li>Ondal's wine: A batch of white or golden wines brewed by Ondal prior to the Spellplague. The wine was infused with wild magic, which released uncontrolled destructive magic when a bottle was opened.</li>\n<li>Saerloonian Glowfire: A pale luminescent wine with a fresh taste.</li>\n<li>Saerloonian Topaz: An amber-colored wine with a nutty taste.</li>\n<li>Stonesulder wine: A yellow wine produced by crushing berries and vines found in the Abyss.</li>\n<li>Undermountain Alurlyath: A rare sweet white wine.</li>\n</ul>\n<p><strong>Fortified Wines:</strong></p>\n<ul>\n<li>Heart of Wine: A fortified wine found in Zakhara, made more potent by evaporating or freezing away the water as part of the aging process.</li>\n<li>Zzar: A fortified sherry wine popular in Waterdeep.</li>\n</ul>\n<p><strong>Mulled, Spiced, And Sweetened Wines:</strong></p>\n<ul>\n<li>Daggerford clarry: An expensive local blended wine from Daggerford.</li>\n<li>Clarry: A blend of sweetened table wines.</li>\n<li>Jhuild: Also known as Rashemi firewine, a popular beverage in Rashemen.</li>\n<li>Spiced wine: With spices from Calimshan and Tethyr. Also had medicinal value.</li>\n<li>Tethyrian tanagluth: A red spiced wine from Cormyr.</li>\n</ul>\n<p><strong>Wines of Unspecified Type:</strong></p>\n<ul>\n<li>Arrhenish: A sweet Cormyran wine.</li>\n<li>Dragondew: A wine consumed in Cormyr.</li>\n<li>Firedrake: A wine drunk in Cormyr.</li>\n<li>Guldathen nectar: An expensive wine from the Forest of Tethir.</li>\n<li>Kaorph: A fine wine with a blue color</li>\n<li>Manycherries wine: A wine popular in Waterdeep.</li>\n<li>Marsember Blush: A widely popular refreshing fruity and spicy wine from Marsember.</li>\n<li>Mint wine : A wine drunk in Cormyr.</li>\n<li>Evermead: An extremely fine elven mead that was aged for hundreds of years.</li>\n<li>Elderflower wine: A light and refreshing alcoholic drink made with fermenting elderberry tree flowers.</li>\n<li>Blood of the Raven: a black and salty wine consumed by the members of the Cult of the Raven in Ravens Bluff.</li>\n<li>Drow green wine: a fermented alcoholic drink from the Underdark brewed by drow.</li>\n<li>Gogondy: A deep gnomish ruby wine that could grant visions to imbibers.</li>\n<li>Mead: A delicate and slightly sweet wine from Neverwinter made of slowly fermented honey.</li>\n<li>Mintarn green wine: an acquired taste, served chilled.</li>\n<li>Mulhorandan lion-wine: This fine vintage from Mulhorand.</li>\n<li>Tashlutan Amberthroat: An exotic light cider, enjoyed mostly by nobles.citation needed</li>\n<li>Winter Wine: A sweet purplish-blue vintage made from crushed frozen grapes.</li>\n</ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 300000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1741992239151,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Leafside",
+      "type": "text",
+      "_id": "nARweZhKyMDRRWGb",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Leafside_July3.jpg\"><hr><h2>Shops and Businesses:</h2><ul><li><p><strong>Cerulean Garrison</strong></p></li><li><p><strong>Timekeeper Square</strong></p></li><li><p><strong>Azure Docks</strong></p></li><li><p><strong>The Cobalt Forge</strong></p></li><li><p><strong>Carp Capers</strong></p></li><li><p><strong>Lakeside Loans</strong></p></li><li><p><strong>Sparklight Chantry</strong></p></li><li><p><strong>Espresso Yourself</strong></p></li><li><p><strong>The Stoic Kayak Inn</strong></p></li><li><p><strong>The Righteous Rogue Tavern</strong></p></li></ul><h2>Important People:</h2><ul><li><p><strong>Drakelord Rolar </strong>(Female, brown-furred Firbolg with an eyepatch) - A gruff but well-liked leader, Rolar focuses on the town and its prosperity. She keep the Ceruleans close to town, ensuring safety, especially with Hollows out and about. Will barter/hire for tasks farther outside of town</p></li><li><p><strong>Molgar Darkbrow</strong> (Dwarven man, thick black unibrow and tan skin) - Oversees the marketplaces in town, reports to Rolar and keeps money moving. Will dispense money/lend money through his buisness Lakeside Loans</p></li><li><p><strong>Thegroda Leadfoot</strong> (Halfling woman, older, bad eyesight, grumpy and rich) - Wealthy questgiver, lives in a mansion on the north edge of town.</p></li><li><p><strong>Friar Wambeg</strong> (Gnomish monk with a hunchback, easily distracted, worships Kord in the Chantry) - Needs stuff for the eternal fires of Pelor, fresh flowers for the Shrine to Melora, and cleaning of the shrine to Kord</p></li><li><p><strong>Alvara Krismys</strong> (Wood Elf female ranger with a clef palate, witty and amicable) - Familiar with the nearby Timberlands, guide to the party and quest-giver</p></li><li><p><strong>Tormod McLeary </strong>(Tiefling male Town Drunk with greenish skin and curled rams horns) - Knows all the gossip but wont part with it without ale</p></li><li><p><strong>Tavernkeeper Belkyn</strong> (Drow F2Male, Shaved head, some facial warts and scars, simple garb) - Serious and no-nonsense, has a small shrine with the symbol of a trident over the bar.</p></li></ul>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "14.364",
+        "createdTime": 1783681429083,
+        "modifiedTime": 1783681429083,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Graymoore",
+      "type": "text",
+      "_id": "1naXT2aMPjOgGSmI",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Graymoore.jpg\" /><h2>Denizens of Graymoore:</h2><ul><li><p><strong>Tavernkeeper Kodrak</strong>: Beefy, red-scaled Dragonborn who seems gruff but kind, prone to gossip and pranks</p></li><li><p><strong>Stablemaster Thrulda</strong>: Middle-aged Dwarven woman with a tight ponytail and a medium beard, who has a dozen horses and a few exotic mounts</p></li><li><p><strong>Blacksmith Dorru</strong>: Grey-haired halfling man, makes simple wares / armor / weapons. Struggling to fix a cursed plowshare</p></li><li><p><strong>Constable Broderick Gray</strong>: Aging dwarven officer, sleepy and droopy moustache, tubby, descended from his Grandfather Lord Gray who founded the town. Generally incompetent</p></li><li><p><strong>Dockmaster Rita</strong>: Grumpy young human woman with olive skin, black long hair, calloused hands and scrawny build. She was bitten by the Hollow young girl who came to town</p></li><li><p><strong>Miller Farris: </strong>Brawny half-elf man with black skin, shaven head who works the wheat mill</p></li><li><p><strong>Mrs. Lynn Wares: </strong>Young halfling woman, simple frock, with several kids running around helping at Wares &amp; Co. Always distracted, not great at consistent prices</p></li><li><p><strong>Archivist Kelly Seekerton: </strong>Thin, frail, pale youngish woman with awkward haircut and comically thick spectacles. Seems overtly focused on research, dismissive of the party, and has some subtle themes of threat</p></li></ul><p> </p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187116,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Hillfar",
+      "type": "text",
+      "_id": "8yqBcS6nOscumVea",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Hillfar.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 600000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187116,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Slateway",
+      "type": "text",
+      "_id": "21xyD1rSkjPiI93A",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Vexylls_Pit.webp\"><p></p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Slateway_May_2023.webp\">",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "14.364",
+        "createdTime": 1783594182447,
+        "modifiedTime": 1783594182447,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Lysanor",
+      "type": "text",
+      "_id": "uKTcl1x7NBo5TE5a",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Lysanor_April15.webp\" alt=\"\"><hr><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Lysanor%20City%20Map.jpg\" alt=\"\"><p><span style=\"box-sizing:border-box;user-select:text;border-bottom:2px solid var(--color-underline-header);color:rgb(25, 24, 19)\"><strong>Criminal Syndicate: The </strong><em><strong>Thought Thieves</strong></em></span></p><ol><li style=\"box-sizing:border-box;user-select:text\"><p><span style=\"color:#ffffff\">Led by <strong>Mr. N</strong>, the enigmatic awakened cat with psychic powers</span></p></li><li style=\"box-sizing:border-box;user-select:text\"><p><span style=\"color:#ffffff\">Psychic criminals that infiltrate people's minds to steal secrets and disguise themselves</span></p></li><li style=\"box-sizing:border-box;user-select:text\"><p><span style=\"font-family:'var(--font-primary)'\"><span style=\"color:#ffffff\">Assignments: The syndicate gives assignments to the players on behalf of others, and the players take 85% commission</span></span></p></li><li style=\"box-sizing:border-box;user-select:text\"><p><span style=\"font-family:'var(--font-primary)'\"><span style=\"color:#ffffff\">Contraband: The syndicate enables access to elicit trade goods and items</span></span></p><ul style=\"box-sizing:border-box;user-select:text\"><li style=\"box-sizing:border-box;user-select:text\"><p><span style=\"font-family:'var(--font-primary)'\"><span style=\"color:#ffffff\">Fences: A reliable place to sell magic items and works of art</span></span></p></li></ul></li><li style=\"box-sizing:border-box;user-select:text\"><p><span style=\"font-family:'var(--font-primary)'\"><span style=\"color:#ffffff\">Safe Houses: In the magipalities, the syndicate has numerous locations designated to protect the party and hide them from spying/divination</span></span></p></li><li style=\"box-sizing:border-box;user-select:text\"><p><span style=\"color:#ffffff\">Syndicate-owned businesses: Players get a discount at various storefronts as a way to launder money</span></p></li><li style=\"box-sizing:border-box;user-select:text\"><p><span style=\"color:#ffffff\">The contact for the syndicate is Mr. N (Mr. Nibbles), and players receive written letters from alley cats with instructions.</span><span style=\"box-sizing:border-box;user-select:text;color:rgb(25, 24, 19)\">pt figures in the city</span></p><hr></li></ol><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Faction%20Symbols/Thought%20Theives.png\">",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "14.364",
+        "createdTime": 1783681470913,
+        "modifiedTime": 1783681470913,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Shelthalas",
+      "type": "text",
+      "_id": "1agN4Ja7jBTXPPyU",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Shelthalas.jpg\" /><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Shelthalas.png\" /><hr /><h2><strong>Home of the Shadequeen</strong></h2><p><span style=\"font-family:Signika, sans-serif\">You stand before Her Royal Holiness, the First and Last Dancer of the Lands Above, She Who Tames the Griffon's Wrath, the Esteemed Shadequeen <em style=\"box-sizing:border-box;user-select:text;color:rgb(25, 24, 19);font-family:Signika, sans-serif;font-size:15.75px;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\"><strong style=\"box-sizing:border-box;user-select:text\">Alvarelle Reznora</strong></em></span></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 900000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1700439330412,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Kellanora",
+      "type": "text",
+      "_id": "PgFjIGsBDeu2tZYA",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Kellanora.jpg\" /><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Kellanora.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269267970,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Drollport",
+      "type": "text",
+      "_id": "AM3fEqy5X4xeJQn6",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Drollport.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269187116,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Nyumbani",
+      "type": "text",
+      "_id": "rFqOZRfq7ZK2b6Qz",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Nyumbani.png\" /><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Nyumbani_Feb2.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1200000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1695214045019,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "New Uryopolis",
+      "type": "text",
+      "_id": "gdzrap39COBfZReh",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/New%20%C3%9Cryopolis.jpg\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1400000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1700439352278,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "(Underdark) Gaelgaroth",
+      "type": "text",
+      "_id": "0oEbjGlWxDeufZXM",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Gaelgaroth_Map.jpg\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Gaelgaroth.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1500000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1741992182141,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Great Alder (Atrexalon's Rest)",
+      "type": "text",
+      "_id": "hWb8Xt92FCXhv3zU",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Great%20Alder.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1700000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742044936451,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Burstpot Valley",
+      "type": "text",
+      "_id": "O4EXrtEU29DVguRU",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Burstpot%20Valley.png\" alt=\"\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Eye%20of%20Agmoth.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 1800000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742044981599,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Rust Barrens",
+      "type": "text",
+      "_id": "PAe2tjUaWmVMX1Y5",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Rust%20Barrens.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 2000000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269311267,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Soidal Plains",
+      "type": "text",
+      "_id": "xdKe31EWTWRzcLdS",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Soidal%20Plains.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 2100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742045008906,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1600000,
+      "name": "(Underdark) The Mycellium Wilds",
+      "type": "text",
+      "_id": "SSpoLZBWN6f6Q6O3",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Mycellium%20Wilds.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742044917848,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2500000,
+      "name": "The Shaded Haven",
+      "type": "text",
+      "_id": "ifyW6c51qNkDZSdF",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Shaded%20Haven.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269311267,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2600000,
+      "name": "The Boiling Reef",
+      "type": "text",
+      "_id": "1UqLo7jWqbjDbovw",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Boiling%20Reef.png\" alt=\"\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/New%20Island%20Boiling%20Reef.jpg\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742045028044,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2700000,
+      "name": "The Stonefields",
+      "type": "text",
+      "_id": "al6UmNvGEho721Uh",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Stonefields.jpg\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1723462448809,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 2900000,
+      "name": "The Roaring Keep",
+      "type": "text",
+      "_id": "d0VPLlACxeT4Ipmg",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Roaring%20Keep.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742421263832,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 3000000,
+      "name": "The Fissure",
+      "type": "text",
+      "_id": "ibwZN8e88Ebu2MfM",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Fissure.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742421275874,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 3100000,
+      "name": "The Twilight Archipelligo",
+      "type": "text",
+      "_id": "MfeI3fZbyIpl4X0p",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Twilight%20Archipelligo.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742421288426,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 3400000,
+      "name": "The Olmoth Woods",
+      "type": "text",
+      "_id": "mDbaDv3oQTMuUIlj",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Enchanted%20Forest.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694271305197,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 3600000,
+      "name": "Iragorn",
+      "type": "text",
+      "_id": "0VNcg0OoINkNB3kH",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Iragorn.png\" alt=\"\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Iragorn_Map.jpg\" /></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": 1695214079845,
+        "modifiedTime": 1741992275347,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 3900000,
+      "name": "Stjarnaheim",
+      "type": "image",
+      "_id": "ZvZyYEi1iPhL5BqN",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "The Floating, Teleporting Realm of the Cloud Giants"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Stjarnaheim.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": 1720919480935,
+        "modifiedTime": 1723506934834,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 4100000,
+      "name": "Bhulgraz",
+      "type": "image",
+      "_id": "yutbc9Jw8YBa4vdJ",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "The City of Gold, the independent City-State of Bhulgraz"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Bulghraz.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1722822918006,
+        "modifiedTime": 1742045067426,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 4400000,
+      "name": "Lightshard Pass",
+      "type": "image",
+      "_id": "JbL0UFuPuWNCC5sD",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Ancient%20Gateway.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1741992590479,
+        "modifiedTime": 1742421322506,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 4500000,
+      "name": "Cascadia",
+      "type": "image",
+      "_id": "j0w6hJdoZOVMH06E",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Cascading%20Steppes.jpeg",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.365",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1741992696816,
+        "modifiedTime": 1786581411761,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 4600000,
+      "name": "Ikeshian Coast",
+      "type": "image",
+      "_id": "cCT0hIQLkcWnzd5D",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Ikeshian%20Coast.jpeg",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1741992791126,
+        "modifiedTime": 1741992796769,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 4700000,
+      "name": "Crystal Growths",
+      "type": "image",
+      "_id": "DJ7t9azrfErLdro7",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Crystal%20Growths.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742471358834,
+        "modifiedTime": 1742471365518,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 4800000,
+      "name": "The Furled Isles",
+      "type": "text",
+      "_id": "x6c5BSzKG4mGX0Lb",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Furled%20Isles.png\" alt=\"\" /></p>\n<p>Named for their curious shape, the <strong>Furled Isles</strong> are a far-ranging series of small, tall islands that jut out of the Vanjan Sea on the far eastern tip of the continent of Ikesh. Each islet has limited space, usually only enough for a handful of individual domiciles, and a scattering of small gardens or larger buildings where they can be built. Many villages cluster around the base of the islands and build horizontally into the shallow seas that surround them, as the local weather is relatively stable throughout the year and floating villages tolerate the tides well. Historians believe the Isles formed several thousand years ago in reposnse the activites of an ancient eath primordial causing spouts of magma to errupt out of the seabed, rapidly cooling into the islands as they are known today. To the south, <strong>@UUID[.1UqLo7jWqbjDbovw]</strong> remains a reminder of this period, as its geothermal activity remains active to this day. </p>\n<p>Since the isles have limited access to land for crops or mining operations, the vast majority of exports consist of manufactured goods derived from the bountiful fishing and coral reefs. The floating city of <strong>Flotsam </strong>frequently parks in the Furled Isles to take refuge from the occasional hurricane.</p>\n<p>The nearest port city of Warfeld is located to the Southwest, and most foodstuffs and manufactured goods make their way to the people of the Furled Isles through this bottleneck.</p>\n<p>Further west, the grand city of <strong>Lysanor</strong> is the largest cultural and trading hub, due to being part of the broader organized coalition of the <strong>Magipalities</strong>. Led under the careful ministrations of wizard referred to as the <strong>Peryton</strong>, or (formally known as  @UUID[JournalEntry.iaMKTsAbb6SdJtjq.JournalEntryPage.Zfyzmz8tANRSH0XC#typhon,-archmage-of-astromancy-(the-peryton)]{Typhon, Archmage of Astromancy (The Peryton)}). </p>\n<p>Daily life in the Isles tends to be relaxed and focused on fishing and trade with the neighboring islets. Occasionally, sea leviathans find their way into the shallow seas and cause a huge disturbance, but these occassions are rare indeed.</p>\n<p> </p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742758719653,
+        "modifiedTime": 1742759591186,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 4900000,
+      "name": "Calcimony",
+      "type": "text",
+      "_id": "6x1ncFHAJwDCsjE1",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>Home to the <strong>Archmage of Cultivation, Stroboghast (The Goat)</strong>, the city of Calcimony is the middle-sized of three core cities of the Magipalities. Unlike Slateway and Lysanor, this city resides deep in the northern Mist Wilds, at the base of the Darkspires, and is accessibly primarily via a winding river (the <em>Caprathis Torrent</em>) that makes its way inland from the coast. This isolation allows the city a degree of independence from the surrounding regions, and has long been unaffected by the larger changes taking place in the other cities. </p>\n<p>The mage-ruler Stroboghast is the oldest living member of Archmages of the Magipalities, and is revered within the city for his deep and profound knowledge of the arcane disciplines of <em>Transmutation, Enchantment</em>, and <em>Necromancy</em>. These disciplines are the pillars of magical practice for the scholars that make their way to his exclusive school, the <strong>Capramorphis Institute. </strong>Students who are accepted there demonstrate some core competencies within these domains, and are all personally interviewed by the Archmage before being allowed to pursue studies. Acceptance is highly exclusive, and only those with the most promise are allowed in, regardless of political or monetary resources. While the mage is generally unavailable to the public, and does not teach any specific courses, he does oversee the coursework and progresson of learning at the Institute and guides its developments. </p>\n<p>The Institute has produced many influential magisters, wizards, sorcerors and politicians who understand both statecraft as well as magic. While many mages and clerics look down upon the school's partial focus on necromancy, the topic is generally approached without judgement and is accepted as part of the spectrum of magical practice.</p>\n<p>The fruits and crops produced in Calcimony are the stuff of legend; a combination of artifice, magic, and control of nature yeilds highly sought after magical produce. These perfect specimens are coveted by foodies, chefs, and those who can afford such quality ingredients. The methods and production of these foods is a trade secret, and significant portion of how the city engages in trade with the outside world.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742900299568,
+        "modifiedTime": 1742902884561,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 5100000,
+      "name": "Blistered Hills",
+      "type": "image",
+      "_id": "fMVYLVcxwjv5WOKf",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Blistered%20Hills.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1782470463492,
+        "modifiedTime": 1782470489672,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 5200000,
+      "name": "The Mist Weald",
+      "type": "image",
+      "_id": "2BQHgvKU1t2F4poz",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Mist_Weald.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783770648799,
+        "modifiedTime": 1783770653581,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 5300000,
+      "name": "The Darkspires",
+      "type": "image",
+      "_id": "7xbaWNoG0Ap91vmi",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Darkspire_Mountains.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783770700293,
+        "modifiedTime": 1783770709435,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 5400000,
+      "name": "Desolate Rocklands",
+      "type": "image",
+      "_id": "AROd2UHIVyQh3beG",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Desolate_Rocklands.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783770743859,
+        "modifiedTime": 1783770749529,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 5500000,
+      "name": "Ya'Vatlos",
+      "type": "image",
+      "_id": "L8tBj4ispRKfmjfc",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1786843526129,
+        "modifiedTime": 1786843529114,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 5600000,
+      "name": "Illfluna",
+      "type": "image",
+      "_id": "SBsONitZryKQprpU",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1786843540578,
+        "modifiedTime": 1786843541779,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 5700000,
+      "name": "Nuxvar",
+      "type": "image",
+      "_id": "7HlglE9pyWUYcBzx",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1786843550713,
+        "modifiedTime": 1786843551913,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 5800000,
+      "name": "Pellwyn",
+      "type": "image",
+      "_id": "ygKRIXE7S6fYM3zX",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1786843563359,
+        "modifiedTime": 1786843564695,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 5900000,
+      "name": "Bredensted",
+      "type": "image",
+      "_id": "prnKt3awILhNYylj",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1786843575280,
+        "modifiedTime": 1786843576581,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 6000000,
+      "name": "Hazepool",
+      "type": "image",
+      "_id": "x9zYc3vxibP6dcp3",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1786843587423,
+        "modifiedTime": 1786843588695,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 6100000,
+      "name": "The Still Basin",
+      "type": "image",
+      "_id": "FQ6vq4HwtntbQW7U",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1786843849684,
+        "modifiedTime": 1786843850719,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 6200000,
+      "name": "Charity",
+      "type": "image",
+      "_id": "7MzMKjMJYW2BN91l",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1786844011200,
+        "modifiedTime": 1786844012295,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 6300000,
+      "name": "Tietz Lake",
+      "type": "image",
+      "_id": "Y1gND45BzltYYNPb",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1786844106463,
+        "modifiedTime": 1786844107533,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "2.4.0",
+    "coreVersion": "13.344",
+    "createdTime": 1662177569033,
+    "modifiedTime": 1741550610962,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.8rH0BIXMiXOV0wMP",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "categories": []
+}

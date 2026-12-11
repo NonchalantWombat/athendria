@@ -1,0 +1,65 @@
+{
+  "name": "Venture's Landing",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Local Quirks",
+      "type": "text",
+      "_id": "1vnSDm0tgrWIdDvq",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<ul>\n<li>\n<p data-path-to-node=\"9,1,0\"><strong data-path-to-node=\"9,1,0\" data-index-in-node=\"0\">The Investor’s Box:</strong> Elevated, glass-enclosed balconies overlooking the Ledger Gate where the wealthy sip chilled wine and watch the battered expeditions return, scouting for new talent to \"sponsor.\"</p>\n</li>\n<li>\n<p data-path-to-node=\"9,2,0\"><strong data-path-to-node=\"9,2,0\" data-index-in-node=\"0\">The Debt Economy:</strong> The city doesn't use standard gold for the indentured. They are paid in \"credits,\" a local currency only valid within city limits for food and gear, ensuring they can never save up enough to leave without official clearance.</p>\n</li>\n<li>\n<p data-path-to-node=\"3,0,0\"><strong data-path-to-node=\"3,0,0\" data-index-in-node=\"0\">The Debt-Clock Spire:</strong> A central clock tower that doesn't track time, but rather the current market value of common jungle exports (rare resins, ancient coins, monster parts). When prices drop, the mood in the city turns sour.</p>\n</li>\n<li>\n<p data-path-to-node=\"3,1,0\"><strong data-path-to-node=\"3,1,0\" data-index-in-node=\"0\">The Ledger Gate:</strong> The only exit into the jungle. It is flanked by massive stone tablets where the names of departing \"debtors\" are etched in chalk; they are only erased once they return with enough loot to settle their accounts.</p>\n</li>\n<li>\n<p data-path-to-node=\"3,2,0\"> </p>\n</li>\n<li>\n<p data-path-to-node=\"5,1,0\"><strong data-path-to-node=\"5,1,0\" data-index-in-node=\"0\">The Hall of Reclamations:</strong> A massive warehouse where the gear of \"defaulted\" adventurers (those who didn't return) is refurbished and sold back to the next wave of debtors at a high interest rate.</p>\n</li>\n<li>\n<p data-path-to-node=\"5,2,0\"><strong data-path-to-node=\"5,2,0\" data-index-in-node=\"0\">The Cinnabar Sanatorium:</strong> A clinic specializing in \"Jungle Fever\" and parasitic spores. It’s the most expensive place in town, often forcing survivors back into debt just to pay for their recovery.</p>\n</li>\n<li>\n<p data-path-to-node=\"5,3,0\"><strong data-path-to-node=\"5,3,0\" data-index-in-node=\"0\">The Alchemist’s Wharf:</strong> A district permanently stained in neon hues where raw jungle flora is processed into stabilizers and potions. The air here is sweet, thick, and slightly hallucinogenic.</p>\n</li>\n<li>t</li>\n<li>\n<p data-path-to-node=\"7,1,0\"><strong data-path-to-node=\"7,1,0\" data-index-in-node=\"0\">he \"Half-Stake\" Tattoo:</strong> A common marking among the indentured. A tattoo on the forearm tracks how much of their debt remains (e.g., a vine that \"grows\" toward the wrist as they get closer to freedom).</p>\n</li>\n<li>\n<p data-path-to-node=\"7,2,0\"><strong data-path-to-node=\"7,2,0\" data-index-in-node=\"0\">The Morning Muster:</strong> At dawn, the sound of a heavy brass horn signals the opening of the gates. Hundreds of hopefuls line up in mismatched armor, clutching rusty swords and outdated maps.</p>\n<ul>\n<li>\n<p data-path-to-node=\"7,1,0\"><strong data-path-to-node=\"7,1,0\" data-index-in-node=\"0\">he \"Half-Stake\" Tattoo:</strong> A common marking among the indentured. A tattoo on the forearm tracks how much of their debt remains (e.g., a vine that \"grows\" toward the wrist as they get closer to freedom).</p>\n</li>\n<li>\n<p data-path-to-node=\"7,2,0\"><strong data-path-to-node=\"7,2,0\" data-index-in-node=\"0\">The Morning Muster:</strong> At dawn, the sound of a heavy brass horn signals the opening of the gates. Hundreds of hopefuls line up in mismatched armor, clutching rusty swords and outdated maps.</p>\n</li>\n</ul>\n</li>\n</ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.2",
+        "createdTime": 1778156266055,
+        "modifiedTime": 1778156596326,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    }
+  ],
+  "folder": "QH3kxLxMxB4yoxDH",
+  "categories": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.RpKNLOuzQ7oEU4gg",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    },
+    "coreVersion": "14.362",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.2",
+    "createdTime": 1778156131821,
+    "modifiedTime": 1779409214811,
+    "lastModifiedBy": "j9R5l5USR2Gm571b"
+  }
+}

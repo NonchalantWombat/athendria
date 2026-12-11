@@ -10,7 +10,9 @@
     ],
     "summary": "Physically diverse, adaptable, and ambitious with varying tastes, morals, and customs.",
     "description": [
-      "Physically diverse, adaptable, and ambitious with varying tastes, morals, and customs."
+      "Physically diverse, adaptable, and ambitious with varying tastes, morals, and customs.",
+      "Average Height : 5 to a little over 6 feet",
+      "Description: Humans are notably diverse and widespread across the world, present in most cities and towns. Their physical diversity is unparalleled, with skin shades ranging from nearly black to very pale, and hair colors that include black, blond, curly, kinky, or straight. This diversity extends to their cultures and traditions, varying widely across different lands. Their adaptability and ambition have led them to settle in various environments, where they build lasting cities and kingdoms. Despite their relatively short lifespan, humans have a profound impact on the world through their culture, which outlives individual members by centuries. They embody a mix of adaptability and tradition, with some individuals showing traces of nonhuman ancestries such as elf or orc. Humans are characterized by their drive to live fully in the present while also planning for the future, aiming to leave a lasting legacy. This mindset, combined with their adaptability and opportunistic nature, makes them well-suited to the adventurous life, always staying alert to changing political and social dynamics."
     ]
   },
   {
@@ -28,7 +30,11 @@
     ],
     "summary": "Includes Arboreal Elves and Dark Elves (Drow), known for their unearthly grace and connection to nature or the Underdark.",
     "description": [
-      "Includes Arboreal Elves and Dark Elves (Drow), known for their unearthly grace and connection to nature or the Underdark."
+      "Includes Arboreal Elves and Dark Elves (Drow), known for their unearthly grace and connection to nature or the Underdark.",
+      "Average Lifespan : Up to and over 300 years",
+      "Average Height: Under 6 feet to just under 7 feet",
+      "Description: Elves are beings of unearthly grace and beauty, standing out with their fine features and elegant forms. Their physical appearance transcends the typical human range, incorporating skin tones of copper, bronze, and bluish-white, with hair that may be green or blue, and eyes resembling liquid gold or silver. Elves are lighter and more slender than humans, with both genders being roughly the same height and males only slightly heavier than females. They express a preference for elegant, brightly colored clothing and simple yet exquisite jewelry. Elves possess a timeless perspective, viewing the world and its events through the lens of their extensive lifespans. This longevity grants them a broad outlook, often leading them to approach situations with amusement or curiosity rather than excitement or greed. They tend to maintain a distance from petty concerns, yet they can become intensely focused and relentless when pursuing their goals, whether it's an adventure, mastering a new skill, or creating art. Elves form friendships and enmities slowly but are just as slow to forget them. Their responses range from disdain for minor insults to vengeance for serious affronts.",
+      "Dark Elves, or Drow, are a mysterious and enigmatic branch of the elven family, deeply intertwined with the magic of the Underdark. This subterranean realm, filled with both wonders and horrors, shapes them into beings who thrive in shadows, wielding innate magical abilities that allow them to manipulate light and darkness to their will. Drow are distinguished by their striking white hair and an array of grayish skin tones, setting them apart visually from their surface-dwelling kin."
     ]
   },
   {
@@ -42,7 +48,11 @@
     ],
     "summary": "Subcategories include Mountain Dwarves, Hill Dwarves, and Deep Dwarves.",
     "description": [
-      "Subcategories include Mountain Dwarves, Hill Dwarves, and Deep Dwarves."
+      "Subcategories include Mountain Dwarves, Hill Dwarves, and Deep Dwarves.",
+      "Average Height : 4'3\"–4'9\" (1.3–1.45 meters)",
+      "Description : Dwarves are a sturdy and robust race, known for their compact stature and remarkable resilience. Despite their shorter height, they possess a bulk comparable to humans, with weights ranging from 160–220 lbs (73–100 kg). Male dwarves are known for their thick facial hair, which plays a significant cultural role, including the display of social status. Interestingly, both male and female dwarves naturally grow facial hair, though it is a common practice among shield dwarf females to shave their beards to align with the beauty standards of human societies. Dwarven hair is typically dark, though blond or red is not uncommon among shield dwarves, and gold dwarves take particular care in grooming their facial hair, often adding ornaments and perfumes.",
+      "Dwarves reach adulthood around the age of 50, maturing and aging at a pace that allows them to remain vigorous well past 150 years. They are known for their strong, hardy nature, reflecting the stone from which they claim to have been carved. Dwarven society values traditions, wisdom, and the inspiration of ancestral heroes, regardless of subrace. They are also recognized for their stubbornness, cynicism, and loyalty, traits that, while making them slow to trust, result in formidable friendships and a fierce sense of justice.",
+      "Adventuring dwarves may be driven by a variety of motivations, from avarice and the love of beauty to a desire to do right by their clan or the thrill of excitement. Despite their reasons for wandering, dwarves retain a deep connection to their heritage, aiming to bring honor to their clan and people through their deeds. Their careful, deliberate nature and serious disposition set them apart from other races, making them dependable friends and allies who are known to harbor grudges but also to stand steadfastly by those they consider worthy of their trust."
     ]
   },
   {
@@ -56,7 +66,12 @@
     ],
     "summary": "Kamui Orcs (known for smithing) and Ebrean Orcs (located in southern Ebrea).",
     "description": [
-      "Kamui Orcs (known for smithing) and Ebrean Orcs (located in southern Ebrea)."
+      "Kamui Orcs (known for smithing) and Ebrean Orcs (located in southern Ebrea).",
+      "Average Lifespan : Comparable to humans, though due to frequent conflict, they tend to trend toward shorter lifespans",
+      "Average Height : Roughly the same size as humans, though typically larger",
+      "Description : Orcs are a diverse and formidable race, known for their robust and muscular builds. They possess greenish skin and coarse black hair, with distinctive low foreheads, reddish eyes, and porcine faces featuring large lower canines reminiscent of boar tusks. Their wolf-like, pointed ears add to their fearsome appearance. Despite the variety among subraces, these physical traits are common across the orcish spectrum, making them easily recognizable.",
+      "Kamui Orcs : Centralized to the rolling Crast Hills, these orcs are known for their smithing prowess. Typically green-skinned with prominent tusks.",
+      "Ebrean Orcs : Grey skin with small tusks, red and brown hair. Located in southern Ebrea, main cities are Thrigrun and Ugrul."
     ]
   },
   {
@@ -75,7 +90,21 @@
     "summary": "Bluebrows, Cinderskins, and Shrubbin Goblins.",
     "description": [
       "Bluebrows, Cinderskins, and Shrubbin Goblins.",
-      "Hobgoblins and Bugbears."
+      "Hobgoblins and Bugbears.",
+      "Average Lifespan : Typically live to around 60-70 years",
+      "Average Height : 3′4″‒3′8″ (1‒1.1 m)",
+      "Description : Goblinoids, a collective term encompassing several subraces including goblins, are small, numerous, and widely spread throughout various terrains, often favoring underground lairs. They are typically under the dominance of other goblinoid races, such as hobgoblins, which may have even created goblins for specific roles like scouting and infiltration. Goblins are characterized by their flat faces, broad noses, sloped back foreheads, pointed ears, small sharp fangs, and eye colors ranging from red to blue to green.",
+      "Goblins dress in dark, soiled leathers, reflecting their poor hygiene and mirroring the color palette of their skin. They are known for their short temper, greed, and difficulty in acting altruistically, often taking pleasure in revenge. From a young age, goblins are taught to be self-reliant, aggressive, and ruthless, adopting a survivalist mindset that prioritizes eliminating rivals.",
+      "Despite their reputation for being dim-witted or evil, not all goblins fit this stereotype. Some have risen above their base instincts to become heroes accepted by more traditionally \"good\" races. These goblins, often becoming rogues or fighters, find that serving good can ultimately be more rewarding than succumbing to their innate tendencies toward temper and greed. This path, however, is challenging due to the cultural and social pressures from their own kind.",
+      "Average Lifespan : Comparable to humans",
+      "Average Weight : 150‒200 lb (68‒91 kg)",
+      "Description : Hobgoblins are larger, stronger, smarter, and more menacing forms of goblinoids, positioned between goblins and bugbears in terms of physical prowess and power. They are recognized for their orange to reddish-brown skin and dark hair, which varies from dark brown and gray to orange and red. Distinguished by their aggressive nature, discipline, physical durability, and a tendency towards cruelty, hobgoblins are formidable adversaries and leaders within goblinoid communities.",
+      "Hobgoblin society is the most industrious and organized among goblinoids, often ruling over goblins and bugbears in hierarchically structured communities. This organization is a testament to their more civilized nature, compared to the savagery typically associated with goblins or the brute force of bugbears. They are commonly found in leadership positions within goblinoid communities, where their disciplined nature and martial prowess allow them to command respect and obedience.",
+      "Hobgoblins’ vindictive nature makes them quick to retaliate against any perceived slights, yet those who manage to overcome their baser instincts can prove themselves to be more than mere creatures of aggression. These individuals showcase the potential for hobgoblins to transcend their stereotype as mere villains, embodying the complexity and depth that exists within all sentient beings.",
+      "Bugbear Average Lifespan : 40-50 years",
+      "Description: Bugbears stand out among goblinoids as the most powerful, physically imposing, and menacing. They surpass goblins in size, strength, and intelligence, and even though hobgoblins are known for their organization and martial prowess, bugbears exceed them in raw physical power. Bugbears are known for their aggressive nature, cruelty, physical durability, and a surprising level of discipline when compared to their goblin counterparts. This combination of traits makes them formidable opponents in combat and feared leaders within goblinoid communities. While hobgoblin societies are the most civilized among goblinoids, largely due to their industrious nature, bugbears are capable of taking control of these communities through sheer strength. In such cases, the leadership typically falls to the strongest bugbear, who may assume the role of warchief.",
+      "The social structure of bugbears within goblinoid society reflects their position as the apex predators among their kin. They are often found in command of goblins, and sometimes hobgoblins, in communities where their strength and ferocity are unrivaled. Despite the general perception of goblinoids as evil, there are instances of bugbears, like other goblinoids, escaping this cruel and harsh society to lead lives of virtue. Those who manage to overcome their nature and serve good rather than evil find themselves met with cautious praise and acceptance from the outside world.",
+      "Bugbears' relationship with other creatures, including wolves, worgs, and various breeds of drakes, highlights their mastery over and breeding of these beings, suggesting a deep-seated tradition of domination and control. This aspect of bugbear culture, alongside their formidable presence, underscores their role as both predators and protectors within the complex hierarchy of goblinoid races."
     ]
   },
   {
@@ -125,7 +154,8 @@
     ],
     "summary": "Categorized into Chromatic Dragonborn, Metallic Dragonborn, and Gemstone Dragonborn.",
     "description": [
-      "Categorized into Chromatic Dragonborn, Metallic Dragonborn, and Gemstone Dragonborn."
+      "Categorized into Chromatic Dragonborn, Metallic Dragonborn, and Gemstone Dragonborn.",
+      "Dragonborn come in a wide array of colors and bodytypes. Recently, Piebald Dragonborn have begun to emerge, hybridizing the various types after decades of interbreeding in a well-connected world."
     ]
   },
   {
@@ -273,7 +303,10 @@
     ],
     "summary": "Hybrid races formed from pairings of various races.",
     "description": [
-      "Hybrid races formed from pairings of various races."
+      "Hybrid races formed from pairings of various races.",
+      "Many of the races of Athendria are descended from a progenitor race, the Ascendants . Due to this shared ancestry, pairings and offspring occur (uncommonly) between the various races (human, elven, dwarven, half-giant, smallfolk, and goblinoids.) For a half-breed race, take traits from both the parent races to develop a hybrid.",
+      "The Blightbloods come in two varieties, infernal or demonic. They come in any color or hue of the rainbow.",
+      "The Blessed are touched in some way by the outer planes, angels, and dieties."
     ]
   },
   {

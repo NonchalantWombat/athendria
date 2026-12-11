@@ -1,0 +1,294 @@
+{
+  "folder": "8pqy38VlmcHweHXw",
+  "name": "Locations Beyond",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "The City of Brass",
+      "type": "image",
+      "_id": "dEUowUZXdOZBehe9",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/City_of_Brass_7_9_2026.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783593989207,
+        "modifiedTime": 1783593998254,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 200000,
+      "name": "The Citadel of 1000 Pearls",
+      "type": "image",
+      "_id": "bHyROudwyKRXhz4V",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Citadel_of_1000_Pearls_7_9_2026.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783594007957,
+        "modifiedTime": 1783595490829,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 300000,
+      "name": "The Astral Arcaneum",
+      "type": "image",
+      "_id": "vG0ebCm2Qxqotgt1",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Astral_Arcaneum.webp",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783594026277,
+        "modifiedTime": 1783594028674,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 500000,
+      "name": "The Plane of Limbo",
+      "type": "image",
+      "_id": "KEvfTu5A9MCbtttM",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Chaos incarnate"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Misc/Limbo.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783681282458,
+        "modifiedTime": 1783681301628,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 600000,
+      "name": "The Vanjan Sea",
+      "type": "image",
+      "_id": "cxatSKwOfvqKpEkM",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Vanjan_Sea.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783766969414,
+        "modifiedTime": 1783766981252,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 700000,
+      "name": "The Levitoka Depths",
+      "type": "image",
+      "_id": "q0FWgNje3Oym1Xud",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "The Perilous Waters of the Levitoka Depths have swallowed countless vessels..."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Levitoka_Depths.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783767816479,
+        "modifiedTime": 1783767898484,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 800000,
+      "name": "Nangshi Monastery",
+      "type": "image",
+      "_id": "VBzAvG7BZG4Z3hbi",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Also known as the Umbral Archives, or the headquarters of the Order of Lock and Key."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Nangshi_Monastery.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783770905972,
+        "modifiedTime": 1783773200789,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "categories": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "coreVersion": "14.364",
+    "systemId": "dnd5e",
+    "systemVersion": "5.3.3",
+    "createdTime": 1783593982648,
+    "modifiedTime": 1783593982649,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.8jZYQSFqgaZV7Bq6",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  }
+}

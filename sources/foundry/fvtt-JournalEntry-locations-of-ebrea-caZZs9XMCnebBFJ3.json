@@ -1,0 +1,1092 @@
+{
+  "name": "Locations of Ebrea",
+  "pages": [
+    {
+      "name": "Aeracrest",
+      "type": "text",
+      "_id": "DnFJTtaubH91P3sq",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Aeracrest.jpg\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Aeracrest.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": -100000,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742131040136,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Crystallia",
+      "type": "text",
+      "_id": "fyiVVBZMorNx01g4",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Crystallia%20-%20Topdown%20Map.jpg\" alt=\"\"><hr><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Crystallia_Vista.jpg\"><hr><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Regional%20POI/Fountain%20of%20the%20Builder.png\" alt=\"The Fountain of the Builder\">",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "14.369",
+        "createdTime": 1783594101653,
+        "modifiedTime": 1792777531644,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Kharstlands",
+      "type": "text",
+      "_id": "uZLF3dIb0OywgEiT",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Kharstlands.png\" />",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1694269311278,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Xuanya",
+      "type": "text",
+      "_id": "i5Xvy1CjT2X7hG5C",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Xuanya.jpg\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Xuanya.png\" alt=\"\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Cliffview%20Monastery.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742421130406,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Highdrift Herd",
+      "type": "text",
+      "_id": "hkDoKg3EjP72EBuE",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Highdrift%20Herd.png\" /><p>A nomadic group of half-giants, these proud and fierce people traverse the Far Steppes. Their strength is in numbers and their cohesion as a people. They fear nothing, and are deeply territorial.</p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1700229953424,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Crystal Sands",
+      "type": "text",
+      "_id": "p053eW887WRPuMba",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Crystal%20Sands.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742044831146,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Bullwark",
+      "type": "text",
+      "_id": "jkLhZGdl3PmyrJP2",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Bullwark.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1741992920399,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Null Plains",
+      "type": "text",
+      "_id": "dsKGjryb2KPXgURp",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Null%20Plains.png\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742421143739,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Ilhihuatl",
+      "type": "text",
+      "_id": "yhd6cr2gWNoj2fYu",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Ilhuatl.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1741992955764,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Godsgate Caldera",
+      "type": "text",
+      "_id": "qKrYnxA9127pK9Qj",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Godsgate%20Caldera.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742131070843,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Sway",
+      "type": "text",
+      "_id": "jw59Vc2aPVZ41MeD",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/The%20Sway.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742421157253,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Domrgardr",
+      "type": "text",
+      "_id": "CTwE4QqxdCQy5EhB",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Domrgardr.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.4.0",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742044847622,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "The Tusk Wilds",
+      "type": "text",
+      "_id": "1eLceP6kud5ggMGV",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Tusk%20Wilds.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1741992969970,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "name": "Iowana's Oasis",
+      "type": "text",
+      "_id": "ADTX3qzirHczhqdf",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Iowana%27s%20Oasis.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "sort": 0,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742421172634,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 100000,
+      "name": "The Tropics of Arabangan",
+      "type": "text",
+      "_id": "4XLn3fq4rSaFxPQ2",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Maps/Arabangan.jpg\" /></p>\n<hr />\n<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Tropics%20of%20Arabangan.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1741992987808,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 400000,
+      "name": "Undanknottr",
+      "type": "text",
+      "_id": "Qlf7KFwNShGCjiSI",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Undanknottr.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1742421190093,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 500000,
+      "name": "Teyaco Mire",
+      "type": "text",
+      "_id": "rVm1JP4nnF0AKwp7",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p><img src=\"worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Teyaco%20Mire.png\" alt=\"\" /></p>",
+        "markdown": ""
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "systemId": "dnd5e",
+        "systemVersion": "2.3.1",
+        "coreVersion": "13.344",
+        "createdTime": null,
+        "modifiedTime": 1741993005646,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 800000,
+      "name": "Murkshallow",
+      "type": "image",
+      "_id": "IZg6M9tgRXeboZ5z",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "The mobile swamp village of Murkshallow"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Murkshallow.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.2.1",
+        "createdTime": 1720988273991,
+        "modifiedTime": 1742131120268,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 900000,
+      "name": "The Cratered Lowlands",
+      "type": "image",
+      "_id": "02okxS0RykqYPdpw",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Cratered%20Lowlands.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "3.3.1",
+        "createdTime": 1723545848777,
+        "modifiedTime": 1742044867175,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1000000,
+      "name": "Salt Flats",
+      "type": "image",
+      "_id": "FW09PgIjs8Hw6Bg0",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Salt%20Flats.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.1.2",
+        "createdTime": 1734878074958,
+        "modifiedTime": 1741993016743,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1000000,
+      "name": "Isle of Mists",
+      "type": "image",
+      "_id": "Ocq8bzh0n0CSOhb6",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "The mist-wreathed marshes of the Isle of Mists"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Isle%20of%20Mists.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "JournalEntry.JX2D909SBinOGNXa.JournalEntryPage.Ocq8bzh0n0CSOhb6",
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742036846181,
+        "modifiedTime": 1742036846181,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1100000,
+      "name": "Arabangan Coasts",
+      "type": "image",
+      "_id": "10KPmygjmV0SXPvC",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Arabangan%20Coast.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742036871332,
+        "modifiedTime": 1742421202458,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1200000,
+      "name": "Isles Gravitaas",
+      "type": "image",
+      "_id": "PkJNJwd4Rj9TGefh",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "The Majestic Floating Isles of Gravitaas"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Isles_Gravitaas.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742131145692,
+        "modifiedTime": 1783681371034,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1300000,
+      "name": "The Barrens",
+      "type": "image",
+      "_id": "sq3cGeZMFgG1diV1",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Barrens.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742470392294,
+        "modifiedTime": 1742470417502,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1400000,
+      "name": "The Far Steppes",
+      "type": "image",
+      "_id": "jUFPxu4tOHztBeIJ",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Far%20Steppes.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742470506247,
+        "modifiedTime": 1742470514451,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1500000,
+      "name": "Timberfold",
+      "type": "image",
+      "_id": "gn5JcP0f838TDOcT",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Timberfold.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.344",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.6",
+        "createdTime": 1742731140826,
+        "modifiedTime": 1742731287584,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 1600000,
+      "name": "Notton",
+      "type": "image",
+      "_id": "nZhEofkQg3fLEeeD",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Town_of_Notton.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783594346101,
+        "modifiedTime": 1783594352071,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    },
+    {
+      "sort": 1700000,
+      "name": "Blackstone Obelisk",
+      "type": "image",
+      "_id": "7G44s8hct1ER0M2K",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Now derelict, this once great tower housed a power lich..."
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Blackstone_Obelisk_Vista.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783770791778,
+        "modifiedTime": 1783770814323,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "folder": "8pqy38VlmcHweHXw",
+  "ownership": {
+    "default": 2
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "dnd5e",
+    "systemVersion": "2.4.0",
+    "coreVersion": "13.344",
+    "createdTime": 1662179896326,
+    "modifiedTime": 1742036861169,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.caZZs9XMCnebBFJ3",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "categories": []
+}

@@ -1,0 +1,65 @@
+{
+  "name": "The History of Janos",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "The History of Janos",
+      "type": "text",
+      "_id": "GItrL3MVaBPpgFhk",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Early Life:</h2><ul><li><p>While not much is known about the early life of the infamous Duke Janos Dragonslayer, what has been confirmed is that he was born and raised in the rural village of Oakdale in the forested region of western Kamuin known as the Verdance. His parents passed at a young age, and he made his way to the capital city of Lutetia, where he quickly made a living running scams and hustling on the streets. This lifestyle eventually got him jailed in his late 20s, and he spent a couple decades within the capital prison. It was there that he learned his unique style of martial arts, the Way of the Grasping Fist.</p></li><li><p>When he was eventually let go, he immediately resumed a life of running cons and attempting to build a name for himself. He had a small following of fellow rogues, who he relied on to keep his small enterprise running. One such character was a halfling criminal named Osfire Danmo, and would-be cleric who relied on some innate healing capabilities to run scams around healing potions. Together, Janos and Osfire founded the Cult of Racknar, a made-up religion around a fictional diety.</p></li><li><p>During this time, Janos became aware of a potential reward posted by the Steward of the neighboring city of Frostford, to aid with defeating goblin gangs on the southern highway heading deep into the Verdance.</p></li><li><p>Entrusting his growing enterprise into the conniving hands of Osfire Danmo, Janos headed to Frostford to attempt to earn some gold to aid in his ambitions. Little did he know that he would meet other would-be adventurors there, and set him on a path to fame, wealth and glory....</p></li></ul><h2>End of Life:</h2><ul><li><p>After his adventures as a hero in the Capable Crew, Janos went on to expand and develop the <strong>Order of the Grasping Fist </strong>as well as the trade city of <strong>Avaricity</strong>, which grew in size and influence many times over over the subsequent decades. By the time of his death, Duke Janos Dragonslayer was married to <strong>Parvanah McNelly</strong> (a tavern wench he met in Frostford), had a daughter who had taken over the family business known as <strong>Soliana Dragonslayer,</strong> and lived in an opulant mansion on the outskirts of Avaricity. He is a legendary hero known across the world, and the Dragonslayer line was established as the head of the Order as well as the keepers of <strong>Dragonsbane</strong>, the legendary dragon-slaying sword Janos had recovered from the Isle of Dread deep within the Plane of Water. Janos brokered many profitable agreements with global trade and shipping companies, including the Wind Trade Union from Ikesh, as well as the moneylending guild, the Choice Cuts Corporation (CCC). Janos was an innovator in early adoption of airships for global trade, and his mercenaries from the Order often defended and guided airship trade (for a fee). Janos passed at an old age in the comfort of this home, and his soul descended to the gilded halls of the hellish city of Minarous, where he serves as the <strong>Duke of Mammon</strong>, a high-ranking devil in service to the Nine Hells.</p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.371",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.8",
+        "createdTime": 1743345401577,
+        "modifiedTime": 1796956420067,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    }
+  ],
+  "folder": "QH3kxLxMxB4yoxDH",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "14.370",
+    "systemId": "dnd5e",
+    "systemVersion": "4.3.8",
+    "createdTime": 1743345394479,
+    "modifiedTime": 1795125396773,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.212UQEatFNsiuwJu",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "categories": []
+}

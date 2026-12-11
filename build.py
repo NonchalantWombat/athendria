@@ -72,6 +72,7 @@ NAV_GROUPS = [
             ("capable_crew_summary.html", "The Capable Crew", ""),
             ("heroes_of_harmstead_summary.html", "The Heroes of Harmstead", ""),
             ("greymoore_gang_summary.html", "The Greymoore Gang", ""),
+            ("ven_menagium_summary.html", "The Adventure of Ven Menagium", ""),
             ("notton_adventure_summary.html", "The Notton Adventure", ""),
         ],
     },
@@ -94,6 +95,7 @@ PAGE_TITLES = {
     "capable_crew_summary.html": "Capable Crew Summary",
     "heroes_of_harmstead_summary.html": "Heroes of Harmstead Summary",
     "greymoore_gang_summary.html": "Greymoore Gang Summary",
+    "ven_menagium_summary.html": "The Adventure of Ven Menagium",
     "notton_adventure_summary.html": "The Notton Adventure Summary",
 }
 
@@ -437,6 +439,10 @@ def build_section_hubs():
         <a class="quick-card" href="greymoore_gang_summary.html">
           <h3>The Greymoore Gang (1127 PC)</h3>
           <p>Dhamiria Goldfeather, Kazbiel Daetoris, Ser Primus, and Zephyr Cy sail the skies of Ikesh against the Reznor Dominion and Atrexalon.</p>
+        </a>
+        <a class="quick-card" href="ven_menagium_summary.html">
+          <h3>The Adventure of Ven Menagium (1150 PC)</h3>
+          <p>The Orator's Prologue, the Trial of Octavian, and the chronicle of events as recorded firsthand in Gro'huitzi's Journal.</p>
         </a>
         <a class="quick-card" href="notton_adventure_summary.html">
           <h3>The Notton Adventure (1152 PC)</h3>
@@ -1418,6 +1424,7 @@ def sync_navigation_and_home():
                       <a class="hub-pill" href="capable_crew_summary.html">Capable Crew</a>
                       <a class="hub-pill" href="heroes_of_harmstead_summary.html">Harmstead</a>
                       <a class="hub-pill" href="greymoore_gang_summary.html">Greymoore Gang</a>
+                      <a class="hub-pill" href="ven_menagium_summary.html">Ven Menagium</a>
                       <a class="hub-pill" href="notton_adventure_summary.html">Notton</a>
                     </div>
                   </div>
@@ -1748,8 +1755,114 @@ def ensure_artwork_folders(characters, gods, races, items):
         (IMAGES_DIR / "Characters" / ch["slug"]).mkdir(parents=True, exist_ok=True)
 
 
+def clean_foundry_markup(raw_html: str) -> str:
+    """Strip FoundryVTT @UUID[...] / &Reference[...] / [[/...]] inline tags cleanly."""
+    text = raw_html or ""
+    text = re.sub(r"@UUID\[[^\]]+\]\{([^}]+)\}", r"\1", text)
+    text = re.sub(r"@UUID\[[^\]]+\]", "", text)
+    text = re.sub(r"&Reference\[[^\]]+\]\{([^}]+)\}", r"\1", text)
+    text = re.sub(r"\[\[/[^\]]+\]\]", "", text)
+    return text
+
+
+def build_ven_menagium_page():
+    """Build ven_menagium_summary.html from Orator's Notes (Prologue) and Gro'huitzi's Journal."""
+    foundry_dir = SOURCES_DIR / "foundry"
+    orator_files = sorted(foundry_dir.glob("fvtt-JournalEntry-orator-content-*.json"))
+    gro_files = sorted(foundry_dir.glob("fvtt-JournalEntry-gro*journal-*.json"))
+    if not orator_files and not gro_files:
+        return
+
+    toc = []
+    sections_html = []
+    used_ids = set()
+
+    # Part 1: Prologue & Orator's Notes
+    if orator_files:
+        orator = json.loads(orator_files[0].read_text(encoding="utf-8", errors="replace"))
+        orator_pages = sorted(orator.get("pages", []), key=lambda x: x.get("sort", 0))
+        pro_blocks = []
+        for pg in orator_pages:
+            raw = clean_foundry_markup(pg.get("text", {}).get("content", ""))
+            if not clean_whitespace(BeautifulSoup(raw, "html.parser").get_text(" ")):
+                continue
+            pg_title = pg.get("name", "Prologue")
+            pg_id = unique_id(slugify(pg_title), used_ids)
+            toc.append((pg_id, pg_title, False))
+            pro_blocks.append(f'<section id="{pg_id}" class="content-card"><h2>{html.escape(pg_title)}</h2>{raw}</section>')
+        sections_html.extend(pro_blocks)
+
+    # Part 2: Events as Recorded by Gro'huitzi
+    if gro_files:
+        gro = json.loads(gro_files[0].read_text(encoding="utf-8", errors="replace"))
+        gro_pages = sorted(gro.get("pages", []), key=lambda x: x.get("sort", 0))
+        date_pat = re.compile(
+            r"^\s*(\d{1,2}(?:st|nd|rd|th)?\s+(?:of\s+)?(?:nimbus|mistro|durak|isoldre|ahwa|silvara|sevana|sirius|nevar|nanook|eben)\b.*)",
+            re.I,
+        )
+        gro_id = unique_id("events-recorded-by-grohuitzi", used_ids)
+        toc.append((gro_id, "Events as Recorded by Gro'huitzi", False))
+        entries_html = []
+        for pg in gro_pages:
+            raw = clean_foundry_markup(pg.get("text", {}).get("content", ""))
+            soup = BeautifulSoup(raw, "html.parser")
+            current_bullets = []
+
+            def flush_bullets():
+                nonlocal current_bullets
+                if current_bullets:
+                    entries_html.append("<ul>" + "".join(f"<li>{b}</li>" for b in current_bullets) + "</ul>")
+                    current_bullets = []
+
+            for el in soup.find_all(["p", "h1", "h2", "h3", "h4", "ul", "ol"]):
+                if el.find_parent(["ul", "ol"]):
+                    continue
+                if el.name in ("ul", "ol"):
+                    flush_bullets()
+                    entries_html.append(str(el))
+                    continue
+                txt = clean_whitespace(el.get_text(" ", strip=True))
+                if not txt:
+                    continue
+                if date_pat.match(txt) and len(txt) < 90:
+                    flush_bullets()
+                    hid = unique_id(slugify(txt), used_ids)
+                    toc.append((hid, txt.title(), True))
+                    entries_html.append(f'<h3 id="{hid}">{html.escape(txt.title())}</h3>')
+                else:
+                    current_bullets.append(el.decode_contents())
+            flush_bullets()
+
+        sections_html.append(f"""
+          <section id="{gro_id}" class="content-card">
+            <h2>Events as Recorded by Gro'huitzi</h2>
+            <p class="chapter-subtitle">Firsthand campaign log recorded by Gro'huitzi beginning in 1150 PC.</p>
+            {''.join(entries_html)}
+          </section>
+        """)
+
+    hero = """
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="campaigns.html">Campaigns</a>
+        <span aria-hidden="true">/</span>
+        <span>The Adventure of Ven Menagium</span>
+      </nav>
+      <section class="page-hero">
+        <div class="page-kicker">Campaign Chronicle &bull; 1150 PC</div>
+        <h1>The Adventure of Ven Menagium</h1>
+        <p class="page-subtitle">Opening with the Orator's Prologue and the Trial of Octavian, followed by the firsthand chronicle of events recorded in Gro'huitzi's Journal.</p>
+      </section>
+    """
+
+    out = render_page("ven_menagium_summary.html", "The Adventure of Ven Menagium", hero + "\n".join(sections_html), toc)
+    (OUT_DIR / "ven_menagium_summary.html").write_text(out, encoding="utf-8")
+
+
 def main():
     build_section_hubs()
+    build_ven_menagium_page()
     characters = build_character_pages()
     gods = build_gods_section()
     races = build_races_section()

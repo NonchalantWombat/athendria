@@ -1,0 +1,65 @@
+{
+  "name": "Calendar",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "The Velkian Calendar",
+      "type": "text",
+      "_id": "keFGZTdZLsiaSY5I",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<table style=\"width:101.905%;height:224px;margin-left:auto;margin-right:auto\">\n<tbody>\n<tr style=\"height:16px\">\n<th style=\"width:15.5852%;height:16px\">Month</th>\n<th style=\"width:10.7148%;height:16px\">Days</th>\n<th style=\"width:42.2099%;height:16px\">Major Holidays</th>\n<th style=\"width:31.4951%;height:16px\">Weather</th>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:15.5852%;height:16px;text-align:center\">Nimbus</td>\n<td style=\"width:10.7148%;height:16px;text-align:center\">28</td>\n<td style=\"width:42.2099%;height:16px;text-align:center\">N/A</td>\n<td style=\"width:31.4951%;height:16px;text-align:center\">Cold, Ice</td>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:15.5852%;height:16px;text-align:center\">Mistro</td>\n<td style=\"width:10.7148%;height:16px;text-align:center\">28</td>\n<td style=\"width:42.2099%;height:16px;text-align:center\">N/A</td>\n<td style=\"width:31.4951%;height:16px;text-align:center\">Cold, Rain</td>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:15.5852%;height:16px;text-align:center\">Durak</td>\n<td style=\"width:10.7148%;height:16px;text-align:center\">28</td>\n<td style=\"width:42.2099%;height:16px;text-align:center\">The Festival of Growth</td>\n<td style=\"width:31.4951%;height:16px;text-align:center\">Warm, Rain</td>\n</tr>\n<tr style=\"height:32px\">\n<td style=\"width:15.5852%;height:32px;text-align:center\">Isoldre</td>\n<td style=\"width:10.7148%;height:32px;text-align:center\">28</td>\n<td style=\"width:42.2099%;height:32px;text-align:center\">N/A</td>\n<td style=\"width:31.4951%;height:32px;text-align:center\">Warm, Temperate</td>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:15.5852%;height:16px;text-align:center\">Ahwa</td>\n<td style=\"width:10.7148%;height:16px;text-align:center\">28</td>\n<td style=\"width:42.2099%;height:16px;text-align:center\">N/A</td>\n<td style=\"width:31.4951%;height:16px;text-align:center\">Hot, Temperate</td>\n</tr>\n<tr style=\"height:32px\">\n<td style=\"width:15.5852%;height:32px;text-align:center\">Silvara</td>\n<td style=\"width:10.7148%;height:32px;text-align:center\">28</td>\n<td style=\"width:42.2099%;height:32px;text-align:center\">The Festival of Warmth</td>\n<td style=\"width:31.4951%;height:32px;text-align:center\">Hot, Dry</td>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:15.5852%;height:16px;text-align:center\">Sevana</td>\n<td style=\"width:10.7148%;height:16px;text-align:center\">28</td>\n<td style=\"width:42.2099%;height:16px;text-align:center\">N/A</td>\n<td style=\"width:31.4951%;height:16px;text-align:center\">Warm, Dry</td>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:15.5852%;height:16px;text-align:center\">Sirius</td>\n<td style=\"width:10.7148%;height:16px;text-align:center\">28</td>\n<td style=\"width:42.2099%;height:16px;text-align:center\">N/A</td>\n<td style=\"width:31.4951%;height:16px;text-align:center\">Cool, Dry</td>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:15.5852%;height:16px;text-align:center\">Navar</td>\n<td style=\"width:10.7148%;height:16px;text-align:center\">28</td>\n<td style=\"width:42.2099%;height:16px;text-align:center\">The Festival of Harvest</td>\n<td style=\"width:31.4951%;height:16px;text-align:center\">Cool, Rain</td>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:15.5852%;height:16px;text-align:center\">Nanook</td>\n<td style=\"width:10.7148%;height:16px;text-align:center\">28</td>\n<td style=\"width:42.2099%;height:16px;text-align:center\">N/A</td>\n<td style=\"width:31.4951%;height:16px;text-align:center\">Chill, Dry</td>\n</tr>\n<tr style=\"height:16px\">\n<td style=\"width:15.5852%;height:16px;text-align:center\">Eben</td>\n<td style=\"width:10.7148%;height:16px;text-align:center\">28</td>\n<td style=\"width:42.2099%;height:16px;text-align:center\">The Festival of Night</td>\n<td style=\"width:31.4951%;height:16px;text-align:center\">Cold, Snow</td>\n</tr>\n</tbody>\n</table>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.10",
+        "createdTime": 1762602919377,
+        "modifiedTime": 1762602955460,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    }
+  ],
+  "folder": "QH3kxLxMxB4yoxDH",
+  "categories": [],
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.ShOyKO4LjlWUeYvy",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    },
+    "coreVersion": "13.350",
+    "systemId": "dnd5e",
+    "systemVersion": "5.1.10",
+    "createdTime": 1762602914865,
+    "modifiedTime": 1762602966355,
+    "lastModifiedBy": "j9R5l5USR2Gm571b"
+  }
+}

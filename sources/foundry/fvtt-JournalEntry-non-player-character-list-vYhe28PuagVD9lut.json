@@ -1,0 +1,790 @@
+{
+  "name": "Non-Player Character List",
+  "pages": [
+    {
+      "sort": 187500,
+      "name": "Glavon Chentzy",
+      "type": "image",
+      "_id": "syejNTWYagLF29hb",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {
+        "caption": "Chief Inspector of the Jade Lotus Arsenal"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Inspector%20Glavon%20Chentzy.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.363",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.8",
+        "createdTime": 1744888226947,
+        "modifiedTime": 1779553112571,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 243750,
+      "name": "Tavernkeeper Margot",
+      "type": "image",
+      "_id": "rb7YQWtI77P2O2Y1",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Tavernkeeper_Margot.png",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.363",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.8",
+        "createdTime": 1744939995630,
+        "modifiedTime": 1779554407220,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 257813,
+      "name": "Gilroy Redmane",
+      "type": "image",
+      "_id": "6mxbzmFgipH91QZR",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Gilroy, back for revenge!"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Gilroy_Redmane.webp",
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "14.363",
+        "systemId": "dnd5e",
+        "systemVersion": "4.3.8",
+        "createdTime": 1744940621475,
+        "modifiedTime": 1779553871765,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "exportSource": null
+      },
+      "category": null
+    },
+    {
+      "sort": 300000,
+      "name": "Octavian Unleashed",
+      "type": "image",
+      "_id": "ovJhxrF1fWOnp3tt",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Octavian Unleashed"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Octavian.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.1",
+        "createdTime": 1755343208602,
+        "modifiedTime": 1757180109498,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 150000,
+      "name": "Dudley",
+      "type": "image",
+      "_id": "lTDeSEPGi9nbPd2n",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {
+        "caption": "Chief of the Chroma Curs"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Dudley_NB.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.1",
+        "createdTime": 1755343255319,
+        "modifiedTime": 1779553102310,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 271875,
+      "name": "Professor Archibald",
+      "type": "image",
+      "_id": "mSLm1eMc7jrF5Qrg",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Freed from his enthrallment, Archibald seeks to study his research"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Prof_Archibald.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.1",
+        "createdTime": 1755343789692,
+        "modifiedTime": 1758022072160,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 175000,
+      "name": "Kaleera Bekshan",
+      "type": "image",
+      "_id": "FqR4Aiack9Mxtw7G",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 2
+      },
+      "image": {
+        "caption": "Speaker of the Cerulean Enclave"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Queen%20Kaleera%20Bekshan.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.4",
+        "createdTime": 1757180079784,
+        "modifiedTime": 1779553108926,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 375000,
+      "name": "Wortles",
+      "type": "image",
+      "_id": "R4bQxlPucz2MIZJj",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Players/Ven%20Menagium/Wortles.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.4",
+        "createdTime": 1757180122093,
+        "modifiedTime": 1779553079722,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 1100000,
+      "name": "Archmages",
+      "type": "text",
+      "_id": "3XTqKs5KA7uDEbEp",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Vexyll (The Snake) - Archmage of Antiquity</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Archmage_Vexyll.png\" alt=\"\" /></p>\n<h2>Typhon (The Peryton) - Archmage of Astromancy</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Archmage_Typhon.png\" alt=\"\" /></p>\n<h2>Stroboghast (The Goat) - Archmage of Cultivation</h2>\n<p><img src=\"worlds/adventures-in-athendria/Art/Characters/Archmage%20Stroboghast.png\" alt=\"\" /></p>\n<p> </p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.4",
+        "createdTime": 1757180155237,
+        "modifiedTime": 1757180737315,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 1125000,
+      "name": "Brunda Crushclaw",
+      "type": "image",
+      "_id": "l55lbIPlOKNInz9C",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Thumb of the Emerald Clasp"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Order%20of%20the%20Grasping%20Fist/Brunda%20Crushclaw.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.4",
+        "createdTime": 1757180824828,
+        "modifiedTime": 1757180905242,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 1150000,
+      "name": "Soliana Dragonslayer",
+      "type": "image",
+      "_id": "MeRRT6xs3iaSW1Pd",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Kira's Mother, and current Leader of the Order of the Grasping Fist"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Soliana_Dragonslayer.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.4",
+        "createdTime": 1757180867369,
+        "modifiedTime": 1757180901730,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 350000,
+      "name": "Skreth Sandpiercer",
+      "type": "image",
+      "_id": "X6EjVWhz6ukGGdLa",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Chieftan of the Dunediggers"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Skreth%20the%20Sandpiercer.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.4",
+        "createdTime": 1757180944084,
+        "modifiedTime": 1758022065757,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 1350000,
+      "name": "Lirael Nyrellis",
+      "type": "image",
+      "_id": "zwTfpoqEU0aQLAat",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Aelira's younger sister"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Players/Ven%20Menagium/Lirael%20Nyrellis.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.8",
+        "createdTime": 1758021779467,
+        "modifiedTime": 1762012911970,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 1450000,
+      "name": "Merris Duskwood",
+      "type": "image",
+      "_id": "Wdy9xz8mKGPnONWb",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Aelira's best friend from school, a young halfling necromancer"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Players/Ven%20Menagium/Merris%20Duskwood.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.350",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.8",
+        "createdTime": 1758021818467,
+        "modifiedTime": 1762012929353,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 100000,
+      "name": "Summary",
+      "type": "text",
+      "_id": "ZpalVDe25nR3aXSF",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h2>Key NPCs of Crystallia:</h2><p>The Three Leaders -  @UUID[.lTDeSEPGi9nbPd2n]{Dudley}, @UUID[.FqR4Aiack9Mxtw7G]{Kaleera Bekshan} and @UUID[.syejNTWYagLF29hb]{Glavon Chentzy}</p><p>The Rival - @UUID[.6mxbzmFgipH91QZR]{Gilroy Redmane}</p><p>The Love Interest - @UUID[.rb7YQWtI77P2O2Y1]{Tavernkeeper Margot}</p><p>The Strange Professor - @UUID[.mSLm1eMc7jrF5Qrg]{Professor Archibald}</p><p>The Puppetmaster - @UUID[.ovJhxrF1fWOnp3tt]{Octavian Unleashed}</p><h2>Aelira's Connections:</h2><p>@UUID[.zwTfpoqEU0aQLAat]{Lirael Nyrellis}</p><p>@UUID[.Wdy9xz8mKGPnONWb]{Merris Duskwood}</p><h2>Grohuitzi's Connections:</h2><p>@UUID[.iMLCrcF62cow77Hy]{Atlacoya}</p><p>@UUID[.h0EQPDEDSLTLGDYm]{Gorath}</p><p>@UUID[.2rv8exYakXUZm3Lv]{Emperor Xilocatle}</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "14.363",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.8",
+        "createdTime": 1758021940438,
+        "modifiedTime": 1779554472496,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 1550000,
+      "name": "Atlacoya",
+      "type": "image",
+      "_id": "iMLCrcF62cow77Hy",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Atlacoya.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.9",
+        "createdTime": 1758677012192,
+        "modifiedTime": 1758677019393,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 1650000,
+      "name": "Gorath",
+      "type": "image",
+      "_id": "h0EQPDEDSLTLGDYm",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "Grohuitzi's father, the famous Vitrumancer Gorath"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Gorath.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.9",
+        "createdTime": 1758678453898,
+        "modifiedTime": 1758678488234,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 1750000,
+      "name": "Heirophant Hezrah",
+      "type": "image",
+      "_id": "qRiSJaX1N1VFSqeQ",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": "High Cleric of Edyno"
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Old/Heirophant%20Hezrah.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.348",
+        "systemId": "dnd5e",
+        "systemVersion": "5.1.9",
+        "createdTime": 1758883965728,
+        "modifiedTime": 1758883997601,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 1850000,
+      "name": "Emperor Xilocatle",
+      "type": "image",
+      "_id": "2rv8exYakXUZm3Lv",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/King%20Xilocatle.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "dnd5e",
+        "systemVersion": "5.2.5",
+        "createdTime": 1773399737352,
+        "modifiedTime": 1773399765348,
+        "lastModifiedBy": "j9R5l5USR2Gm571b"
+      }
+    },
+    {
+      "sort": 0,
+      "name": "Octavian",
+      "type": "image",
+      "_id": "6IwhFW0sPYXpB6fY",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {
+        "caption": ""
+      },
+      "text": {
+        "format": 1
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": "worlds/adventures-in-athendria/Art/Characters/Octavian.png",
+      "category": null,
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "coreVersion": "14.364",
+        "systemId": "dnd5e",
+        "systemVersion": "5.3.3",
+        "createdTime": 1783773256327,
+        "modifiedTime": 1783773278192,
+        "lastModifiedBy": "j9R5l5USR2Gm571b",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      }
+    }
+  ],
+  "folder": "bHxFzCDipq5eZ5VH",
+  "ownership": {
+    "default": 0
+  },
+  "flags": {
+    "core": {
+      "locked": false
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.348",
+    "systemId": "dnd5e",
+    "systemVersion": "4.3.8",
+    "createdTime": 1744888217418,
+    "modifiedTime": 1757180919774,
+    "lastModifiedBy": "j9R5l5USR2Gm571b",
+    "exportSource": {
+      "worldId": "adventures-in-athendria",
+      "uuid": "JournalEntry.vYhe28PuagVD9lut",
+      "coreVersion": "14.371",
+      "systemId": "dnd5e",
+      "systemVersion": "6.1.2"
+    }
+  },
+  "categories": []
+}
