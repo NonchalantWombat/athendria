@@ -28,6 +28,7 @@ SOURCES_DIR = OUT_DIR / "sources"
 IMAGES_DIR = OUT_DIR / "Images"
 
 CHARACTERS_DIR = OUT_DIR / "characters"
+VILLAINS_DIR = OUT_DIR / "villains"
 GODS_DIR = OUT_DIR / "gods"
 RACES_DIR = OUT_DIR / "races"
 ITEMS_DIR = OUT_DIR / "items"
@@ -57,6 +58,7 @@ NAV_GROUPS = [
         "href": "lore.html",
         "children": [
             ("key_characters.html", "Key Characters", ""),
+            ("villains.html", "Villains", ""),
             ("gods_of_athendria.html", "Gods & Deities", ""),
             ("races_of_athendria.html", "Races & Ancestries", ""),
             ("magic_items.html", "Magic Items", ""),
@@ -91,6 +93,7 @@ PAGE_TITLES = {
     "gods_of_athendria.html": "Gods & Deities",
     "guilds_of_athendria.html": "Guilds & Kingdoms",
     "key_characters.html": "Key Characters",
+    "villains.html": "Villains",
     "magic_items.html": "Magic Items",
     "capable_crew_summary.html": "Capable Crew Summary",
     "heroes_of_harmstead_summary.html": "Heroes of Harmstead Summary",
@@ -391,7 +394,11 @@ def build_section_hubs():
       <section class="quick-grid">
         <a class="quick-card" href="key_characters.html">
           <h3>Key Characters</h3>
-          <p>Wiki dossiers for Player Characters, NPCs, and Villainous Dragons—with artwork carousels, titles, stats, and backstories.</p>
+          <p>Wiki dossiers for Player Characters and Key NPCs—with artwork carousels, titles, ability scores, and backstories.</p>
+        </a>
+        <a class="quick-card" href="villains.html">
+          <h3>Villains</h3>
+          <p>Evil dragons, campaign antagonists, infernal patrons, and powerful enemies across Athendria.</p>
         </a>
         <a class="quick-card" href="gods_of_athendria.html">
           <h3>Gods &amp; Deities</h3>
@@ -466,8 +473,15 @@ def load_json_list(path: Path) -> list:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def build_character_subpage(char: dict, output_filename: str = None):
-    """Render a wiki-style character page into characters/<slug>.html (non-PCs omit Stats section)."""
+def build_character_subpage(
+    char: dict,
+    output_filename: str = None,
+    target_dir: Path = None,
+    img_category: str = "Characters",
+    hub_href: str = "key_characters.html",
+    hub_label: str = "Key Characters",
+):
+    """Render a wiki-style character or villain page (non-PCs omit #stats section)."""
     slug = char["slug"]
     name = char["name"]
     epithet = char.get("epithet", "")
@@ -487,7 +501,7 @@ def build_character_subpage(char: dict, output_filename: str = None):
     notable_items = char.get("notableItems") or []
     profile = char.get("profile") or {}
     stats = (char.get("stats") or {}) if is_pc else {}
-    artwork = discover_grouped_images("Characters", char.get("imageFolder") or slug, char.get("artwork", []), root_prefix="../")
+    artwork = discover_grouped_images(img_category, char.get("imageFolder") or slug, char.get("artwork", []), root_prefix="../")
     summary = char.get("summary", "")
     backstory_paras = char.get("backstory", [])
     notable_events = char.get("notableEvents", [])
@@ -653,7 +667,7 @@ def build_character_subpage(char: dict, output_filename: str = None):
         <span aria-hidden="true">/</span>
         <a href="../lore.html">Lore</a>
         <span aria-hidden="true">/</span>
-        <a href="../key_characters.html">Key Characters</a>
+        <a href="../{hub_href}">{html.escape(hub_label)}</a>
         <span aria-hidden="true">/</span>
         <span>{html.escape(name)}</span>
       </nav>
@@ -701,8 +715,9 @@ def build_character_subpage(char: dict, output_filename: str = None):
     if appearances_items:
         toc.append(("appearances", "Campaigns & Related Pages", False))
 
-    out = render_page("key_characters.html", name, body_html, toc, root_prefix="../")
-    target = CHARACTERS_DIR / (output_filename or f"{slug}.html")
+    out = render_page(hub_href, name, body_html, toc, root_prefix="../")
+    dest_dir = target_dir or CHARACTERS_DIR
+    target = dest_dir / (output_filename or f"{slug}.html")
     target.write_text(out, encoding="utf-8")
 
 
@@ -864,6 +879,100 @@ def build_character_pages() -> list:
         build_character_subpage(ch)
     build_character_templates()
     return characters
+
+
+def build_villains_section() -> list:
+    """Build villains.html hub and villains/<slug>.html pages from villains/villains.json."""
+    VILLAINS_DIR.mkdir(parents=True, exist_ok=True)
+    villains = load_json_list(VILLAINS_DIR / "villains.json")
+
+    for v in villains:
+        build_character_subpage(
+            v,
+            target_dir=VILLAINS_DIR,
+            img_category="Villains",
+            hub_href="villains.html",
+            hub_label="Villains",
+        )
+
+    all_campaigns = sorted({c["label"] for v in villains for c in v.get("campaigns", [])})
+    all_creatures = sorted({v.get("creatureType", "Humanoid") for v in villains})
+
+    camp_chips = ['<button type="button" class="filter-chip active" data-campaign-filter="">All Campaigns</button>']
+    for camp in all_campaigns:
+        camp_chips.append(
+            f'<button type="button" class="filter-chip" data-campaign-filter="{html.escape(camp, quote=True)}">{html.escape(camp)}</button>'
+        )
+
+    creature_chips = ['<button type="button" class="filter-chip active" data-label-filter="">All Creature Types</button>']
+    for ct in all_creatures:
+        creature_chips.append(
+            f'<button type="button" class="filter-chip" data-label-filter="{html.escape(ct, quote=True)}">{html.escape(ct)}</button>'
+        )
+
+    cards_html = []
+    for v in villains:
+        slug = v["slug"]
+        artwork = discover_grouped_images("Villains", v.get("imageFolder") or slug, v.get("artwork", []), root_prefix="")
+        portrait = artwork[0]["src"] if artwork else ""
+        creature_type = v.get("creatureType", "Humanoid")
+        camps = [c["label"] for c in v.get("campaigns", [])]
+        homes = ", ".join(h["label"] for h in v.get("home", [])[:1])
+        tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
+        badges_html = f'{render_archetype_badge("Villain")}{render_creature_badge(creature_type)}'
+        cards_html.append(f"""
+          <a class="char-card" href="villains/{slug}.html" data-role="Villain" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+            <div class="char-card-media">
+              {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(v["name"], quote=True)}" loading="lazy">' if portrait else ''}
+              <div class="char-badges">{badges_html}</div>
+            </div>
+            <div class="char-card-body">
+              <h3>{html.escape(v["name"])}</h3>
+              <p class="char-card-epithet">{html.escape(v.get("epithet", ""))}</p>
+              <p class="char-card-meta"><strong>Race / Type:</strong> {html.escape(v.get("race", creature_type))}</p>
+              {f'<p class="char-card-meta"><strong>Domain / Lair:</strong> {html.escape(homes)}</p>' if homes else ''}
+              <div class="char-card-tags">{tags_html}</div>
+            </div>
+          </a>
+        """)
+
+    hub_body = f"""
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="lore.html">Lore</a>
+        <span aria-hidden="true">/</span>
+        <span>Villains</span>
+      </nav>
+
+      <section class="page-hero">
+        <div class="page-kicker">Lore &bull; Antagonists &amp; Threats</div>
+        <h1>Villains of Athendria</h1>
+        <p class="page-subtitle">Evil dragons, campaign antagonists, infernal patrons, and powerful enemies who have threatened the realms of Athendria.</p>
+      </section>
+
+      <div class="list-controls">
+        <input id="charFilterInput" class="filter-input" type="search" placeholder="Search villains by name, title, or creature type…" aria-label="Filter villains">
+        <span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
+      </div>
+
+      <div class="search-filters" aria-label="Filter by creature type">
+        {''.join(creature_chips)}
+      </div>
+
+      <div class="search-filters" aria-label="Filter by campaign">
+        {''.join(camp_chips)}
+      </div>
+
+      <div id="characterGrid" class="char-grid" data-noun="villain">
+        {''.join(cards_html)}
+      </div>
+    """
+    (OUT_DIR / "villains.html").write_text(
+        render_page("villains.html", "Villains", hub_body, [], no_sidebar=True),
+        encoding="utf-8",
+    )
+    return villains
 
 
 # ==========================================================================
@@ -1410,6 +1519,7 @@ def sync_navigation_and_home():
                     <p>Wiki dossiers for characters, villains, deities, races, magic items, history, and factions.</p>
                     <div class="hub-sublinks">
                       <a class="hub-pill" href="key_characters.html">Key Characters</a>
+                      <a class="hub-pill" href="villains.html">Villains</a>
                       <a class="hub-pill" href="gods_of_athendria.html">Gods</a>
                       <a class="hub-pill" href="races_of_athendria.html">Races</a>
                       <a class="hub-pill" href="magic_items.html">Magic Items</a>
@@ -1435,29 +1545,34 @@ def sync_navigation_and_home():
         html_path.write_text(str(soup), encoding="utf-8")
 
 
-def auto_link_character_mentions(characters: list):
-    """Hyperlink character mentions across non-frozen root pages and wiki subpages."""
-    if not characters:
+def auto_link_character_mentions(characters: list, villains: list = None):
+    """
+    Hyperlink character AND villain mentions across non-frozen root pages and wiki subpages.
+    Characters link to characters/<slug>.html; villains link to villains/<slug>.html.
+    """
+    villains = villains or []
+    combined = [(ch, "characters") for ch in characters] + [(v, "villains") for v in villains]
+    if not combined:
         return 0
 
     def build_matcher(page_key: str):
         pairs = []
-        for ch in characters:
+        for ch, folder in combined:
             slug = ch["slug"]
             aliases = list(ch.get("aliases", [ch["name"]]))
             scoped = ch.get("scopedAliases") or {}
             if page_key in scoped:
                 aliases.extend(scoped[page_key])
             for alias in aliases:
-                pairs.append((alias, slug, ch["name"]))
+                pairs.append((alias, folder, slug, ch["name"]))
         pairs.sort(key=lambda x: len(x[0]), reverse=True)
-        a2i = {a.lower(): (slug, full_name) for a, slug, full_name in pairs}
-        pat = re.compile(r"\b(" + "|".join(re.escape(a) for a, _, _ in pairs) + r")\b")
+        a2i = {a.lower(): (folder, slug, full_name) for a, folder, slug, full_name in pairs}
+        pat = re.compile(r"\b(" + "|".join(re.escape(a) for a, _, _, _ in pairs) + r")\b")
         return pat, a2i
 
     skip_tags = {"a", "script", "style", "code", "pre", "h1", "h2", "h3", "h4", "h5", "h6", "title"}
 
-    def process_file(html_path: Path, href_prefix: str, page_key: str, own_slug: str = ""):
+    def process_file(html_path: Path, root_prefix: str, page_key: str, own_key: str = ""):
         pattern, alias_to_info = build_matcher(page_key)
         soup = BeautifulSoup(html_path.read_text(encoding="utf-8", errors="replace"), "html.parser")
         main_el = soup.find("main", class_="main-content")
@@ -1465,7 +1580,8 @@ def auto_link_character_mentions(characters: list):
             return 0
 
         for old_a in main_el.find_all("a", class_="char-link"):
-            old_a.unwrap()
+            if "item-link" not in (old_a.get("class") or []):
+                old_a.unwrap()
 
         links_added = 0
         text_nodes = [
@@ -1497,15 +1613,15 @@ def auto_link_character_mentions(characters: list):
             changed = False
             for m in pattern.finditer(raw_str):
                 matched_text = m.group(0)
-                slug, full_name = alias_to_info[matched_text.lower()]
-                if slug == own_slug:
+                folder, slug, full_name = alias_to_info[matched_text.lower()]
+                if f"{folder}/{slug}" == own_key:
                     continue
                 if m.start() > last_end:
                     parts.append(NavigableString(raw_str[last_end:m.start()]))
                 a_tag = soup.new_tag(
                     "a",
-                    href=f"{href_prefix}{slug}.html",
-                    attrs={"class": "char-link", "title": f"View {full_name} character wiki"},
+                    href=f"{root_prefix}{folder}/{slug}.html",
+                    attrs={"class": "char-link", "title": f"View {full_name} wiki"},
                 )
                 a_tag.string = matched_text
                 parts.append(a_tag)
@@ -1528,21 +1644,24 @@ def auto_link_character_mentions(characters: list):
         return links_added
 
     total_links = 0
-    skip_root = FROZEN_FILES | {"search.html", "key_characters.html", "gods_of_athendria.html", "races_of_athendria.html", "magic_items.html", "geography.html", "lore.html", "campaigns.html"}
+    skip_root = FROZEN_FILES | {"search.html", "key_characters.html", "villains.html", "gods_of_athendria.html", "races_of_athendria.html", "magic_items.html", "geography.html", "lore.html", "campaigns.html"}
     for html_path in sorted(OUT_DIR.glob("*.html")):
         if html_path.name in skip_root:
             continue
-        total_links += process_file(html_path, "characters/", page_key=html_path.name)
+        total_links += process_file(html_path, "", page_key=html_path.name)
 
     for char_path in sorted(CHARACTERS_DIR.glob("*.html")):
         if char_path.name.startswith("_template"):
             continue
-        total_links += process_file(char_path, "", page_key=f"characters/{char_path.name}", own_slug=char_path.stem)
+        total_links += process_file(char_path, "../", page_key=f"characters/{char_path.name}", own_key=f"characters/{char_path.stem}")
+
+    for v_path in sorted(VILLAINS_DIR.glob("*.html")):
+        total_links += process_file(v_path, "../", page_key=f"villains/{v_path.name}", own_key=f"villains/{v_path.stem}")
 
     for sub_dir in (GODS_DIR, RACES_DIR, ITEMS_DIR):
         if sub_dir.exists():
             for sub_path in sorted(sub_dir.glob("*.html")):
-                total_links += process_file(sub_path, "../characters/", page_key=f"{sub_dir.name}/{sub_path.name}")
+                total_links += process_file(sub_path, "../", page_key=f"{sub_dir.name}/{sub_path.name}")
 
     return total_links
 
@@ -1635,13 +1754,13 @@ def auto_link_item_mentions(items: list):
         return links_added
 
     total_links = 0
-    skip_root = FROZEN_FILES | {"search.html", "key_characters.html", "gods_of_athendria.html", "races_of_athendria.html", "magic_items.html", "geography.html", "lore.html", "campaigns.html"}
+    skip_root = FROZEN_FILES | {"search.html", "key_characters.html", "villains.html", "gods_of_athendria.html", "races_of_athendria.html", "magic_items.html", "geography.html", "lore.html", "campaigns.html"}
     for html_path in sorted(OUT_DIR.glob("*.html")):
         if html_path.name in skip_root:
             continue
         total_links += process_file(html_path, "items/")
 
-    for sub_dir in (CHARACTERS_DIR, GODS_DIR, RACES_DIR):
+    for sub_dir in (CHARACTERS_DIR, VILLAINS_DIR, GODS_DIR, RACES_DIR):
         if sub_dir.exists():
             for sub_path in sorted(sub_dir.glob("*.html")):
                 if sub_path.name.startswith("_template"):
@@ -1655,10 +1774,10 @@ def auto_link_item_mentions(items: list):
 
 
 def rebuild_search_index():
-    """Index all HTML pages across root, characters/, gods/, races/, and items/."""
+    """Index all HTML pages across root, characters/, villains/, gods/, races/, and items/."""
     entries = []
     all_pages = [(p, p.name) for p in sorted(OUT_DIR.glob("*.html"))]
-    for folder, prefix in ((CHARACTERS_DIR, "characters"), (GODS_DIR, "gods"), (RACES_DIR, "races"), (ITEMS_DIR, "items")):
+    for folder, prefix in ((CHARACTERS_DIR, "characters"), (VILLAINS_DIR, "villains"), (GODS_DIR, "gods"), (RACES_DIR, "races"), (ITEMS_DIR, "items")):
         if folder.exists():
             for p in sorted(folder.glob("*.html")):
                 if not p.name.startswith("_template"):
@@ -1666,13 +1785,14 @@ def rebuild_search_index():
 
     sub_labels = {
         "characters/": "Key Characters",
+        "villains/": "Villains",
         "gods/": "Gods & Deities",
         "races/": "Races & Ancestries",
         "items/": "Magic Items",
     }
 
     for html_path, rel_page in all_pages:
-        if rel_page in ("search.html", "geography.html", "lore.html", "campaigns.html", "key_characters.html", "gods_of_athendria.html", "races_of_athendria.html", "magic_items.html"):
+        if rel_page in ("search.html", "geography.html", "lore.html", "campaigns.html", "key_characters.html", "villains.html", "gods_of_athendria.html", "races_of_athendria.html", "magic_items.html"):
             continue
         soup = BeautifulSoup(html_path.read_text(encoding="utf-8", errors="replace"), "html.parser")
         main_el = soup.find("main", class_="main-content")
@@ -1756,12 +1876,21 @@ def ensure_artwork_folders(characters, gods, races, items):
 
 
 def clean_foundry_markup(raw_html: str) -> str:
-    """Strip FoundryVTT @UUID[...] / &Reference[...] / [[/...]] inline tags cleanly."""
+    """Strip FoundryVTT @UUID[...] / &Reference[...] / [[/...]] inline tags and fix internal worlds/ img paths."""
     text = raw_html or ""
     text = re.sub(r"@UUID\[[^\]]+\]\{([^}]+)\}", r"\1", text)
     text = re.sub(r"@UUID\[[^\]]+\]", "", text)
     text = re.sub(r"&Reference\[[^\]]+\]\{([^}]+)\}", r"\1", text)
     text = re.sub(r"\[\[/[^\]]+\]\]", "", text)
+    text = text.replace(
+        "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Isle%20of%20Mists.png",
+        "Images/Locales/nangshi-monastery/Isle of Mists.webp",
+    )
+    text = text.replace(
+        "worlds/adventures-in-athendria/Art/Worldbuilding/Points%20of%20Interest/Nangshi%20Monastery.png",
+        "Images/Locales/nangshi-monastery/Nangshi_Monastery.webp",
+    )
+    text = re.sub(r'<img[^>]+src=["\']worlds/[^"\']+["\'][^>]*>', "", text, flags=re.I)
     return text
 
 
@@ -1864,21 +1993,22 @@ def main():
     build_section_hubs()
     build_ven_menagium_page()
     characters = build_character_pages()
+    villains = build_villains_section()
     gods = build_gods_section()
     races = build_races_section()
     items = build_magic_items_section()
     ensure_artwork_folders(characters, gods, races, items)
     sync_navigation_and_home()
     loc_count, fac_count = sync_locale_and_faction_galleries()
-    linked = auto_link_character_mentions(characters)
+    linked = auto_link_character_mentions(characters, villains)
     item_linked = auto_link_item_mentions(items)
     indexed = rebuild_search_index()
 
     print(
-        f"Built {len(characters)} characters (incl. PC/NPC templates), "
+        f"Built {len(characters)} characters (incl. PC/NPC templates), {len(villains)} villains, "
         f"{len(gods)} gods, {len(races)} races, {len(items)} magic items | "
         f"{loc_count} locale galleries, {fac_count} faction emblems | "
-        f"{linked} character cross-links, {item_linked} item cross-links | {indexed} indexed search entries."
+        f"{linked} character/villain cross-links, {item_linked} item cross-links | {indexed} indexed search entries."
     )
 
 
