@@ -16,6 +16,16 @@ from PIL import Image, ImageOps
 
 SOURCE_EXTS = {".jpg", ".jpeg", ".png"}
 ALL_RASTER_EXTS = SOURCE_EXTS | {".webp"}
+EXCLUDED_DIRS = {"continents_hd"}
+
+
+def is_excluded(path: Path) -> bool:
+    """Skip full-detail protected map folders and *_HD image files."""
+    if any(part.lower() in EXCLUDED_DIRS for part in path.parts):
+        return True
+    if path.stem.lower().endswith("_hd"):
+        return True
+    return False
 
 
 def has_transparency(img: Image.Image) -> bool:
@@ -41,7 +51,7 @@ def optimize_directory(root_dir: Path, max_size: int = 1000, quality: int = 85, 
 
     candidates = sorted(
         p for p in root_dir.rglob("*")
-        if p.is_file() and p.suffix.lower() in ALL_RASTER_EXTS
+        if p.is_file() and p.suffix.lower() in ALL_RASTER_EXTS and not is_excluded(p)
     )
 
     for src_path in candidates:

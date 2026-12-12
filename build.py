@@ -343,11 +343,20 @@ def render_creature_badge(creature_type: str) -> str:
 # ==========================================================================
 
 def build_section_hubs():
-    # 1. Geography Hub (with World & Continent Maps gallery if available)
+    # 1. Geography Hub (with World & Full-Detail Continent Maps gallery)
     world_slides = []
-    for folder_slug, label_prefix in (("world", "World Map"), ("kamuin", "Kamuin Map"), ("ebrea", "Ebrea Map"), ("ikesh", "Ikesh Map")):
-        for item in discover_grouped_images("Maps", folder_slug, [], root_prefix=""):
-            world_slides.append({"src": item["src"], "caption": f"{label_prefix} — {item['caption']}"})
+    for item in discover_grouped_images("Maps", "world", [], root_prefix=""):
+        world_slides.append({"src": item["src"], "caption": f"World Map — {item['caption']}"})
+    for hd_file, hd_label in (
+        ("Images/Maps/continents_hd/Kamuin_HD.webp", "Kamuin — Full-Detail Continent Map"),
+        ("Images/Maps/continents_hd/Ebrea_HD.webp", "Ebrea — Full-Detail Continent Map"),
+        ("Images/Maps/continents_hd/Ikesh_HD.webp", "Ikesh — Full-Detail Continent Map"),
+    ):
+        if (OUT_DIR / hd_file).exists():
+            world_slides.append({"src": hd_file, "caption": hd_label})
+    for item in discover_grouped_images("Maps", "ikesh", [], root_prefix=""):
+        if "detailed continent" not in item["caption"].lower():
+            world_slides.append({"src": item["src"], "caption": f"Ikesh Regional — {item['caption']}"})
     world_atlas_html = ""
     if world_slides:
         world_atlas_html = f"""
@@ -1470,6 +1479,14 @@ LOCALE_SLUG_OVERRIDES = {
     "the-balmere-plateau": "balmere-plateau",
     "the-rushing-channel": "rushing-channel",
     "the-citadel-of-1000-pearls": "citadel-of-1000-pearls",
+    "allfathers-back": "allfathers-back",
+    "gelgari-coast": "gelgari-coastline",
+    "watchers-pass": "watcher-s-pass",
+    "the-barrens": "barrens",
+    "the-far-steppes": "far-steppes",
+    "the-cratered-lowlands": "cratered-lowlands",
+    "the-vanjan-sea": "vanjan-sea",
+    "the-levitoka-depths": "levitoka-depths",
 }
 
 
@@ -2151,10 +2168,271 @@ def build_greymoore_journal_pages():
         (OUT_DIR / out_name).write_text(out_html, encoding="utf-8")
 
 
+def build_interactive_continent_maps():
+    """Build assets/map-data.js from FoundryVTT Scene JSONs and upgrade continent map cards."""
+    maps_dir = OUT_DIR / "sources" / "foundry_maps"
+    foundry_dir = OUT_DIR / "sources" / "foundry"
+    if not maps_dir.exists():
+        return 0
+
+    # Load Foundry JournalEntry pages for pin names & excerpts
+    pages_by_id = {}
+    if foundry_dir.exists():
+        for jf in foundry_dir.glob("fvtt-JournalEntry-*.json"):
+            try:
+                d = json.loads(jf.read_text(encoding="utf-8"))
+            except Exception:
+                continue
+            for pg in d.get("pages", []):
+                pid = pg.get("_id")
+                if not pid:
+                    continue
+                raw_html = (pg.get("text") or {}).get("content") or ""
+                plain = clean_whitespace(BeautifulSoup(raw_html, "html.parser").get_text(" ", strip=True))
+                if len(plain) > 260:
+                    plain = plain[:257].rsplit(" ", 1)[0].rstrip(".,;:") + "…"
+                pages_by_id[pid] = {"name": (pg.get("name") or "").strip(), "excerpt": plain}
+
+    def norm_key(s: str) -> str:
+        s = re.sub(r"^the\s+", "", (s or "").strip().lower())
+        return re.sub(r"[^a-z0-9]+", "", s)
+
+    # Smart aliases for slightly differing Foundry pin names vs HTML section IDs
+    PIN_ALIASES = {
+        "ikesh": {
+            "greatalder": "section-Alder-Conclave",
+            "mistweald": "section-Mist-Wilds",
+            "olmothianwoods": "section-Olmoth-Woods",
+            "twilightarchipelago": "section-Twilight-Archipelligo",
+            "buhlgraz": "section-Bhulgraz",
+            "greymoore": "section-Graymoore",
+            "kellenora": "section-Kellanora",
+        },
+        "kamuin": {
+            "moduli": "section-modouli",
+            "allfathersback": "section-allfathers-back",
+            "annamsspine": "section-allfathers-back",
+            "annamsspinemountains": "section-allfathers-back",
+            "attawichloch": "section-attiwich-loch",
+            "stillwoodarboretum": "section-stillwood",
+            "ruinsofthaumdural": "section-ruins-of-thamdural",
+            "ruinsofthamdural": "section-ruins-of-thamdural",
+            "citadelof1000pearls": "section-the-citadel-of-1000-pearls",
+            "balmereplateau": "section-the-balmere-plateau",
+            "basaltsprawl": "section-the-basalt-sprawl",
+            "rushingchannel": "section-the-rushing-channel",
+        },
+        "ebrea": {
+            "nullfields": "section-null-plains",
+            "godsgatecaldera": "section-godsgate",
+            "godsgatemountain": "section-godsgate",
+            "iowanasoasis": "section-iouns-oasis",
+            "iounsoasis": "section-iouns-oasis",
+            "tropicsofarabangan": "section-tropics",
+            "blackstoneobelisk": "section-blackstone",
+            "islesgravitaas": "section-isles-gravitaas",
+            "islesgravitas": "section-isles-gravitaas",
+            "astralarcaneum": "ikesh.html#section-Astral-Arcaneum",
+            "highdriftherd": "section-highdrift",
+            "sway": "section-sway",
+        },
+    }
+
+    FACTION_BY_TINT = {
+        "ikesh": {
+            "#d46868": "Drakelords Domain",
+            "#75d0db": "The Magipalities",
+            "#bababa": "The Reznor Dominion",
+            "#e8b13b": "Independent",
+            "#8cc97f": "Olmothia",
+            "#96d687": "Olmothia",
+            "#5aa65a": "Olmothia",
+        },
+        "kamuin": {
+            "#a671ad": "Empire of Birunduul",
+            "#91da8b": "Elven Court of Uthor",
+            "#e4793f": "Dwarven Kingdom of Groz",
+            "#d2bc2d": "Independent",
+            "#dabf8c": "Landmark / Ruins",
+        },
+        "ebrea": {},
+    }
+
+    LEGEND_SPECS = {
+        "ikesh": [
+            {"label": "Drakelords Domain", "color": "#d46868"},
+            {"label": "The Magipalities", "color": "#75d0db"},
+            {"label": "The Reznor Dominion", "color": "#bababa"},
+            {"label": "Olmothia", "color": "#8cc97f"},
+            {"label": "Independent", "color": "#e8b13b"},
+        ],
+        "kamuin": [
+            {"label": "Empire of Birunduul", "color": "#a671ad"},
+            {"label": "Elven Court of Uthor", "color": "#91da8b"},
+            {"label": "Dwarven Kingdom of Groz", "color": "#e4793f"},
+            {"label": "Independent", "color": "#d2bc2d"},
+            {"label": "Landmark / Ruins", "color": "#dabf8c"},
+        ],
+        "ebrea": [
+            {"label": "City / Settlement", "color": "#feeb8b"},
+            {"label": "Region / Wilds", "color": "#97a85d"},
+            {"label": "Volcano / Peak", "color": "#ff6161"},
+            {"label": "Temple / Ruin", "color": "#ffccec"},
+        ],
+    }
+
+    SKIP_LABELS = {
+        "0", "90", "120", "180", "240", "270", "360", "450", "480", "540", "600", "600 mi",
+        "water", "land", "village/town", "city", "independent", "legend", "key",
+        "the shadowed south, known as", "the grand east, known as:",
+        "the reznor dominion", "the drakelords domain", "empire of birunduul",
+        "elven court of uthor", "dwarven kingdom of groz",
+    }
+
+    SPECS = [
+        ("ikesh", "ikesh.html", "Ikesh", "fvtt-Scene-map-of-ikesh-7BaVubSuCcGw7Hta.json", "Images/Maps/continents_hd/Ikesh_HD.webp"),
+        ("kamuin", "kamuin.html", "Kamuin", "fvtt-Scene-map-of-kamuin-tAuRnFGd75YATuzJ.json", "Images/Maps/continents_hd/Kamuin_HD.webp"),
+        ("ebrea", "ebrea.html", "Ebrea", "fvtt-Scene-map-of-ebrea-(detailed)-zirHWY5z7vbPHoNz.json", "Images/Maps/continents_hd/Ebrea_HD.webp"),
+    ]
+
+    all_maps = {}
+    total_pins = 0
+
+    for key, html_fn, title, scene_fn, img_rel in SPECS:
+        scene_path = maps_dir / scene_fn
+        html_path = OUT_DIR / html_fn
+        if not scene_path.exists() or not html_path.exists():
+            continue
+
+        scene = json.loads(scene_path.read_text(encoding="utf-8"))
+        html_txt = html_path.read_text(encoding="utf-8")
+        soup = BeautifulSoup(html_txt, "html.parser")
+
+        # Build section ID lookup + local excerpts from the wiki page itself
+        sec_map = {}
+        sec_excerpts = {}
+        for h in soup.find_all(["h2", "h3"], id=True):
+            sid = h["id"]
+            if sid.startswith("section-"):
+                sec_map[norm_key(sid[len("section-"):])] = sid
+                card = h.find_parent("li", class_="entry-card")
+                if card:
+                    p_el = card.find("p")
+                    if p_el:
+                        ex = clean_whitespace(p_el.get_text(" ", strip=True))
+                        if len(ex) > 260:
+                            ex = ex[:257].rsplit(" ", 1)[0].rstrip(".,;:") + "…"
+                        sec_excerpts[sid] = ex
+
+        # Extract pins
+        pins = []
+        tint_map = FACTION_BY_TINT.get(key, {})
+        alias_map = PIN_ALIASES.get(key, {})
+        for n in scene.get("notes", []):
+            pg = pages_by_id.get(n.get("pageId") or "")
+            name = (n.get("text") or "").strip() or (pg["name"] if pg else "")
+            if not name:
+                continue
+            # Clean deity canon in pin labels just in case
+            name = re.sub(r"\bIoun\b", "Iowana", name)
+            tex = n.get("texture") or {}
+            icon_src = (tex.get("src") or n.get("icon") or "").lower()
+            tint = (tex.get("tint") or "#d8a648").lower()
+            if not tint.startswith("#"):
+                tint = "#d8a648"
+
+            if "star" in icon_src:
+                kind = "star"
+            elif "caldera" in icon_src or "mountain" in icon_src or "hills" in icon_src:
+                kind = "caldera"
+            elif "pyramid" in icon_src or "pagoda" in icon_src or "tower" in icon_src:
+                kind = "pyramid"
+            elif "skull" in icon_src or "tusks" in icon_src:
+                kind = "skull"
+            elif "chunk" in icon_src or "diamond" in icon_src or "grass" in icon_src or "feather" in icon_src:
+                kind = "diamond"
+            else:
+                kind = "marker"
+
+            nk = norm_key(name)
+            target = alias_map.get(nk) or sec_map.get(nk) or ""
+            if not target:
+                for sk, sv in sec_map.items():
+                    if sk and nk and (sk in nk or nk in sk) and abs(len(sk) - len(nk)) <= 5:
+                        target = sv
+                        break
+
+            faction = tint_map.get(tint, "")
+            if key == "ebrea":
+                if kind == "caldera":
+                    faction = "Volcano / Peak"
+                elif kind == "pyramid":
+                    faction = "Temple / Ruin"
+                elif kind in ("diamond", "skull"):
+                    faction = "Region / Wilds"
+                else:
+                    faction = "City / Settlement"
+
+            excerpt = (pg["excerpt"] if pg and pg.get("excerpt") else "") or sec_excerpts.get(target, "")
+            pins.append({
+                "name": name,
+                "x": round(float(n.get("x", 0)), 1),
+                "y": round(float(n.get("y", 0)), 1),
+                "color": tint,
+                "kind": kind,
+                "faction": faction,
+                "target": target,
+                "excerpt": excerpt,
+            })
+
+        w_scene = int(scene.get("width", 4000))
+        h_scene = int(scene.get("height", 4000))
+
+        grid = scene.get("grid") or {}
+        all_maps[key] = {
+            "title": title,
+            "image": img_rel,
+            "width": w_scene,
+            "height": h_scene,
+            "gridSize": float(grid.get("size") or 150),
+            "gridDistance": float(grid.get("distance") or 60),
+            "legend": LEGEND_SPECS.get(key, []),
+            "pins": pins,
+        }
+        total_pins += len(pins)
+
+        # Upgrade <section class="map-card"> in continent HTML
+        map_card = soup.find("section", class_="map-card")
+        if map_card:
+            new_card = BeautifulSoup(
+                f'<section class="map-card" id="interactive-map">'
+                f'<div data-continent-map="{key}"></div>'
+                f'</section>',
+                "html.parser",
+            ).find("section")
+            map_card.replace_with(new_card)
+
+        # Ensure map-data.js and continent-map.js scripts are loaded once
+        body = soup.find("body")
+        if body:
+            for sc_src in ("assets/map-data.js", "assets/continent-map.js"):
+                if not soup.find("script", src=sc_src):
+                    sc_tag = soup.new_tag("script", src=sc_src)
+                    body.append(sc_tag)
+
+        html_path.write_text(str(soup), encoding="utf-8")
+
+    # Write assets/map-data.js
+    js_out = "window.ATHENDRIA_MAPS = " + json.dumps(all_maps, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    (OUT_DIR / "assets" / "map-data.js").write_text(js_out, encoding="utf-8")
+    return total_pins
+
+
 def main():
     build_section_hubs()
     build_ven_menagium_page()
     build_greymoore_journal_pages()
+    map_pins = build_interactive_continent_maps()
     characters = build_character_pages()
     villains = build_villains_section()
     gods = build_gods_section()
