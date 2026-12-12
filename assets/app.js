@@ -218,6 +218,24 @@
       items.forEach((el, idx) => el.classList.toggle("selected", idx === activeIndex));
     });
 
+    dropdown.addEventListener("click", (e) => {
+      const link = e.target.closest("a.search-dropdown-item");
+      if (!link) return;
+      try {
+        const dest = new URL(link.href, window.location.href);
+        if (dest.pathname === window.location.pathname && dest.hash) {
+          closeDropdown();
+          const targetId = decodeURIComponent(dest.hash.slice(1));
+          if (window.location.hash === dest.hash) {
+            e.preventDefault();
+          }
+          if (typeof window.__athendriaScrollToHash === "function") {
+            window.__athendriaScrollToHash(targetId);
+          }
+        }
+      } catch (_) {}
+    });
+
     document.addEventListener("click", (e) => {
       if (!form.contains(e.target) && !dropdown.contains(e.target)) {
         closeDropdown();
@@ -469,20 +487,127 @@
     });
   }
 
-  /* ---------- Hash Arrival Highlight ---------- */
+  /* ---------- Hash Navigation, Lazy-Image Layout-Shift Guard & Highlight ---------- */
   function initHashHighlight() {
-    function highlightCurrentHash() {
-      if (!window.location.hash) return;
-      const id = decodeURIComponent(window.location.hash.slice(1));
-      const el = document.getElementById(id);
+    let activeCleanup = null;
+
+    function scrollToHashTarget(rawId) {
+      if (activeCleanup) {
+        activeCleanup();
+        activeCleanup = null;
+      }
+      if (!rawId) return;
+      const el = document.getElementById(rawId);
       if (!el) return;
       const card = el.closest(".entry-card") || el;
-      card.classList.remove("search-target-highlight");
-      void card.offsetWidth;
-      card.classList.add("search-target-highlight");
+
+      // Eagerly load all lazy images at or above the target so they don't shift layout piecemeal
+      const mainEl = document.querySelector("main.main-content") || document.body;
+      const allImgs = Array.from(mainEl.querySelectorAll("img"));
+      const pendingImgs = [];
+      for (const img of allImgs) {
+        const pos = img.compareDocumentPosition(card);
+        const isBeforeOrInside = Boolean(
+          (pos & Node.DOCUMENT_POSITION_FOLLOWING) || card.contains(img)
+        );
+        if (isBeforeOrInside) {
+          if (img.loading === "lazy") img.loading = "eager";
+          if (!img.complete) pendingImgs.push(img);
+        }
+      }
+
+      function snap() {
+        const header = document.querySelector(".site-header");
+        const offset = (header ? header.offsetHeight : 64) + 18;
+        const top = card.getBoundingClientRect().top + window.scrollY - offset;
+        window.scrollTo({ top: Math.max(0, top), behavior: "auto" });
+      }
+
+      function pulse() {
+        card.classList.remove("search-target-highlight");
+        void card.offsetWidth;
+        card.classList.add("search-target-highlight");
+      }
+
+      snap();
+      pulse();
+
+      let userInteracted = false;
+      let rafId = null;
+
+      function scheduleSnap() {
+        if (userInteracted) return;
+        if (rafId) cancelAnimationFrame(rafId);
+        rafId = requestAnimationFrame(() => {
+          if (!userInteracted) snap();
+        });
+      }
+
+      const stopTracking = () => {
+        userInteracted = true;
+        cleanup();
+      };
+
+      const onKeyCancel = (e) => {
+        if (["ArrowDown", "ArrowUp", "PageDown", "PageUp", "Home", "End", " "].includes(e.key)) {
+          stopTracking();
+        }
+      };
+
+      let observer = null;
+      if (typeof ResizeObserver !== "undefined" && mainEl) {
+        observer = new ResizeObserver(scheduleSnap);
+        observer.observe(mainEl);
+      }
+
+      pendingImgs.forEach((img) => {
+        img.addEventListener("load", scheduleSnap, { once: true });
+        img.addEventListener("error", scheduleSnap, { once: true });
+      });
+
+      window.addEventListener("load", scheduleSnap, { once: true });
+      window.addEventListener("wheel", stopTracking, { passive: true, once: true });
+      window.addEventListener("touchstart", stopTracking, { passive: true, once: true });
+      window.addEventListener("keydown", onKeyCancel);
+
+      const timer = setTimeout(cleanup, 3500);
+
+      function cleanup() {
+        clearTimeout(timer);
+        if (rafId) cancelAnimationFrame(rafId);
+        if (observer) observer.disconnect();
+        window.removeEventListener("wheel", stopTracking);
+        window.removeEventListener("touchstart", stopTracking);
+        window.removeEventListener("keydown", onKeyCancel);
+        if (activeCleanup === cleanup) activeCleanup = null;
+      }
+
+      activeCleanup = cleanup;
     }
-    window.addEventListener("hashchange", highlightCurrentHash);
-    setTimeout(highlightCurrentHash, 120);
+
+    window.__athendriaScrollToHash = scrollToHashTarget;
+
+    function handleCurrentHash() {
+      if (!window.location.hash) return;
+      const id = decodeURIComponent(window.location.hash.slice(1));
+      scrollToHashTarget(id);
+    }
+
+    // Also guard in-page anchor clicks (TOC links, GM Binder TOC links, etc.)
+    document.addEventListener("click", (e) => {
+      const a = e.target.closest('a[href^="#"]');
+      if (!a) return;
+      const hash = a.getAttribute("href");
+      if (!hash || hash === "#") return;
+      const id = decodeURIComponent(hash.slice(1));
+      if (!document.getElementById(id)) return;
+      setTimeout(() => scrollToHashTarget(id), 0);
+    });
+
+    window.addEventListener("hashchange", handleCurrentHash);
+    if (window.location.hash) {
+      requestAnimationFrame(handleCurrentHash);
+    }
   }
 
   /* ---------- Artwork Carousels ---------- */

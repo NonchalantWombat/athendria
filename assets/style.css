@@ -1736,3 +1736,15 @@ a.char-link:hover {
     width: auto;
   }
 }
+
+/* ---------- Archive Verbatim Citations ---------- */
+
+.archive-citation {
+  margin: 0.35em 0 0.4em;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.archive-quote {
+  margin-top: 0.35em;
+}

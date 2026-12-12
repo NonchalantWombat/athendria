@@ -27,7 +27,7 @@
     "artwork": [
       {
         "src": "https://i.postimg.cc/pXZfyTQZ/Kord.png",
-        "caption": "Kord"
+        "caption": "Kordon"
       }
     ],
     "summary": "A chaotic good God, his followers adhere to rules of ritual combat, and strive to distinguish themselves in battle using their own strength and weapons on their own creation.",
@@ -63,19 +63,19 @@
     "artwork": [
       {
         "src": "https://i.postimg.cc/ZKB1PjVj/Loreus.png",
-        "caption": "Peloreus"
+        "caption": "Loreus"
       }
     ],
-    "summary": "The neutral good god, Pelor is well-liked amongst the empire and beyond, and is one of the most-worshipped deities in the modern pantheon.",
+    "summary": "The neutral good god, Loreus is well-liked amongst the empire and beyond, and is one of the most-worshipped deities in the modern pantheon.",
     "description": [
-      "The neutral good god, Pelor is well-liked amongst the empire and beyond, and is one of the most-worshipped deities in the modern pantheon."
+      "The neutral good god, Loreus is well-liked amongst the empire and beyond, and is one of the most-worshipped deities in the modern pantheon."
     ],
     "imageFolder": "soleus"
   },
   {
     "slug": "iwana",
-    "name": "Iwana, She Who Knows",
-    "shortName": "Iwana",
+    "name": "Iowana, She Who Knows",
+    "shortName": "Iowana",
     "pantheon": "The Seven (The Good Deities)",
     "domain": "Knowledge",
     "subdomains": "Secrets, Education, Creativity, Intuition",
@@ -122,9 +122,9 @@
         "caption": "Heironeous"
       }
     ],
-    "summary": "Heironeous is worshipped by crusaders for chivalry, brotherhood, and justice, who go out into the world and promote goodwill. His opposite, Hextor, is followed by dark and hateful creatures seeking discord and violence.",
+    "summary": "Heironeous is worshipped by crusaders for chivalry, brotherhood, and justice, who go out into the world and promote goodwill. His opposite, Hexamanus, is followed by dark and hateful creatures seeking discord and violence.",
     "description": [
-      "Heironeous is worshipped by crusaders for chivalry, brotherhood, and justice, who go out into the world and promote goodwill. His opposite, Hextor, is followed by dark and hateful creatures seeking discord and violence."
+      "Heironeous is worshipped by crusaders for chivalry, brotherhood, and justice, who go out into the world and promote goodwill. His opposite, Hexamanus, is followed by dark and hateful creatures seeking discord and violence."
     ]
   },
   {
@@ -176,9 +176,9 @@
         "caption": "Aegir"
       }
     ],
-    "summary": "A god of the oceans, the depths, contemplation, and aquatic creatures good and bad. Aegir has a dual nature; Aegira represents their lawful side, focusing on healing, community, bountiful fishing, and more. Aegir represents their chaotic side, focusing on riptides, lurking monsters in the depths, horrible storms at sea, solitude, and more. Sailors used to pay tribute to Aegir before a voyage, praying for safe passage, but worship of the deity went out of style in favor of Kord or Melora (Storms and Nature).",
+    "summary": "A god of the oceans, the depths, contemplation, and aquatic creatures good and bad. Aegir has a dual nature; Aegira represents their lawful side, focusing on healing, community, bountiful fishing, and more. Aegir represents their chaotic side, focusing on riptides, lurking monsters in the depths, horrible storms at sea, solitude, and more. Sailors used to pay tribute to Aegir before a voyage, praying for safe passage, but worship of the deity went out of style in favor of Kordon or Melora (Storms and Nature).",
     "description": [
-      "A god of the oceans, the depths, contemplation, and aquatic creatures good and bad. Aegir has a dual nature; Aegira represents their lawful side, focusing on healing, community, bountiful fishing, and more. Aegir represents their chaotic side, focusing on riptides, lurking monsters in the depths, horrible storms at sea, solitude, and more. Sailors used to pay tribute to Aegir before a voyage, praying for safe passage, but worship of the deity went out of style in favor of Kord or Melora (Storms and Nature)."
+      "A god of the oceans, the depths, contemplation, and aquatic creatures good and bad. Aegir has a dual nature; Aegira represents their lawful side, focusing on healing, community, bountiful fishing, and more. Aegir represents their chaotic side, focusing on riptides, lurking monsters in the depths, horrible storms at sea, solitude, and more. Sailors used to pay tribute to Aegir before a voyage, praying for safe passage, but worship of the deity went out of style in favor of Kordon or Melora (Storms and Nature)."
     ],
     "imageFolder": "aegir"
   },
@@ -322,8 +322,8 @@
   },
   {
     "slug": "nethrix",
-    "name": "Nethrix, the Crawling Queen",
-    "shortName": "Nethrix",
+    "name": "Nehtrix, the Crawling Queen",
+    "shortName": "Nehtrix",
     "pantheon": "The Evil Deities",
     "domain": "Unknown",
     "subdomains": "",
@@ -351,9 +351,9 @@
         "caption": "Sharr"
       }
     ],
-    "summary": "The dark sister to Selûnar. A once powerful goddess of shadow, this entity now resides in the Shadowfell in a ruined onyx palace, dealing with mortals to learn new knowledge, secrets, and twist their lives. She has a personal vendetta against Pelor from the conflicts of the past, and wants Nameless to bring her his archangel, Azazel. Shar resembles a woman with flowing back hair, but has a rudimentary face of shifting shadow that creates only rough black holes where eyes and a mouth should be. She resides in the Obsidian Palace, a mysterious castle that moves across the Shadowfell randomly.",
+    "summary": "The dark sister to Selûnar. A once powerful goddess of shadow, this entity now resides in the Shadowfell in a ruined onyx palace, dealing with mortals to learn new knowledge, secrets, and twist their lives. She has a personal vendetta against Loreus from the conflicts of the past, and wants Nameless to bring her his archangel, Azazel. Shar resembles a woman with flowing back hair, but has a rudimentary face of shifting shadow that creates only rough black holes where eyes and a mouth should be. She resides in the Obsidian Palace, a mysterious castle that moves across the Shadowfell randomly.",
     "description": [
-      "The dark sister to Selûnar. A once powerful goddess of shadow, this entity now resides in the Shadowfell in a ruined onyx palace, dealing with mortals to learn new knowledge, secrets, and twist their lives. She has a personal vendetta against Pelor from the conflicts of the past, and wants Nameless to bring her his archangel, Azazel. Shar resembles a woman with flowing back hair, but has a rudimentary face of shifting shadow that creates only rough black holes where eyes and a mouth should be. She resides in the Obsidian Palace, a mysterious castle that moves across the Shadowfell randomly."
+      "The dark sister to Selûnar. A once powerful goddess of shadow, this entity now resides in the Shadowfell in a ruined onyx palace, dealing with mortals to learn new knowledge, secrets, and twist their lives. She has a personal vendetta against Loreus from the conflicts of the past, and wants Nameless to bring her his archangel, Azazel. Shar resembles a woman with flowing back hair, but has a rudimentary face of shifting shadow that creates only rough black holes where eyes and a mouth should be. She resides in the Obsidian Palace, a mysterious castle that moves across the Shadowfell randomly."
     ]
   },
   {

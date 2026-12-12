@@ -45,7 +45,12 @@
       "Highest CR Slain": "The Blood Queen (CR 30)",
       "Signature Gear": "Awakened Trident of Aegir, Elsinor Mace & Shield",
       "Final Level": "Level 20",
-      "Hit Points": "143 HP"
+      "Hit Points": "143 HP",
+      "Armor Class (AC)": "21",
+      "Max Hit Points": "143",
+      "Speed": "30 ft. (Walking), 30 ft. (Flying), 60 ft. (Swimming)",
+      "Initiative": "+1",
+      "Passive Perception": "15"
     },
     "artwork": [
       {
@@ -80,7 +85,7 @@
       },
       {
         "title": "Defending Harmstead & Slaying the Blood Queen",
-        "text": "Alongside Thuzzal, Porkchop, and Chad Broheart, Galaxea resurrected Chad after his battle with the white dragon Gellureth, helped seal the Fists of Hextor, and stood with the Gateholders to defeat the CR 30 Blood Queen of Yoria."
+        "text": "Alongside Thuzzal, Porkchop, and Chad Broheart, Galaxea resurrected Chad after his battle with the white dragon Gellureth, helped seal the Fists of Hexamanus, and stood with the Gateholders to defeat the CR 30 Blood Queen of Yoria."
       },
       {
         "title": "Later Years & The Greymoore Gang",
@@ -111,7 +116,10 @@
       "Boots of Elvenkind",
       "Remorhaz Underarmor",
       "Sea Dragon Tattoo",
-      "Ring of Message"
+      "Ring of Message",
+      "Trident of Aegir (Awakened)",
+      "Enhanced Dragon Scale Mail (White and Black)",
+      "Rod of Absorption"
     ],
     "profile": {
       "appearance": "Female, 6'0\", 180 lbs, age 37. Seafoam-green skin, turquoise hair, and dark blue eyes.",
@@ -171,7 +179,12 @@
       "Deck of Many Things": "3 cards drawn (party record)",
       "Signature Gear": "Blessed Sunblade, Pure Silver Armor, Steed (Brorse)",
       "Final Level": "Level 20",
-      "Hit Points": "164 HP"
+      "Hit Points": "164 HP",
+      "Armor Class (AC)": "20",
+      "Max Hit Points": "164",
+      "Speed": "30 ft. (Walking), 60 ft. (Swimming)",
+      "Initiative": "+1",
+      "Passive Perception": "16"
     },
     "artwork": [
       {
@@ -187,7 +200,7 @@
         "caption": "Heroes of Harmstead — Campaign Commemorative Illustration"
       }
     ],
-    "summary": "St. Chadwick \"Chad\" Broheart is a Half-Orc Oath of Brotherhood Paladin of Heironeous and a member of the Heroes of Harmstead (the Gateholders). Rising from a shoplifting street urchin in Crystallia to an unstoppable evangelist of the Bro Code, Chad slew the white dragon Gellureth from within, recovered the Fists of Hextor, and ultimately rode into eternity defending paradise against the infernal legions of Avernus.",
+    "summary": "St. Chadwick \"Chad\" Broheart is a Half-Orc Oath of Brotherhood Paladin of Heironeous and a member of the Heroes of Harmstead (the Gateholders). Rising from a shoplifting street urchin in Crystallia to an unstoppable evangelist of the Bro Code, Chad slew the white dragon Gellureth from within, recovered the Fists of Hexamanus, and ultimately rode into eternity defending paradise against the infernal legions of Avernus.",
     "backstory": [
       "Chad was once a street urchin, wandering the sandy streets of Crystallia, begging for scraps of food and coin to get by. He was frequently spurned due to his unsightly thin form and half-orc heritage, developing a deep sense of insecurity and struggling to trust others or believe in himself.",
       "One day in his early teenage years, Chad was caught trying to shoplift from a food stall in the heart of the city. The huge, muscular bearded man who caught him—Brother Brometheus, Marshal of the Betarho Omega chapter of the Order of Heironeous—gave Chad a choice: come to his temple and learn discipline, or be turned over to the Caliphate. Fearing the alternative, Chad joined the chapter, learning swordplay, magic, the tenets of the order, and brotherhood.",
@@ -200,12 +213,22 @@
         "text": "When the white dragon Gellureth displaced the lakeside town of Harmstead, Chad convinced the dragon to fight inside a cave, flew into the beast's lungs via Gaseous Form, and slew it from the inside—dying from the cold before being resurrected by Galaxea Elsinor. Gellureth's horn and Chad's sword are displayed at the Dragonsfall Tavern in Gnomeopolis."
       },
       {
-        "title": "The Fifth Fist of Hextor (Chad's Quest)",
-        "text": "Teleported to New Uryopolis in Ikesh with Little Bro, Chad fought through radical warforged dissidents and a Gray Render in the dustlands to rescue the tiefling historian Zerissa. When the 5th Fist of Hextor tried to corrupt Little Bro in the night, Chad talked him down with a hug, delivered the relic to Nangshi Monastery, and received Heironeous's blessing—freeing Little Bro and empowering Chad's Sunblade before leading the hunt for the final Fist held by the ancient black dragon Umbralax in the Abyss."
+        "title": "The Fifth Fist of Hexamanus (Chad's Quest)",
+        "text": "Teleported to New Uryopolis in Ikesh with Little Bro, Chad fought through radical warforged dissidents and a Gray Render in the dustlands to rescue the tiefling historian Zerissa. When the 5th Fist of Hexamanus tried to corrupt Little Bro in the night, Chad talked him down with a hug, delivered the relic to Nangshi Monastery, and received Heironeous's blessing—freeing Little Bro and empowering Chad's Sunblade before leading the hunt for the final Fist held by the ancient black dragon Umbralax in the Abyss."
       },
       {
         "title": "Eternal Watch in the Afterlife",
         "text": "In the afterlife, Chad grew restless with unchanging paradise and spoke to Heironeous about the importance of growth and protecting his bros. Proud of his champion, Heironeous outfitted Chad in pure silver armor, returned his sword, and sent him riding Brorse toward the eternal battlefields of Avernus to hold back the infernal legions—leaving a final scroll of encouragement at the base of his statue in Gateholder Keep."
+      },
+      {
+        "title": "The Aboleth Rift & Mind Control (Christine's Interpretation)",
+        "text": "As they descended into the murky depths, the sunlight streaming from the surface disappeared. They looked around as dread settled upon them. Up above, at least they could move. They had proven they could take care of themselves up there. But down here…. what if the spell broke down? They would be trapped down here, unable to breathe… The thought was too vivid. They had to move on.\n\nThey continued their descent into a great rift that extended down indefinitely. 10…20…30 minutes. Then, suddenly, they sensed more than heard movement up ahead. Trusting her instincts, Porkchop gestured urgently to party and they all darted quickly and silently into the shadows of the rift. Everyone, that is, except for Chad, who stood staring up ahead with a challenge in his eye. He was not afraid; he would not run from these evil creatures that had brought destruction upon his world.\n\nThe Aboleths and the Kraken that accompanied them locked eyes on Chad. Confused to see an unfamiliar creature in their waters, they hesitate for a heartbeat. And then Chad was upon them.\n\n“Oh, for the love Heironeous, you’ve got to be kidding me” Porkchop muttered under her breath as she found her dagger and leaped forward to flank their new threat. Thuzzal and Galaxea stayed hidden against the rock, preparing arrows and spells to deploy if they could only get a clear shot. By the time Porkchop arrived, Chad had already cleaved the first aboleth straight through. His holy great sword radiated sunlight into the depths, all attempts at stealth thrown to the currents. The kraken blasted lightning all around them, charging the water and sending shocks through the party. The hair on Porkchop’s body stood ramrod straight from the electric charge and the adrenaline. Together, they surrounded the kraken and began taking small attacks, feinting left, then right, working their way in closer while it thrashed. Perhaps they could take care of themselves deep under water? Perhaps this could work after all.\n\nThen, as Chad raised his great sword to take the final mighty blow, Thuzzal watched Chad's face turn from a look of intense focus to a faraway glazed expression. He knew that look. He’d been on the receiving end of that mind control too many times. He knew that, right now, Chad was beginning to see each of his friends morphing into terrible, disgusting, evil creatures. That any second, Chad would be utterly convinced of their horridness, and would do everything in his grand power to smite them from existence. He remembered how it felt, the all-encompassing hatred, the total conviction. He had seen the damage he himself had caused in such a state, and Chad was even more powerful. Then, the decision was made for him. He saw Chad’s glazed eyes lock onto Porkchop and harden, saw him raise his great sword with both hands, preparing to bring down the mighty weight of his holy conviction and his god’s magic on his small furry friend. And there was no other option. A single thought echoed in his mind as he dove, holding his purple worm shield high.\n\n“It has to be me”.\n\nHis bones reverberated with the force of the blow. He saw black, and his ears rang with the deafening crash that accompanied the strike. Pain lanced through his arm and it felt as if it had been shattered. Then, as his vision returned, he looked to find this shield, which he had once thought to be indestructible, split perfectly in two. His gaze moved upward to Chad, standing over him with broad sword raised, preparing for another blow…",
+        "citation": "Christine's interpretation from Porkchop's perspective (Heroes of Harmstead / Gateholders):"
+      },
+      {
+        "title": "Dragonsfall Tavern & The Orphanage (Character Sheet Notes)",
+        "text": "Chad's Final Sheet notes record his lifelong free drinks and lodging at Dragonsfall Tavern (formerly The Mellon Bar, run by innkeeper Torris, displaying a dragon-slaying greatsword and shadow dragon talon), alongside Shelly the pie maker and construction foreman Manford overseeing the 55-day construction of Chad's orphanage.",
+        "citation": "From Chad Broheart Final Sheet.pdf:"
       }
     ],
     "archetype": "Player Character",
@@ -229,7 +252,11 @@
       "Ring of Earth Elemental Command",
       "Rod of Absorption",
       "Ring of Warmth",
-      "Javelin"
+      "Javelin",
+      "Enhanced Adamantine Plate (Embedded 500gp Diamond)",
+      "Horn of Glory",
+      "Ring of Dimension Door",
+      "Ring of Message"
     ],
     "profile": {
       "appearance": "Male, 6'5\", 240 lbs, age 20. Greenish-tan skin, brown hair, and brown eyes.",
@@ -285,7 +312,13 @@
       "Player Deaths": "1",
       "Signature Gear": "Crimson Talon (Magic Kukri), Stone Cat Tablet, Fire Dagger",
       "Final Level": "Level 20",
-      "Hit Points": "143 HP"
+      "Hit Points": "143 HP",
+      "Armor Class (AC)": "18",
+      "Max Hit Points": "143",
+      "Speed": "75 ft. (Walking), 75 ft. (Climbing), 70 ft. (Swimming)",
+      "Initiative": "+3",
+      "Passive Perception": "20",
+      "Theoretical Top Speed": "2,760 ft/round (460 ft/sec • 313.6 mph)"
     },
     "artwork": [
       {
@@ -324,6 +357,21 @@
       {
         "title": "The Hidden Vault & Later Appearances",
         "text": "Rumor holds that Porkchop concealed a magically sealed, unbreakable chest containing her greatest treasures somewhere inside Clifftop Castle. Years later, she remained an influential figure across Kamuin and crossed paths with the Greymoore Gang."
+      },
+      {
+        "title": "The Aboleth Rift & Thuzzal's Sacrifice (Christine's Interpretation)",
+        "text": "As they descended into the murky depths, the sunlight streaming from the surface disappeared. They looked around as dread settled upon them. Up above, at least they could move. They had proven they could take care of themselves up there. But down here…. what if the spell broke down? They would be trapped down here, unable to breathe… The thought was too vivid. They had to move on.\n\nThey continued their descent into a great rift that extended down indefinitely. 10…20…30 minutes. Then, suddenly, they sensed more than heard movement up ahead. Trusting her instincts, Porkchop gestured urgently to party and they all darted quickly and silently into the shadows of the rift. Everyone, that is, except for Chad, who stood staring up ahead with a challenge in his eye. He was not afraid; he would not run from these evil creatures that had brought destruction upon his world.\n\nThe Aboleths and the Kraken that accompanied them locked eyes on Chad. Confused to see an unfamiliar creature in their waters, they hesitate for a heartbeat. And then Chad was upon them.\n\n“Oh, for the love Heironeous, you’ve got to be kidding me” Porkchop muttered under her breath as she found her dagger and leaped forward to flank their new threat. Thuzzal and Galaxea stayed hidden against the rock, preparing arrows and spells to deploy if they could only get a clear shot. By the time Porkchop arrived, Chad had already cleaved the first aboleth straight through. His holy great sword radiated sunlight into the depths, all attempts at stealth thrown to the currents. The kraken blasted lightning all around them, charging the water and sending shocks through the party. The hair on Porkchop’s body stood ramrod straight from the electric charge and the adrenaline. Together, they surrounded the kraken and began taking small attacks, feinting left, then right, working their way in closer while it thrashed. Perhaps they could take care of themselves deep under water? Perhaps this could work after all.\n\nThen, as Chad raised his great sword to take the final mighty blow, Thuzzal watched Chad's face turn from a look of intense focus to a faraway glazed expression. He knew that look. He’d been on the receiving end of that mind control too many times. He knew that, right now, Chad was beginning to see each of his friends morphing into terrible, disgusting, evil creatures. That any second, Chad would be utterly convinced of their horridness, and would do everything in his grand power to smite them from existence. He remembered how it felt, the all-encompassing hatred, the total conviction. He had seen the damage he himself had caused in such a state, and Chad was even more powerful. Then, the decision was made for him. He saw Chad’s glazed eyes lock onto Porkchop and harden, saw him raise his great sword with both hands, preparing to bring down the mighty weight of his holy conviction and his god’s magic on his small furry friend. And there was no other option. A single thought echoed in his mind as he dove, holding his purple worm shield high.\n\n“It has to be me”.\n\nHis bones reverberated with the force of the blow. He saw black, and his ears rang with the deafening crash that accompanied the strike. Pain lanced through his arm and it felt as if it had been shattered. Then, as his vision returned, he looked to find this shield, which he had once thought to be indestructible, split perfectly in two. His gaze moved upward to Chad, standing over him with broad sword raised, preparing for another blow…",
+        "citation": "Christine's interpretation from her character's perspective (Heroes of Harmstead / Gateholders):"
+      },
+      {
+        "title": "The Efreet Palace Vault Heist (Christine's Interpretation)",
+        "text": "“I’m going to go get my tattoo”, Porkchop said innocently as she left through the front door, confident that no one would suspect her real plan. She had gotten far too good at lying for that – even her friends couldn’t tell the difference. Her tone never wavered, and her timing was perfect.\n\nOnce out of the sight of the house, she took off jogging on silent feet, keeping to the shadows as a matter of habit. She returned to the wall with the Efreet guards, and quickly sized up the situation. She quickly held her breath, and… wait, she didn’t feel the familiar tingling sensation settle over her. She glanced down at her hand to find that the ring that had been so long a part of herself, her identity, was no longer there. “Turd in a suit, I gave the ring to Galaxea and never got it back” she cursed silently to herself. “That’s alright, I managed before the ring, I’ll be fine”. It wasn’t an option to go back to the house and get it, her friends would never let her out again without suspicion if she came back specifically for it. She didn’t need it to get a tattoo, after all. ‘It’s fine, I’ll just use some of my other tricks’.\n\nSearching through her mental inventory, she considered her options. Sovereign glue, that would take too long to do anything with. Various poisons and venoms, that might work, although she didn’t know how Efreet reacted to poison, better not count on that. She kept searching through the gems, animal pelts, various magical weapons, potions! She quickly pulled out the one she was convinced would do the trick, her Potion of Gaseous Form. “I knew this would come in handy!” she thought brightly to herself as she swigged it down. Instantly, she felt herself becoming light, her body felt less…complete. As if her cells had more space between them than they should. Looking down, she saw her arms disintegrating into water vapor. Her thoughts too, became harder to hold on to. Like wisps in the wind, they swirled about, sometimes coming unbidden, sometimes slipping away just out of reach. Perhaps not an ideal form for the plane of fire, but it should work.\n\nShe began floating forward, staying above the heads of the guard. It would be very strange to see a cloud floating overhead in this climate, but people on guard duty very rarely look up. She floated calmly into the palace grounds, becoming more confident in her disguise as she failed to attract notice from any of the patrolling guardsmen. Arriving at the gates of the main palace entrance, she squeezed her new cloud body through a tiny crack between the doors. She found that the more she deformed her water vapor, the more muddled her thoughts became. As if even the semblance of a corporeal form was holding together her identity. She had to focus, hard, to maintain her sense of self. Luckily for her, her mission was central to her core sense of self. She needed to get down into that vault. More than she wanted food, water, or friendship, she wanted to see and possess the treasures that she knew were down there.\n\nAs she approached the stairwell the party had used previously, she attracted the attention of one of the queens’ guards. Curious, the Efreet strolled over casually to the unthreatening bundle of water vapor, and slowly swiped his sword through Porkchop’s body a few times. Panicking slightly, Porkchop held very still, and focused on making the molecules of her body move aside with the pressure of the blade. It was a distinctly uncomfortable sensation, like a tickle so intense it bordered on pain. Unsure whether her going into the trap door would trigger more suspicion, she held still, hoping the Efreet would lose interest and wander away. If she was caught now, she could likely still get away, but then she wouldn’t get to see what was in the vault. After 10 heart pounding seconds of this, the Efreet seemed to grow bored. Strange, that this condensation should be here, but perhaps it was an effect of the cool air currents used to cool the palace? He wandered off, and Porkchop gratefully slid through the trap door, cursing herself for forgetting to bring her ring.",
+        "citation": "Christine's interpretation from her character's perspective (Heroes of Harmstead / Gateholders):"
+      },
+      {
+        "title": "Porkchop's Theoretical Top Speed (313.6 mph)",
+        "text": "Combining Base Shifter Speed (35 ft.), Shifting (+5 ft.), Longstrider (+10 ft.), Mobile Feat (+10 ft.), Epic Boon of Speed (+30 ft.), and Cloak of the Manta Ray (+25 ft.)—multiplied by Haste (230 ft./round) and Boots of Speed (460 ft./round) across Move, Dash, Bonus Action Dash, Haste Dash, and Free Action Move—Porkchop's calculated maximum burst speed reaches 2,760 feet per round (460 feet per second, or 313.6 mph).\n\nShe also famously carried a collection of novelty Toy Wands (bubbles, chicken, and one that spins and stops randomly).",
+        "citation": "From Porkchop Speed Calculator.xlsx & Porkchop the Swift Final Sheet.pdf:"
       }
     ],
     "archetype": "Player Character",
@@ -355,7 +403,12 @@
       "Abyss Ring",
       "Hat of Disguise",
       "Ring of Warmth",
-      "Ring of Fire Resistance"
+      "Ring of Fire Resistance",
+      "Deck of Many Things",
+      "Cloak of the Manta Ray",
+      "Studded Leather +2",
+      "Dagger of Venom",
+      "Toy Wands (bubbles, chicken, random spinner)"
     ]
   },
   {
@@ -403,7 +456,12 @@
       "Player Deaths": "1",
       "Signature Gear": "Fey-Enchanted Gnomish Longbow, Chef's Tools",
       "Final Level": "Level 20",
-      "Hit Points": "135 HP"
+      "Hit Points": "135 HP",
+      "Armor Class (AC)": "26",
+      "Max Hit Points": "164",
+      "Speed": "30 ft. (Walking), 40 ft. (Flying), 60 ft. (Swimming)",
+      "Initiative": "+9",
+      "Passive Perception": "16"
     },
     "artwork": [
       {
@@ -438,6 +496,11 @@
       {
         "title": "Pork & Fork and Breaking Ragnadod's Mark",
         "text": "After the war, Thuzzal partnered with Porkchop to launch Pork & Fork alongside Pork & Cork, teaching culinary skills to orphans at their Gnomeopolis franchise and patrolling Kamuin's cities by night to suppress organized crime. He eventually defaced Ragnadod's mark on his palm to sever his fey pact—though he still swears he occasionally catches the flicker of a bushy tail vanishing from the corner of his eye."
+      },
+      {
+        "title": "The Aboleth Rift & Thuzzal's Sacrifice (Christine's Interpretation)",
+        "text": "As they descended into the murky depths, the sunlight streaming from the surface disappeared. They looked around as dread settled upon them. Up above, at least they could move. They had proven they could take care of themselves up there. But down here…. what if the spell broke down? They would be trapped down here, unable to breathe… The thought was too vivid. They had to move on.\n\nThey continued their descent into a great rift that extended down indefinitely. 10…20…30 minutes. Then, suddenly, they sensed more than heard movement up ahead. Trusting her instincts, Porkchop gestured urgently to party and they all darted quickly and silently into the shadows of the rift. Everyone, that is, except for Chad, who stood staring up ahead with a challenge in his eye. He was not afraid; he would not run from these evil creatures that had brought destruction upon his world.\n\nThe Aboleths and the Kraken that accompanied them locked eyes on Chad. Confused to see an unfamiliar creature in their waters, they hesitate for a heartbeat. And then Chad was upon them.\n\n“Oh, for the love Heironeous, you’ve got to be kidding me” Porkchop muttered under her breath as she found her dagger and leaped forward to flank their new threat. Thuzzal and Galaxea stayed hidden against the rock, preparing arrows and spells to deploy if they could only get a clear shot. By the time Porkchop arrived, Chad had already cleaved the first aboleth straight through. His holy great sword radiated sunlight into the depths, all attempts at stealth thrown to the currents. The kraken blasted lightning all around them, charging the water and sending shocks through the party. The hair on Porkchop’s body stood ramrod straight from the electric charge and the adrenaline. Together, they surrounded the kraken and began taking small attacks, feinting left, then right, working their way in closer while it thrashed. Perhaps they could take care of themselves deep under water? Perhaps this could work after all.\n\nThen, as Chad raised his great sword to take the final mighty blow, Thuzzal watched Chad's face turn from a look of intense focus to a faraway glazed expression. He knew that look. He’d been on the receiving end of that mind control too many times. He knew that, right now, Chad was beginning to see each of his friends morphing into terrible, disgusting, evil creatures. That any second, Chad would be utterly convinced of their horridness, and would do everything in his grand power to smite them from existence. He remembered how it felt, the all-encompassing hatred, the total conviction. He had seen the damage he himself had caused in such a state, and Chad was even more powerful. Then, the decision was made for him. He saw Chad’s glazed eyes lock onto Porkchop and harden, saw him raise his great sword with both hands, preparing to bring down the mighty weight of his holy conviction and his god’s magic on his small furry friend. And there was no other option. A single thought echoed in his mind as he dove, holding his purple worm shield high.\n\n“It has to be me”.\n\nHis bones reverberated with the force of the blow. He saw black, and his ears rang with the deafening crash that accompanied the strike. Pain lanced through his arm and it felt as if it had been shattered. Then, as his vision returned, he looked to find this shield, which he had once thought to be indestructible, split perfectly in two. His gaze moved upward to Chad, standing over him with broad sword raised, preparing for another blow…",
+        "citation": "Christine's interpretation from Porkchop's perspective (Heroes of Harmstead / Gateholders):"
       }
     ],
     "archetype": "Player Character",
@@ -446,7 +509,7 @@
     "alignment": "Lawful Neutral",
     "abilities": {
       "STR": 12,
-      "DEX": 20,
+      "DEX": 22,
       "CON": 14,
       "INT": 14,
       "WIS": 10,
@@ -463,7 +526,15 @@
       "Belt of Fire Giant Strength",
       "Ring of Spell Storing",
       "Ring of Spell Turning",
-      "Ring of Misty Step"
+      "Ring of Misty Step",
+      "Studded Leather +3",
+      "Dented Purple Worm Carapace Shield",
+      "Carpet of Flying (5 ft. x 7 ft.)",
+      "Iron Bands of Binding",
+      "Cloak of the Manta Ray",
+      "Deck of Illusions",
+      "Efficient Quiver",
+      "Dust of Disappearance"
     ],
     "profile": {
       "appearance": "Male, 6'0\", 200 lbs, age 30. Pale featureless white skin, no hair, and brown eyes.",
@@ -526,7 +597,12 @@
       "Party Kill Count": "1,356 monsters slain (Capable Crew)",
       "Highest CR Slain": "Zeano (CR 27), Syvleth (CR 25), Hemdorak (CR 24)",
       "Signature Gear": "Dragonsbane, Wide-Brimmed Hat & Red-and-Gold Vesture",
-      "Hit Points": "123 HP"
+      "Hit Points": "123 HP",
+      "Armor Class (AC)": "16",
+      "Max Hit Points": "183",
+      "Speed": "55 ft. (Walking)",
+      "Initiative": "+5",
+      "Passive Perception": "11"
     },
     "artwork": [
       {
@@ -563,7 +639,12 @@
       },
       {
         "title": "Aiding the Gateholders & Later Life",
-        "text": "Years later, the Gateholders convinced the aging wielder of Dragonsbane to descend with them into the 632nd layer of the Abyss to slay the Ancient Black Dragon Umbralax and recover a Fist of Hextor. In his later years as a noble of Lutetia, Janos advocated for personal freedoms, free trade, and the abolition of slavery, and found lasting companionship with Parvanah McNelly."
+        "text": "Years later, the Gateholders convinced the aging wielder of Dragonsbane to descend with them into the 632nd layer of the Abyss to slay the Ancient Black Dragon Umbralax and recover a Fist of Hexamanus. In his later years as a noble of Lutetia, Janos advocated for personal freedoms, free trade, and the abolition of slavery, and found lasting companionship with Parvanah McNelly."
+      },
+      {
+        "title": "Greymoore Gang Epilogue: Avernus & the Mighty Servant",
+        "text": "Demiurge and Rain continued to operate out of the ruins of Thaumdural, furthering the interests of their master, Zagum. With the Blue Duke's power vacuum in Avernus, along with loss of Zariel, the forces of devilkind and demonkind restabilized in a status quo. As the lords of the Hells scrambled to gain a new foothold, Duke Janos and his forces gained control of the Mighty Servant, propelling them into a position of power within Avernus, and enriching Mammon ever more with the spoils of War and Zariel's abandoned assets. Demiurge sent Rain out into Athendria and some of the other realms, to research rumors of objects known as Quintessahedrons, to see if they might enrich his position with Zagum and fulfill his aspirations of power…",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
       }
     ],
     "archetype": "Player Character",
@@ -571,7 +652,7 @@
     "background": "Charlatan",
     "alignment": "True Neutral",
     "abilities": {
-      "STR": 6,
+      "STR": 23,
       "DEX": 22,
       "CON": 13,
       "INT": 12,
@@ -594,7 +675,8 @@
       "Belt of Stone Giant Strength",
       "Ring of Fire Elemental Command",
       "Studded Leather +2",
-      "Cloak of Protection"
+      "Cloak of Protection",
+      "Biocularis Dissentis"
     ]
   },
   {
@@ -651,7 +733,12 @@
       "Party Kill Count": "1,356 monsters slain (Capable Crew)",
       "Highest CR Slain": "Zeano (CR 27), The Kraken (CR 23)",
       "Signature Gear": "The Vermillion Staff (awakened by Raina)",
-      "Hit Points": "183 HP"
+      "Hit Points": "183 HP",
+      "Armor Class (AC)": "21",
+      "Max Hit Points": "166",
+      "Speed": "30 ft. (Walking)",
+      "Initiative": "+2",
+      "Passive Perception": "19"
     },
     "artwork": [
       {
@@ -704,7 +791,11 @@
       "Adamantine Breastplate",
       "Velkian Mage Garb",
       "Shield +1",
-      "Immovable Rod"
+      "Immovable Rod",
+      "Ring of Djinni Summoning",
+      "Ring of X-ray Vision",
+      "Tome of Clear Thought",
+      "Spell Scroll of Reverse Gravity (7th Level)"
     ]
   },
   {
@@ -750,7 +841,12 @@
       "Party Kill Count": "1,356 monsters slain (Capable Crew)",
       "Highest CR Slain": "Zeano (CR 27), Syvleth (CR 25), Hemdorak (CR 24)",
       "Signature Gear": "Featureless Porcelain Mask, Shadow-Touched Cloak",
-      "Hit Points": "142 HP"
+      "Hit Points": "142 HP",
+      "Armor Class (AC)": "12",
+      "Max Hit Points": "142",
+      "Speed": "30 ft. (Walking), 50 ft. (Flying)",
+      "Initiative": "+2",
+      "Passive Perception": "10"
     },
     "artwork": [
       {
@@ -774,7 +870,7 @@
       },
       {
         "title": "Confronting Azazel in Elysium",
-        "text": "Following the defeat of the Velkian Dissidents, Abdiel traveled the planes to confront his father, the Solar Azazel—famously blasting his way straight into Pelor's heavenly gardens in Elysium to demand answers about his parentage. Satisfied by whatever passed between them, he departed Elysium without further conflict to wander the multiverse on his own mysterious quests."
+        "text": "Following the defeat of the Velkian Dissidents, Abdiel traveled the planes to confront his father, the Solar Azazel—famously blasting his way straight into Loreus's heavenly gardens in Elysium to demand answers about his parentage. Satisfied by whatever passed between them, he departed Elysium without further conflict to wander the multiverse on his own mysterious quests."
       }
     ],
     "archetype": "Player Character",
@@ -823,7 +919,7 @@
     ],
     "race": "Kamui Orc",
     "classBuild": "Barbarian 20 (Path of the Zealot)",
-    "deity": "Kordon / Kord (allied with the Temple of Kord)",
+    "deity": "Kordon / Kordon (allied with the Temple of Kordon)",
     "affiliation": "The Capable Crew, Sovereign City of Urk, League of Blue Steel",
     "home": [
       {
@@ -846,7 +942,12 @@
       "Party Kill Count": "1,356 monsters slain (Capable Crew)",
       "Highest CR Slain": "Zeano (CR 27), Hemdorak (CR 24)",
       "Signature Gear": "Thunderfury (forged from Red Cardium), Masterwork Smithing Tools",
-      "Hit Points": "305 HP"
+      "Hit Points": "305 HP",
+      "Armor Class (AC)": "21",
+      "Max Hit Points": "305",
+      "Speed": "40 ft. (Walking)",
+      "Initiative": "+2",
+      "Passive Perception": "11"
     },
     "artwork": [
       {
@@ -870,7 +971,12 @@
       },
       {
         "title": "King of Urk & The League of Blue Steel",
-        "text": "Returning home after the defeat of Zeano, Knotrick and his father rallied the wandering orc tribes to establish a formal government in Urk, transforming the city into a celebrated center of smithing and diplomacy. Partnering with Janos's Order of the Grasping Fist, he founded the League of Blue Steel—an organization dedicated to monster-slaying and rare-material acquisition—and was later courted for marriage by Master Coldren of the Temple of Kord."
+        "text": "Returning home after the defeat of Zeano, Knotrick and his father rallied the wandering orc tribes to establish a formal government in Urk, transforming the city into a celebrated center of smithing and diplomacy. Partnering with Janos's Order of the Grasping Fist, he founded the League of Blue Steel—an organization dedicated to monster-slaying and rare-material acquisition—and was later courted for marriage by Master Coldren of the Temple of Kordon."
+      },
+      {
+        "title": "Master Blacksmithing & Planar Material Notes",
+        "text": "Notrick's sheet notes track his pursuit of the strongest forging materials in the multiverse—including Zyndonium ingots, the Temple of Kordon and Erathis for blacksmithing, Clearwater Academy for libraries, his cousins in the hybrid viking civilization of Skulldura, and rumors of the molten seas of the Plane of Ysgard where the bones of an ancient being yield the strongest material of all.",
+        "citation": "From Notrick Final Sheet.pdf:"
       }
     ],
     "archetype": "Player Character",
@@ -894,7 +1000,11 @@
       "Cloak of Protection",
       "Helm of Comprehending Languages",
       "Ring of Feather Falling",
-      "Wand of Magic Missiles"
+      "Wand of Magic Missiles",
+      "Kraken Kiteshield",
+      "Purple Worm Carapace Shield",
+      "Rod of Lordly Might",
+      "Manual of Bodily Health"
     ]
   },
   {
@@ -936,7 +1046,19 @@
       "Notable Mount / Ally": "Mittens",
       "Signature Gear": "Raven-Feathered Glaive, Siphon Glaive (later purged of curse)",
       "Final Level": "Level 20",
-      "Hit Points": "255 HP"
+      "Hit Points": "255 HP",
+      "Max Roll": "52 (Athletics — Nat 20 + Pass without Trace)",
+      "Individual Kills": "138 (Cumulative CR: 433.25)",
+      "Record Single Attack": "174 Slashing/Necrotic (Glaive)",
+      "Record Melee Round": "216 Slashing/Necrotic (Dark Feather)",
+      "Most Damage Taken at Once": "99 Radiant (reading the forbidden book)",
+      "Times Knocked Out": "9",
+      "Player Deaths": "0",
+      "Armor Class (AC)": "19",
+      "Max Hit Points": "255",
+      "Speed": "40 ft. (Walking), 150 ft. (Flying)",
+      "Initiative": "+2",
+      "Passive Perception": "19"
     },
     "artwork": [
       {
@@ -965,6 +1087,21 @@
       {
         "title": "Slaying Byvorus, Moorvuna, and Banishing Atrexalon",
         "text": "Alongside the Greymoore Gang aboard their airship the Perilous Peryton, Dhamiria pierced the Ceaseless Squall to slay the blue dragon Byvorus, defeated the Elder Brain Dragon Moorvuna in mid-air combat, helped defend Nyumbani against Kaz's siblings and draegloths in an icy ravine, and joined the ritual at the Stonefields of southern Ikesh that banished the Dragon God Atrexalon to Limbo."
+      },
+      {
+        "title": "Original Character Backstory & Session-Zero Notes",
+        "text": "Items of Significance:\n\nDhamiria wields a glaive with a simple iron blade and raven feather adornment. It was given as a parting gift in a ceremony from her tribe/village when she left.\nShe wears waist beads representing the significance of her maternal lineage. Different colors representing their roles, and it is a piece of history she wears every day.\nPeople of Significance:\n\nHer mother (Safiri) told her that her father (Amani) died hunting when she was a young child.\nThe Village Chiefess, her Aunt Baraka (mother’s sister), taught Dhamiria the history of their tribe and ancestral wisdom. She is like a second mother to her.\nHer Uncle Uso, the village weapons master, who taught her how to fight and use a glaive.\nWants and Dreams:\n\nTo bring honor to her tribe, the Kiburi, and by carrying on the history of her people and lineage.\nTo seeking other masters to train her about combat, the outside world, and more.\nDhamiria nurtures an intense curiosity about the outside world and will jump on opportunities to learn more about how other cultures and peoples live.\nTo find romance (even though she does not know she wants it. She is tender and romantic at heart.)\nHardline Beliefs:\n\nShe will not kill dishonorably or without compelling reason (not selfish reasons).\nDhamiria adheres to karmic belief - what you do gets passed on to your afterlife and your descendants, whether good or bad (this connects to why she won’t kill dishonorably).\nShe has a reverence and respect for life, the environment, and nature.\nShe is minimalist and makes use of everything. She will hunt and eat her kill when necessary with great respect for the animal/the earth/gifts from her ancestors.\nVisual Elements:\n\nDark gray skin, bleach white hair in dreads, with an undercut to one side.\nShe is tall for both a woman and a drow, with powerful musculature.\nMinimal face tattoos, accenting her features and traditional for all members of her tribe.\nAn arm sleeve of tattoos: one is decorative, telling a story of the ancestors, while the other arm is a blank canvas for her own conquests and adventures.\nPersonality Traits/Backstory:\n\nDhamiria left her tribe, the Kiburi people, and struck out on her own for her rite of passage to explore Ikesh and learn about the outside world.\nShe reveres her ancestors and the Raven Queen, the goddess of the transition between life and death.",
+        "citation": "Original character backstory authored by Dhamiria's player (Greymoore Gang Campaign Archive):"
+      },
+      {
+        "title": "Campaign Epilogue: Wedding in Bhulgraz & Arbiter of the Veil",
+        "text": "In the aftermath of their adventures, Dhamiria decided to spend time with Dame Ova. After their engagement, the two of them set out on an adventure to help those on the east coast of Ikesh, bringing further fame and fortune to the both of them, and to Bhulgraz. Mittens joined them, joyful to be able to help with problems less massive. After several months of monster slaying, village saving, do-gooding and romance on the road, the pair returned to Bhulgraz to formally celebrate their wedding and have Dhamiria formally inducted into the Order of the Gilded Rose as an honorary petal. The event lasted several days, as a Bhulgrazian noble wedding is cause for celebration, and the Bhulgrazians know how to party. No expense was spared, and it was recorded as one of the more significant events in recent history for the city; a large amount of the city's silver cutlery went missing, in a strange event the locals attributed to some of the travelers who came to the city for the festivities. The couple chose the new surname of Goldfeather, to share and represent their new lives, bound together. Surprised by a strange lizardfolk man with purple scales residing in a smoking purple tent after an evening of fine dining in an alley in Bhulgraz, they both received massive coiling dragon tattoos crawling from ankle to waist to commemorate their life together.\n\nIn the ensuing months, Dhamiria returned to Nyumbani with Ova to discuss the future of her people. After much debate with Aunt Baraka, her parents, her uncle and the others in her tribe, it was agreed that the Kubiri would follow an open-borders policy going forward. With the Coronet of Nehtrix now safely in the hands of the Raven Queen, the ancestral role of their people is fulfilled, and the need for secrecy ends. Going forward, the Kubiri people began to leave their home and disperse into the surrounding countries, retaining their identity but no longer clinging to a secretive and solitary life. They became well known throughout Athendria as talented blacksmiths, fierce warriors, and deeply spiritual people. Many kubiri train with the deacons of the Raven Queen, aspiring to one day match the prowess and service of her one and only Chosen, Dhamiria. Several Kubiri were present for the Darkspire Accords, adding their own mark to Kazbiel's Magnum Opus and building a future of unity in Ikesh.\n\nYears later, Ova and Dhamiria adopted one of the youngest orphans of Thariune's experiment, a half air-genasi boy with platinum blonde hair and blue eyes, named Leo Maynard Goldfeather. He grew up in Bhulgraz, and was openly explained the nature of his origins. His sorcerous talent was substantial, and he often traveled to Lysanor to train with the masters, honing his mage battling skills and practice the fine arts.\n\nDhamiria traveled often with Ova as their adventuring days went behind them, spending weeks and months abroad. They stayed at Ser's Arboretum, and visiting many of the cities of the world, to make up for Dhamiria's upbringing in isolation. They had decades of happy life together, as representatives of Bhulgraz and heroes of the Midlands.\n\nAfter Ova's passing and Leo's maturity, Dhamiria retired to the mountains around Nyumbani. As she became less and less outgoing, she grew closer to the spirits of her ancestors, who are rumored to still walk the mountain passes. A legend to her people and those who revere the Raven Queen, she came to be known as the Arbiter of the Veil, the Chosen of the Shepherdess. When called upon, she would emerge from the mountains, surrounded by a legion of her ancestors, to wield Dark Feather again and exact purification on practitioners of undeath, mass murderers, and others who would disrupt the nature cycle.",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
+      },
+      {
+        "title": "The Tattoo Dream (Character Sheet Notes)",
+        "text": "An individual marching up a path on a mountain near her home village—Aunt Baraka marching up a forbidden path (she's the only matriarch allowed to go there). As she climbs the trail and makes it to the top, she stops at the mouth of a deep cave, pauses, takes a breath, and reaches into her pouch...",
+        "citation": "From Dhamiria Goldenfeather Final Sheet.pdf:"
       }
     ],
     "archetype": "Player Character",
@@ -996,7 +1133,8 @@
       "Stone of Stealth",
       "Floatstone Boots",
       "Ring of Acid Resistance",
-      "Rope of Climbing"
+      "Rope of Climbing",
+      "The Living Chains of Kovek"
     ],
     "profile": {
       "appearance": "Female, 6'0\", 200 lbs, age 32. Dark grey purple-tinged skin, silver-white hair, light violet eyes, and traditional Kubiri tattoos covering her left arm depicting the story of her ancestors arising from the mountains. Devout follower of the Raven Queen."
@@ -1041,7 +1179,18 @@
       "Familiar": "Zehruut",
       "Signature Gear": "Blue-Flame Sword, Flaming Blue Wings",
       "Final Level": "Level 20",
-      "Hit Points": "166 HP"
+      "Hit Points": "166 HP",
+      "Max Roll": "36 (Persuasion)",
+      "Individual Kills": "213 (Cumulative CR: 505.375)",
+      "Record Spell Damage": "714 Fire (Fireball vs. 14 Yetis)",
+      "Record Melee Round": "115 Slashing/Fire/Psychic",
+      "Times Knocked Out": "19",
+      "Player Deaths": "1",
+      "Armor Class (AC)": "20",
+      "Max Hit Points": "166",
+      "Speed": "30 ft. (Walking)",
+      "Initiative": "+1",
+      "Passive Perception": "17"
     },
     "artwork": [
       {
@@ -1074,6 +1223,16 @@
       {
         "title": "Delving the Isles Gravitaas & Banishing Atrexalon",
         "text": "Combining his Ghostly Gaze with Ser's creation magic to unlock the ancient Ascendant vault in the Isles Gravitaas, Kaz helped uncover a glowing blue Quintessahedron and rescue the surviving Aarakocra guards, alongside fighting Byvorus, Moorvuna, and Atrexalon."
+      },
+      {
+        "title": "Original Character Backstory & Session-Zero Notes",
+        "text": "Items of Significance:\n\nA simple longsword he carries with him.\nThe crest of his family line, the Daetoris family, hanging on a chain around his neck.\nPeople of Significance:\n\nHis drow mother, the illustrious Duchess Olonida Daetoris, who decreed that Kasbiel be banished from the Reznor Dominion after his taboo dealings with a dark entity and subverting her will in a state matter.\nHis human father, an unnamed and unknown consort of his mother. Kasbiel was an unexpected child.\nHis older drow sister, Indra Daetoris, a talented spellcaster and illusionist. She is their mother’s favorite.\nHis older drow brother, Yuminar Daetoris, a gifted swordfighter whose skill with a rapier earned him much renown. He always had a strong rivalry with Kasbiel.\nHis patron, The Fiend. The entity came to him one night, speaking to him from a smoldering fire. The flames burned blue, and it promised him power to distinguish himself amongst his pure-blooded siblings. After accepting its offer, a small brand appeared on his chest over his heart, in the shape of a bident with a flame in the center.\nWants and Dreams:\n\nTo redeem himself in the eyes of his mother and family in the Reznor.\nTo learn more about his new powers, and what the cost of accepting them may be.\nVisual Elements:\n\nHalf-elf (drow/human) with pale gray skin, black styled hair, and a well-kept goatee.\nVibrant light blue eyes, that seem to faintly shimmer in certain circumstances (strong emotions, anger).\nRelatively expensive garb for a traveler, stands out.\nPersonality Traits/Backstory:\n\nKas accepted the offer of the Fiend, knowing there would be a price to pay one day, but affirming that it would be worth it if he could contribute to the challenges ahead and impress his mother. This backfired, when he accidentally revealed his new powers and exposed himself as a dealer with the devil. This is deeply taboo within the Reznor Dominion, given their history of devil/demon worship in the distant past.",
+        "citation": "Original character backstory authored by Kazbiel's player (Greymoore Gang Campaign Archive):"
+      },
+      {
+        "title": "Campaign Epilogue: The Darkspire Accords & School of Harmony",
+        "text": "In the years and decades that follow our Adventure in Athendria, our heroes went on to pursue a myriad of goals and adventures.\n\nKazbiel Daetoris, once known only as the exiled bastard half-drow son of Duchess Olonida Daetoris, emerged on the other side of the Gemstone Dragon Crisis (as it came to be known) a wealthy and famous hero. Kazbiel's story epitomizes the transformative power of resilience and compassion, selflessness and justice.\n\nKazbiel's many powerful connections with wizards, druids, heroes, outcasts, and political figures led to natural evolution into a public figure. His striking blue eyes, heroic legacy, inescapable charisma, persuasive power, and the complete support by the Drakelords all set the stage for his ascension as a diplomat for the Midlands.\n\nAfter many years of hard work, building rapport with the Shadequeen (originating from his righteous stand in court against his traitorous mother), and working with the Magipalities to broker many profitable trade deals, Kazbiel personally oversaw the drafting and signing of the Darkspire Accords, a historic peace treaty between the Midlands and the Reznor Dominion, signed by the Drakelords and the Shadequeen herself in Kellanora Town Square.\n\nIn the decades that followed, Kazbiel continued to advocate for the exiled, the marginalized, the ostracized; he promoted equality and fought in political theatres across Athendria to address social injustices. Guided by his sense of right vs wrong, and inspired by the whispering, guiding voice of Sarendella, he stamped his mark upon the annals of history as a peacemaker and a beacon of hope and compassion. Much to his chagrin, some of the titles placed upon him by the Midlands and elsewhere led to being referred to by some as the Great Negotiator, and to others, the Blue Duke.\n\nInspired by Ser's Sanctuary and Zephyr's efforts to build infrastructure and design new things, Kazbiel was eventually involved in the establishment of the School of Harmony, a new branch of study in Lysanor for the study of political science and the nurturing of empathetic leaders. The school's curriculum emphasized understanding, diplomacy, and the ability to view issues from multiple perspectives. Kazbiel's vision of a more compassionate world lives on through the graduates of this school, shaping future generations and fostering a legacy of selflessness, aid, and unity.\n\nKazbiel Daetoris, once an outcast, became a symbol and advocate for change, proving that with resilience, empathy, and determination, anyone could rise above their circumstances and make an indelible mark on the world. His story serves as a reminder that even in our darkest moments, when hope is lost and it feels as if we have ruined our future, the potential for greatness resides within every individual, waiting to be unlocked and shared for the greater good.",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
       }
     ],
     "archetype": "Player Character",
@@ -1081,7 +1240,7 @@
     "background": "Noble",
     "alignment": "Neutral Good",
     "abilities": {
-      "STR": 15,
+      "STR": 19,
       "DEX": 12,
       "CON": 16,
       "INT": 14,
@@ -1100,7 +1259,8 @@
       "Tattoo of Counterspell (Runic Circle)",
       "Gauntlets of Ogre Power",
       "Drake Hide Crest (Blue, Black, Green, Red, and White)",
-      "Boon of the Ice Soul"
+      "Boon of the Ice Soul",
+      "Sending Stones"
     ],
     "profile": {
       "appearance": "Male, 6'1\", 175 lbs (born 6/7/1105). Faintly luminescent cerulean eyes, pointed grey ears, and black hair.",
@@ -1148,7 +1308,16 @@
     "stats": {
       "Signature Gear": "The Mythical Tabor of Rhu'Darok",
       "Final Level": "Level 20",
-      "Hit Points": "143 HP"
+      "Hit Points": "143 HP",
+      "Max Roll": "37 (Persuasion)",
+      "Individual Kills": "101 (Cumulative CR: 353.875)",
+      "Times Knocked Out": "7",
+      "Player Deaths": "0",
+      "Armor Class (AC)": "17",
+      "Max Hit Points": "143",
+      "Speed": "30 ft. (Walking)",
+      "Initiative": "+3",
+      "Passive Perception": "16"
     },
     "artwork": [
       {
@@ -1177,6 +1346,26 @@
       {
         "title": "Defending Nyumbani & Banishing Atrexalon",
         "text": "Ser triggered a decisive avalanche with Thunderwave during the defense of Nyumbani, polymorphed Indra Daetoris into a slug to end the battle without needless bloodshed, combined his creation magic with Kaz to unlock the Ascendant vault in the Isles Gravitaas, and stood at the Stonefields of southern Ikesh to banish Atrexalon forever to Limbo."
+      },
+      {
+        "title": "Original Character Backstory & Session-Zero Notes",
+        "text": "Items of Significance:\n\nItem 1: He carries with him a small locket that is imbued with a small spell – when you open it, it smells like the Olmoth Woods. Ser uses it to remind himself of home, in those moments when he feels most alone.\nItem 2: A lute, which he uses to play music.\nPeople of Significance:\n\nElder Hammond, a mentor and friend\nWants and Dreams:\n\nMore than anything, he wants to save his homeland of Oakheart from the spreading Darkness\nTo learn about the world. Having grown in an isolationist society, he did not quite fit in because he always wondered… about what else existed, about whether the policies he had been indoctrinated with were “good”. Now that he has left, he wants to learn all there is to learn.\nHardline Beliefs:\n\nHe trusts that most people are good. Perhaps to a fault.\nVisual Elements:\n\nPale gray/blue skin with light fur\nAuburn hair, lush and well-groomed on both head and beard\nLarge and muscular beneath his simple clothes\nPersonality Traits/Backstory:\n\nSer is full of teachings from the elders in Olmothia about how one should comport oneself, one’s place in the world, what is meant to be and what is not, etc. Bad things have been happening in the forest, and Ser feels he needs to find answers. He is very unsure, but determined to save his homeland, so he left, against the elders’ wisdom, to find out what is going on and put a stop to it.\nThe town I am from, Oakheart, is ruled by a council of elders. They are a conservative and wise group and have always found me naïve and childish in my impulsive nature (compared to them). The council is isolationist – while we trade conservatively with the surrounding area, socialization with outsiders is discouraged, and leaving the town is not acceptable. It is dangerous.  If the elders believe there is a true threat, they will contact the Alder Conclave, a group of ancient druids deep in the heart of the Olmoth Woods. Elder Hammond, a member of the council, is the only one who supported my desire to journey beyond our town. He agrees that the happenings are dangerous to our way of life.\nOne year ago, we began noticing changes in our forest. The bird songs were beginning to quiet; the night grew colder; our crops grew more slowly and less prolifically. The trees themselves began to look… sad. Overburdened. The council says these things are natural, that it is not the way of things to interfere with nature. But I think these things are distinctly unnatural. And it is our duty to protect Olmothia from the forces that would destroy her. Elder Hammond agrees with me. It is with his help that I was able to gather supplies to leave in the night. I left to find answers, and to save my people. I fear that by the time the council realizes the severity of the situation, it will be too late to do anything about the Darkness beginning to take over the forest.",
+        "citation": "Original character backstory authored by Ser Primus's player (Greymoore Gang Campaign Archive):"
+      },
+      {
+        "title": "Ser's Prophecy",
+        "text": "One born of the treetops\nNaive, hopeful and kind\nShall seek answers to darkness\nBut will remain as if blind\n \nLook not where truth eludes you\nSeek knowledge beyond your time\nThe Seeker, she waits with answers\nYour insight, poised atop a climb\n \nAthendria is changing\nA new balance, achieved with might\nAn old dichotomy, made three,\nShattered Crystals will bear harsh light",
+        "citation": "DM-authored prophecy from the Greymoore Gang Campaign Archive:"
+      },
+      {
+        "title": "From the Journal of Primus Ser (Founding the Sanctuary)",
+        "text": "When I left, it wasn’t because I wanted to.\nI had no cravings for adventure. The world felt exhausting, cold, and painful. Those weeks on the road before I found my friends—especially when those nasty undead victims began trying to eat us—were the worst of my life. Then, when we released Stresylar, and the result of all my efforts and suffering brought nothing but devastation, death, and ruin, I thought I would break. I thought I had ended the world and that there was nothing I could do to fix it.\n\nBut then I had a conversation with an old friend.\nHe told me: “Bad things happen, and we all have only two options. Accept them as they are, or try to do something to change them.”\n\nWhile it may take an entire lifetime, I choose to be the type of Firbolg who does something to change them.\n\nThat said, I don’t like fighting. The changes I want to make are of a quieter nature. I will start a school. Not a school like Vexyll’s, focused on gathering knowledge. Instead, I will create a school where people can come to find peace and wisdom—a place where seekers and adventurers may find respite, comfort, and counsel to guide them.\n\nAt this school, we will build.\nCabins, enough for dozens if not a hundred people to stay on the grounds. Gardens overflowing with lush, wondrous plants, with plenty of down-to-earth gardening tasks for residents to reconnect with the soil. We will provide sanctuary for animals of every sort—especially those that cannot survive in other places because of human actions.\n\nThere will always be enough food, but this will be a place of simple comforts. The intention is not to offer an escape from the world, but rather a space where people may discover the guiding principles of their own lives.",
+        "citation": "Written in-character by Ser Primus's player (Greymoore Gang Campaign Archive):"
+      },
+      {
+        "title": "Campaign Epilogue: The Stillwood Arboretum",
+        "text": "In the weeks and months that followed the Gemstone Dragon Crisis, Ser Primus's mind quieted and became contemplative. He traveled with his friends and performed many ballads of their adventures, contributing to a series of epic poems immortalized by bards for generations to come.\n\nDuring this time, however, he reflected on all the damage that had been wrought by the Darkness, and his own role in releasing Atrexalon. Burdened by guilt, but eventually inspired to take action, he sought to make right the harm brought forth by his adventures.\n\nSer dreamed of establishing a Sanctuary, a place of peace, healing, introspection, song and thought, for all peoples of the world. Leveraging his wealth and legacy as a hero, Ser created the Stillwood Arboretum, a monastery-like retreat/resort within the Lanbour Tundra. As a traveler approaches this location, a feeling of calmness envelops them, and the air is perpetually scented with blooming flowers and the soft rustle of leaves. The sanctuary is a harmonious blend of architectural elegance and natural beauty.\n\nThis serene location drew inspiration from Oakheart, and consists of hundreds of retreat houses grown into the hearts of massive trees, at odds with the tundra landscape in the region. Lush hanging gardens immerse residents into nature, and wildlife from across Athendria lives among the roots and branches of the sanctuary. Still ponds and trickling brooks full of fish and wildlife thrive beneath the branches, and the trained keepers of the Arboretum are practiced in the art of Imagimancy, using their song of creation to manifest any material needs for their residents. Libraries and collections of books on philosophy gathered there, and many writers and poets created some of their greatest works while residing there.\n\nResidents come from across Athendria to heal, garden, write, sleep, contemplate, and seek restoration. The Arboretum became a place where the weary and adventurous alike could find respite, guidance, and comfort on their life journeys. The simple pleasures of nature, simple living, and community healed and enriched all those who stayed. It is not just a place to get away from life and its struggles; the Arboretum is a place where the flickering flame of hope would be rekindled in every seeker's heart, a beacon guiding them through the dark, a testament to the strength of the spirit.\n\nSer spends many decades sequestering his substantial power into his +1 Rhythm-Maker's Drum, building a contingency for the future generations to face down unknowable threats. He entrusts this project with Zephyr, seeking ways to protect and deliver it to heroes in the future, who may need his power one day.",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
       }
     ],
     "archetype": "Player Character",
@@ -1207,13 +1396,26 @@
       "Wand of Frostbite",
       "Ring of Cold Resistance",
       "Pendant of Dwarvenkind",
-      "Gem of Brightness"
+      "Gem of Brightness",
+      "Pendant of Olmothia",
+      "Velkian Crystals (Pink)",
+      "Ingvar's Cigar",
+      "Portable Hole",
+      "Handy Haversack",
+      "Immovable Rod",
+      "Dust of Dryness"
     ],
     "profile": {
       "traits": "I'm used to helping out those who aren't as smart as I am, and I patiently explain anything and everything to others.",
       "ideals": "Beauty: What is beautiful points us beyond itself toward what is true.",
       "flaws": "Most people scream and run when they see a demon. I stop and take notes on its anatomy."
-    }
+    },
+    "relatedLinks": [
+      {
+        "label": "Ser Primus's Full Campaign Journal (Player-Authored Verbatim Archive)",
+        "href": "sers_journal.html"
+      }
+    ]
   },
   {
     "slug": "zephyr",
@@ -1254,7 +1456,17 @@
       "Signature Summons": "Invisibelle (Unseen Servant), Tourbillion (Elemental)",
       "Signature Gear": "Atlas of Endless Horizons (Möbius Spellbook), Long Orange Scarf, Wand of Polymorph",
       "Final Level": "Level 20",
-      "Hit Points": "122 HP"
+      "Hit Points": "122 HP",
+      "Max Roll": "40 (Arcana with Bardic Inspiration & Astromancy Archive)",
+      "Individual Kills": "265 (Cumulative CR: 545.125)",
+      "Record Spell Damage": "600 Thunder/Bludgeoning (Meteor Swarm vs. Demon Horde)",
+      "Times Knocked Out": "4",
+      "Player Deaths": "0",
+      "Armor Class (AC)": "17",
+      "Max Hit Points": "122",
+      "Speed": "30 ft. (Walking)",
+      "Initiative": "+2",
+      "Passive Perception": "12"
     },
     "artwork": [
       {
@@ -1287,6 +1499,16 @@
       {
         "title": "The Collector's Arena & Defense of Nyumbani",
         "text": "Zephyr helped fulfill the party's contract with Demiurge by defeating a Nightwalker (funneling it into a whirlwind darkness-twister) and a Pit Fiend in the Collector's arena, aided in defending Nyumbani with Arcane Eye and Disintegrate, and stood at the Stonefields to banish Atrexalon to Limbo."
+      },
+      {
+        "title": "Original Character Backstory & Session-Zero Notes",
+        "text": "Items of Significance:\n\nA little book containing a short thesis about the chill touch cantrip written in 'high school': \"Transmuting Gaseous Volumes into Respiratory Violence\". Essentially, force-choke.\nEarring wind chime gifted from parents as graduation gift.\nAeronaut goggles!! Like the pilots from world war 2. She very rarely wears them, usually has them slung about the neck and whatnot. Perhaps puts them on for serious situations or as reading glasses.\nA simple folding kite used to perform experiments.\nPeople of Significance:\n\nHer parents: Harry Cain (Father) and Breeze (Mother). They are simple lower-class citizens of Lysanor. Possible air genasi ancestry somewhere in the family line. Harry works at a windmill grinding grain or something.\nTyphon: former classmate and friend, he is of a higher class than Zephyr and still studies in Lysanor. His friendship and advice when Zephyr was unable to acquire sponsorship for upwards mobility are what encouraged her to head out on her own to acquire funding for her research. He was a friendly rival in their studies as well in high school.\nMaster Ook-Chin: An appropriate teaching type character. Friendly, intelligent, driven. He taught stuff, educated Zephyr about all sorts of things.\nWants and Dreams:\n\nTo develop and publish a full compilation of studies on aeromancy.\nTo own an airship (research vessel) and name it the Wandering Welkin.\nTo understand gravity, flight, kinematics, physics, apogees, cloud formation, lightning storms, friction, etc.\nTo become the God of the Sky. Why not?\nHardline Beliefs:\n\nSafety first in all experiments. Lab assistants are not expendable.\nThere should be no limits (law-wise) on MY access to knowledge or the ability to acquire it.\nEmotions are a necessary confounding variable of life. They make experiments more interesting. Do not become detached. Detached scientists are frowned upon.\nVisual Elements:\n\nTan skin, green eyes, freckles, and long and wavy brown hair that sometimes stirs in an unnatural wind (especially when spellcasting)\nA wind chime earring that makes a faint tinkling in the wind.\nShe wears pants with tall boots. No dresses or skirts to blow around in the wind. She also wears a regular white blouse, all very practical.\nShe owns a sunset-colored scarf that billows and flaps in the wind in a very dashing manner.\nHer arcane focus is a homemade wand with a built-in barometer/thermometer.\nShe has a belt with lots of pockets and packs and loops and stuff.\nPersonality and Background:\n\nShe likes to use big vocabulary whenever possible.\nThere is nothing she likes more than a good mystery.\nHer life’s work is to write a series of tomes related to the field of Aeromancy.\nShe tends to ignore sleep for days when conducting research or experiments. This often is hazardous to her (or her friends’) health.\nShe grew up in Lysanor, and her experiences shaped her into a curious young wizard. Her opportunities for further study and upwards mobility within the strictly structured society of Lysanor inspired her to leave and seek further education elsewhere, and to do her own research.\nShe has a chip on her shoulder about the way Lysanor operates; her hardworking parents will never earn a higher status, since they cannot contribute to academic pursuits, and coming from a poorer background she had no way to break through the barriers into the institutes of higher learning. Master Ook-Chin and Typhon tried to help her, but their attempts were shut down by people with more power than them, and Zephyr told them to stop trying, lest they endanger their own opportunities.",
+        "citation": "Original character backstory authored by Zephyr's player (Greymoore Gang Campaign Archive):"
+      },
+      {
+        "title": "Campaign Epilogue: Stjarnaheim & the Astral Arcanium",
+        "text": "As the weeks became months, Zephyr Cy recovered her strength from the trials of Atrexalon and turned her attention to her longer term goals. As her clones matured within the Demiplane, Zephyr felt confident enough to embark on her most ambitious project yet: colonizing the derelict asteroid chunk of Stjarnaheim in orbit around Athendria.\n\nIt took her many years, but by collaborating with Archmage Vexyll and gathering many rare materials from across Athendria, Zephyr eventually succeeded in stabilizing the asteroid. Upon its barren surface, she built a mage's lair for her experiments into Astromancy. This orbiting laboratory base is visible from the surface of Athendria on a dark night, as a glinting satellite moving across the horizon. Within the climate controlled and gravity-compensated structure, Zephyr built fabulous creations, inspired by adventures. It took her decades, but she eventually completed her Astral Arcanium (a hub with Gate capabilities using the Tetrahedral Gate) for the Perilous Peryton to launch on adventures from using its one-of-a-kind Astral Drive. At the core of the facility, the Quintessahedron of Entropy resides, generating power for all of Zephyr's experiments. Roaming the halls of the structure, dozens of conjured creatures do her bidding (bound devils, aberrations, and elementals).\n\nShe now works on building the ultimate defender for Athendria, drawing from her experiences in Avernus with the Mighty Servant and the Spawn Grinder, the machinations of Thariune with the Shield Project, and her own creative genius. Having met the Primogenitor, and aware that safety is never assured in Athendria, she works towards defending the future from threats she hopes will never materialize. She frequently travels to Lysanor and Slateway, conferring with the members of the Occularis Exaltaris, and exploring the mystery of the Quintessahedrons. Through years of study and archaeology, she uncovered their true nature as creations of the Ascendants to house and focus the power of the Titans.\n\nZephyr eventually built somewhat of passing relationship with Lord Velcatrex of Delemont, as their mutual interests in immortality and magical capabilities proved to be mutually beneficial. His vast trade empire proved invaluable to her designs for the asteroid, and his interest in the Perilous Peryton's Astral Engine was of the utmost interest to him.\n\nZephyr accepted the role of Archmage of Lysanor, appointed by Stroboghast and Vexyll, but it was primarily a symbolic title; she delegated operation of the city to the heads of the colleges, and rarely participated in the city's management. The symbol of the Chimera was shifted to replace the head of the lion with that of a Peryton. She collaborated with the college heads to establish a department for wizard dueling, enabling the growth of a complex sport of wizards and sorcerers demonstrating their best skills.",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
       }
     ],
     "archetype": "Player Character",
@@ -1315,7 +1537,18 @@
       },
       "Thariune's Robes",
       "Ring of Warmth",
-      "Breathing Bubble"
+      "Breathing Bubble",
+      "T.A.N.C.",
+      "Ignition Key for the Perilous Peryton",
+      "Handy Haversack",
+      "Drake Hide Crest (Blue, Black, Green, Red, and White)",
+      "Scroll of Globe of Invulnerability"
+    ],
+    "relatedLinks": [
+      {
+        "label": "Zephyr Cy's Full Campaign Journal (Player-Authored Verbatim Archive)",
+        "href": "zephyrs_journal.html"
+      }
     ]
   },
   {
@@ -1654,6 +1887,11 @@
       {
         "title": "The Collector's Iron Jar & The Greymoore Gang",
         "text": "Decades later, Demiurge struck a deal with Kazbiel Daetoris and the Greymoore Gang to retrieve a prized Iron Jar from the extraplanar hermit known as The Collector—requiring the party to survive an arena gauntlet against gelatinous cubes, a frost giant, a Nightwalker, and a Pit Fiend. In return, Demiurge honored his agreement by supplying Zephyr Cy with the teleportation circle sigil to Shelthalas."
+      },
+      {
+        "title": "Campaign Epilogue: Thaumdural, Zagum & the Quintessahedrons",
+        "text": "Demiurge and Rain continued to operate out of the ruins of Thaumdural, furthering the interests of their master, Zagum. With the Blue Duke's power vacuum in Avernus, along with loss of Zariel, the forces of devilkind and demonkind restabilized in a status quo. As the lords of the Hells scrambled to gain a new foothold, Duke Janos and his forces gained control of the Mighty Servant, propelling them into a position of power within Avernus, and enriching Mammon ever more with the spoils of War and Zariel's abandoned assets. Demiurge sent Rain out into Athendria and some of the other realms, to research rumors of objects known as Quintessahedrons, to see if they might enrich his position with Zagum and fulfill his aspirations of power…",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
       }
     ],
     "background": "Noble",
@@ -1670,7 +1908,11 @@
       "Wand of the War Mage +3",
       "Ring of Mind Shielding",
       "Lifewell Tattoo",
-      "Outer Essence Shard (Evil)"
+      "Outer Essence Shard (Evil)",
+      "Tome of Leadership and Influence",
+      "Boots of Elvenkind",
+      "Helm of Comprehending Languages",
+      "Bag of Holding"
     ]
   },
   {
@@ -1826,7 +2068,13 @@
     "backstory": [
       "An old academy classmate of Zephyr Cy from Lysanor, Typhon crossed paths with the Greymoore Gang in Arkalon while visiting family and later led a joint research expedition with Galaxea Elsinor to investigate the Ceaseless Squall over the Twilight Archipelago."
     ],
-    "notableEvents": []
+    "notableEvents": [
+      {
+        "title": "Campaign Epilogue: Archmage of Lysanor",
+        "text": "After many years working with Zephyr, Vexyll, and Stroboghast to rebuild Lysanor, Typhon eventually accepted the role of Archmage of Lysanor, freeing Zephyr from that obligation and leading the city with his passion and curiosity. He guided the city into an era of scholar pursuit and peace.",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
+      }
+    ]
   },
   {
     "slug": "vexyll",
@@ -1869,7 +2117,18 @@
     "backstory": [
       "Ruler and namesake of Vexyll's Pit—home to the Halls of Antiquity employing archaeologist Kelly Seekerton—Archmage Vexyll later directed Wyman after the Notton time loop to a humble shed where he could study the secrets of the universe under Kevin."
     ],
-    "notableEvents": []
+    "notableEvents": [
+      {
+        "title": "Letter from Kelly Seekerton to the Greymoore Gang",
+        "text": "To the Graymoore Gang,\n \n\nWord has reached me at my place of study of your daring exploits! I want to congratulate you on your significant contributions to the Midlands at large, and your acquisition of such respect and admiration by the people there. Who would have thought the scrappy band of sellswords would end up achieving such heights?\n\n \n\nIt has been several months since we last met, and I wanted to extend an invitation to you all to come visit. My research continues unabated, and our brief time together was instrumental in my investigation. You demonstrated plenty of latent skill for such work then, and have proved beyond a shadow of a doubt to myself and many others your capacity for doing sensitive and difficult work.\n\n \n\nAt your convenience, please seek me at my place of residence at the city of Slateway. I promise to serve you a feast befitting heroes. I believe I also have a proposition you may find intriguing, based on our previous conversations; I am certain you are all well-equipped for the tasks I have in mind.\n\n \n\nRespectfully,\n\nYour previous employer, fellow researcher and admirer,\n\nKelley Seekerton\n\n \n\nP.S: If you come, ask for Kelly at the Halls of Antiquity. One of the automatons will direct you as necessary. Also, if you do decide to visit, please do so without drawing too much attention; many eyes watch your movements these days. Being famous does have its downsides.",
+        "citation": "In-world letter written by the DM (as Archmage Vexyll in her guise as Kelly Seekerton):"
+      },
+      {
+        "title": "Campaign Epilogue: The Arabangan Cave & the Quintessahedrons",
+        "text": "Having survived the ordeals of Atrexalon, Vexyll took several years of sabbatical and traveled in the guise of Kelly Seekerton, once more researching archeological sites for her own curiosity. After rejoining with Zephyr and the Occularis Exaltaris, she delved deeper in the mysteries of the Quintessahedrons. On one journey deep into the Tropics of Arabangan, she stumbled across an ancient cave containing script on the Ascendants final days, leading to the secret knowledge of how the Quintessahedrons were used to ascend to Godhood. Knowing the danger of such knowledge, she obliterated the cave, keeping the knowledge to herself, in the hopes that none may ever leverage the QHedrons again for such aspirations, knowing how it might draw the Ire of the Primogenitor.\n\nAfterwards, she continues to serve as the Archmage of Antiquity and collaborates closely with Zephyr, Typhon, and Stroboghast. She ultimately decided to leave the Tarrasque in the Astral Sea, as it represents too great of a danger to Athendria for any one person to wield. She also uncovered the remains of the Shield Project from the ocean off Lysanor, and transported its remains to the Astral Arcanium for study.",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
+      }
+    ]
   },
   {
     "slug": "atlacoya",
@@ -2643,7 +2902,13 @@
       "Once inseparable from his blue dragon brother Byvorus, Old Silverhands fled in despair when Byvorus murdered one of two reclusive Storm Giant sisters on the Twilight Archipelago, leaving Byvorus imprisoned in the Ceaseless Squall.",
       "Revered by the silverfaced dwarves of Ikesh as a wandering legend, Old Silverhands later attempted to confront the crystalline Darkness of the Olmothian Deepwoods and was frozen in crystal at the Great Alder until Ser Primus and Zephyr Cy shattered the corruption."
     ],
-    "notableEvents": []
+    "notableEvents": [
+      {
+        "title": "Campaign Epilogue: Raising Two Young Dragons in the Darkspires",
+        "text": "While victorious, Silverhands mourns the loss of his brother and the silver dragons summoned for the battle. He asked Ser to make two more, a young blue and silver dragon, for him to raise. He retreated to the farthest reaches of the Darkspires, where he intends to raise the brothers, in the way he and Byvorus never were.",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
+      }
+    ]
   },
   {
     "slug": "archibald",
@@ -2782,7 +3047,13 @@
     "backstory": [
       "Approaching the Greymoore Gang alongside her partner Otis on behalf of the Order of the Grasping Fist, Soliana tasked them with watching for a wanted fugitive—though the party cheekily turned the bounty in to the Choice Cuts Corporation instead and slipped past Soliana's inspections."
     ],
-    "notableEvents": []
+    "notableEvents": [
+      {
+        "title": "Campaign Epilogue: The Order of the Grasping Fist & Dragonsbane",
+        "text": "Returning to Avaricity, Soliana reasserted control over the Order of the Grasping Fist, with her fully empowered Dragonsbane after slaying so many of the Gemstone Dragons. The Mighty Blade resides in her vault, and she continues to oversee trade and seek out dragons to slay when the opportunities arise. She carries on her father's legacy, and is known far and wide as a shrewd businesswoman and hero.",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
+      }
+    ]
   },
   {
     "slug": "the-collector",
@@ -2968,14 +3239,22 @@
         "href": "greymoore_gang_summary.html"
       }
     ],
-    "stats": {},
+    "stats": {
+      "Individual Kills": "23 (Cumulative CR: 31.5)"
+    },
     "artwork": [],
     "summary": "Sir Mittens is a rare, aggressive feline Moorbounder adopted from Stablemaster Thrulda in Graymoore by Dhamiria Goldfeather and Ser Primus, later awakened into a fiercely loyal companion of the Greymoore Gang.",
     "backstory": [
       "Originally a juvenile moorbounder kept for sale at Stablemaster Thrulda's stables in Graymoore, Mittens immediately caught the eye of Dhamiria Goldfeather and Ser Primus. After bribing the fierce beast with meat until he warmed up to them, the pair purchased him and Dhamiria patiently trained him to hunt and respond to commands.",
       "Later awakened with true sapience, Sir Mittens accompanied Kazbiel Daetoris and Dhamiria to Kellanora, where he carried Dhamiria and her father Amani through back alleys and leaped cleanly over the city walls into the pine forests during their daring escape from House Daetoris."
     ],
-    "notableEvents": []
+    "notableEvents": [
+      {
+        "title": "Campaign Epilogue: Boots, the Snowbounders & Philosophy",
+        "text": "After traveling and adventuring more with Dhamiria and Ova, Mittens began to feel conflicted. While he still enjoyed the adventure and new experiences, he grew more and more detached from his role of slicing and mauling enemies. After a few years, he headed to Stillwood Arboretum to reflect and dwell on his future.\n\nAfter months of introspection, poetry, and reading, Mittens decided he wanted a family of his own, and to begin writing on his own. With Ser and Dhamiria's help, he eventually connected with a group of the white moorbounders in the Darkspires, and found a mate within their ranks. Ser awakened her, with Mittens' confirmed consent from her, and she took the name of Boots. They lived in the Arboretum for many years, and had many kittens with dappled white and purple fur. Their offspring, while not capable of speech like their parents, went on to be known as Snowbounders, and were highly sought after companion animals known for their loyalty, intelligence, and speed.\n\nMittens eventually became an eminent philosopher, and spent the rest of his years speaking at events across Ikesh about his adventures and insights into the nature of consciousness. His unique perspectives are often cited in debates to this day.",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
+      }
+    ]
   },
   {
     "slug": "dame-ova",
@@ -3014,7 +3293,13 @@
     "backstory": [
       "Entering the championship ring late as a masked contender, Dame Ova pushed Dhamiria Goldfeather to the brink in a fierce bout before graciously sharing dinner with the party and explaining her search for her missing companion Sir Maynard the Mighty."
     ],
-    "notableEvents": []
+    "notableEvents": [
+      {
+        "title": "Campaign Epilogue: Marriage to Dhamiria & Life in Bhulgraz",
+        "text": "In the aftermath of their adventures, Dhamiria decided to spend time with Dame Ova. After their engagement, the two of them set out on an adventure to help those on the east coast of Ikesh, bringing further fame and fortune to the both of them, and to Bhulgraz. Mittens joined them, joyful to be able to help with problems less massive. After several months of monster slaying, village saving, do-gooding and romance on the road, the pair returned to Bhulgraz to formally celebrate their wedding and have Dhamiria formally inducted into the Order of the Gilded Rose as an honorary petal. The event lasted several days, as a Bhulgrazian noble wedding is cause for celebration, and the Bhulgrazians know how to party. No expense was spared, and it was recorded as one of the more significant events in recent history for the city; a large amount of the city's silver cutlery went missing, in a strange event the locals attributed to some of the travelers who came to the city for the festivities. The couple chose the new surname of Goldfeather, to share and represent their new lives, bound together. Surprised by a strange lizardfolk man with purple scales residing in a smoking purple tent after an evening of fine dining in an alley in Bhulgraz, they both received massive coiling dragon tattoos crawling from ankle to waist to commemorate their life together.\n\nIn the ensuing months, Dhamiria returned to Nyumbani with Ova to discuss the future of her people. After much debate with Aunt Baraka, her parents, her uncle and the others in her tribe, it was agreed that the Kubiri would follow an open-borders policy going forward. With the Coronet of Nehtrix now safely in the hands of the Raven Queen, the ancestral role of their people is fulfilled, and the need for secrecy ends. Going forward, the Kubiri people began to leave their home and disperse into the surrounding countries, retaining their identity but no longer clinging to a secretive and solitary life. They became well known throughout Athendria as talented blacksmiths, fierce warriors, and deeply spiritual people. Many kubiri train with the deacons of the Raven Queen, aspiring to one day match the prowess and service of her one and only Chosen, Dhamiria. Several Kubiri were present for the Darkspire Accords, adding their own mark to Kazbiel's Magnum Opus and building a future of unity in Ikesh.\n\nYears later, Ova and Dhamiria adopted one of the youngest orphans of Thariune's experiment, a half air-genasi boy with platinum blonde hair and blue eyes, named Leo Maynard Goldfeather. He grew up in Bhulgraz, and was openly explained the nature of his origins. His sorcerous talent was substantial, and he often traveled to Lysanor to train with the masters, honing his mage battling skills and practice the fine arts.\n\nDhamiria traveled often with Ova as their adventuring days went behind them, spending weeks and months abroad. They stayed at Ser's Arboretum, and visiting many of the cities of the world, to make up for Dhamiria's upbringing in isolation. They had decades of happy life together, as representatives of Bhulgraz and heroes of the Midlands.\n\nAfter Ova's passing and Leo's maturity, Dhamiria retired to the mountains around Nyumbani. As she became less and less outgoing, she grew closer to the spirits of her ancestors, who are rumored to still walk the mountain passes. A legend to her people and those who revere the Raven Queen, she came to be known as the Arbiter of the Veil, the Chosen of the Shepherdess. When called upon, she would emerge from the mountains, surrounded by a legion of her ancestors, to wield Dark Feather again and exact purification on practitioners of undeath, mass murderers, and others who would disrupt the nature cycle.",
+        "citation": "Campaign Epilogue (DM-authored, Greymoore Gang Campaign Archive):"
+      }
+    ]
   },
   {
     "slug": "locke",
@@ -3054,27 +3339,144 @@
     "notableEvents": []
   },
   {
-    "slug": "serena",
-    "name": "Serena",
-    "shortName": "Serena",
+    "slug": "fulmen-scalehide",
+    "name": "Fulmen Scalehide",
+    "shortName": "Fulmen",
     "aliases": [
-      "Serena"
+      "Fulmen Scalehide",
+      "Fulmen"
     ],
-    "epithet": "Notable NPC of Athendria",
-    "titles": [],
+    "epithet": "Brass Dragonborn Cleric of the Morninglord",
+    "titles": [
+      "Cleric of the Chantry of the Rising Sun"
+    ],
     "archetype": "NPC",
     "creatureType": "Humanoid",
-    "race": "Humanoid",
-    "classBuild": "",
-    "deity": "",
-    "affiliation": "Athendria",
+    "race": "Metallic Dragonborn (Brass)",
+    "classBuild": "Cleric 10 (AC 20 • 93 HP • 30 ft.)",
+    "background": "Haunted One",
+    "alignment": "Neutral Good",
+    "deity": "The Morninglord (Loreus, The Rising Sun)",
+    "affiliation": "Chantry of the Rising Sun",
     "home": [],
     "campaigns": [],
+    "abilities": {
+      "STR": 12,
+      "DEX": 14,
+      "CON": 18,
+      "INT": 8,
+      "WIS": 20,
+      "CHA": 10
+    },
     "stats": {},
+    "notableItems": [
+      "The Vessel of Radiance",
+      "Pearl of Power",
+      "Manual of Bodily Health",
+      "Circlet of Feathers",
+      "Oil of Sharpness",
+      "Silver Mace & Kite Shield",
+      "Skull of Father Klarosh (keepsake)",
+      "Gold Emblem of the Rising Sun",
+      "Mitsy's Collar",
+      "Scroll of Raise Dead"
+    ],
+    "profile": {
+      "traits": "Generally mild-mannered; hates undead to the point of compulsive rage; gets touchy when talking about the distant past; enjoys fine wine, painting, and a regular exercise regimen.",
+      "appearance": "A middle-aged brass dragonborn carrying dried hyacinths bundled on his staff, beeswax candles from the Chantry, and the cleaned skull of his fallen mentor, Father Klarosh."
+    },
     "artwork": [],
-    "summary": "Serena is a notable character from the world of Athendria.",
+    "summary": "A middle-aged brass dragonborn Cleric (Level 10) raised in the Chantry of the Rising Sun by Father Klarosh, driven by a deep reverence for the sanctity of life and a compulsive hatred of undeath.",
     "backstory": [
-      "Serena is a figure of note within the lore of Athendria."
+      "A middle-aged brass dragonborn, Fulmen was exposed to death at an early age when his parents passed away from scalerot. Newly orphaned, Fulmen was adopted by his mentor and clerical leader of the local branch of the Church of the Morninglord, the human Father Klarosh. He lived and breathed the teachings of his order, embracing the sanctity of life and creativity while shunning undeath.",
+      "One day Father Klarosh left with a couple of other acolytes to pursue a mission and never returned; Fulmen learned they had fallen to a necromancer. Weeks later, his body and the bodies of the others were returned to the Chantry of the Rising Sun after being defeated by adventurers, having been animated by the necromancer before he was stopped. Deeply disgusted by the fate that had befallen his mentor, Fulmen keeps the cleaned skull of Father Klarosh with him as a solemn reminder of the horrors of undeath, devoting himself to the circle of life and banishing all undead."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "odurk-sparkvein",
+    "name": "Odurk Sparkvein",
+    "shortName": "Odurk",
+    "aliases": [
+      "Odurk Sparkvein",
+      "Odurk"
+    ],
+    "epithet": "Hobgoblin Blood Hunter • Veteran Soldier",
+    "titles": [
+      "Blood Hunter"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Hobgoblin",
+    "classBuild": "Blood Hunter 6 (AC 17 • 40 HP • 30 ft.)",
+    "background": "Soldier",
+    "alignment": "",
+    "deity": "",
+    "affiliation": "One-Off Adventurer",
+    "home": [],
+    "campaigns": [],
+    "abilities": {
+      "STR": 15,
+      "DEX": 13,
+      "CON": 10,
+      "INT": 17,
+      "WIS": 10,
+      "CHA": 12
+    },
+    "stats": {},
+    "notableItems": [
+      "Phantasmasher",
+      "Horn of Silent Alarm",
+      "Orb of Direction",
+      "Alchemist's Supplies",
+      "4 Beets and Sunflower Seeds"
+    ],
+    "artwork": [],
+    "summary": "A sharp-minded Level 6 Hobgoblin Blood Hunter and former soldier who wields the Phantasmasher alongside alchemical tools, a Horn of Silent Alarm, and an Orb of Direction.",
+    "backstory": [
+      "A disciplined hobgoblin veteran with a Soldier's training and keen intellect, Odurk Sparkvein walked the path of the Blood Hunter—wielding the Phantasmasher and carrying alchemist's supplies, a Horn of Silent Alarm, an Orb of Direction, and his trusty stash of four beets and sunflower seeds."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "arvid-mudborn",
+    "name": "Arvid Mudborn",
+    "shortName": "Arvid",
+    "aliases": [
+      "Arvid Mudborn",
+      "Arvid"
+    ],
+    "epithet": "Feral Tiefling Warlock",
+    "titles": [
+      "Warlock"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Feral Tiefling",
+    "classBuild": "Warlock 3 (AC 13 • 24 HP • 30 ft.)",
+    "background": "",
+    "alignment": "",
+    "deity": "",
+    "affiliation": "One-Off Adventurer",
+    "home": [],
+    "campaigns": [],
+    "abilities": {
+      "STR": 8,
+      "DEX": 14,
+      "CON": 14,
+      "INT": 12,
+      "WIS": 10,
+      "CHA": 17
+    },
+    "stats": {},
+    "notableItems": [
+      "Dark Shard Amulet",
+      "Candle of the Deep"
+    ],
+    "artwork": [],
+    "summary": "A charismatic Level 3 Feral Tiefling Warlock carrying a Dark Shard Amulet and a Candle of the Deep.",
+    "backstory": [
+      "Arvid Mudborn is a Feral Tiefling Warlock whose eldritch pact is channeled through a Dark Shard Amulet, traveling light with a Candle of the Deep, daggers, handaxe, and shortbow."
     ],
     "notableEvents": []
   }

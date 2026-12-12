@@ -100,6 +100,8 @@ PAGE_TITLES = {
     "greymoore_gang_summary.html": "Greymoore Gang Summary",
     "ven_menagium_summary.html": "The Adventure of Ven Menagium",
     "notton_adventure_summary.html": "The Notton Adventure Summary",
+    "sers_journal.html": "Ser Primus's Campaign Journal",
+    "zephyrs_journal.html": "Zephyr Cy's Campaign Journal",
 }
 
 
@@ -629,10 +631,21 @@ def build_character_subpage(
     """ if profile_parts else ""
 
     backstory_html = "".join(f"<p>{html.escape(p)}</p>" for p in backstory_paras)
-    events_html = "".join(
-        f'<h3>{html.escape(ev["title"])}</h3><p>{html.escape(ev["text"])}</p>'
-        for ev in notable_events
-    )
+    def _render_event(ev):
+        title_h = f'<h3>{html.escape(ev["title"])}</h3>'
+        cit = (ev.get("citation") or "").strip()
+        cit_h = f'<p class="archive-citation"><em>{html.escape(cit)}</em></p>' if cit else ""
+        raw_txt = (ev.get("text") or "").strip()
+        paras = [p.strip() for p in re.split(r"\n\s*\n", raw_txt) if p.strip()]
+        body_h = "".join(
+            "<p>" + "<br>".join(html.escape(line) for line in p.splitlines()) + "</p>"
+            for p in paras
+        )
+        if cit:
+            return f'{title_h}{cit_h}<blockquote class="archive-quote">{body_h}</blockquote>'
+        return f'{title_h}{body_h}'
+
+    events_html = "".join(_render_event(ev) for ev in notable_events)
     events_section = f"""
       <section id="notable-events" class="content-card">
         <h2>Notable Events &amp; Deeds</h2>
@@ -649,6 +662,11 @@ def build_character_subpage(
         if h.get("href"):
             appearances_items.append(
                 f'<li>Location: <a href="../{html.escape(h["href"], quote=True)}">{html.escape(h["label"])}</a></li>'
+            )
+    for rl in char.get("relatedLinks") or []:
+        if rl.get("href"):
+            appearances_items.append(
+                f'<li>Archive: <a href="../{html.escape(rl["href"], quote=True)}">{html.escape(rl["label"])}</a></li>'
             )
     appearances_section = f"""
       <section id="appearances" class="content-card">
@@ -967,6 +985,58 @@ def build_villains_section() -> list:
       <div id="characterGrid" class="char-grid" data-noun="villain">
         {''.join(cards_html)}
       </div>
+
+      <section id="campaign-antagonists" class="content-card" style="margin-top:28px;">
+        <h2>Major Antagonists &amp; Threats by Campaign</h2>
+        <p class="chapter-subtitle">Chronological progression of the major villains, factions, artifacts, and world-shaking threats faced by each adventuring party.</p>
+        <div class="quick-grid">
+          <div class="quick-card">
+            <h3><a href="capable_crew_summary.html">The Capable Crew</a></h3>
+            <ul>
+              <li><a href="villains/hemdorak.html">Hemdorak the Merciless</a></li>
+              <li>The Velkian Dissidents (<a href="villains/zeano.html">Zeano</a>, <a href="villains/luther-noxis.html">Luther Noxis</a>, &amp; <a href="villains/sable-le-rogue.html">Sable le Rogue</a>)</li>
+              <li><a href="villains/syvleth.html">Syvleth the Rotten</a></li>
+              <li><a href="villains/the-kraken.html">The Kraken</a></li>
+              <li><a href="villains/commander-bael.html">Commander Bael</a></li>
+              <li><a href="gods/shar.html">Shar</a></li>
+            </ul>
+          </div>
+          <div class="quick-card">
+            <h3><a href="heroes_of_harmstead_summary.html">The Heroes of Harmstead / Gateholders</a></h3>
+            <ul>
+              <li><a href="villains/bezilak.html">The Glabrezu / Rogue Wizard in Brooksburg</a></li>
+              <li><a href="villains/old-thrush.html">Old Thrush</a> (Venomous Vultures Bandit Guild)</li>
+              <li><a href="characters/brillin-corkas.html">Brillin Corkas</a> in Gnomeopolis</li>
+              <li><a href="villains/borglyn.html">Borglyn the Boytrose</a></li>
+              <li><a href="villains/gellureth.html">Gellureth, the Ivory Demise</a></li>
+              <li><a href="villains/commander-gunderson.html">Commander Edrik Gunderson</a></li>
+              <li><a href="villains/avigario.html">Avigario the Archlich</a></li>
+              <li>The Pursuers</li>
+              <li>The Nightshade Guild</li>
+              <li><a href="gods/hexamanus-the-god-of-strife.html">Hexamanus</a> and his <a href="items/fists-of-hextor.html">Fists</a></li>
+              <li><a href="villains/umbralax.html">Umbralax the Banished</a></li>
+              <li><a href="villains/aboleth-queen.html">The Aboleth Queen</a></li>
+            </ul>
+          </div>
+          <div class="quick-card">
+            <h3><a href="greymoore_gang_summary.html">The Greymoore Gang</a></h3>
+            <ul>
+              <li>The Hollows</li>
+              <li><a href="villains/the-ox.html">The Ox</a></li>
+              <li><a href="greymoore_gang_summary.html#chapter-4-roxton">The Gangs of Roxton</a></li>
+              <li><a href="greymoore_gang_summary.html#chapter-9-deeper-darkness">The Darkness</a></li>
+              <li><a href="villains/vivian.html">Vivian</a></li>
+              <li><a href="villains/archmage-thariune.html">Archmage Thariune</a></li>
+              <li><a href="villains/byvorus.html">Byvorus the Gale-Eater</a></li>
+              <li><a href="villains/high-weaver.html">The High Weaver</a></li>
+              <li><a href="items/coronet-of-lolth.html">The Coronet of Nehtrix</a></li>
+              <li><a href="villains/olonida-daetoris.html">Duchess Olonida Daetoris</a></li>
+              <li><a href="villains/blue-duke.html">The Blue Duke</a></li>
+              <li><a href="villains/atrexalon.html">Atrexalon the Awakened</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
     """
     (OUT_DIR / "villains.html").write_text(
         render_page("villains.html", "Villains", hub_body, [], no_sidebar=True),
@@ -1989,9 +2059,102 @@ def build_ven_menagium_page():
     (OUT_DIR / "ven_menagium_summary.html").write_text(out, encoding="utf-8")
 
 
+def build_greymoore_journal_pages():
+    """Generate full-text verbatim player journal archive pages for Ser Primus and Zephyr Cy."""
+    archive_dir = OUT_DIR / "sources" / "greymoore_archive"
+    if not archive_dir.exists():
+        return
+
+    date_pat = re.compile(
+        r"^(?:\d{1,2}(?:st|nd|rd|th)\s+(?:of\s+)?[A-Za-z]+|\d{1,2}(?:st|nd|rd|th),\s*Part\s*\d+|"
+        r"Year:\s*\d+|Day\s+\d+|Session\s+\d+|Graymoore|Greymoore|Leafside|Drakkengrad|Lysanor|"
+        r"Slateway|Bhulgraz|Aeracrest|Stjarnaheim|Avernus|Olmothia|Nyumbani|Kellanora|Shelthalas)",
+        re.I,
+    )
+
+    specs = [
+        (
+            "sers_journal.html",
+            "Ser's Journals.txt",
+            "Ser Primus's Campaign Journal",
+            "Player-Authored Verbatim Archive &bull; The Greymoore Gang",
+            "First-person campaign journal written from Ser Primus's perspective across the Greymoore Gang campaign. Preserved verbatim from the Greymoore Gang Campaign Archive.",
+            "characters/ser.html",
+            "Ser Primus",
+        ),
+        (
+            "zephyrs_journal.html",
+            "Zephyr's Journals.txt",
+            "Zephyr Cy's Campaign Journal",
+            "Player-Authored Verbatim Archive &bull; The Greymoore Gang",
+            "First-person campaign journal written from Zephyr Cy's perspective across the Greymoore Gang campaign. Preserved verbatim from the Greymoore Gang Campaign Archive.",
+            "characters/zephyr.html",
+            "Zephyr Cy",
+        ),
+    ]
+
+    for out_name, src_name, title, kicker, subtitle, char_href, char_name in specs:
+        src_path = archive_dir / src_name
+        if not src_path.exists():
+            continue
+        raw = src_path.read_text(encoding="utf-8").strip()
+        paras = [p.strip() for p in re.split(r"\n\s*\n", raw) if p.strip()]
+
+        used_ids = set()
+        toc = []
+        blocks = []
+        current_group = []
+        current_title = "Opening Entries"
+        current_id = unique_id("opening-entries", used_ids)
+
+        def flush_group():
+            nonlocal current_group
+            if current_group:
+                toc.append((current_id, current_title, False))
+                blocks.append(
+                    f'<section id="{current_id}" class="content-card">'
+                    f'<h2>{html.escape(current_title)}</h2>'
+                    + "".join(current_group)
+                    + "</section>"
+                )
+                current_group = []
+
+        for p in paras:
+            if len(p) <= 75 and date_pat.match(p) and not p.endswith("."):
+                flush_group()
+                current_title = p
+                current_id = unique_id(slugify(p), used_ids)
+            else:
+                lines_html = "<br>".join(html.escape(ln) for ln in p.splitlines())
+                current_group.append(f"<p>{lines_html}</p>")
+        flush_group()
+
+        # Keep TOC compact if there are many entries (cap at ~60 top entries or keep all h2s)
+        hero = f"""
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="campaigns.html">Campaigns</a>
+        <span aria-hidden="true">/</span>
+        <a href="greymoore_gang_summary.html">The Greymoore Gang</a>
+        <span aria-hidden="true">/</span>
+        <span>{html.escape(title)}</span>
+      </nav>
+      <section class="page-hero">
+        <div class="page-kicker">{kicker}</div>
+        <h1>{html.escape(title)}</h1>
+        <p class="page-subtitle">{html.escape(subtitle)}</p>
+        <p><a href="{char_href}">&larr; Back to {html.escape(char_name)}'s Character Page</a> &middot; <a href="greymoore_gang_summary.html">The Greymoore Gang Chronicle</a></p>
+      </section>
+    """
+        out_html = render_page(out_name, title, hero + "\n".join(blocks), toc)
+        (OUT_DIR / out_name).write_text(out_html, encoding="utf-8")
+
+
 def main():
     build_section_hubs()
     build_ven_menagium_page()
+    build_greymoore_journal_pages()
     characters = build_character_pages()
     villains = build_villains_section()
     gods = build_gods_section()

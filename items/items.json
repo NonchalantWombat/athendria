@@ -7,7 +7,7 @@
     ],
     "itemType": "Weapon (Legendary Greatsword)",
     "rarity": "Legendary",
-    "attunement": "Required (Must hold the Blessing of Kord)",
+    "attunement": "Required (Must hold the Blessing of Kordon)",
     "wielders": [
       {
         "label": "King Knotrick the Brave",
@@ -134,10 +134,10 @@
   },
   {
     "slug": "fists-of-hextor",
-    "name": "The Six Fists of Hexamanus (Hextor)",
+    "name": "The Six Fists of Hexamanus (Hexamanus)",
     "aliases": [
-      "Fists of Hextor",
-      "Fist of Hextor",
+      "Fists of Hexamanus",
+      "Fist of Hexamanus",
       "Fists of Hexamanus",
       "Fist of Hexamanus"
     ],
@@ -161,9 +161,9 @@
       }
     ],
     "artwork": [],
-    "summary": "Six dark, corrupting relics of Hextor hunted down and sealed away in Nangshi Monastery in the Astral Sea by Chad Broheart and the Gateholders.",
+    "summary": "Six dark, corrupting relics of Hexamanus hunted down and sealed away in Nangshi Monastery in the Astral Sea by Chad Broheart and the Gateholders.",
     "description": [
-      "Imbued with tyrannical necrotic power and a malign will of their own, the Six Fists of Hextor were capable of whispering dark compulsions to nearby mortals and even resurrecting slain wielders in monstrous undead form.",
+      "Imbued with tyrannical necrotic power and a malign will of their own, the Six Fists of Hexamanus were capable of whispering dark compulsions to nearby mortals and even resurrecting slain wielders in monstrous undead form.",
       "The 5th Fist was recovered by Chad Broheart in New Uryopolis from tiefling historian Zerissa after nearly corrupting Little Bro. The 6th and deadliest Fist was held by the Ancient Black Dragon Umbralax in the Abyss—resurrecting him mid-battle with extra arms and necrotic fury before the Gateholders and Duke Janos extracted it and sealed it permanently inside Nangshi Monastery."
     ],
     "imageFolder": "fistofhexamanus"
@@ -908,5 +908,36 @@
         "Awakened Eye: A singular golden eye in the hilt occasionally opens to watch the wielder and combat."
       ]
     }
+  },
+  {
+    "slug": "coronet-of-lolth",
+    "name": "The Barbed Coronet of Nehtrix",
+    "aliases": [
+      "Coronet of Nehtrix",
+      "Coronet of Nehtrix",
+      "Coronet of Nehtrix",
+      "Barbed Coronet of Nehtrix"
+    ],
+    "rarity": "Artifact",
+    "type": "Wondrous Item (Crown / Relic)",
+    "attunement": "Unknown",
+    "wielders": [
+      {
+        "label": "Guarded by the Kubiri / Delivered to the Raven Queen",
+        "href": ""
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "artwork": [],
+    "summary": "An ancient evil artifact of the Spider Queen entrusted for generations to the secretive Kubiri people of Nyumbani until Dhamiria Goldfeather and the Greymoore Gang recovered it and delivered it safely into the hands of the Raven Queen.",
+    "description": [
+      "The Barbed Coronet of Nehtrix is an ancient, malevolent relic tied to the Spider Queen that the Kubiri tribe of Nyumbani swore for generations to keep hidden from the outside world.",
+      "Warned in a vision by the Raven Queen that Aunt Baraka and the Coronet were in grave danger, Dhamiria Goldfeather led the Greymoore Gang through the Underdark prison of Rezbazon—overcoming the High Weaver and thwarting Duchess Olonida Daetoris's mind-controlled theft attempt at the Raven's Wing Sepulchre—to place the Coronet safely into the Raven Queen's custody, fulfilling the Kubiri's ancestral duty and allowing them to open their borders to Athendria."
+    ]
   }
 ]
