@@ -21,6 +21,14 @@
   --ikesh: #49507f;
   --kamuin: #a3393b;
   --ebrea: #3c8639;
+  --theme-pc: #b8860b;
+  --theme-npc: #7c3aed;
+  --theme-villain: #c83737;
+  --theme-god: #4f6fd6;
+  --theme-race: #2e8b6a;
+  --theme-item: #0d9488;
+  --theme-campaign: #b45309;
+  --page-accent: var(--accent);
   --shadow-sm: 0 1px 3px rgba(24, 33, 47, 0.06);
   --shadow-md: 0 6px 20px rgba(24, 33, 47, 0.08);
   --shadow-lg: 0 14px 36px rgba(24, 33, 47, 0.16);
@@ -48,6 +56,13 @@
   --header-text: #f1f5f9;
   --header-muted: #94a3b8;
   --header-border: #1e293b;
+  --theme-pc: #d8a648;
+  --theme-npc: #a78bfa;
+  --theme-villain: #ef4444;
+  --theme-god: #7c9cff;
+  --theme-race: #34d399;
+  --theme-item: #2dd4bf;
+  --theme-campaign: #f59e0b;
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.25);
   --shadow-md: 0 6px 20px rgba(0, 0, 0, 0.35);
   --shadow-lg: 0 14px 36px rgba(0, 0, 0, 0.5);
@@ -238,9 +253,10 @@ img {
 
 .nav-dropdown {
   position: absolute;
-  top: calc(100% + 4px);
+  top: 100%;
   left: 0;
-  min-width: 215px;
+  margin-top: 2px;
+  min-width: 220px;
   background: var(--header-bg);
   border: 1px solid var(--header-border);
   border-radius: var(--radius-md);
@@ -250,6 +266,16 @@ img {
   flex-direction: column;
   gap: 2px;
   z-index: 1000;
+}
+
+/* Invisible hover bridge so moving cursor from trigger to dropdown never closes it */
+.nav-dropdown::before {
+  content: "";
+  position: absolute;
+  left: -8px;
+  right: -8px;
+  top: -14px;
+  height: 16px;
 }
 
 .nav-group:hover .nav-dropdown,
@@ -2192,3 +2218,89 @@ a.char-link:hover {
     bottom: 10px;
   }
 }
+
+/* ---------- Topic-Specific Accent Themes ---------- */
+
+body.theme-pc { --page-accent: var(--theme-pc); }
+body.theme-npc { --page-accent: var(--theme-npc); }
+body.theme-villain { --page-accent: var(--theme-villain); }
+body.theme-god { --page-accent: var(--theme-god); }
+body.theme-race { --page-accent: var(--theme-race); }
+body.theme-item { --page-accent: var(--theme-item); }
+body.theme-campaign { --page-accent: var(--theme-campaign); }
+body.theme-ikesh { --page-accent: var(--ikesh); }
+body.theme-kamuin { --page-accent: var(--kamuin); }
+body.theme-ebrea { --page-accent: var(--ebrea); }
+
+body[class*="theme-"] .page-hero {
+  border-top-color: var(--page-accent);
+}
+
+body[class*="theme-"] .page-kicker {
+  color: var(--page-accent);
+}
+
+body[class*="theme-"] .wiki-infobox {
+  border-top-color: var(--page-accent);
+}
+
+body[class*="theme-"] .content-card blockquote,
+body[class*="theme-"] .descriptive-box {
+  border-left-color: var(--page-accent);
+}
+
+body[class*="theme-"] .entry-card {
+  border-top: 3px solid var(--page-accent);
+}
+
+body[class*="theme-"] .filter-chip.active {
+  background: var(--page-accent);
+  border-color: var(--page-accent);
+}
+
+/* Hub selection cards */
+.quick-card.theme-pc { border-top-color: var(--theme-pc); }
+.quick-card.theme-npc { border-top-color: var(--theme-npc); }
+.quick-card.theme-villain { border-top-color: var(--theme-villain); }
+.quick-card.theme-god { border-top-color: var(--theme-god); }
+.quick-card.theme-race { border-top-color: var(--theme-race); }
+.quick-card.theme-item { border-top-color: var(--theme-item); }
+.quick-card.theme-campaign { border-top-color: var(--theme-campaign); }
+
+.quick-card.theme-villain:hover { border-color: var(--theme-villain); }
+.quick-card.theme-npc:hover { border-color: var(--theme-npc); }
+.quick-card.theme-god:hover { border-color: var(--theme-god); }
+.quick-card.theme-race:hover { border-color: var(--theme-race); }
+.quick-card.theme-item:hover { border-color: var(--theme-item); }
+.quick-card.theme-pc:hover { border-color: var(--theme-pc); }
+.quick-card.theme-campaign:hover { border-color: var(--theme-campaign); }
+.quick-card.ikesh:hover { border-color: var(--ikesh); }
+.quick-card.kamuin:hover { border-color: var(--kamuin); }
+.quick-card.ebrea:hover { border-color: var(--ebrea); }
+
+/* Directory cards (Characters, Villains, Gods, Races, Items) */
+.char-card {
+  border-top: 3px solid var(--page-accent);
+}
+
+.char-card.theme-pc { --card-accent: var(--theme-pc); border-top-color: var(--theme-pc); }
+.char-card.theme-npc { --card-accent: var(--theme-npc); border-top-color: var(--theme-npc); }
+.char-card.theme-villain { --card-accent: var(--theme-villain); border-top-color: var(--theme-villain); }
+.char-card.theme-god { --card-accent: var(--theme-god); border-top-color: var(--theme-god); }
+.char-card.theme-race { --card-accent: var(--theme-race); border-top-color: var(--theme-race); }
+.char-card.theme-item { --card-accent: var(--theme-item); border-top-color: var(--theme-item); }
+
+.char-card[class*="theme-"] .char-card-epithet {
+  color: var(--card-accent);
+}
+
+.char-card[class*="theme-"]:hover {
+  border-color: var(--card-accent);
+}
+
+.wiki-infobox.theme-pc { border-top-color: var(--theme-pc); }
+.wiki-infobox.theme-npc { border-top-color: var(--theme-npc); }
+.wiki-infobox.theme-villain { border-top-color: var(--theme-villain); }
+.wiki-infobox.theme-god { border-top-color: var(--theme-god); }
+.wiki-infobox.theme-race { border-top-color: var(--theme-race); }
+.wiki-infobox.theme-item { border-top-color: var(--theme-item); }

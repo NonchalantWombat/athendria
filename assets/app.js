@@ -37,6 +37,35 @@
     });
   }
 
+  /* ---------- Desktop Hover-Intent Dropdowns ---------- */
+  function initNavDropdowns() {
+    const groups = Array.from(document.querySelectorAll(".nav-group"));
+    if (!groups.length) return;
+    groups.forEach((group) => {
+      let closeTimer = null;
+      group.addEventListener("mouseenter", () => {
+        if (closeTimer) {
+          clearTimeout(closeTimer);
+          closeTimer = null;
+        }
+        groups.forEach((other) => {
+          if (other !== group) other.classList.remove("open");
+        });
+        group.classList.add("open");
+      });
+      group.addEventListener("mouseleave", () => {
+        closeTimer = setTimeout(() => {
+          group.classList.remove("open");
+        }, 200);
+      });
+    });
+    document.addEventListener("click", (e) => {
+      if (!e.target.closest(".nav-group")) {
+        groups.forEach((g) => g.classList.remove("open"));
+      }
+    });
+  }
+
   /* ---------- Mobile Nav ---------- */
   function initMobileNav() {
     const toggle = document.getElementById("navToggle");
@@ -729,6 +758,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     initThemeToggle();
+    initNavDropdowns();
     initMobileNav();
     initHeaderSearch();
     initSearchPage();

@@ -35,8 +35,8 @@ ITEMS_DIR = OUT_DIR / "items"
 
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"}
 
-# Files intentionally excluded from modification for now
-FROZEN_FILES = {"heroes_of_harmstead_summary.html"}
+# Files intentionally excluded from modification (currently none — all adventure summaries unified)
+FROZEN_FILES = set()
 
 NAV_GROUPS = [
     {
@@ -225,6 +225,7 @@ def render_page(
     extra_scripts: str = "",
     no_sidebar: bool = False,
     root_prefix: str = "",
+    body_class: str = "",
 ) -> str:
     sidebar_html = ""
     shell_cls = "page-shell no-sidebar" if (no_sidebar or not toc_items) else "page-shell"
@@ -252,7 +253,7 @@ def render_page(
   <title>{html.escape(title)} — Athendria Wiki</title>
   <link rel="stylesheet" href="{root_prefix}assets/style.css">
 </head>
-<body>
+<body{f' class="{html.escape(body_class, quote=True)}"' if body_class else ''}>
 {render_header(active_page, root_prefix)}
 <div class="{shell_cls}">
   {sidebar_html}
@@ -403,31 +404,31 @@ def build_section_hubs():
         <p class="page-subtitle">Browse characters, deities, ancestries, legendary artifacts, recorded history, and major factions across the setting.</p>
       </section>
       <section class="quick-grid">
-        <a class="quick-card" href="key_characters.html">
+        <a class="quick-card theme-pc" href="key_characters.html">
           <h3>Key Characters</h3>
           <p>Wiki dossiers for Player Characters and Key NPCs—with artwork carousels, titles, ability scores, and backstories.</p>
         </a>
-        <a class="quick-card" href="villains.html">
+        <a class="quick-card theme-villain" href="villains.html">
           <h3>Villains</h3>
           <p>Evil dragons, campaign antagonists, infernal patrons, and powerful enemies across Athendria.</p>
         </a>
-        <a class="quick-card" href="gods_of_athendria.html">
+        <a class="quick-card theme-god" href="gods_of_athendria.html">
           <h3>Gods &amp; Deities</h3>
           <p>Wiki entries for The Seven, Neutral, Evil, and Outsider deities—domains, subdomains, and worship across Athendria.</p>
         </a>
-        <a class="quick-card" href="races_of_athendria.html">
+        <a class="quick-card theme-race" href="races_of_athendria.html">
           <h3>Races &amp; Ancestries</h3>
           <p>Playable peoples, subraces, and magical lineages with illustrated galleries across all three continents.</p>
         </a>
-        <a class="quick-card" href="magic_items.html">
+        <a class="quick-card theme-item" href="magic_items.html">
           <h3>Magic Items</h3>
           <p>Legendary blades, ancient Ascendant relics, cursed arms, and planar artifacts forged or uncovered by heroes.</p>
         </a>
-        <a class="quick-card" href="history_of_athendria.html">
+        <a class="quick-card theme-campaign" href="history_of_athendria.html">
           <h3>Recorded History</h3>
           <p>Complete timeline from the Primogenitor and First Age through the Fourth Age campaign chronicles.</p>
         </a>
-        <a class="quick-card" href="guilds_of_athendria.html">
+        <a class="quick-card theme-npc" href="guilds_of_athendria.html">
           <h3>Guilds &amp; Kingdoms</h3>
           <p>Monastic orders, empires, trading syndicates, and sovereign realms shaping Athendria.</p>
         </a>
@@ -469,7 +470,7 @@ def build_section_hubs():
       </section>
     """
     (OUT_DIR / "campaigns.html").write_text(
-        render_page("campaigns.html", "Campaigns", camp_body, [], no_sidebar=True),
+        render_page("campaigns.html", "Campaigns", camp_body, [], no_sidebar=True, body_class="theme-campaign"),
         encoding="utf-8",
     )
 
@@ -742,7 +743,14 @@ def build_character_subpage(
     if appearances_items:
         toc.append(("appearances", "Campaigns & Related Pages", False))
 
-    out = render_page(hub_href, name, body_html, toc, root_prefix="../")
+    arch_low = archetype.strip().lower()
+    if arch_low == "villain":
+        page_theme = "theme-villain"
+    elif arch_low == "player character":
+        page_theme = "theme-pc"
+    else:
+        page_theme = "theme-npc"
+    out = render_page(hub_href, name, body_html, toc, root_prefix="../", body_class=page_theme)
     dest_dir = target_dir or CHARACTERS_DIR
     target = dest_dir / (output_filename or f"{slug}.html")
     target.write_text(out, encoding="utf-8")
@@ -834,8 +842,9 @@ def build_key_characters_hub(characters: list):
         homes = ", ".join(h["label"] for h in ch.get("home", [])[:1])
         tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
         badges_html = f'{render_archetype_badge(archetype)}{render_creature_badge(creature_type)}'
+        card_theme = "theme-pc" if archetype.strip().lower() == "player character" else "theme-npc"
         cards_html.append(f"""
-          <a class="char-card" href="characters/{slug}.html" data-role="{html.escape(archetype, quote=True)}" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+          <a class="char-card {card_theme}" href="characters/{slug}.html" data-role="{html.escape(archetype, quote=True)}" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
             <div class="char-card-media">
               {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(ch["name"], quote=True)}" loading="lazy">' if portrait else ''}
               <div class="char-badges">{badges_html}</div>
@@ -948,7 +957,7 @@ def build_villains_section() -> list:
         tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
         badges_html = f'{render_archetype_badge("Villain")}{render_creature_badge(creature_type)}'
         cards_html.append(f"""
-          <a class="char-card" href="villains/{slug}.html" data-role="Villain" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+          <a class="char-card theme-villain" href="villains/{slug}.html" data-role="Villain" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
             <div class="char-card-media">
               {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(v["name"], quote=True)}" loading="lazy">' if portrait else ''}
               <div class="char-badges">{badges_html}</div>
@@ -1048,7 +1057,7 @@ def build_villains_section() -> list:
       </section>
     """
     (OUT_DIR / "villains.html").write_text(
-        render_page("villains.html", "Villains", hub_body, [], no_sidebar=True),
+        render_page("villains.html", "Villains", hub_body, [], no_sidebar=True, body_class="theme-villain"),
         encoding="utf-8",
     )
     return villains
@@ -1115,7 +1124,7 @@ def build_gods_section() -> list:
             {infobox_html}
           </div>
         """
-        out = render_page("gods_of_athendria.html", name, body_html, [("lore", "Divine Lore & Worship", False)], root_prefix="../")
+        out = render_page("gods_of_athendria.html", name, body_html, [("lore", "Divine Lore & Worship", False)], root_prefix="../", body_class="theme-god")
         (GODS_DIR / f"{slug}.html").write_text(out, encoding="utf-8")
 
     # Build Gods hub page
@@ -1171,7 +1180,7 @@ def build_gods_section() -> list:
       </div>
     """
     (OUT_DIR / "gods_of_athendria.html").write_text(
-        render_page("gods_of_athendria.html", "Gods & Deities", hub_body, [], no_sidebar=True),
+        render_page("gods_of_athendria.html", "Gods & Deities", hub_body, [], no_sidebar=True, body_class="theme-god"),
         encoding="utf-8",
     )
     return gods
@@ -1228,7 +1237,7 @@ def build_races_section() -> list:
             {infobox_html}
           </div>
         """
-        out = render_page("races_of_athendria.html", name, body_html, [("lore", "Overview & Subraces", False)], root_prefix="../")
+        out = render_page("races_of_athendria.html", name, body_html, [("lore", "Overview & Subraces", False)], root_prefix="../", body_class="theme-race")
         (RACES_DIR / f"{slug}.html").write_text(out, encoding="utf-8")
 
     cards_html = []
@@ -1270,7 +1279,7 @@ def build_races_section() -> list:
       </div>
     """
     (OUT_DIR / "races_of_athendria.html").write_text(
-        render_page("races_of_athendria.html", "Races & Ancestries", hub_body, [], no_sidebar=True),
+        render_page("races_of_athendria.html", "Races & Ancestries", hub_body, [], no_sidebar=True, body_class="theme-race"),
         encoding="utf-8",
     )
     return races
@@ -1387,7 +1396,7 @@ def build_magic_items_section() -> list:
         if mechanics_section:
             item_toc.append(("mechanics", "Mechanics, Damage & Abilities", False))
         item_toc.append(("history", "History & Lore", False))
-        out = render_page("magic_items.html", name, body_html, item_toc, root_prefix="../")
+        out = render_page("magic_items.html", name, body_html, item_toc, root_prefix="../", body_class="theme-item")
         (ITEMS_DIR / f"{slug}.html").write_text(out, encoding="utf-8")
 
     rarity_chips = ['<button type="button" class="filter-chip active" data-category-filter="">All Rarities</button>']
@@ -1453,7 +1462,7 @@ def build_magic_items_section() -> list:
       </div>
     """
     (OUT_DIR / "magic_items.html").write_text(
-        render_page("magic_items.html", "Magic Items", hub_body, [], no_sidebar=True),
+        render_page("magic_items.html", "Magic Items", hub_body, [], no_sidebar=True, body_class="theme-item"),
         encoding="utf-8",
     )
     return items
@@ -1586,6 +1595,23 @@ def sync_navigation_and_home():
             for child in list(nav_frag.children):
                 nav.append(child)
 
+        # Apply topic-specific body theme classes on static root pages
+        page_theme_map = {
+            "ikesh.html": "theme-ikesh",
+            "kamuin.html": "theme-kamuin",
+            "ebrea.html": "theme-ebrea",
+            "capable_crew_summary.html": "theme-campaign",
+            "heroes_of_harmstead_summary.html": "theme-campaign",
+            "greymoore_gang_summary.html": "theme-campaign",
+            "ven_menagium_summary.html": "theme-campaign",
+            "notton_adventure_summary.html": "theme-campaign",
+        }
+        body_el = soup.find("body")
+        if body_el and filename in page_theme_map:
+            existing_cls = [c for c in (body_el.get("class") or []) if not c.startswith("theme-")]
+            existing_cls.append(page_theme_map[filename])
+            body_el["class"] = existing_cls
+
         # Streamline index.html quick-grid into the 3 clean top-level hubs
         if filename == "index.html":
             grid = soup.find("section", class_="quick-grid")
@@ -1703,6 +1729,15 @@ def auto_link_character_mentions(characters: list, villains: list = None):
                 folder, slug, full_name = alias_to_info[matched_text.lower()]
                 if f"{folder}/{slug}" == own_key:
                     continue
+                # Context-aware proper-noun guard for ambiguous single-word character aliases
+                if matched_text == "Sable":
+                    ctx_window = (node.parent.get_text(" ", strip=True) if node.parent else raw_str)
+                    if not (
+                        page_key == "capable_crew_summary.html"
+                        or page_key.startswith(("villains/", "items/"))
+                        or re.search(r"\b(Dissident|le Rogue|le Rouge|Magi Occularis|Zeano|Luther|Janos|Notrick|Knotrick|Spinel|Nameless|Abdiel|Gowron|shadow blades)\b", ctx_window, re.I)
+                    ):
+                        continue
                 if m.start() > last_end:
                     parts.append(NavigableString(raw_str[last_end:m.start()]))
                 a_tag = soup.new_tag(
@@ -1813,6 +1848,24 @@ def auto_link_item_mentions(items: list):
                 slug, full_name = alias_to_info[matched_text.lower()]
                 if slug == own_slug:
                     continue
+                # Proper-noun & context-aware guard for single-word common English nouns (e.g. "Ambition")
+                if " " not in matched_text and matched_text[0].islower():
+                    continue
+                if slug == "ambition":
+                    if not matched_text[0].isupper():
+                        continue
+                    ctx_window = (node.parent.get_text(" ", strip=True) if node.parent else raw_str)
+                    is_quoted = (
+                        (m.start() > 0 and raw_str[m.start() - 1] in ('"', "'", "\u201c", "\u2018"))
+                        or (m.end() < len(raw_str) and raw_str[m.end()] in ('"', "'", "\u201d", "\u2019"))
+                    )
+                    has_item_ctx = bool(re.search(
+                        r"\b(sword|blade|greatsword|longsword|weapon|wield|attune|gift|gifts|patron|Kaz|Kazbiel|Blue Duke|flame|legendary|relic|magic item|sheath|unsheath)\b",
+                        ctx_window,
+                        re.I,
+                    ))
+                    if not (is_quoted or has_item_ctx):
+                        continue
                 if m.start() > last_end:
                     parts.append(NavigableString(raw_str[last_end:m.start()]))
                 a_tag = soup.new_tag(
@@ -2072,7 +2125,7 @@ def build_ven_menagium_page():
       </section>
     """
 
-    out = render_page("ven_menagium_summary.html", "The Adventure of Ven Menagium", hero + "\n".join(sections_html), toc)
+    out = render_page("ven_menagium_summary.html", "The Adventure of Ven Menagium", hero + "\n".join(sections_html), toc, body_class="theme-campaign")
     (OUT_DIR / "ven_menagium_summary.html").write_text(out, encoding="utf-8")
 
 
