@@ -756,6 +756,180 @@
     });
   }
 
+  /* ---------- Home Page Random Discovery Spotlight & Velkian Calendar ---------- */
+  function initHomeSpotlight() {
+    const stage = document.getElementById("spotlightStage");
+    const miniGrid = document.getElementById("spotlightMiniGrid");
+    const dotsWrap = document.getElementById("spotlightDots");
+    const pool = Array.isArray(window.ATHENDRIA_FEATURED) ? window.ATHENDRIA_FEATURED.slice() : [];
+    if (!stage || !pool.length) return;
+
+    function shuffle(arr) {
+      const a = arr.slice();
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    let deck = [];
+    let current = 0;
+    let autoTimer = null;
+    const SLIDE_COUNT = Math.min(8, pool.length);
+
+    function pickDeck() {
+      const shuffled = shuffle(pool);
+      const picked = [];
+      const seenCat = {};
+      for (const item of shuffled) {
+        const c = item.category || "";
+        if ((seenCat[c] || 0) < 2) {
+          picked.push(item);
+          seenCat[c] = (seenCat[c] || 0) + 1;
+        }
+        if (picked.length >= SLIDE_COUNT + 3) break;
+      }
+      for (const item of shuffled) {
+        if (picked.length >= SLIDE_COUNT + 3) break;
+        if (!picked.includes(item)) picked.push(item);
+      }
+      deck = picked;
+      current = 0;
+      renderAll();
+    }
+
+    function renderStage() {
+      const item = deck[current];
+      if (!item) return;
+      stage.className = `spotlight-stage ${item.theme || ""}`;
+      stage.innerHTML = `
+        <a class="spotlight-media" href="${escapeHtml(item.href)}">
+          <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="eager">
+        </a>
+        <div class="spotlight-body">
+          <span class="spotlight-badge">${escapeHtml(item.category)}</span>
+          <h3><a href="${escapeHtml(item.href)}">${escapeHtml(item.title)}</a></h3>
+          ${item.subtitle ? `<p class="spotlight-sub">${escapeHtml(item.subtitle)}</p>` : ""}
+          <p class="spotlight-summary">${escapeHtml(item.summary || "Explore this entry in the Athendria compendium.")}</p>
+          <div class="spotlight-cta">
+            <a class="btn btn-primary" href="${escapeHtml(item.href)}">Read Entry &rarr;</a>
+          </div>
+        </div>
+      `;
+      if (dotsWrap) {
+        dotsWrap.querySelectorAll(".spotlight-dot").forEach((d, i) => d.classList.toggle("active", i === current));
+      }
+    }
+
+    function renderAll() {
+      if (dotsWrap) {
+        dotsWrap.innerHTML = "";
+        for (let i = 0; i < Math.min(SLIDE_COUNT, deck.length); i++) {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "spotlight-dot" + (i === current ? " active" : "");
+          btn.setAttribute("aria-label", `Spotlight ${i + 1}`);
+          btn.addEventListener("click", () => {
+            current = i;
+            renderStage();
+            resetAuto();
+          });
+          dotsWrap.appendChild(btn);
+        }
+      }
+      renderStage();
+      if (miniGrid) {
+        const minis = deck.slice(SLIDE_COUNT, SLIDE_COUNT + 3);
+        miniGrid.innerHTML = minis
+          .map((m) => `
+            <a class="spotlight-mini ${escapeHtml(m.theme || "")}" href="${escapeHtml(m.href)}">
+              <div class="spotlight-mini-thumb">
+                <img src="${escapeHtml(m.image)}" alt="${escapeHtml(m.title)}" loading="lazy">
+              </div>
+              <div class="spotlight-mini-info">
+                <span class="spotlight-mini-cat">${escapeHtml(m.category)}</span>
+                <strong>${escapeHtml(m.title)}</strong>
+                ${m.subtitle ? `<small>${escapeHtml(m.subtitle)}</small>` : ""}
+              </div>
+            </a>
+          `)
+          .join("");
+      }
+    }
+
+    function nextSlide() {
+      const n = Math.min(SLIDE_COUNT, deck.length);
+      current = (current + 1) % n;
+      renderStage();
+    }
+
+    function prevSlide() {
+      const n = Math.min(SLIDE_COUNT, deck.length);
+      current = (current - 1 + n) % n;
+      renderStage();
+    }
+
+    function resetAuto() {
+      if (autoTimer) clearInterval(autoTimer);
+      autoTimer = setInterval(nextSlide, 8000);
+    }
+
+    const prevBtn = document.getElementById("spotlightPrevBtn");
+    const nextBtn = document.getElementById("spotlightNextBtn");
+    const shufBtn = document.getElementById("spotlightShuffleBtn");
+    const surpriseBtn = document.getElementById("heroSurpriseBtn");
+
+    if (prevBtn) prevBtn.addEventListener("click", () => { prevSlide(); resetAuto(); });
+    if (nextBtn) nextBtn.addEventListener("click", () => { nextSlide(); resetAuto(); });
+    if (shufBtn) shufBtn.addEventListener("click", () => { pickDeck(); resetAuto(); });
+    if (surpriseBtn) {
+      surpriseBtn.addEventListener("click", () => {
+        const rnd = pool[Math.floor(Math.random() * pool.length)];
+        if (rnd && rnd.href) window.location.href = rnd.href;
+      });
+    }
+
+    const section = document.getElementById("discover-athendria");
+    if (section) {
+      section.addEventListener("mouseenter", () => { if (autoTimer) clearInterval(autoTimer); });
+      section.addEventListener("mouseleave", resetAuto);
+    }
+
+    pickDeck();
+    resetAuto();
+  }
+
+  function initSeasonCalendar() {
+    const grid = document.getElementById("velkianCalendarGrid");
+    if (!grid) return;
+    const tabs = Array.from(document.querySelectorAll(".season-tab"));
+    const cards = Array.from(grid.querySelectorAll(".month-card"));
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const season = tab.dataset.seasonFilter || "all";
+        tabs.forEach((t) => t.classList.toggle("active", t === tab));
+        cards.forEach((card) => {
+          const match = season === "all" || card.dataset.season === season;
+          card.classList.toggle("is-dimmed", !match);
+        });
+      });
+    });
+
+    grid.querySelectorAll("[data-festival-target]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const targetId = btn.dataset.festivalTarget;
+        const el = document.getElementById(targetId);
+        if (!el) return;
+        el.scrollIntoView({ behavior: "smooth", block: "center" });
+        el.classList.remove("search-target-highlight");
+        void el.offsetWidth;
+        el.classList.add("search-target-highlight");
+      });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initThemeToggle();
     initNavDropdowns();
@@ -766,6 +940,8 @@
     initListControls();
     initLightbox();
     initCarousels();
+    initHomeSpotlight();
+    initSeasonCalendar();
     initCharacterDirectory();
     initHashHighlight();
     initBackToTop();

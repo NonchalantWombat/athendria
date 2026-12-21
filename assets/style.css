@@ -2304,3 +2304,664 @@ body[class*="theme-"] .filter-chip.active {
 .wiki-infobox.theme-god { border-top-color: var(--theme-god); }
 .wiki-infobox.theme-race { border-top-color: var(--theme-race); }
 .wiki-infobox.theme-item { border-top-color: var(--theme-item); }
+
+/* ---------- Redesigned Home Hero & Random Spotlight Carousel ---------- */
+
+.home-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(260px, 0.85fr);
+  gap: 24px;
+  align-items: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius-lg);
+  padding: 26px 28px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-md);
+}
+
+.home-hero h1 {
+  margin: 0 0 10px;
+  font-size: 2.15rem;
+}
+
+.home-hero-lead {
+  font-size: 1.04rem;
+  line-height: 1.55;
+  margin: 0 0 10px;
+  color: var(--text);
+}
+
+.home-hero-note {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin: 0 0 18px;
+}
+
+.home-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.home-stats-bar {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border);
+}
+
+.home-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 8px 6px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  text-decoration: none;
+  color: var(--text);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.home-stat:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+.home-stat strong {
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  color: var(--heading);
+  line-height: 1.1;
+}
+
+.home-stat span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-top: 2px;
+}
+
+.home-hero-art {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #121720;
+  box-shadow: var(--shadow-sm);
+}
+
+.home-hero-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  object-fit: cover;
+  cursor: zoom-in;
+}
+
+.spotlight-section {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 22px 24px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-sm);
+}
+
+.spotlight-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.spotlight-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.spotlight-nav-btn {
+  min-width: 34px;
+  justify-content: center;
+  font-size: 1.15rem;
+  padding: 5px 10px;
+}
+
+.spotlight-stage {
+  --spot-accent: var(--accent);
+  display: grid;
+  grid-template-columns: minmax(220px, 320px) minmax(0, 1fr);
+  gap: 22px;
+  align-items: stretch;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--spot-accent);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.spotlight-stage.theme-pc, .spotlight-mini.theme-pc { --spot-accent: var(--theme-pc); }
+.spotlight-stage.theme-npc, .spotlight-mini.theme-npc { --spot-accent: var(--theme-npc); }
+.spotlight-stage.theme-villain, .spotlight-mini.theme-villain { --spot-accent: var(--theme-villain); }
+.spotlight-stage.theme-god, .spotlight-mini.theme-god { --spot-accent: var(--theme-god); }
+.spotlight-stage.theme-race, .spotlight-mini.theme-race { --spot-accent: var(--theme-race); }
+.spotlight-stage.theme-item, .spotlight-mini.theme-item { --spot-accent: var(--theme-item); }
+.spotlight-stage.theme-kamuin, .spotlight-mini.theme-kamuin { --spot-accent: var(--kamuin); }
+.spotlight-stage.theme-ebrea, .spotlight-mini.theme-ebrea { --spot-accent: var(--ebrea); }
+.spotlight-stage.theme-ikesh, .spotlight-mini.theme-ikesh { --spot-accent: var(--ikesh); }
+
+.spotlight-media {
+  display: block;
+  background: #121720;
+  min-height: 240px;
+  max-height: 310px;
+  overflow: hidden;
+}
+
+.spotlight-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  transition: transform 0.28s ease;
+}
+
+.spotlight-media:hover img {
+  transform: scale(1.03);
+}
+
+.spotlight-body {
+  padding: 20px 22px 20px 4px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.spotlight-badge {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--spot-accent);
+  color: #fff;
+  margin-bottom: 8px;
+}
+
+.spotlight-body h3 {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+}
+
+.spotlight-body h3 a {
+  color: var(--heading);
+  text-decoration: none;
+}
+
+.spotlight-body h3 a:hover {
+  color: var(--spot-accent);
+}
+
+.spotlight-sub {
+  margin: 0 0 10px;
+  font-style: italic;
+  font-size: 0.92rem;
+  color: var(--spot-accent);
+  font-weight: 600;
+}
+
+.spotlight-summary {
+  margin: 0 0 16px;
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.spotlight-dots {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin: 12px 0 16px;
+}
+
+.spotlight-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  background: var(--border-strong);
+  cursor: pointer;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.spotlight-dot.active {
+  background: var(--accent);
+  transform: scale(1.25);
+}
+
+.spotlight-mini-heading {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+.spotlight-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.spotlight-mini {
+  --spot-accent: var(--accent);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px;
+  border-radius: var(--radius-md);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--spot-accent);
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.spotlight-mini:hover {
+  transform: translateY(-2px);
+  border-color: var(--spot-accent);
+  text-decoration: none;
+}
+
+.spotlight-mini-thumb {
+  width: 58px;
+  height: 58px;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #121720;
+}
+
+.spotlight-mini-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+
+.spotlight-mini-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.spotlight-mini-cat {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--spot-accent);
+}
+
+.spotlight-mini-info strong {
+  font-size: 0.92rem;
+  color: var(--heading);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.spotlight-mini-info small {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ---------- Celestial Spheres & Continent Blurbs ---------- */
+
+.celestial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 12px;
+  margin: 14px 0 18px;
+}
+
+.celestial-card {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: var(--radius-md);
+  padding: 14px;
+}
+
+.celestial-card.sun { border-top-color: #eab308; }
+.celestial-card.moon-onia { border-top-color: #94a3b8; }
+.celestial-card.moon-marius { border-top-color: #dc2626; }
+.celestial-card.giant-yoria { border-top-color: #3b82f6; }
+
+.celestial-orb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  box-shadow: inset -3px -3px 6px rgba(0, 0, 0, 0.28);
+}
+
+.celestial-orb.orb-sun {
+  background: radial-gradient(circle at 35% 35%, #fef08a, #eab308 65%, #ca8a04);
+  box-shadow: 0 0 12px rgba(234, 179, 8, 0.45);
+}
+
+.celestial-orb.orb-onia {
+  background: radial-gradient(circle at 35% 35%, #f8fafc, #cbd5e1 65%, #64748b);
+}
+
+.celestial-orb.orb-marius {
+  background: radial-gradient(circle at 35% 35%, #fca5a5, #dc2626 65%, #7f1d1d);
+}
+
+.celestial-orb.orb-yoria {
+  background: radial-gradient(circle at 35% 35%, #93c5fd, #2563eb 65%, #1e3a8a);
+  box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.35);
+}
+
+.celestial-card h4 {
+  margin: 0 0 2px;
+  font-size: 1.05rem;
+}
+
+.celestial-tag {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-bottom: 6px;
+}
+
+.celestial-card p {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--text);
+}
+
+.continent-blurb-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.continent-blurb {
+  display: block;
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  text-decoration: none;
+  color: var(--text);
+  transition: transform 0.14s ease, border-color 0.14s ease;
+}
+
+.continent-blurb:hover {
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
+.continent-blurb.kamuin { border-left-color: var(--kamuin); }
+.continent-blurb.ebrea { border-left-color: var(--ebrea); }
+.continent-blurb.ikesh { border-left-color: var(--ikesh); }
+
+.continent-blurb h4 {
+  margin: 0 0 5px;
+  font-size: 1.05rem;
+  color: var(--heading);
+}
+
+.continent-blurb h4 small {
+  font-weight: 500;
+  color: var(--text-muted);
+  margin-left: 4px;
+}
+
+.continent-blurb p {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+
+/* ---------- Visual Velkian Calendar & Seasonal Festivals ---------- */
+
+.calendar-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.season-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.season-tab {
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+
+.season-tab.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fff;
+}
+
+.season-tab.season-winter.active { background: #3b82f6; border-color: #3b82f6; }
+.season-tab.season-spring.active { background: #16a34a; border-color: #16a34a; }
+.season-tab.season-summer.active { background: #d97706; border-color: #d97706; }
+.season-tab.season-autumn.active { background: #c2410c; border-color: #c2410c; }
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+  gap: 12px;
+}
+
+.month-card {
+  --season-color: var(--accent);
+  display: flex;
+  flex-direction: column;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--season-color);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  transition: opacity 0.18s ease, transform 0.16s ease, border-color 0.16s ease;
+}
+
+.month-card.season-winter, .festival-card.season-winter { --season-color: #3b82f6; }
+.month-card.season-spring, .festival-card.season-spring { --season-color: #16a34a; }
+.month-card.season-summer, .festival-card.season-summer { --season-color: #d97706; }
+.month-card.season-autumn, .festival-card.season-autumn { --season-color: #c2410c; }
+
+.month-card.is-dimmed {
+  opacity: 0.25;
+  transform: scale(0.97);
+}
+
+.month-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.month-num {
+  font-family: var(--font-serif);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-muted);
+}
+
+.month-season-tag {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--season-color);
+}
+
+.month-icon {
+  font-size: 1.55rem;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.month-name {
+  margin: 0 0 2px;
+  font-size: 1.12rem;
+  color: var(--heading);
+}
+
+.month-weather {
+  margin: 0 0 10px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.month-footer {
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.month-quiet {
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.month-festival-pill {
+  width: 100%;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--season-color);
+  background: transparent;
+  color: var(--season-color);
+  font-size: 0.74rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.month-festival-pill:hover {
+  background: var(--season-color);
+  color: #fff;
+}
+
+.festival-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.festival-card {
+  --season-color: var(--accent);
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--season-color);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+}
+
+.festival-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.festival-monogram {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 2px solid var(--season-color);
+  color: var(--season-color);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.festival-head h3 {
+  margin: 0;
+  font-size: 1.12rem;
+}
+
+.festival-meta {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--season-color);
+}
+
+.festival-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+@media (max-width: 960px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+  }
+  .home-stats-bar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .spotlight-stage {
+    grid-template-columns: 1fr;
+  }
+  .spotlight-body {
+    padding: 16px 18px;
+  }
+  .spotlight-mini-grid,
+  .continent-blurb-grid,
+  .festival-grid {
+    grid-template-columns: 1fr;
+  }
+}

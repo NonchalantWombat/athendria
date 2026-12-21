@@ -3479,5 +3479,179 @@
       "Arvid Mudborn is a Feral Tiefling Warlock whose eldritch pact is channeled through a Dark Shard Amulet, traveling light with a Candle of the Deep, daggers, handaxe, and shortbow."
     ],
     "notableEvents": []
+  },
+  {
+    "slug": "antoinette",
+    "name": "Dame Antoinette",
+    "shortName": "Dame Antoinette",
+    "aliases": [
+      "Dame Antoinette",
+      "Antoinette"
+    ],
+    "epithet": "Noblewoman & Knight of Athendria",
+    "titles": [
+      "Dame"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Dame Antoinette is a titled noblewoman and knight encountered within the world of Athendria.",
+    "backstory": [
+      "Bearing the title of Dame, Antoinette is a distinguished figure of note within the lore and adventures of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "benji",
+    "name": "Benji",
+    "shortName": "Benji",
+    "aliases": [
+      "Benji"
+    ],
+    "epithet": "Notable Figure of Athendria",
+    "titles": [],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Benji is a memorable NPC encountered during adventures across Athendria.",
+    "backstory": [
+      "Benji is a character of note in the realm of Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "ducali",
+    "name": "Ducali the Vitrumancer",
+    "shortName": "Ducali",
+    "aliases": [
+      "Ducali the Vitrumancer",
+      "Ducalli the Vitrumancer",
+      "Ducali",
+      "Ducalli"
+    ],
+    "epithet": "The Vitrumancer • Master of Glass Magic",
+    "titles": [
+      "The Vitrumancer"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Arcane Practitioners of Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Ducali the Vitrumancer is a rare arcane practitioner specializing in vitrumancy—the magical shaping and weaving of glass—recorded in the Characters of Athendria compendium.",
+    "backstory": [
+      "Known across Athendria as the Vitrumancer, Ducali practices the specialized arcane discipline of glass magic, listed alongside notable figures such as Deaconess Katchrika in the Characters of Athendria archive."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "gaffa-glassblower",
+    "name": "Gaffa Glassblower",
+    "shortName": "Gaffa",
+    "aliases": [
+      "Gaffa Glassblower",
+      "Gaffa"
+    ],
+    "epithet": "Master Glassblower & Artisan",
+    "titles": [
+      "Glassblower"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Artisans of Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Gaffa Glassblower is a skilled artisan and glassblower known within the realm of Athendria.",
+    "backstory": [
+      "Gaffa Glassblower is a master of the glassblowing craft encountered by travelers and adventurers in Athendria."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "margot",
+    "name": "Margot",
+    "shortName": "Margot",
+    "aliases": [
+      "Margot"
+    ],
+    "epithet": "Proprietor of the Crystallia Gambling Hall",
+    "titles": [
+      "Gambling Hall Proprietor"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Crystallia / Lantern House Circle",
+    "home": [
+      {
+        "label": "Crystallia (Ebrea)",
+        "href": "ebrea.html#section-crystallia"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Margot is a close confidante of the Ven Menagium party in Crystallia—fond of poppyseed lemon glaze croissants—who took over running the gambling hall in 1150 PC.",
+    "backstory": [
+      "A well-connected ally in Crystallia during the Adventure of Ven Menagium (1150 PC), Margot became the confidante to whom one of the party wrote a heartfelt letter after being wrenched across an ocean and returning to Crystallia via teleportation circle.",
+      "Noted in Gro'huitzi's journal for her love of poppyseed lemon glaze croissants, Margot later stepped up to run the gambling hall in Crystallia as the party expanded their operations around the Lantern House."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "tebib",
+    "name": "Tebib",
+    "shortName": "Tebib",
+    "aliases": [
+      "Tebib"
+    ],
+    "epithet": "Notable Figure of Athendria",
+    "titles": [],
+    "archetype": "NPC",
+    "creatureType": "Humanoid",
+    "race": "Humanoid",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Athendria",
+    "home": [],
+    "campaigns": [],
+    "stats": {},
+    "artwork": [],
+    "summary": "Tebib is a notable NPC encountered within the world of Athendria.",
+    "backstory": [
+      "Tebib is a character of note within the lore and adventures of Athendria."
+    ],
+    "notableEvents": []
   }
 ]

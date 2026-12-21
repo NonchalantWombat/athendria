@@ -1612,50 +1612,371 @@ def sync_navigation_and_home():
             existing_cls.append(page_theme_map[filename])
             body_el["class"] = existing_cls
 
-        # Streamline index.html quick-grid into the 3 clean top-level hubs
-        if filename == "index.html":
-            grid = soup.find("section", class_="quick-grid")
-            if grid:
-                grid.clear()
-                hub_cards = BeautifulSoup("""
-                  <div class="quick-card kamuin">
-                    <h3><a href="geography.html">Geography &amp; Continents</a></h3>
-                    <p>Interactive region maps and locale guides across the three major continents.</p>
-                    <div class="hub-sublinks">
-                      <a class="hub-pill" href="kamuin.html">Kamuin</a>
-                      <a class="hub-pill" href="ebrea.html">Ebrea</a>
-                      <a class="hub-pill" href="ikesh.html">Ikesh</a>
-                    </div>
-                  </div>
-                  <div class="quick-card">
-                    <h3><a href="lore.html">Lore &amp; Worldbuilding</a></h3>
-                    <p>Wiki dossiers for characters, villains, deities, races, magic items, history, and factions.</p>
-                    <div class="hub-sublinks">
-                      <a class="hub-pill" href="key_characters.html">Key Characters</a>
-                      <a class="hub-pill" href="villains.html">Villains</a>
-                      <a class="hub-pill" href="gods_of_athendria.html">Gods</a>
-                      <a class="hub-pill" href="races_of_athendria.html">Races</a>
-                      <a class="hub-pill" href="magic_items.html">Magic Items</a>
-                      <a class="hub-pill" href="history_of_athendria.html">History</a>
-                      <a class="hub-pill" href="guilds_of_athendria.html">Guilds</a>
-                    </div>
-                  </div>
-                  <div class="quick-card ikesh">
-                    <h3><a href="campaigns.html">Campaign Chronicles</a></h3>
-                    <p>Full illustrated travel logs, session summaries, and epilogues across four campaigns.</p>
-                    <div class="hub-sublinks">
-                      <a class="hub-pill" href="capable_crew_summary.html">Capable Crew</a>
-                      <a class="hub-pill" href="heroes_of_harmstead_summary.html">Harmstead</a>
-                      <a class="hub-pill" href="greymoore_gang_summary.html">Greymoore Gang</a>
-                      <a class="hub-pill" href="ven_menagium_summary.html">Ven Menagium</a>
-                      <a class="hub-pill" href="notton_adventure_summary.html">Notton</a>
-                    </div>
-                  </div>
-                """, "html.parser")
-                for ch in list(hub_cards.children):
-                    grid.append(ch)
-
         html_path.write_text(str(soup), encoding="utf-8")
+
+
+def build_featured_spotlight_data(characters: list, villains: list, gods: list, races: list, items: list) -> int:
+    """Generate assets/featured-pages.js powering the home page random discovery carousel."""
+    featured = []
+
+    def _clean_teaser(text: str, limit: int = 210) -> str:
+        t = clean_whitespace(text or "")
+        if len(t) > limit:
+            t = t[: limit - 3].rsplit(" ", 1)[0].rstrip(".,;:") + "…"
+        return t
+
+    # Continents
+    for title, sub, theme, href, img, desc in (
+        (
+            "Kamuin — The Grand East",
+            "Continent Atlas • 54 Locales",
+            "theme-kamuin",
+            "kamuin.html",
+            "Images/Maps/continents_hd/Kamuin_HD.webp",
+            "A well-explored, civilized continent of temperate kingdoms, imperial capitals, and legendary starting grounds—from Lutetia and Uthorim to Allfather's Back and the Ruins of Thaumdural.",
+        ),
+        (
+            "Ebrea — The Untamed West",
+            "Continent Atlas • 28 Locales",
+            "theme-ebrea",
+            "ebrea.html",
+            "Images/Maps/continents_hd/Ebrea_HD.webp",
+            "A wild frontier of dense rainforests, bubbling magma at Godsgate Caldera, the floating sky-islands of Aeracrest, the Crystal Sands, and the mysterious town of Notton.",
+        ),
+        (
+            "Ikesh — The Shadowed South",
+            "Continent Atlas • 39 Locales",
+            "theme-ikesh",
+            "ikesh.html",
+            "Images/Maps/continents_hd/Ikesh_HD.webp",
+            "Dreary southern seas ruled by competing powers—the drow Reznor Dominion, the Drakelords of Drakkengrad, the Magipalities of Lysanor, and the Olmothian Deepwoods.",
+        ),
+    ):
+        if (OUT_DIR / img).exists():
+            featured.append({
+                "title": title,
+                "subtitle": sub,
+                "category": "Continent",
+                "theme": theme,
+                "href": href,
+                "image": img,
+                "summary": desc,
+            })
+
+    # Characters (PCs & NPCs with local artwork)
+    for ch in characters:
+        slug = ch["slug"]
+        art = discover_grouped_images("Characters", ch.get("imageFolder") or slug, [], root_prefix="")
+        if not art:
+            continue
+        arch = ch.get("archetype", "NPC")
+        is_pc = arch.strip().lower() == "player character"
+        featured.append({
+            "title": ch["name"],
+            "subtitle": ch.get("epithet") or ch.get("race", ""),
+            "category": "Player Character" if is_pc else "Key NPC",
+            "theme": "theme-pc" if is_pc else "theme-npc",
+            "href": f"characters/{slug}.html",
+            "image": art[0]["src"],
+            "summary": _clean_teaser(ch.get("summary") or (ch.get("backstory") or [""])[0]),
+        })
+
+    # Villains with local artwork
+    for v in villains:
+        slug = v["slug"]
+        art = discover_grouped_images("Villains", v.get("imageFolder") or slug, [], root_prefix="")
+        if not art:
+            continue
+        featured.append({
+            "title": v["name"],
+            "subtitle": v.get("epithet") or v.get("creatureType", "Villain"),
+            "category": f"Villain • {v.get('creatureType', 'Threat')}",
+            "theme": "theme-villain",
+            "href": f"villains/{slug}.html",
+            "image": art[0]["src"],
+            "summary": _clean_teaser(v.get("summary") or (v.get("backstory") or [""])[0]),
+        })
+
+    # Gods with local artwork
+    for g in gods:
+        slug = g["slug"]
+        art = discover_grouped_images("Gods", g.get("imageFolder") or slug, [], root_prefix="")
+        if not art:
+            continue
+        featured.append({
+            "title": g["name"],
+            "subtitle": g.get("group") or g.get("alignment", "Deity"),
+            "category": "God / Deity",
+            "theme": "theme-god",
+            "href": f"gods/{slug}.html",
+            "image": art[0]["src"],
+            "summary": _clean_teaser(g.get("summary") or (g.get("lore") or [""])[0]),
+        })
+
+    # Magic Items with local artwork (Races / Ancestries intentionally excluded from home spotlight)
+    for it in items:
+        slug = it["slug"]
+        art = discover_grouped_images("Items", it.get("imageFolder") or slug, [], root_prefix="")
+        if not art:
+            continue
+        featured.append({
+            "title": it["name"],
+            "subtitle": f"{it.get('rarity', 'Magic Item')} • {it.get('type', '')}".strip(" •"),
+            "category": "Magic Item",
+            "theme": "theme-item",
+            "href": f"items/{slug}.html",
+            "image": art[0]["src"],
+            "summary": _clean_teaser(it.get("summary") or (it.get("description") or [""])[0]),
+        })
+
+    js_out = "window.ATHENDRIA_FEATURED = " + json.dumps(featured, ensure_ascii=False, separators=(",", ":")) + ";\n"
+    (OUT_DIR / "assets" / "featured-pages.js").write_text(js_out, encoding="utf-8")
+    return len(featured)
+
+
+def build_home_page(counts: dict):
+    """Build the redesigned visually rich index.html with random discovery carousel & Velkian calendar."""
+    months = [
+        ("01", "Nimbus", "winter", "Winter", "Cold, Ice", ""),
+        ("02", "Mistro", "winter", "Winter", "Cold, Rain", ""),
+        ("03", "Durak", "spring", "Spring", "Warm, Rain", "Festival of Growth"),
+        ("04", "Isoldre", "spring", "Spring", "Warm, Temperate", ""),
+        ("05", "Ahwa", "summer", "Summer", "Hot, Temperate", ""),
+        ("06", "Silvara", "summer", "Summer", "Hot, Dry", "Festival of Warmth"),
+        ("07", "Sevana", "summer", "Summer", "Warm, Dry", ""),
+        ("08", "Sirius", "autumn", "Autumn", "Cool, Dry", ""),
+        ("09", "Navar", "autumn", "Autumn", "Cool, Rain", "Festival of Harvest"),
+        ("10", "Nanook", "autumn", "Autumn", "Chill, Dry", ""),
+        ("11", "Eben", "winter", "Winter", "Cold, Snow", "Festival of Night"),
+    ]
+
+    month_cards = []
+    for num, name, season_key, season_lbl, weather, holiday in months:
+        fest_slug = holiday.lower().replace("festival of ", "festival-") if holiday else ""
+        fest_html = (
+            f'<button type="button" class="month-festival-pill" data-festival-target="{fest_slug}">{html.escape(holiday)}</button>'
+            if holiday
+            else '<span class="month-quiet">28 Days</span>'
+        )
+        month_cards.append(f"""
+          <div class="month-card season-{season_key}" data-season="{season_key}">
+            <div class="month-card-top">
+              <span class="month-num">{num}</span>
+              <span class="month-season-tag">{season_lbl}</span>
+            </div>
+            <h3 class="month-name">{html.escape(name)}</h3>
+            <p class="month-weather">{html.escape(weather)}</p>
+            <div class="month-footer">{fest_html}</div>
+          </div>
+        """)
+
+    toc = [
+        ("discover-athendria", "Random Spotlight", False),
+        ("explore-realm", "Explore the Realm", False),
+        ("the-multiverse", "The Multiverse & Cosmos", False),
+        ("velkian-calendar", "The Velkian Calendar", False),
+        ("festivals", "Seasonal Festivals", False),
+    ]
+
+    body_html = f"""
+      <section class="home-hero">
+        <div class="home-hero-copy">
+          <div class="page-kicker">Homebrew D&amp;D Setting Compendium &bull; 1095+ PC</div>
+          <h1>Welcome to Athendria</h1>
+          <p class="home-hero-lead">Enter the mythic realm of Athendria—where heroes and villains clash, ancient dragon gods awaken, and forgotten Ascendant relics sleep beneath three sprawling continents.</p>
+          <p class="home-hero-note">This compendium chronicles the continents, characters, deities, artifacts, and campaign histories of Athendria for players, readers, and future storytelling.</p>
+          <div class="home-hero-actions">
+            <a class="btn btn-primary" href="#discover-athendria">Explore Random Pages &darr;</a>
+            <button type="button" class="btn" id="heroSurpriseBtn">Take Me Somewhere Random</button>
+            <a class="btn" href="geography.html">Open Continent Atlases</a>
+          </div>
+          <div class="home-stats-bar" aria-label="Compendium statistics">
+            <a class="home-stat" href="key_characters.html"><strong>{counts['characters']}</strong><span>Characters</span></a>
+            <a class="home-stat" href="villains.html"><strong>{counts['villains']}</strong><span>Villains</span></a>
+            <a class="home-stat" href="gods_of_athendria.html"><strong>{counts['gods']}</strong><span>Deities</span></a>
+            <a class="home-stat" href="magic_items.html"><strong>{counts['items']}</strong><span>Magic Items</span></a>
+            <a class="home-stat" href="geography.html"><strong>{counts['locales']}</strong><span>Locales</span></a>
+            <a class="home-stat" href="campaigns.html"><strong>5</strong><span>Campaigns</span></a>
+          </div>
+        </div>
+        <div class="home-hero-art">
+          <img src="Images/Artwork/Art_Nick is the DM.webp" alt="Athendria — Nick is the DM" loading="eager">
+        </div>
+      </section>
+
+      <section id="discover-athendria" class="spotlight-section">
+        <div class="spotlight-header">
+          <div>
+            <div class="page-kicker" style="margin-bottom:2px;">Discover the Compendium</div>
+            <h2 style="margin:0;">Random Page Spotlight</h2>
+          </div>
+          <div class="spotlight-controls">
+            <button type="button" class="btn" id="spotlightShuffleBtn" title="Shuffle random pages">Shuffle</button>
+            <button type="button" class="btn spotlight-nav-btn" id="spotlightPrevBtn" aria-label="Previous spotlight">&lsaquo;</button>
+            <button type="button" class="btn spotlight-nav-btn" id="spotlightNextBtn" aria-label="Next spotlight">&rsaquo;</button>
+          </div>
+        </div>
+        <div id="spotlightStage" class="spotlight-stage" aria-live="polite">
+          <p style="padding:24px;color:var(--text-muted);">Loading random spotlight…</p>
+        </div>
+        <div id="spotlightDots" class="spotlight-dots" aria-label="Spotlight slides"></div>
+        <div class="spotlight-mini-heading">More Random Discoveries</div>
+        <div id="spotlightMiniGrid" class="spotlight-mini-grid"></div>
+      </section>
+
+      <section id="explore-realm" aria-label="Explore Athendria" class="quick-grid">
+        <div class="quick-card kamuin">
+          <h3><a href="geography.html">Geography &amp; Continents</a></h3>
+          <p>Interactive FoundryVTT continent atlases with pan, zoom, distance ruler, and illustrated locale dossiers.</p>
+          <div class="hub-sublinks">
+            <a class="hub-pill" href="kamuin.html">Kamuin</a>
+            <a class="hub-pill" href="ebrea.html">Ebrea</a>
+            <a class="hub-pill" href="ikesh.html">Ikesh</a>
+          </div>
+        </div>
+        <div class="quick-card theme-pc">
+          <h3><a href="lore.html">Lore &amp; Worldbuilding</a></h3>
+          <p>Wiki dossiers for heroes, villains, deities, ancestries, legendary artifacts, history, and guilds.</p>
+          <div class="hub-sublinks">
+            <a class="hub-pill" href="key_characters.html">Key Characters</a>
+            <a class="hub-pill" href="villains.html">Villains</a>
+            <a class="hub-pill" href="gods_of_athendria.html">Gods</a>
+            <a class="hub-pill" href="races_of_athendria.html">Races</a>
+            <a class="hub-pill" href="magic_items.html">Magic Items</a>
+            <a class="hub-pill" href="history_of_athendria.html">History</a>
+            <a class="hub-pill" href="guilds_of_athendria.html">Guilds</a>
+          </div>
+        </div>
+        <div class="quick-card theme-campaign">
+          <h3><a href="campaigns.html">Campaign Chronicles</a></h3>
+          <p>Full illustrated travel logs, player journals, session summaries, and epilogues across five campaigns.</p>
+          <div class="hub-sublinks">
+            <a class="hub-pill" href="capable_crew_summary.html">Capable Crew</a>
+            <a class="hub-pill" href="heroes_of_harmstead_summary.html">Harmstead</a>
+            <a class="hub-pill" href="greymoore_gang_summary.html">Greymoore Gang</a>
+            <a class="hub-pill" href="ven_menagium_summary.html">Ven Menagium</a>
+            <a class="hub-pill" href="notton_adventure_summary.html">Notton</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2 id="the-multiverse">The Multiverse &amp; Celestial Spheres</h2>
+        <div class="celestial-grid">
+          <div class="celestial-card sun">
+            <div class="celestial-orb orb-sun" aria-hidden="true"></div>
+            <h4>Du</h4>
+            <span class="celestial-tag">Yellow Sun</span>
+            <p>The radiant heart of the system, source of warmth and life, revered alongside the gods of light and growth.</p>
+          </div>
+          <div class="celestial-card moon-onia">
+            <div class="celestial-orb orb-onia" aria-hidden="true"></div>
+            <h4>Onia</h4>
+            <span class="celestial-tag">Primary Moon &bull; 44-Day Cycle</span>
+            <p>Completes a precise lunar cycle every 44 days—exactly <strong>7 full lunar cycles</strong> across the 308-day Velkian year.</p>
+          </div>
+          <div class="celestial-card moon-marius">
+            <div class="celestial-orb orb-marius" aria-hidden="true"></div>
+            <h4>Marius</h4>
+            <span class="celestial-tag">Secondary Red Moon</span>
+            <p>A dim, reddish companion moon sharing a similar orbit, fainter in the night sky yet ever watchful.</p>
+          </div>
+          <div class="celestial-card giant-yoria">
+            <div class="celestial-orb orb-yoria" aria-hidden="true"></div>
+            <h4>Yoria</h4>
+            <span class="celestial-tag">Blue Gas Giant</span>
+            <p>Visible half the year and looming larger than Onia at peak periapsis—driving fierce tides and storms linked to ocean gods.</p>
+          </div>
+        </div>
+        <p>In this D&amp;D-inspired fantasy setting, Athendria is but one planet in a sea of stars, situated in the sweet spot for life between the yellow sun <strong>Du</strong> and the third planet from its light, <strong>Yoria</strong>. Distant <strong>Xophus</strong> resembles only a faint star to the naked eye, and diminutive <strong>Niri</strong> is scarcely noticed in the night sky.</p>
+        <p>The galaxy has been spinning long before sentient life came to dwell upon Athendria, and since then the world has flourished through waxing and waning civilizations, technologies, eras, and cultures. Currently, the calendar year stands in the Post-Cataclysm era (1095–1150 PC), a dramatic age of exploration, resurgent ancient powers, and legendary heroes.</p>
+        <div class="continent-blurb-grid">
+          <a class="continent-blurb kamuin" href="kamuin.html">
+            <h4>Kamuin <small>The East</small></h4>
+            <p>Well-explored, temperate, and civilized—filled with kingdoms, imperial cities, and iconic starting grounds from Lutetia to Grozmirlun.</p>
+          </a>
+          <a class="continent-blurb ebrea" href="ebrea.html">
+            <h4>Ebrea <small>The West</small></h4>
+            <p>Wild and largely untamed—dense rainforests, bubbling magma at Godsgate Mountain, frozen tundras, blistering deserts, and scattered bastions.</p>
+          </a>
+          <a class="continent-blurb ikesh" href="ikesh.html">
+            <h4>Ikesh <small>The South</small></h4>
+            <p>A dark, stormy southern continent dominated by rival powers including the expansionist drow Reznor Dominion, Drakelords, and Magipalities.</p>
+          </a>
+        </div>
+        <p style="margin-bottom:0;">Beyond the Big Three Continents lie countless islands, archipelagos, and hidden realms—from the subzero ice caps and the crushing depths of the Vanjan Sea to the towering pines of the Killifyn Wilds and the deep mines of Grozmirlun.</p>
+      </section>
+
+      <section class="content-card">
+        <div class="calendar-header">
+          <div>
+            <h2 id="velkian-calendar" style="margin-top:0;margin-bottom:4px;">The Velkian Calendar &amp; Seasons</h2>
+            <p class="chapter-subtitle" style="margin:0;">11 Months &middot; 28 Days Each &middot; 308 Days per Year &middot; 7 Lunar Cycles of Onia (44 Days)</p>
+          </div>
+          <div class="season-tabs" role="tablist" aria-label="Filter calendar by season">
+            <button type="button" class="season-tab active" data-season-filter="all">All Year (11)</button>
+            <button type="button" class="season-tab season-winter" data-season-filter="winter">Winter</button>
+            <button type="button" class="season-tab season-spring" data-season-filter="spring">Spring</button>
+            <button type="button" class="season-tab season-summer" data-season-filter="summer">Summer</button>
+            <button type="button" class="season-tab season-autumn" data-season-filter="autumn">Autumn</button>
+          </div>
+        </div>
+        <div class="calendar-grid" id="velkianCalendarGrid">
+          {''.join(month_cards)}
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2 id="festivals">The Four Seasonal Festivals</h2>
+        <p class="chapter-subtitle">Four grand celebrations anchor the turning of the Velkian year across Athendria.</p>
+        <div class="festival-grid">
+          <article class="festival-card season-spring" id="festival-growth">
+            <div class="festival-head">
+              <span class="festival-monogram" aria-hidden="true">03</span>
+              <div>
+                <h3>Festival of Growth</h3>
+                <span class="festival-meta">Month 03: Durak &bull; Spring &bull; Warm, Rain</span>
+              </div>
+            </div>
+            <p>As the snow and ice begin to melt, celebrants spend the mornings working hard to plant and till the earth. Evenings are spent wearing lavish colors, decorating, and creating flamboyant costumes. Each partier attempts to draw attention to their own appearance, and casks of wine and ale—aged through the winter—are opened as hedonism reigns supreme.</p>
+          </article>
+          <article class="festival-card season-summer" id="festival-warmth">
+            <div class="festival-head">
+              <span class="festival-monogram" aria-hidden="true">06</span>
+              <div>
+                <h3>Festival of Warmth</h3>
+                <span class="festival-meta">Month 06: Silvara &bull; Summer &bull; Hot, Dry</span>
+              </div>
+            </div>
+            <p>To evade the summer heat, most activities focus on the outdoors and water-related competitions. Across the continent, participants gather at rivers, lakes, and coasts for spirited contests of endurance, dexterity, and strength—including swimming races, log rolling, and basket weaving—while devouring early crops and summer harvests.</p>
+          </article>
+          <article class="festival-card season-autumn" id="festival-harvest">
+            <div class="festival-head">
+              <span class="festival-monogram" aria-hidden="true">09</span>
+              <div>
+                <h3>Festival of Harvest</h3>
+                <span class="festival-meta">Month 09: Navar &bull; Autumn &bull; Cool, Rain</span>
+              </div>
+            </div>
+            <p>A celebration of the coming of fall and the end of the warm months. This week of festivities is marked by autumnal decorations, bountiful feasting, and traveling troupes of circus performers who visit numerous cities and rural towns sharing their curiosities. In larger cities, whole districts are cordoned off as grand fairgrounds where anyone may partake.</p>
+          </article>
+          <article class="festival-card season-winter" id="festival-night">
+            <div class="festival-head">
+              <span class="festival-monogram" aria-hidden="true">11</span>
+              <div>
+                <h3>Festival of Night</h3>
+                <span class="festival-meta">Month 11: Eben &bull; Winter &bull; Cold, Snow</span>
+              </div>
+            </div>
+            <p>An acknowledgement of the closing of the year and the longest nights of the season. Each sunset marks the start of celebrations as people contribute bright lights—magical or mundane—to illuminate the long darkness. Regional feasts tap brimming food stores before winter settles in, paired with traditions of gift giving and charity for those less fortunate.</p>
+          </article>
+        </div>
+      </section>
+    """
+
+    extra_scripts = '<script src="assets/featured-pages.js"></script>\n'
+    out = render_page("index.html", "Home", body_html, toc, extra_scripts=extra_scripts)
+    (OUT_DIR / "index.html").write_text(out, encoding="utf-8")
 
 
 def auto_link_character_mentions(characters: list, villains: list = None):
@@ -2494,6 +2815,14 @@ def main():
     ensure_artwork_folders(characters, gods, races, items)
     sync_navigation_and_home()
     loc_count, fac_count = sync_locale_and_faction_galleries()
+    featured_count = build_featured_spotlight_data(characters, villains, gods, races, items)
+    build_home_page({
+        "characters": len(characters),
+        "villains": len(villains),
+        "gods": len(gods),
+        "items": len(items),
+        "locales": loc_count,
+    })
     linked = auto_link_character_mentions(characters, villains)
     item_linked = auto_link_item_mentions(items)
     indexed = rebuild_search_index()

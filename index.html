@@ -1,193 +1,388 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Home — Athendria Wiki</title>
-<link href="assets/style.css" rel="stylesheet"/>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home — Athendria Wiki</title>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 <header class="site-header">
-<div class="header-inner">
-<a class="brand" href="index.html">
-<span class="brand-mark">A</span>
-<span>Athendria</span>
-</a>
-<button aria-expanded="false" aria-label="Toggle navigation" class="nav-toggle" id="navToggle">☰</button>
-<nav aria-label="Primary navigation" class="site-nav" id="siteNav"><a class="nav-link active" href="index.html">Home</a>
-<div class="nav-group">
-<a class="nav-link" href="geography.html">Geography <span aria-hidden="true" class="nav-caret">▾</span></a>
-<div class="nav-dropdown">
-<a class="" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a>
-</div>
-</div>
-<div class="nav-group">
-<a class="nav-link" href="lore.html">Lore <span aria-hidden="true" class="nav-caret">▾</span></a>
-<div class="nav-dropdown">
-<a class="" href="key_characters.html">Key Characters</a><a class="" href="villains.html">Villains</a><a class="" href="gods_of_athendria.html">Gods &amp; Deities</a><a class="" href="races_of_athendria.html">Races &amp; Ancestries</a><a class="" href="magic_items.html">Magic Items</a><div class="nav-dropdown-divider"></div><a class="" href="history_of_athendria.html">Recorded History</a><a class="" href="guilds_of_athendria.html">Guilds &amp; Kingdoms</a>
-</div>
-</div>
-<div class="nav-group">
-<a class="nav-link" href="campaigns.html">Campaigns <span aria-hidden="true" class="nav-caret">▾</span></a>
-<div class="nav-dropdown">
-<a class="" href="capable_crew_summary.html">The Capable Crew</a><a class="" href="heroes_of_harmstead_summary.html">The Heroes of Harmstead</a><a class="" href="greymoore_gang_summary.html">The Greymoore Gang</a><a class="" href="ven_menagium_summary.html">The Adventure of Ven Menagium</a><a class="" href="notton_adventure_summary.html">The Notton Adventure</a>
-</div>
-</div>
-</nav>
-<div class="header-actions">
-<div class="search-box">
-<form action="search.html" class="search-form" id="globalSearchForm" method="get" role="search">
-<span aria-hidden="true" class="search-icon">⌕</span>
-<input aria-label="Search Athendria wiki" autocomplete="off" class="search-input" id="globalSearchInput" name="q" placeholder="Search Athendria…" type="search"/>
-<span aria-hidden="true" class="search-kbd">/</span>
-</form>
-<div aria-label="Search suggestions" class="search-dropdown" id="searchDropdown" role="listbox"></div>
-</div>
-<button aria-label="Toggle dark mode" class="theme-toggle" id="themeToggle" type="button">☾</button>
-</div>
-</div>
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-mark">A</span>
+      <span>Athendria</span>
+    </a>
+    <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="siteNav" class="site-nav" aria-label="Primary navigation">
+      <a class="nav-link active" href="index.html">Home</a>
+              <div class="nav-group">
+                <a class="nav-link" href="geography.html">Geography <span class="nav-caret" aria-hidden="true">▾</span></a>
+                <div class="nav-dropdown">
+                  <a class="" href="ikesh.html"><span class="nav-dot ikesh"></span>Ikesh</a><a class="" href="kamuin.html"><span class="nav-dot kamuin"></span>Kamuin</a><a class="" href="ebrea.html"><span class="nav-dot ebrea"></span>Ebrea</a>
+                </div>
+              </div>
+            
+              <div class="nav-group">
+                <a class="nav-link" href="lore.html">Lore <span class="nav-caret" aria-hidden="true">▾</span></a>
+                <div class="nav-dropdown">
+                  <a class="" href="key_characters.html">Key Characters</a><a class="" href="villains.html">Villains</a><a class="" href="gods_of_athendria.html">Gods &amp; Deities</a><a class="" href="races_of_athendria.html">Races &amp; Ancestries</a><a class="" href="magic_items.html">Magic Items</a><div class="nav-dropdown-divider"></div><a class="" href="history_of_athendria.html">Recorded History</a><a class="" href="guilds_of_athendria.html">Guilds &amp; Kingdoms</a>
+                </div>
+              </div>
+            
+              <div class="nav-group">
+                <a class="nav-link" href="campaigns.html">Campaigns <span class="nav-caret" aria-hidden="true">▾</span></a>
+                <div class="nav-dropdown">
+                  <a class="" href="capable_crew_summary.html">The Capable Crew</a><a class="" href="heroes_of_harmstead_summary.html">The Heroes of Harmstead</a><a class="" href="greymoore_gang_summary.html">The Greymoore Gang</a><a class="" href="ven_menagium_summary.html">The Adventure of Ven Menagium</a><a class="" href="notton_adventure_summary.html">The Notton Adventure</a>
+                </div>
+              </div>
+            
+    </nav>
+    <div class="header-actions">
+      <div class="search-box">
+        <form id="globalSearchForm" class="search-form" action="search.html" method="get" role="search">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="globalSearchInput" class="search-input" type="search" name="q" placeholder="Search Athendria…" autocomplete="off" aria-label="Search Athendria wiki">
+          <span class="search-kbd" aria-hidden="true">/</span>
+        </form>
+        <div id="searchDropdown" class="search-dropdown" role="listbox" aria-label="Search suggestions"></div>
+      </div>
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">☾</button>
+    </div>
+  </div>
 </header>
 <div class="page-shell">
-<aside aria-label="On this page" class="toc-sidebar">
-<div class="toc-title">On This Page</div>
-<ul class="toc-list">
-<li><a href="#the-multiverse">The Multiverse</a></li><li><a href="#festivals">Festivals</a></li>
-</ul>
+  <aside class="toc-sidebar" aria-label="On this page">
+  <div class="toc-title">On This Page</div>
+  <ul class="toc-list">
+    <li><a href="#discover-athendria">Random Spotlight</a></li><li><a href="#explore-realm">Explore the Realm</a></li><li><a href="#the-multiverse">The Multiverse &amp; Cosmos</a></li><li><a href="#velkian-calendar">The Velkian Calendar</a></li><li><a href="#festivals">Seasonal Festivals</a></li>
+  </ul>
 </aside>
-<main class="main-content">
-<section class="page-hero">
-<div class="page-kicker">Homebrew D&amp;D Setting Compendium</div>
-<h1>Welcome to Athendria</h1>
-<p class="page-subtitle">Welcome to the mythic realm of Athendria , where heroes and villains clash, ancient powers awaken, and monsters roam the wilderness…</p>
-<p style="margin-top:10px;margin-bottom:0;color:var(--text-muted);">This website serves as a reference document, providing descriptions for all relevant locations, places, lore and otherwise for future writing and storytelling endeavors. Read on, and enjoy my labors!</p>
-</section>
-<div class="content-card" style="padding:16px;">
-<img alt="Athendria — Nick is the DM" class="illustration" loading="lazy" src="Images/Artwork/Art_Nick is the DM.webp" style="margin:0 auto;max-height:560px;"/>
+  <main class="main-content">
+    
+      <section class="home-hero">
+        <div class="home-hero-copy">
+          <div class="page-kicker">Homebrew D&amp;D Setting Compendium &bull; 1095+ PC</div>
+          <h1>Welcome to Athendria</h1>
+          <p class="home-hero-lead">Enter the mythic realm of Athendria—where heroes and villains clash, ancient dragon gods awaken, and forgotten Ascendant relics sleep beneath three sprawling continents.</p>
+          <p class="home-hero-note">This compendium chronicles the continents, characters, deities, artifacts, and campaign histories of Athendria for players, readers, and future storytelling.</p>
+          <div class="home-hero-actions">
+            <a class="btn btn-primary" href="#discover-athendria">Explore Random Pages &darr;</a>
+            <button type="button" class="btn" id="heroSurpriseBtn">Take Me Somewhere Random</button>
+            <a class="btn" href="geography.html">Open Continent Atlases</a>
+          </div>
+          <div class="home-stats-bar" aria-label="Compendium statistics">
+            <a class="home-stat" href="key_characters.html"><strong>61</strong><span>Characters</span></a>
+            <a class="home-stat" href="villains.html"><strong>31</strong><span>Villains</span></a>
+            <a class="home-stat" href="gods_of_athendria.html"><strong>24</strong><span>Deities</span></a>
+            <a class="home-stat" href="magic_items.html"><strong>25</strong><span>Magic Items</span></a>
+            <a class="home-stat" href="geography.html"><strong>112</strong><span>Locales</span></a>
+            <a class="home-stat" href="campaigns.html"><strong>5</strong><span>Campaigns</span></a>
+          </div>
+        </div>
+        <div class="home-hero-art">
+          <img src="Images/Artwork/Art_Nick is the DM.webp" alt="Athendria — Nick is the DM" loading="eager">
+        </div>
+      </section>
+
+      <section id="discover-athendria" class="spotlight-section">
+        <div class="spotlight-header">
+          <div>
+            <div class="page-kicker" style="margin-bottom:2px;">Discover the Compendium</div>
+            <h2 style="margin:0;">Random Page Spotlight</h2>
+          </div>
+          <div class="spotlight-controls">
+            <button type="button" class="btn" id="spotlightShuffleBtn" title="Shuffle random pages">Shuffle</button>
+            <button type="button" class="btn spotlight-nav-btn" id="spotlightPrevBtn" aria-label="Previous spotlight">&lsaquo;</button>
+            <button type="button" class="btn spotlight-nav-btn" id="spotlightNextBtn" aria-label="Next spotlight">&rsaquo;</button>
+          </div>
+        </div>
+        <div id="spotlightStage" class="spotlight-stage" aria-live="polite">
+          <p style="padding:24px;color:var(--text-muted);">Loading random spotlight…</p>
+        </div>
+        <div id="spotlightDots" class="spotlight-dots" aria-label="Spotlight slides"></div>
+        <div class="spotlight-mini-heading">More Random Discoveries</div>
+        <div id="spotlightMiniGrid" class="spotlight-mini-grid"></div>
+      </section>
+
+      <section id="explore-realm" aria-label="Explore Athendria" class="quick-grid">
+        <div class="quick-card kamuin">
+          <h3><a href="geography.html">Geography &amp; Continents</a></h3>
+          <p>Interactive FoundryVTT continent atlases with pan, zoom, distance ruler, and illustrated locale dossiers.</p>
+          <div class="hub-sublinks">
+            <a class="hub-pill" href="kamuin.html">Kamuin</a>
+            <a class="hub-pill" href="ebrea.html">Ebrea</a>
+            <a class="hub-pill" href="ikesh.html">Ikesh</a>
+          </div>
+        </div>
+        <div class="quick-card theme-pc">
+          <h3><a href="lore.html">Lore &amp; Worldbuilding</a></h3>
+          <p>Wiki dossiers for heroes, villains, deities, ancestries, legendary artifacts, history, and guilds.</p>
+          <div class="hub-sublinks">
+            <a class="hub-pill" href="key_characters.html">Key Characters</a>
+            <a class="hub-pill" href="villains.html">Villains</a>
+            <a class="hub-pill" href="gods_of_athendria.html">Gods</a>
+            <a class="hub-pill" href="races_of_athendria.html">Races</a>
+            <a class="hub-pill" href="magic_items.html">Magic Items</a>
+            <a class="hub-pill" href="history_of_athendria.html">History</a>
+            <a class="hub-pill" href="guilds_of_athendria.html">Guilds</a>
+          </div>
+        </div>
+        <div class="quick-card theme-campaign">
+          <h3><a href="campaigns.html">Campaign Chronicles</a></h3>
+          <p>Full illustrated travel logs, player journals, session summaries, and epilogues across five campaigns.</p>
+          <div class="hub-sublinks">
+            <a class="hub-pill" href="capable_crew_summary.html">Capable Crew</a>
+            <a class="hub-pill" href="heroes_of_harmstead_summary.html">Harmstead</a>
+            <a class="hub-pill" href="greymoore_gang_summary.html">Greymoore Gang</a>
+            <a class="hub-pill" href="ven_menagium_summary.html">Ven Menagium</a>
+            <a class="hub-pill" href="notton_adventure_summary.html">Notton</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2 id="the-multiverse">The Multiverse &amp; Celestial Spheres</h2>
+        <div class="celestial-grid">
+          <div class="celestial-card sun">
+            <div class="celestial-orb orb-sun" aria-hidden="true"></div>
+            <h4>Du</h4>
+            <span class="celestial-tag">Yellow Sun</span>
+            <p>The radiant heart of the system, source of warmth and life, revered alongside the gods of light and growth.</p>
+          </div>
+          <div class="celestial-card moon-onia">
+            <div class="celestial-orb orb-onia" aria-hidden="true"></div>
+            <h4>Onia</h4>
+            <span class="celestial-tag">Primary Moon &bull; 44-Day Cycle</span>
+            <p>Completes a precise lunar cycle every 44 days—exactly <strong>7 full lunar cycles</strong> across the 308-day Velkian year.</p>
+          </div>
+          <div class="celestial-card moon-marius">
+            <div class="celestial-orb orb-marius" aria-hidden="true"></div>
+            <h4>Marius</h4>
+            <span class="celestial-tag">Secondary Red Moon</span>
+            <p>A dim, reddish companion moon sharing a similar orbit, fainter in the night sky yet ever watchful.</p>
+          </div>
+          <div class="celestial-card giant-yoria">
+            <div class="celestial-orb orb-yoria" aria-hidden="true"></div>
+            <h4>Yoria</h4>
+            <span class="celestial-tag">Blue Gas Giant</span>
+            <p>Visible half the year and looming larger than Onia at peak periapsis—driving fierce tides and storms linked to ocean gods.</p>
+          </div>
+        </div>
+        <p>In this D&amp;D-inspired fantasy setting, Athendria is but one planet in a sea of stars, situated in the sweet spot for life between the yellow sun <strong>Du</strong> and the third planet from its light, <strong>Yoria</strong>. Distant <strong>Xophus</strong> resembles only a faint star to the naked eye, and diminutive <strong>Niri</strong> is scarcely noticed in the night sky.</p>
+        <p>The galaxy has been spinning long before sentient life came to dwell upon Athendria, and since then the world has flourished through waxing and waning civilizations, technologies, eras, and cultures. Currently, the calendar year stands in the Post-Cataclysm era (1095–1150 PC), a dramatic age of exploration, resurgent ancient powers, and legendary heroes.</p>
+        <div class="continent-blurb-grid">
+          <a class="continent-blurb kamuin" href="kamuin.html">
+            <h4>Kamuin <small>The East</small></h4>
+            <p>Well-explored, temperate, and civilized—filled with kingdoms, imperial cities, and iconic starting grounds from Lutetia to Grozmirlun.</p>
+          </a>
+          <a class="continent-blurb ebrea" href="ebrea.html">
+            <h4>Ebrea <small>The West</small></h4>
+            <p>Wild and largely untamed—dense rainforests, bubbling magma at Godsgate Mountain, frozen tundras, blistering deserts, and scattered bastions.</p>
+          </a>
+          <a class="continent-blurb ikesh" href="ikesh.html">
+            <h4>Ikesh <small>The South</small></h4>
+            <p>A dark, stormy southern continent dominated by rival powers including the expansionist drow Reznor Dominion, Drakelords, and Magipalities.</p>
+          </a>
+        </div>
+        <p style="margin-bottom:0;">Beyond the Big Three Continents lie countless islands, archipelagos, and hidden realms—from the subzero ice caps and the crushing depths of the Vanjan Sea to the towering pines of the Killifyn Wilds and the deep mines of Grozmirlun.</p>
+      </section>
+
+      <section class="content-card">
+        <div class="calendar-header">
+          <div>
+            <h2 id="velkian-calendar" style="margin-top:0;margin-bottom:4px;">The Velkian Calendar &amp; Seasons</h2>
+            <p class="chapter-subtitle" style="margin:0;">11 Months &middot; 28 Days Each &middot; 308 Days per Year &middot; 7 Lunar Cycles of Onia (44 Days)</p>
+          </div>
+          <div class="season-tabs" role="tablist" aria-label="Filter calendar by season">
+            <button type="button" class="season-tab active" data-season-filter="all">All Year (11)</button>
+            <button type="button" class="season-tab season-winter" data-season-filter="winter">Winter</button>
+            <button type="button" class="season-tab season-spring" data-season-filter="spring">Spring</button>
+            <button type="button" class="season-tab season-summer" data-season-filter="summer">Summer</button>
+            <button type="button" class="season-tab season-autumn" data-season-filter="autumn">Autumn</button>
+          </div>
+        </div>
+        <div class="calendar-grid" id="velkianCalendarGrid">
+          
+          <div class="month-card season-winter" data-season="winter">
+            <div class="month-card-top">
+              <span class="month-num">01</span>
+              <span class="month-season-tag">Winter</span>
+            </div>
+            <h3 class="month-name">Nimbus</h3>
+            <p class="month-weather">Cold, Ice</p>
+            <div class="month-footer"><span class="month-quiet">28 Days</span></div>
+          </div>
+        
+          <div class="month-card season-winter" data-season="winter">
+            <div class="month-card-top">
+              <span class="month-num">02</span>
+              <span class="month-season-tag">Winter</span>
+            </div>
+            <h3 class="month-name">Mistro</h3>
+            <p class="month-weather">Cold, Rain</p>
+            <div class="month-footer"><span class="month-quiet">28 Days</span></div>
+          </div>
+        
+          <div class="month-card season-spring" data-season="spring">
+            <div class="month-card-top">
+              <span class="month-num">03</span>
+              <span class="month-season-tag">Spring</span>
+            </div>
+            <h3 class="month-name">Durak</h3>
+            <p class="month-weather">Warm, Rain</p>
+            <div class="month-footer"><button type="button" class="month-festival-pill" data-festival-target="festival-growth">Festival of Growth</button></div>
+          </div>
+        
+          <div class="month-card season-spring" data-season="spring">
+            <div class="month-card-top">
+              <span class="month-num">04</span>
+              <span class="month-season-tag">Spring</span>
+            </div>
+            <h3 class="month-name">Isoldre</h3>
+            <p class="month-weather">Warm, Temperate</p>
+            <div class="month-footer"><span class="month-quiet">28 Days</span></div>
+          </div>
+        
+          <div class="month-card season-summer" data-season="summer">
+            <div class="month-card-top">
+              <span class="month-num">05</span>
+              <span class="month-season-tag">Summer</span>
+            </div>
+            <h3 class="month-name">Ahwa</h3>
+            <p class="month-weather">Hot, Temperate</p>
+            <div class="month-footer"><span class="month-quiet">28 Days</span></div>
+          </div>
+        
+          <div class="month-card season-summer" data-season="summer">
+            <div class="month-card-top">
+              <span class="month-num">06</span>
+              <span class="month-season-tag">Summer</span>
+            </div>
+            <h3 class="month-name">Silvara</h3>
+            <p class="month-weather">Hot, Dry</p>
+            <div class="month-footer"><button type="button" class="month-festival-pill" data-festival-target="festival-warmth">Festival of Warmth</button></div>
+          </div>
+        
+          <div class="month-card season-summer" data-season="summer">
+            <div class="month-card-top">
+              <span class="month-num">07</span>
+              <span class="month-season-tag">Summer</span>
+            </div>
+            <h3 class="month-name">Sevana</h3>
+            <p class="month-weather">Warm, Dry</p>
+            <div class="month-footer"><span class="month-quiet">28 Days</span></div>
+          </div>
+        
+          <div class="month-card season-autumn" data-season="autumn">
+            <div class="month-card-top">
+              <span class="month-num">08</span>
+              <span class="month-season-tag">Autumn</span>
+            </div>
+            <h3 class="month-name">Sirius</h3>
+            <p class="month-weather">Cool, Dry</p>
+            <div class="month-footer"><span class="month-quiet">28 Days</span></div>
+          </div>
+        
+          <div class="month-card season-autumn" data-season="autumn">
+            <div class="month-card-top">
+              <span class="month-num">09</span>
+              <span class="month-season-tag">Autumn</span>
+            </div>
+            <h3 class="month-name">Navar</h3>
+            <p class="month-weather">Cool, Rain</p>
+            <div class="month-footer"><button type="button" class="month-festival-pill" data-festival-target="festival-harvest">Festival of Harvest</button></div>
+          </div>
+        
+          <div class="month-card season-autumn" data-season="autumn">
+            <div class="month-card-top">
+              <span class="month-num">10</span>
+              <span class="month-season-tag">Autumn</span>
+            </div>
+            <h3 class="month-name">Nanook</h3>
+            <p class="month-weather">Chill, Dry</p>
+            <div class="month-footer"><span class="month-quiet">28 Days</span></div>
+          </div>
+        
+          <div class="month-card season-winter" data-season="winter">
+            <div class="month-card-top">
+              <span class="month-num">11</span>
+              <span class="month-season-tag">Winter</span>
+            </div>
+            <h3 class="month-name">Eben</h3>
+            <p class="month-weather">Cold, Snow</p>
+            <div class="month-footer"><button type="button" class="month-festival-pill" data-festival-target="festival-night">Festival of Night</button></div>
+          </div>
+        
+        </div>
+      </section>
+
+      <section class="content-card">
+        <h2 id="festivals">The Four Seasonal Festivals</h2>
+        <p class="chapter-subtitle">Four grand celebrations anchor the turning of the Velkian year across Athendria.</p>
+        <div class="festival-grid">
+          <article class="festival-card season-spring" id="festival-growth">
+            <div class="festival-head">
+              <span class="festival-monogram" aria-hidden="true">03</span>
+              <div>
+                <h3>Festival of Growth</h3>
+                <span class="festival-meta">Month 03: Durak &bull; Spring &bull; Warm, Rain</span>
+              </div>
+            </div>
+            <p>As the snow and ice begin to melt, celebrants spend the mornings working hard to plant and till the earth. Evenings are spent wearing lavish colors, decorating, and creating flamboyant costumes. Each partier attempts to draw attention to their own appearance, and casks of wine and ale—aged through the winter—are opened as hedonism reigns supreme.</p>
+          </article>
+          <article class="festival-card season-summer" id="festival-warmth">
+            <div class="festival-head">
+              <span class="festival-monogram" aria-hidden="true">06</span>
+              <div>
+                <h3>Festival of Warmth</h3>
+                <span class="festival-meta">Month 06: Silvara &bull; Summer &bull; Hot, Dry</span>
+              </div>
+            </div>
+            <p>To evade the summer heat, most activities focus on the outdoors and water-related competitions. Across the continent, participants gather at rivers, lakes, and coasts for spirited contests of endurance, dexterity, and strength—including swimming races, log rolling, and basket weaving—while devouring early crops and summer harvests.</p>
+          </article>
+          <article class="festival-card season-autumn" id="festival-harvest">
+            <div class="festival-head">
+              <span class="festival-monogram" aria-hidden="true">09</span>
+              <div>
+                <h3>Festival of Harvest</h3>
+                <span class="festival-meta">Month 09: Navar &bull; Autumn &bull; Cool, Rain</span>
+              </div>
+            </div>
+            <p>A celebration of the coming of fall and the end of the warm months. This week of festivities is marked by autumnal decorations, bountiful feasting, and traveling troupes of circus performers who visit numerous cities and rural towns sharing their curiosities. In larger cities, whole districts are cordoned off as grand fairgrounds where anyone may partake.</p>
+          </article>
+          <article class="festival-card season-winter" id="festival-night">
+            <div class="festival-head">
+              <span class="festival-monogram" aria-hidden="true">11</span>
+              <div>
+                <h3>Festival of Night</h3>
+                <span class="festival-meta">Month 11: Eben &bull; Winter &bull; Cold, Snow</span>
+              </div>
+            </div>
+            <p>An acknowledgement of the closing of the year and the longest nights of the season. Each sunset marks the start of celebrations as people contribute bright lights—magical or mundane—to illuminate the long darkness. Regional feasts tap brimming food stores before winter settles in, paired with traditions of gift giving and charity for those less fortunate.</p>
+          </article>
+        </div>
+      </section>
+    
+  </main>
 </div>
-<section aria-label="Explore Athendria" class="quick-grid">
-<div class="quick-card kamuin">
-<h3><a href="geography.html">Geography &amp; Continents</a></h3>
-<p>Interactive region maps and locale guides across the three major continents.</p>
-<div class="hub-sublinks">
-<a class="hub-pill" href="kamuin.html">Kamuin</a>
-<a class="hub-pill" href="ebrea.html">Ebrea</a>
-<a class="hub-pill" href="ikesh.html">Ikesh</a>
+
+<div id="imageLightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+  <div class="lightbox-inner">
+    <img id="lightboxImg" src="" alt="">
+    <div id="lightboxCaption" class="lightbox-caption"></div>
+  </div>
 </div>
-</div>
-<div class="quick-card">
-<h3><a href="lore.html">Lore &amp; Worldbuilding</a></h3>
-<p>Wiki dossiers for characters, villains, deities, races, magic items, history, and factions.</p>
-<div class="hub-sublinks">
-<a class="hub-pill" href="key_characters.html">Key Characters</a>
-<a class="hub-pill" href="villains.html">Villains</a>
-<a class="hub-pill" href="gods_of_athendria.html">Gods</a>
-<a class="hub-pill" href="races_of_athendria.html">Races</a>
-<a class="hub-pill" href="magic_items.html">Magic Items</a>
-<a class="hub-pill" href="history_of_athendria.html">History</a>
-<a class="hub-pill" href="guilds_of_athendria.html">Guilds</a>
-</div>
-</div>
-<div class="quick-card ikesh">
-<h3><a href="campaigns.html">Campaign Chronicles</a></h3>
-<p>Full illustrated travel logs, session summaries, and epilogues across four campaigns.</p>
-<div class="hub-sublinks">
-<a class="hub-pill" href="capable_crew_summary.html">Capable Crew</a>
-<a class="hub-pill" href="heroes_of_harmstead_summary.html">Harmstead</a>
-<a class="hub-pill" href="greymoore_gang_summary.html">Greymoore Gang</a>
-<a class="hub-pill" href="ven_menagium_summary.html">Ven Menagium</a>
-<a class="hub-pill" href="notton_adventure_summary.html">Notton</a>
-</div>
-</div>
-</section>
-<div class="content-card"><h2 id="the-multiverse">The Multiverse</h2><p>In this D&amp;D-inspired fantasy setting, Athendria is but one planet in a sea of stars, situated in the sweet spot for life between the yellow sun Du and the third planet from its light, Yoria. It has a primary moon, Onia, which circulates Athendria and completes a full lunar cycle once precisely every 44 days (resulting in 7 lunar cycles per year). The secondary moon, Marius, is dim, reddish, and less visible in the night sky, but also completes a similar cycle. In the night sky, the blue gas giant Yoria is visible around half of the year, with its immense size becoming visibly larger than Onia during peak periapsis with Athendria. When this occurs, the tides and weather patterns grow more intense, and as such some denizens of Athendria associate Yoria with the gods of storms and oceans.</p><p>Xophus is too far to be seen by the naked eye, and usually resembles a distant dot in the sky, not unlike a star. Niri is similarly difficult to see in the night sky, due to its diminutive size, and is generally ignored by Athendrians. Du is the source of heat and light in this solar system, and is associated with the Gods of heat, light, growth, and life.</p><p>The Galaxy has been spinning long before sentient life came to dwell upon Athendria, but since it has, the world has exploded in a myriad of waxing and waning civilizations, technologies, eras and cultures. Currently, the calendar year in Athendria is at 1095 Post Cataclysm, and is in the midst of a relatively calm and prosperous era...</p><p>Upon Athendria lie three main continents: Kamuin in the east, Ebrea in the west, and Ikesh to the south. Both the poles have ice caps, but few adventurers ever venture that far into the reaches of the world.</p><p>Kamuin is a well-explored and civilized continent, containing many kingdoms, cities, and villages. It is mostly temperate, with unique and beautiful regions, and represents an excellent starting point for any adventure.</p><p>Ebrea is mostly unexplored, a wild and untamed continent containing dense and dangerous jungles, volcanoes, frozen tundras and blistering deserts. A few bastions of civilization exsist, taking advantage of Ebrea's abundant resources, but they are few and far between.</p><p>Ikesh is a dark and dreary continent in the southern seas, home to several powerful and domineering forces. A dominant civilization of Dark Elves, known as the Reznor Dominion, has often sought to expand its borders, and regularly engages in wars with other, smaller civilizations on the borders of the continent.</p><p>Beyond the Big Three Continents, there are various smaller islands and landmasses which give home to other countries, hidden locales, secret paradises, and more. If you wander in this world, you are certain to find something of interest, be it at the subzero temperatures of the ice caps, the crushing depths of the Vanjan Sea, the bubbling magma pools of Godsgate Mountain, the towering pine tree forests of the Killifyn Wilds, or in the depths of the mines in Grozmirlun, the capitol of the Dwarven Kingdom of Groz.</p><p>The Velkian Calendar: Each Month has 28 days, and there are eleven months in the year, depicted in the following table:</p><div class="table-wrap"><table>
-<tr>
-<th>Month</th>
-<th>Days</th>
-<th>Major Holidays</th>
-<th>Weather</th>
-</tr>
-<tr>
-<td>Nimbus</td>
-<td>28</td>
-<td>N/A</td>
-<td>Cold, Ice</td>
-</tr>
-<tr>
-<td>Mistro</td>
-<td>28</td>
-<td>N/A</td>
-<td>Cold, Rain</td>
-</tr>
-<tr>
-<td>Durak</td>
-<td>28</td>
-<td>The Festival of Growth</td>
-<td>Warm, Rain</td>
-</tr>
-<tr>
-<td>Isoldre</td>
-<td>28</td>
-<td>N/A</td>
-<td>Warm, Temperate</td>
-</tr>
-<tr>
-<td>Ahwa</td>
-<td>28</td>
-<td>N/A</td>
-<td>Hot, Temperate</td>
-</tr>
-<tr>
-<td>Silvara</td>
-<td>28</td>
-<td>The Festival of Warmth</td>
-<td>Hot, Dry</td>
-</tr>
-<tr>
-<td>Sevana</td>
-<td>28</td>
-<td>N/A</td>
-<td>Warm, Dry</td>
-</tr>
-<tr>
-<td>Sirius</td>
-<td>28</td>
-<td>N/A</td>
-<td>Cool, Dry</td>
-</tr>
-<tr>
-<td>Navar</td>
-<td>28</td>
-<td>The Festival of Harvest</td>
-<td>Cool, Rain</td>
-</tr>
-<tr>
-<td>Nanook</td>
-<td>28</td>
-<td>N/A</td>
-<td>Chill, Dry</td>
-</tr>
-<tr>
-<td>Eben</td>
-<td>28</td>
-<td>The Festival of Night</td>
-<td>Cold, Snow</td>
-</tr>
-</table></div></div>
-<div class="content-card"><h2 id="festivals">Festivals</h2><p>Growth: As the snow and ice begins to melt, celebrants spend the mornings working hard to plant and till the earth. Evenings are spent wearing lavish colors, decorating, and creating flamboyant costumes. Each partier attempts to draws attention to their own appearance, and casks of wine and ale, now aged through the winter, and opened as hedonism reigns supreme.</p><p>Warmth: To evade the summer heat, most activities focus on the outdoors and water-related activities. Across the continent, participants use bodies of water to generate exciting competitions. Many competitive events, focused on endurance, dexterity, and strength take advantage of water to cool the heat, including swimming races, log rolling, and basket weaving. Many early crops and summer harvests are devoured in the process.</p><p>Harvest: A celebration of the coming of fall, and the end of the warm months. This week of festivities is marked by autumnal decorations, bountiful feasting, and traveling troupes of circus performers. It is custom for these entertainers to visit erous cities during the week, sharing their curiosities and performances with the more rural towns. In the larger cities, whole regions are cordoned off to establish permanent fairgrounds where anyone may partake in the festivities.</p><p>Night: An acknowledgement of the closing of the year and the longest nights of the season. Each sunset marks the beginning of celebrations as each person does their part to contribute to bright lights, magical or mundane, to illuminate the long darkness. Festive meals, dependent on the regions, tap into the now brimming stores of food before the long winter settles in. Gift giving is a common tradition, as are acts of charity to help those less fortunate before the winter severity settles.</p></div>
-</main>
-</div>
-<div aria-label="Image preview" aria-modal="true" class="lightbox" id="imageLightbox" role="dialog">
-<div class="lightbox-inner">
-<img alt="" id="lightboxImg" src=""/>
-<div class="lightbox-caption" id="lightboxCaption"></div>
-</div>
-</div>
-<button aria-label="Back to top" class="back-to-top" id="backToTop" title="Back to top" type="button">↑</button>
+
+<button id="backToTop" class="back-to-top" type="button" aria-label="Back to top" title="Back to top">↑</button>
+
 <footer class="site-footer">
-<div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference · <a href="search.html">Full-Site Search</a> · <a href="index.html">Home</a></div>
+  <div><strong>Athendria Wiki</strong> — Homebrew D&amp;D Setting Reference &middot; <a href="geography.html">Geography</a> &middot; <a href="lore.html">Lore</a> &middot; <a href="campaigns.html">Campaigns</a> &middot; <a href="search.html">Search</a></div>
 </footer>
+
 <script src="assets/search-index.js"></script>
+<script src="assets/featured-pages.js"></script>
+
 <script src="assets/app.js"></script>
 </body>
 </html>
