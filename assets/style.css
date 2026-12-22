@@ -2832,13 +2832,13 @@ body[class*="theme-"] .filter-chip.active {
 }
 
 .moon-dot.onia {
-  background: #dce4f0;
-  border: 1px solid #64748b;
+  background: #60a5fa;
+  border: 1px solid #2563eb;
 }
 
 .moon-dot.marius {
-  background: #d9534f;
-  border: 1px solid #991b1b;
+  background: #fb923c;
+  border: 1px solid #c2410c;
 }
 
 .moon-legend-hint {
@@ -2849,8 +2849,8 @@ body[class*="theme-"] .filter-chip.active {
 
 .calendar-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-  gap: 16px;
+  grid-template-columns: repeat(auto-fill, minmax(178px, 1fr));
+  gap: 12px;
 }
 
 .month-card {
@@ -2861,8 +2861,21 @@ body[class*="theme-"] .filter-chip.active {
   border: 1px solid var(--border);
   border-top: 4px solid var(--season-color);
   border-radius: var(--radius-md);
-  padding: 14px 14px 12px;
-  transition: opacity 0.18s ease, transform 0.16s ease, border-color 0.16s ease;
+  padding: 12px 14px;
+  cursor: pointer;
+  transition: opacity 0.18s ease, transform 0.16s ease, border-color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.month-card:hover {
+  border-color: var(--season-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.month-card.is-expanded {
+  grid-column: 1 / -1;
+  padding: 16px 18px;
+  box-shadow: var(--shadow-md);
+  cursor: default;
 }
 
 .month-card.season-winter, .festival-card.season-winter { --season-color: #3b82f6; }
@@ -2877,27 +2890,15 @@ body[class*="theme-"] .filter-chip.active {
 
 .month-card-top {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 8px;
-  margin-bottom: 10px;
-}
-
-.month-title-group {
-  display: flex;
-  align-items: baseline;
-  gap: 7px;
-}
-
-.month-meta-group {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
+  margin-bottom: 6px;
 }
 
 .month-num {
   font-family: var(--font-serif);
-  font-size: 0.82rem;
+  font-size: 0.8rem;
   font-weight: 700;
   color: var(--text-muted);
 }
@@ -2911,22 +2912,66 @@ body[class*="theme-"] .filter-chip.active {
 }
 
 .month-name {
-  margin: 0;
-  font-size: 1.15rem;
+  margin: 0 0 2px;
+  font-size: 1.12rem;
   color: var(--heading);
 }
 
 .month-weather {
-  margin: 0;
-  font-size: 0.78rem;
+  margin: 0 0 10px;
+  font-size: 0.8rem;
   color: var(--text-muted);
+}
+
+.month-actions {
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.month-card.is-expanded .month-actions {
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.month-expand-btn {
+  padding: 5px 9px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--heading);
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.14s ease, background 0.14s ease, color 0.14s ease;
+}
+
+.month-expand-btn:hover {
+  border-color: var(--season-color);
+  color: var(--season-color);
+}
+
+.month-card.is-expanded .month-expand-btn {
+  background: var(--season-color);
+  border-color: var(--season-color);
+  color: #fff;
+}
+
+.cal-month-panel {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
 }
 
 .cal-month-grid {
   display: grid;
   grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 4px;
-  margin-bottom: 10px;
+  gap: 6px;
 }
 
 .cal-dow {

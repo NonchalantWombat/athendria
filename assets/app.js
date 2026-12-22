@@ -918,7 +918,8 @@
     });
 
     grid.querySelectorAll("[data-festival-target]").forEach((btn) => {
-      btn.addEventListener("click", () => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
         const targetId = btn.dataset.festivalTarget;
         const el = document.getElementById(targetId);
         if (!el) return;
@@ -926,6 +927,51 @@
         el.classList.remove("search-target-highlight");
         void el.offsetWidth;
         el.classList.add("search-target-highlight");
+      });
+    });
+
+    function toggleMonth(card) {
+      const panel = card.querySelector(".cal-month-panel");
+      const btn = card.querySelector(".month-expand-btn");
+      if (!panel || !btn) return;
+      const opening = panel.hasAttribute("hidden");
+      // Collapse other expanded months to keep the calendar tidy
+      cards.forEach((other) => {
+        if (other !== card) {
+          other.classList.remove("is-expanded");
+          const op = other.querySelector(".cal-month-panel");
+          const ob = other.querySelector(".month-expand-btn");
+          if (op) op.setAttribute("hidden", "");
+          if (ob) {
+            ob.setAttribute("aria-expanded", "false");
+            ob.textContent = "View 28 Days & Moons";
+          }
+        }
+      });
+      if (opening) {
+        panel.removeAttribute("hidden");
+        card.classList.add("is-expanded");
+        btn.setAttribute("aria-expanded", "true");
+        btn.textContent = "Hide Days";
+      } else {
+        panel.setAttribute("hidden", "");
+        card.classList.remove("is-expanded");
+        btn.setAttribute("aria-expanded", "false");
+        btn.textContent = "View 28 Days & Moons";
+      }
+    }
+
+    cards.forEach((card) => {
+      const btn = card.querySelector(".month-expand-btn");
+      if (btn) {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          toggleMonth(card);
+        });
+      }
+      card.addEventListener("click", (e) => {
+        if (e.target.closest("button") || e.target.closest(".cal-month-panel")) return;
+        toggleMonth(card);
       });
     });
   }

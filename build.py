@@ -1856,8 +1856,8 @@ def build_home_page(counts: dict):
             onia_lbl = _moon_phase_name(onia_phase)
             marius_lbl = _moon_phase_name(marius_phase)
             tip = f"{name} {day} ({dow_full}) — Onia: {onia_lbl} | Marius: {marius_lbl}"
-            onia_svg = _moon_phase_svg(onia_phase, "#dce4f0")
-            marius_svg = _moon_phase_svg(marius_phase, "#d9534f")
+            onia_svg = _moon_phase_svg(onia_phase, "#60a5fa")
+            marius_svg = _moon_phase_svg(marius_phase, "#fb923c")
             is_both_full = (onia_lbl == "Full Moon" and marius_lbl == "Full Moon")
             cell_cls = "cal-day both-full" if is_both_full else "cal-day"
             day_cells.append(
@@ -1870,20 +1870,21 @@ def build_home_page(counts: dict):
         month_cards.append(f"""
           <div class="month-card season-{season_key}" data-season="{season_key}">
             <div class="month-card-top">
-              <div class="month-title-group">
-                <span class="month-num">{num}</span>
-                <h3 class="month-name">{html.escape(name)}</h3>
-              </div>
-              <div class="month-meta-group">
-                <span class="month-season-tag">{season_lbl}</span>
-                <span class="month-weather">{html.escape(weather)}</span>
+              <span class="month-num">{num}</span>
+              <span class="month-season-tag">{season_lbl}</span>
+            </div>
+            <h3 class="month-name">{html.escape(name)}</h3>
+            <p class="month-weather">{html.escape(weather)}</p>
+            <div class="month-actions">
+              {fest_html}
+              <button type="button" class="month-expand-btn" aria-expanded="false">View 28 Days &amp; Moons</button>
+            </div>
+            <div class="cal-month-panel" hidden>
+              <div class="cal-month-grid">
+                {weekday_headers}
+                {''.join(day_cells)}
               </div>
             </div>
-            <div class="cal-month-grid">
-              {weekday_headers}
-              {''.join(day_cells)}
-            </div>
-            <div class="month-footer">{fest_html}</div>
           </div>
         """)
 
@@ -2044,9 +2045,9 @@ def build_home_page(counts: dict):
             <span>Iosday &middot; Reusday &middot; Korday &middot; Baharday &middot; Dynosday &middot; Hierosday &middot; Rainasday</span>
           </div>
           <div class="calendar-legend-group">
-            <span class="moon-legend-item"><span class="moon-dot onia"></span><strong>Onia</strong> (44-day cycle, 7/yr)</span>
-            <span class="moon-legend-item"><span class="moon-dot marius"></span><strong>Marius</strong> (28-day cycle, 11/yr)</span>
-            <span class="moon-legend-hint">Hover any day for exact weekday &amp; lunar phases</span>
+            <span class="moon-legend-item"><span class="moon-dot onia"></span><strong>Onia</strong> (Blue &middot; 44-day cycle, 7/yr)</span>
+            <span class="moon-legend-item"><span class="moon-dot marius"></span><strong>Marius</strong> (Orange &middot; 28-day cycle, 11/yr)</span>
+            <span class="moon-legend-hint">Click any month card to expand all 28 days &amp; lunar phases</span>
           </div>
         </div>
         <div class="calendar-grid" id="velkianCalendarGrid">
