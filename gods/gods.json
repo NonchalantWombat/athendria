@@ -248,18 +248,21 @@
   },
   {
     "slug": "atrexalon",
-    "name": "Atrexalon, the Sightless",
+    "canonicalHref": "villains/atrexalon.html",
+    "imageCategory": "Villains",
+    "isVillain": true,
+    "name": "Atrexalon, the Forgotten (the Sightless)",
     "shortName": "Atrexalon",
     "pantheon": "The Neutral Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Gemstone Dragons & Psionics",
+    "subdomains": "Draconic Triad",
     "artwork": [
       {
         "src": "https://i.postimg.cc/cHpJPVDs/Atrexalon-NB.png",
         "caption": "Atrexalon"
       }
     ],
-    "summary": "One of the Draconic Triad, Atrexalon wanders the Astral Sea after his banishment and binding performed by the heroic efforts of the Archmages of Ikesh and the Greymoore Gang.",
+    "summary": "One of the Draconic Triad and Source of all gemstone dragons, Atrexalon (the Forgotten / the Sightless) wanders the Astral Sea after his banishment and binding by the Archmages of Ikesh and the Greymoore Gang.",
     "description": [
       "One of the Draconic Triad, Atrexalon wanders the Astral Sea after his banishment and binding performed by the heroic efforts of the Archmages of Ikesh and the Greymoore Gang."
     ]

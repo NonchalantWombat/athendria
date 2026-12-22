@@ -273,17 +273,25 @@
     "shortName": "Atrexalon",
     "aliases": [
       "Atrexalon, the Forgotten",
+      "Atrexalon, the Sightless",
+      "Atrexalon the Sightless",
+      "Atrexalon the Forgotten",
       "Atrexalon"
     ],
-    "epithet": "Greatwyrm / Dragon God",
+    "epithet": "The Sightless • Greatwyrm / Dragon God of the Draconic Triad",
     "titles": [
       "The Forgotten",
-      "Greatwyrm / Dragon God"
+      "The Sightless",
+      "Greatwyrm / Dragon God",
+      "Member of the Draconic Triad"
     ],
+    "isGod": true,
+    "pantheon": "The Neutral Deities",
+    "domain": "Gemstone Dragons & Psionics",
     "race": "Dragon (Greatwyrm / Dragon God)",
     "classBuild": "",
     "deity": "",
-    "affiliation": "Draconic Triad",
+    "affiliation": "Draconic Triad / The Neutral Deities",
     "home": [
       {
         "label": "Olmothian Woods / Great Alder (Ikesh)",
@@ -311,9 +319,10 @@
         "caption": "Atrexalon, the Forgotten (Greatwyrm/Dragon God)"
       }
     ],
-    "summary": "The Source of all gemstone dragons and one of the Draconic Triad alongside Baharda and Tiamat, put to sleep for over a millennium by Rhu'Darok until awakened beneath the Great Alder and ultimately banished to Limbo at the Stonefields.",
+    "summary": "Also known as Atrexalon, the Sightless—the Source of all gemstone dragons and one of the Draconic Triad alongside Baharda and Tiamat. Put to sleep for over a millennium by Rhu'Darok, awakened beneath the Great Alder, and ultimately blinded, bound, and banished to wander the Astral Sea and Limbo by the Archmages of Ikesh and the Greymoore Gang.",
     "backstory": [
-      "The Source of all gemstone dragons, Atrexalon the dragon god is one of the Draconic Triad: Baharda, Tiamat, and himself. Eons ago, during the era of the Ascendants, Atrexalon was weakened and defeated by the efforts of an ancient bard known as Rhu'Darok. This mage managed to cast the spell Sleep at 10th level, a feat that has never been replicated since. In this casting, Atrexalon fell into a deep sleep for 1000+ years. All the gemstone dragons across Athendria were encased into impenetrable crystal spheres, and all knowledge of the crystal dragons was banished from the world's collective memory. Over his slumbering form, the Olmothian Woods grew, and the Great Alder became the focal point for the Alder Conclave, a commune for druids. Eventually, the enchantment began to weaken. The Archdruid Spinel sought to reinforce the mysterious magic and prevent the emergence of an unknown ancient evil. With the help of the other druids and the protolich Gowron, she cast a preservation spell to prevent the ending of Rhu'Darok's magic; however, the inevitable power of Atrexalon corrupted the magic, imprisoning the druids and spreading a horrible crystalline Darkness across the Deepwoods. This corrupting influence could be first sensed as an ominous humming, deep in the mind of those near the region. Ser Primus, of the Greymoore Gang, sought to uncover the source of the Darkness and dispel it. Eventually, with the aid of fellow heroine Zephyr Cy, he arrived at the Great Alder, wielding the mythical Tabor of Rhu'Darok. Ser dispelled the corrupted magic of the druids, destroying the Darkness, but in the process ending the Sleep spell keeping Atrexalon at bay. As the Greatwyrm rose from the Deepwoods, leaving a valley in his wake, gemstone dragons emerged across the world, causing chaos and wreaking havoc upon unsuspecting cities and towns. Atrexalon flew across the ocean to the top of Godsgate Mountain, where he slumbered for many months as the trace amounts of the spell resolved. Eventually he fully awakened, swimming through the oceans of Athendria surrounded by a host of gemstone dragons and wyverns, following the currents toward the South Pole. He was ultimately lured to the Stonefields in southern Ikesh, where the Greymoore Gang and a powerful gathering of mages banished Atrexalon forever to the plane of Limbo."
+      "The Source of all gemstone dragons, Atrexalon the dragon god is one of the Draconic Triad: Baharda, Tiamat, and himself. Eons ago, during the era of the Ascendants, Atrexalon was weakened and defeated by the efforts of an ancient bard known as Rhu'Darok. This mage managed to cast the spell Sleep at 10th level, a feat that has never been replicated since. In this casting, Atrexalon fell into a deep sleep for 1000+ years. All the gemstone dragons across Athendria were encased into impenetrable crystal spheres, and all knowledge of the crystal dragons was banished from the world's collective memory. Over his slumbering form, the Olmothian Woods grew, and the Great Alder became the focal point for the Alder Conclave, a commune for druids. Eventually, the enchantment began to weaken. The Archdruid Spinel sought to reinforce the mysterious magic and prevent the emergence of an unknown ancient evil. With the help of the other druids and the protolich Gowron, she cast a preservation spell to prevent the ending of Rhu'Darok's magic; however, the inevitable power of Atrexalon corrupted the magic, imprisoning the druids and spreading a horrible crystalline Darkness across the Deepwoods. This corrupting influence could be first sensed as an ominous humming, deep in the mind of those near the region. Ser Primus, of the Greymoore Gang, sought to uncover the source of the Darkness and dispel it. Eventually, with the aid of fellow heroine Zephyr Cy, he arrived at the Great Alder, wielding the mythical Tabor of Rhu'Darok. Ser dispelled the corrupted magic of the druids, destroying the Darkness, but in the process ending the Sleep spell keeping Atrexalon at bay. As the Greatwyrm rose from the Deepwoods, leaving a valley in his wake, gemstone dragons emerged across the world, causing chaos and wreaking havoc upon unsuspecting cities and towns. Atrexalon flew across the ocean to the top of Godsgate Mountain, where he slumbered for many months as the trace amounts of the spell resolved. Eventually he fully awakened, swimming through the oceans of Athendria surrounded by a host of gemstone dragons and wyverns, following the currents toward the South Pole. He was ultimately lured to the Stonefields in southern Ikesh, where the Greymoore Gang and a powerful gathering of mages banished Atrexalon forever to the plane of Limbo.",
+      "Known thereafter in divine lore as Atrexalon, the Sightless—counted among the Neutral Deities—he wanders the Astral Sea following his blinding, binding, and banishment by the heroic efforts of the Archmages of Ikesh and the Greymoore Gang."
     ],
     "notableEvents": [
       {

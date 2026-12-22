@@ -532,9 +532,14 @@ def build_character_subpage(
         return "<br>".join(parts)
 
     info_rows = [
-        ("Archetype", html.escape(archetype)),
+        ("Archetype", html.escape(archetype) + (" / God" if char.get("isGod") else "")),
         ("Creature Type", html.escape(creature_type)),
     ]
+    if char.get("isGod"):
+        pantheon_txt = char.get("pantheon") or "Deity of Athendria"
+        info_rows.append(("Divine Status", f'God / Deity (<a href="../gods_of_athendria.html">{html.escape(pantheon_txt)}</a>)'))
+        if char.get("domain"):
+            info_rows.append(("Divine Domain", html.escape(char["domain"])))
     if titles:
         info_rows.append(("Titles", "<br>".join(html.escape(t) for t in titles)))
     info_rows.append(("Race", html.escape(race)))
@@ -673,6 +678,11 @@ def build_character_subpage(
             appearances_items.append(
                 f'<li>Location: <a href="../{html.escape(h["href"], quote=True)}">{html.escape(h["label"])}</a></li>'
             )
+    if char.get("isGod"):
+        pantheon_txt = char.get("pantheon") or "Pantheon of Athendria"
+        appearances_items.append(
+            f'<li>Pantheon: <a href="../gods_of_athendria.html">Gods &amp; Deities ({html.escape(pantheon_txt)})</a></li>'
+        )
     for rl in char.get("relatedLinks") or []:
         if rl.get("href"):
             appearances_items.append(
@@ -687,7 +697,7 @@ def build_character_subpage(
       </section>
     """ if appearances_items else ""
 
-    kicker_text = f"{archetype} • {creature_type}"
+    kicker_text = f"{archetype} • God / Deity • {creature_type}" if char.get("isGod") else f"{archetype} • {creature_type}"
 
     body_html = f"""
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -955,7 +965,8 @@ def build_villains_section() -> list:
         camps = [c["label"] for c in v.get("campaigns", [])]
         homes = ", ".join(h["label"] for h in v.get("home", [])[:1])
         tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
-        badges_html = f'{render_archetype_badge("Villain")}{render_creature_badge(creature_type)}'
+        god_badge = '<span class="char-label-badge god">God</span>' if v.get("isGod") else ""
+        badges_html = f'{render_archetype_badge("Villain")}{god_badge}{render_creature_badge(creature_type)}'
         cards_html.append(f"""
           <a class="char-card theme-villain" href="villains/{slug}.html" data-role="Villain" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
             <div class="char-card-media">
@@ -1074,6 +1085,8 @@ def build_gods_section() -> list:
 
     # Build individual deity wiki pages
     for g in gods:
+        if g.get("canonicalHref"):
+            continue
         slug = g["slug"]
         name = g["name"]
         artwork = discover_grouped_images("Gods", g.get("imageFolder") or slug, g.get("artwork", []), root_prefix="../")
@@ -1136,13 +1149,16 @@ def build_gods_section() -> list:
 
     cards_html = []
     for g in gods:
-        artwork = discover_grouped_images("Gods", g.get("imageFolder") or g["slug"], g.get("artwork", []), root_prefix="")
+        img_cat = g.get("imageCategory") or "Gods"
+        artwork = discover_grouped_images(img_cat, g.get("imageFolder") or g["slug"], g.get("artwork", []), root_prefix="")
         portrait = artwork[0]["src"] if artwork else ""
+        card_href = g.get("canonicalHref") or f"gods/{g['slug']}.html"
+        villain_badge = render_archetype_badge("Villain") if g.get("isVillain") else ""
         cards_html.append(f"""
-          <a class="char-card" href="gods/{g['slug']}.html" data-category="{html.escape(g['pantheon'], quote=True)}">
+          <a class="char-card theme-god" href="{html.escape(card_href, quote=True)}" data-category="{html.escape(g['pantheon'], quote=True)}">
             <div class="char-card-media">
               {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(g["name"], quote=True)}" loading="lazy">' if portrait else ''}
-              <div class="char-badges"><span class="char-role-badge">{html.escape(g.get("domain", "Deity"))}</span></div>
+              <div class="char-badges">{villain_badge}<span class="char-role-badge">{html.escape(g.get("domain", "Deity"))}</span></div>
             </div>
             <div class="char-card-body">
               <h3>{html.escape(g["name"])}</h3>
@@ -1697,8 +1713,10 @@ def build_featured_spotlight_data(characters: list, villains: list, gods: list, 
             "summary": _clean_teaser(v.get("summary") or (v.get("backstory") or [""])[0]),
         })
 
-    # Gods with local artwork
+    # Gods with local artwork (skip entries whose canonical page is in another section, e.g. Atrexalon)
     for g in gods:
+        if g.get("canonicalHref"):
+            continue
         slug = g["slug"]
         art = discover_grouped_images("Gods", g.get("imageFolder") or slug, [], root_prefix="")
         if not art:
@@ -1734,8 +1752,72 @@ def build_featured_spotlight_data(characters: list, villains: list, gods: list, 
     return len(featured)
 
 
+def _moon_phase_svg(phase: float, color: str, r: float = 4.5) -> str:
+    """Return a crisp tiny inline SVG moon disc for phase in [0, 1) (0=New, 0.25=First Q, 0.5=Full, 0.75=Last Q)."""
+    # Quantize to 8 clean visual phases so every day is unmistakable at small size
+    idx = int((phase * 8.0 + 0.5) % 8)
+    cx = cy = 6
+    bg = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#1b2434" stroke="{color}" stroke-width="0.9"/>'
+    if idx == 0:
+        # New Moon
+        inner = ""
+    elif idx == 4:
+        # Full Moon
+        inner = f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="{color}"/>'
+    elif idx == 2:
+        # First Quarter (right half lit)
+        inner = f'<path d="M {cx},{cy-r} A {r},{r} 0 0,1 {cx},{cy+r} Z" fill="{color}"/>'
+    elif idx == 6:
+        # Last Quarter (left half lit)
+        inner = f'<path d="M {cx},{cy-r} A {r},{r} 0 0,0 {cx},{cy+r} Z" fill="{color}"/>'
+    elif idx == 1:
+        # Waxing Crescent (right sliver lit)
+        rx = r * 0.45
+        inner = f'<path d="M {cx},{cy-r} A {r},{r} 0 0,1 {cx},{cy+r} A {rx},{r} 0 0,0 {cx},{cy-r} Z" fill="{color}"/>'
+    elif idx == 3:
+        # Waxing Gibbous (mostly lit on right)
+        rx = r * 0.45
+        inner = f'<path d="M {cx},{cy-r} A {r},{r} 0 0,1 {cx},{cy+r} A {rx},{r} 0 0,1 {cx},{cy-r} Z" fill="{color}"/>'
+    elif idx == 5:
+        # Waning Gibbous (mostly lit on left)
+        rx = r * 0.45
+        inner = f'<path d="M {cx},{cy-r} A {r},{r} 0 0,0 {cx},{cy+r} A {rx},{r} 0 0,0 {cx},{cy-r} Z" fill="{color}"/>'
+    else:
+        # Waning Crescent (left sliver lit)
+        rx = r * 0.45
+        inner = f'<path d="M {cx},{cy-r} A {r},{r} 0 0,0 {cx},{cy+r} A {rx},{r} 0 0,1 {cx},{cy-r} Z" fill="{color}"/>'
+    return f'<svg class="moon-svg" viewBox="0 0 12 12" width="11" height="11" aria-hidden="true">{bg}{inner}</svg>'
+
+
+def _moon_phase_name(phase: float) -> str:
+    names = [
+        "New Moon",
+        "Waxing Crescent",
+        "First Quarter",
+        "Waxing Gibbous",
+        "Full Moon",
+        "Waning Gibbous",
+        "Last Quarter",
+        "Waning Crescent",
+    ]
+    return names[int((phase * 8.0 + 0.5) % 8)]
+
+
 def build_home_page(counts: dict):
     """Build the redesigned visually rich index.html with random discovery carousel & Velkian calendar."""
+    weekdays = [
+        ("Ios", "Iosday"),
+        ("Reu", "Reusday"),
+        ("Kor", "Korday"),
+        ("Bah", "Baharday"),
+        ("Dyn", "Dynosday"),
+        ("Hie", "Hierosday"),
+        ("Rai", "Rainasday"),
+    ]
+    weekday_headers = "".join(
+        f'<div class="cal-dow" title="{full}">{abbr}</div>' for abbr, full in weekdays
+    )
+
     months = [
         ("01", "Nimbus", "winter", "Winter", "Cold, Ice", ""),
         ("02", "Mistro", "winter", "Winter", "Cold, Rain", ""),
@@ -1750,22 +1832,57 @@ def build_home_page(counts: dict):
         ("11", "Eben", "winter", "Winter", "Cold, Snow", "Festival of Night"),
     ]
 
+    # Exact 308-day year-over-year looping lunar cycles:
+    # - Onia: 44-day period (308 / 44 = 7 exact cycles/year), starts New Moon on Day 1
+    # - Marius: 28-day period (308 / 28 = 11 exact cycles/year), offset by half-cycle (Full Moon on Day 1)
+    ONIA_PERIOD = 44.0
+    MARIUS_PERIOD = 28.0
+    MARIUS_OFFSET = 14.0  # starts at Full Moon while Onia starts at New Moon
+
     month_cards = []
-    for num, name, season_key, season_lbl, weather, holiday in months:
+    for m_idx, (num, name, season_key, season_lbl, weather, holiday) in enumerate(months):
         fest_slug = holiday.lower().replace("festival of ", "festival-") if holiday else ""
         fest_html = (
             f'<button type="button" class="month-festival-pill" data-festival-target="{fest_slug}">{html.escape(holiday)}</button>'
             if holiday
-            else '<span class="month-quiet">28 Days</span>'
+            else '<span class="month-quiet">28 Days &middot; 4 Weeks</span>'
         )
+        day_cells = []
+        for day in range(1, 29):
+            doy = m_idx * 28 + (day - 1)  # 0..307
+            dow_full = weekdays[(day - 1) % 7][1]
+            onia_phase = (doy % ONIA_PERIOD) / ONIA_PERIOD
+            marius_phase = ((doy + MARIUS_OFFSET) % MARIUS_PERIOD) / MARIUS_PERIOD
+            onia_lbl = _moon_phase_name(onia_phase)
+            marius_lbl = _moon_phase_name(marius_phase)
+            tip = f"{name} {day} ({dow_full}) — Onia: {onia_lbl} | Marius: {marius_lbl}"
+            onia_svg = _moon_phase_svg(onia_phase, "#dce4f0")
+            marius_svg = _moon_phase_svg(marius_phase, "#d9534f")
+            is_both_full = (onia_lbl == "Full Moon" and marius_lbl == "Full Moon")
+            cell_cls = "cal-day both-full" if is_both_full else "cal-day"
+            day_cells.append(
+                f'<div class="{cell_cls}" title="{html.escape(tip, quote=True)}">'
+                f'<span class="cal-day-num">{day}</span>'
+                f'<span class="cal-moons">{onia_svg}{marius_svg}</span>'
+                f'</div>'
+            )
+
         month_cards.append(f"""
           <div class="month-card season-{season_key}" data-season="{season_key}">
             <div class="month-card-top">
-              <span class="month-num">{num}</span>
-              <span class="month-season-tag">{season_lbl}</span>
+              <div class="month-title-group">
+                <span class="month-num">{num}</span>
+                <h3 class="month-name">{html.escape(name)}</h3>
+              </div>
+              <div class="month-meta-group">
+                <span class="month-season-tag">{season_lbl}</span>
+                <span class="month-weather">{html.escape(weather)}</span>
+              </div>
             </div>
-            <h3 class="month-name">{html.escape(name)}</h3>
-            <p class="month-weather">{html.escape(weather)}</p>
+            <div class="cal-month-grid">
+              {weekday_headers}
+              {''.join(day_cells)}
+            </div>
             <div class="month-footer">{fest_html}</div>
           </div>
         """)
@@ -1919,6 +2036,17 @@ def build_home_page(counts: dict):
             <button type="button" class="season-tab season-spring" data-season-filter="spring">Spring</button>
             <button type="button" class="season-tab season-summer" data-season-filter="summer">Summer</button>
             <button type="button" class="season-tab season-autumn" data-season-filter="autumn">Autumn</button>
+          </div>
+        </div>
+        <div class="calendar-legend">
+          <div class="calendar-legend-group">
+            <strong>Days of the Week:</strong>
+            <span>Iosday &middot; Reusday &middot; Korday &middot; Baharday &middot; Dynosday &middot; Hierosday &middot; Rainasday</span>
+          </div>
+          <div class="calendar-legend-group">
+            <span class="moon-legend-item"><span class="moon-dot onia"></span><strong>Onia</strong> (44-day cycle, 7/yr)</span>
+            <span class="moon-legend-item"><span class="moon-dot marius"></span><strong>Marius</strong> (28-day cycle, 11/yr)</span>
+            <span class="moon-legend-hint">Hover any day for exact weekday &amp; lunar phases</span>
           </div>
         </div>
         <div class="calendar-grid" id="velkianCalendarGrid">
