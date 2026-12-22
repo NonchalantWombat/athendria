@@ -360,21 +360,22 @@
     ]
   },
   {
-    "slug": "tarmast",
-    "name": "Tarmast",
-    "shortName": "Tarmast",
+    "slug": "ghor-vashar",
+    "imageFolder": "ghor-vashar",
+    "name": "Ghor-Vashar",
+    "shortName": "Ghor-Vashar",
     "pantheon": "The Evil Deities",
     "domain": "Unknown",
     "subdomains": "",
     "artwork": [
       {
         "src": "https://i.postimg.cc/T2jf6yrW/Tarmak5.png",
-        "caption": "Tarmast"
+        "caption": "Ghor-Vashar"
       }
     ],
-    "summary": "The Broodmother of Dragons, the goddess of chromatic dragons, hydras, and evil draconic beings. Imprisoned in the Hells, Tarmast eternally strives to escape and return to Athendria, once again destroying the land and slaughtering all she encounters.",
+    "summary": "The Broodmother of Dragons, the goddess of chromatic dragons, hydras, and evil draconic beings. Imprisoned in the Hells, Ghor-Vashar eternally strives to escape and return to Athendria, once again destroying the land and slaughtering all she encounters.",
     "description": [
-      "The Broodmother of Dragons, the goddess of chromatic dragons, hydras, and evil draconic beings. Imprisoned in the Hells, Tarmast eternally strives to escape and return to Athendria, once again destroying the land and slaughtering all she encounters."
+      "The Broodmother of Dragons, the goddess of chromatic dragons, hydras, and evil draconic beings. Imprisoned in the Hells, Ghor-Vashar eternally strives to escape and return to Athendria, once again destroying the land and slaughtering all she encounters."
     ]
   },
   {
@@ -447,13 +448,13 @@
     "imageFolder": "tarragog",
     "name": "Tarragog",
     "shortName": "Tarragog",
-    "pantheon": "The Outsider Deities",
+    "pantheon": "The Evil Deities",
     "domain": "Destruction & Primal Chaos",
     "subdomains": "Monstrosity, Rampage, Ruin",
     "artwork": [],
-    "summary": "A fearsome outsider deity of primal destruction and monstrous wrath within the cosmology of Athendria.",
+    "summary": "A fearsome evil deity of primal destruction and monstrous wrath within the cosmology of Athendria.",
     "description": [
-      "Tarragog is an outsider deity associated with untamed monstrous power and primal devastation across Athendria's mythic cosmology."
+      "Tarragog is an evil deity associated with untamed monstrous power and primal devastation across Athendria's mythic cosmology."
     ]
   }
 ]
