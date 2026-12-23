@@ -58,7 +58,6 @@ NAV_GROUPS = [
         "href": "lore.html",
         "children": [
             ("key_characters.html", "Key Characters", ""),
-            ("villains.html", "Villains", ""),
             ("gods_of_athendria.html", "Gods & Deities", ""),
             ("races_of_athendria.html", "Races & Ancestries", ""),
             ("magic_items.html", "Magic Items", ""),
@@ -406,11 +405,7 @@ def build_section_hubs():
       <section class="quick-grid">
         <a class="quick-card theme-pc" href="key_characters.html">
           <h3>Key Characters</h3>
-          <p>Wiki dossiers for Player Characters and Key NPCs—with artwork carousels, titles, ability scores, and backstories.</p>
-        </a>
-        <a class="quick-card theme-villain" href="villains.html">
-          <h3>Villains</h3>
-          <p>Evil dragons, campaign antagonists, infernal patrons, and powerful enemies across Athendria.</p>
+          <p>Wiki dossiers for Player Characters, Key NPCs, and Villains—with artwork carousels, titles, ability scores, and backstories.</p>
         </a>
         <a class="quick-card theme-god" href="gods_of_athendria.html">
           <h3>Gods &amp; Deities</h3>
@@ -556,7 +551,20 @@ def build_character_subpage(
     if homes:
         info_rows.append(("Home / Residence", _links_list(homes)))
     if campaigns:
-        info_rows.append(("Campaigns", _links_list(campaigns)))
+        core_camp = char.get("coreCampaign") or ""
+        if is_pc and core_camp and len(campaigns) > 1:
+            camp_parts = []
+            for item in campaigns:
+                lbl = html.escape(item["label"])
+                suffix = " (Core Party)" if item["label"] == core_camp else " (NPC Appearance)"
+                href = item.get("href", "")
+                if href:
+                    camp_parts.append(f'<a href="../{html.escape(href, quote=True)}">{lbl}</a><span style="color:var(--text-muted);font-size:0.84em;">{suffix}</span>')
+                else:
+                    camp_parts.append(lbl + suffix)
+            info_rows.append(("Campaigns", "<br>".join(camp_parts)))
+        else:
+            info_rows.append(("Campaigns", _links_list(campaigns)))
     if is_pc and "Signature Gear" in stats:
         info_rows.append(("Signature Gear", html.escape(stats["Signature Gear"])))
 
@@ -825,9 +833,11 @@ def build_character_templates():
     build_character_subpage(npc_sample, "_template_npc.html")
 
 
-def build_key_characters_hub(characters: list):
-    all_campaigns = sorted({c["label"] for ch in characters for c in ch.get("campaigns", [])})
-    all_creatures = sorted({ch.get("creatureType", "Humanoid") for ch in characters})
+def build_key_characters_hub(characters: list, villains: list = None):
+    villains = villains or []
+    combined = characters + villains
+    all_campaigns = sorted({c["label"] for ch in combined for c in ch.get("campaigns", [])})
+    all_creatures = sorted({ch.get("creatureType", "Humanoid") for ch in combined})
 
     camp_chips = ['<button type="button" class="filter-chip active" data-campaign-filter="">All Campaigns</button>']
     for camp in all_campaigns:
@@ -842,6 +852,7 @@ def build_key_characters_hub(characters: list):
         )
 
     cards_html = []
+    idx = 0
     for ch in characters:
         slug = ch["slug"]
         artwork = discover_grouped_images("Characters", ch.get("imageFolder") or slug, ch.get("artwork", []), root_prefix="")
@@ -849,12 +860,13 @@ def build_key_characters_hub(characters: list):
         archetype = ch.get("archetype", "Player Character")
         creature_type = ch.get("creatureType", "Humanoid")
         camps = [c["label"] for c in ch.get("campaigns", [])]
+        core_camp = ch.get("coreCampaign") or (camps[0] if archetype.strip().lower() == "player character" and camps else "")
         homes = ", ".join(h["label"] for h in ch.get("home", [])[:1])
         tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
         badges_html = f'{render_archetype_badge(archetype)}{render_creature_badge(creature_type)}'
         card_theme = "theme-pc" if archetype.strip().lower() == "player character" else "theme-npc"
         cards_html.append(f"""
-          <a class="char-card {card_theme}" href="characters/{slug}.html" data-role="{html.escape(archetype, quote=True)}" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+          <a class="char-card {card_theme}" href="characters/{slug}.html" data-orig-index="{idx}" data-role="{html.escape(archetype, quote=True)}" data-core-campaign="{html.escape(core_camp, quote=True)}" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
             <div class="char-card-media">
               {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(ch["name"], quote=True)}" loading="lazy">' if portrait else ''}
               <div class="char-badges">{badges_html}</div>
@@ -868,6 +880,34 @@ def build_key_characters_hub(characters: list):
             </div>
           </a>
         """)
+        idx += 1
+
+    for v in villains:
+        slug = v["slug"]
+        artwork = discover_grouped_images("Villains", v.get("imageFolder") or slug, v.get("artwork", []), root_prefix="")
+        portrait = artwork[0]["src"] if artwork else ""
+        creature_type = v.get("creatureType", "Humanoid")
+        camps = [c["label"] for c in v.get("campaigns", [])]
+        homes = ", ".join(h["label"] for h in v.get("home", [])[:1])
+        tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
+        god_badge = '<span class="char-label-badge god">God</span>' if v.get("isGod") else ""
+        badges_html = f'{render_archetype_badge("Villain")}{god_badge}{render_creature_badge(creature_type)}'
+        cards_html.append(f"""
+          <a class="char-card theme-villain" href="villains/{slug}.html" data-orig-index="{idx}" data-role="Villain" data-core-campaign="" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+            <div class="char-card-media">
+              {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(v["name"], quote=True)}" loading="lazy">' if portrait else ''}
+              <div class="char-badges">{badges_html}</div>
+            </div>
+            <div class="char-card-body">
+              <h3>{html.escape(v["name"])}</h3>
+              <p class="char-card-epithet">{html.escape(v.get("epithet", ""))}</p>
+              <p class="char-card-meta"><strong>Race / Type:</strong> {html.escape(v.get("race", creature_type))}</p>
+              {f'<p class="char-card-meta"><strong>Domain / Lair:</strong> {html.escape(homes)}</p>' if homes else ''}
+              <div class="char-card-tags">{tags_html}</div>
+            </div>
+          </a>
+        """)
+        idx += 1
 
     body_html = f"""
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -917,10 +957,10 @@ def build_key_characters_hub(characters: list):
     (OUT_DIR / "key_characters.html").write_text(out, encoding="utf-8")
 
 
-def build_character_pages() -> list:
+def build_character_pages(villains: list = None) -> list:
     CHARACTERS_DIR.mkdir(parents=True, exist_ok=True)
     characters = load_json_list(CHARACTERS_DIR / "characters.json")
-    build_key_characters_hub(characters)
+    build_key_characters_hub(characters, villains or [])
     for ch in characters:
         build_character_subpage(ch)
     build_character_templates()
@@ -928,7 +968,7 @@ def build_character_pages() -> list:
 
 
 def build_villains_section() -> list:
-    """Build villains.html hub and villains/<slug>.html pages from villains/villains.json."""
+    """Build villains/<slug>.html pages from villains/villains.json (directory merged into key_characters.html)."""
     VILLAINS_DIR.mkdir(parents=True, exist_ok=True)
     villains = load_json_list(VILLAINS_DIR / "villains.json")
 
@@ -937,8 +977,8 @@ def build_villains_section() -> list:
             v,
             target_dir=VILLAINS_DIR,
             img_category="Villains",
-            hub_href="villains.html",
-            hub_label="Villains",
+            hub_href="key_characters.html",
+            hub_label="Key Characters",
         )
 
     all_campaigns = sorted({c["label"] for v in villains for c in v.get("campaigns", [])})
@@ -1909,9 +1949,9 @@ def build_home_page(counts: dict):
             <a class="btn" href="geography.html">Open Continent Atlases</a>
           </div>
           <div class="home-stats-bar" aria-label="Compendium statistics">
-            <a class="home-stat" href="key_characters.html"><strong>{counts['characters']}</strong><span>Characters</span></a>
-            <a class="home-stat" href="villains.html"><strong>{counts['villains']}</strong><span>Villains</span></a>
+            <a class="home-stat" href="key_characters.html"><strong>{counts['characters'] + counts['villains']}</strong><span>Characters</span></a>
             <a class="home-stat" href="gods_of_athendria.html"><strong>{counts['gods']}</strong><span>Deities</span></a>
+            <a class="home-stat" href="races_of_athendria.html"><strong>19</strong><span>Ancestries</span></a>
             <a class="home-stat" href="magic_items.html"><strong>{counts['items']}</strong><span>Magic Items</span></a>
             <a class="home-stat" href="geography.html"><strong>{counts['locales']}</strong><span>Locales</span></a>
             <a class="home-stat" href="campaigns.html"><strong>5</strong><span>Campaigns</span></a>
@@ -1957,7 +1997,6 @@ def build_home_page(counts: dict):
           <p>Wiki dossiers for heroes, villains, deities, ancestries, legendary artifacts, history, and guilds.</p>
           <div class="hub-sublinks">
             <a class="hub-pill" href="key_characters.html">Key Characters</a>
-            <a class="hub-pill" href="villains.html">Villains</a>
             <a class="hub-pill" href="gods_of_athendria.html">Gods</a>
             <a class="hub-pill" href="races_of_athendria.html">Races</a>
             <a class="hub-pill" href="magic_items.html">Magic Items</a>
@@ -2936,8 +2975,8 @@ def main():
     build_ven_menagium_page()
     build_greymoore_journal_pages()
     map_pins = build_interactive_continent_maps()
-    characters = build_character_pages()
     villains = build_villains_section()
+    characters = build_character_pages(villains)
     gods = build_gods_section()
     races = build_races_section()
     items = build_magic_items_section()

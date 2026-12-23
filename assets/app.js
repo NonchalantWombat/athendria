@@ -692,8 +692,38 @@
     function applyFilters() {
       const q = (searchInput ? searchInput.value : "").trim().toLowerCase();
       let shown = 0;
-      cards.forEach((card) => {
+
+      // Sort cards: when a specific campaign filter is active, place Core Party PCs first,
+      // then returning PCs making an NPC appearance / regular NPCs below them.
+      const ordered = cards.slice().sort((a, b) => {
+        const idxA = Number(a.getAttribute("data-orig-index") || 0);
+        const idxB = Number(b.getAttribute("data-orig-index") || 0);
+        if (!activeCampaign) return idxA - idxB;
+
+        const roleA = (a.getAttribute("data-role") || "").toLowerCase();
+        const roleB = (b.getAttribute("data-role") || "").toLowerCase();
+        const coreA = (a.getAttribute("data-core-campaign") || "").toLowerCase();
+        const coreB = (b.getAttribute("data-core-campaign") || "").toLowerCase();
+
+        // Tier 0: Core party PC of the selected campaign
+        // Tier 1: Returning PC appearing as NPC in the selected campaign
+        // Tier 2: Regular NPC of the selected campaign
+        // Tier 3: Villain of the selected campaign
+        const tierOf = (role, core) => {
+          if (role === "player character") return core === activeCampaign ? 0 : 1;
+          if (role === "villain") return 3;
+          return 2;
+        };
+        const tierA = tierOf(roleA, coreA);
+        const tierB = tierOf(roleB, coreB);
+        if (tierA !== tierB) return tierA - tierB;
+        return idxA - idxB;
+      });
+
+      ordered.forEach((card) => {
+        grid.appendChild(card);
         const role = (card.getAttribute("data-role") || "").toLowerCase();
+        const core = (card.getAttribute("data-core-campaign") || "").toLowerCase();
         const labels = (card.getAttribute("data-labels") || "").toLowerCase();
         const camps = (card.getAttribute("data-campaigns") || "").toLowerCase();
         const cat = (card.getAttribute("data-category") || "").toLowerCase();
@@ -705,6 +735,18 @@
           (!activeCampaign || camps.includes(activeCampaign)) &&
           (!activeCategory || cat === activeCategory);
         card.style.display = ok ? "" : "none";
+
+        // Update badge subtly when viewing a campaign where a past PC appears as an NPC
+        const pcBadge = card.querySelector(".char-label-badge.player-character");
+        if (pcBadge) {
+          if (activeCampaign && core && core !== activeCampaign) {
+            pcBadge.textContent = "NPC Appearance (Past PC)";
+            pcBadge.classList.add("npc-appearance");
+          } else {
+            pcBadge.textContent = "Player Character";
+            pcBadge.classList.remove("npc-appearance");
+          }
+        }
         if (ok) shown++;
       });
       if (countEl) {

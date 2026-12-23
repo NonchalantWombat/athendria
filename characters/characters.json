@@ -127,7 +127,8 @@
       "ideals": "Aspiration. I seek to prove myself worthy of my god's favor by matching my actions against his or her teachings.",
       "bonds": "Everything I do is for the common people.",
       "flaws": "My piety sometimes leads me to blindly trust those that profess faith in my god."
-    }
+    },
+    "coreCampaign": "The Heroes of Harmstead"
   },
   {
     "slug": "chad",
@@ -263,7 +264,8 @@
       "traits": "I can find common ground between the fiercest enemies, empathizing with them and always working toward peace. Nothing can shake my optimistic attitude.",
       "ideals": "Charity, Faith, and Aspiration — always helping those in need, trusting Heironeous to guide his actions, and proving himself worthy of his deity's favor.",
       "bonds": "I will do anything to protect the temple where I served. Everything I do is for the common people."
-    }
+    },
+    "coreCampaign": "The Heroes of Harmstead"
   },
   {
     "slug": "porkchop",
@@ -409,7 +411,8 @@
       "Studded Leather +2",
       "Dagger of Venom",
       "Toy Wands (bubbles, chicken, random spinner)"
-    ]
+    ],
+    "coreCampaign": "The Heroes of Harmstead"
   },
   {
     "slug": "thuzzal",
@@ -542,7 +545,8 @@
       "ideals": "Treat those how you want to be treated. Independence: When people follow orders blindly, they embrace a kind of tyranny.",
       "bonds": "I'll never forget the crushing defeat my company suffered or the enemies who dealt it.",
       "flaws": "My hatred of my enemies is blind and unreasoning."
-    }
+    },
+    "coreCampaign": "The Heroes of Harmstead"
   },
   {
     "slug": "janos",
@@ -677,7 +681,8 @@
       "Studded Leather +2",
       "Cloak of Protection",
       "Biocularis Dissentis"
-    ]
+    ],
+    "coreCampaign": "The Capable Crew"
   },
   {
     "slug": "spinel",
@@ -796,7 +801,8 @@
       "Ring of X-ray Vision",
       "Tome of Clear Thought",
       "Spell Scroll of Reverse Gravity (7th Level)"
-    ]
+    ],
+    "coreCampaign": "The Capable Crew"
   },
   {
     "slug": "abdiel",
@@ -892,7 +898,8 @@
       "Wand of the War Mage +2",
       "Broom of Flying",
       "Pearl of Power"
-    ]
+    ],
+    "coreCampaign": "The Capable Crew"
   },
   {
     "slug": "knotrick",
@@ -1005,7 +1012,8 @@
       "Purple Worm Carapace Shield",
       "Rod of Lordly Might",
       "Manual of Bodily Health"
-    ]
+    ],
+    "coreCampaign": "The Capable Crew"
   },
   {
     "slug": "dhamiria",
@@ -1138,7 +1146,8 @@
     ],
     "profile": {
       "appearance": "Female, 6'0\", 200 lbs, age 32. Dark grey purple-tinged skin, silver-white hair, light violet eyes, and traditional Kubiri tattoos covering her left arm depicting the story of her ancestors arising from the mountains. Devout follower of the Raven Queen."
-    }
+    },
+    "coreCampaign": "The Greymoore Gang"
   },
   {
     "slug": "kazbiel",
@@ -1268,7 +1277,8 @@
       "ideals": "Noble Obligation: It is my duty to protect and care for the people beneath me. Independence: I must prove that I can handle myself without the coddling of my family.",
       "bonds": "I will face any challenge to win the approval of my family.",
       "flaws": "By my words and actions, I often bring shame to my family. I hide a truly scandalous secret that could ruin my family forever."
-    }
+    },
+    "coreCampaign": "The Greymoore Gang"
   },
   {
     "slug": "ser",
@@ -1415,7 +1425,8 @@
         "label": "Ser Primus's Full Campaign Journal (Player-Authored Verbatim Archive)",
         "href": "sers_journal.html"
       }
-    ]
+    ],
+    "coreCampaign": "The Greymoore Gang"
   },
   {
     "slug": "zephyr",
@@ -1549,7 +1560,8 @@
         "label": "Zephyr Cy's Full Campaign Journal (Player-Authored Verbatim Archive)",
         "href": "zephyrs_journal.html"
       }
-    ]
+    ],
+    "coreCampaign": "The Greymoore Gang"
   },
   {
     "slug": "ruby",
@@ -1645,7 +1657,8 @@
     ],
     "profile": {
       "appearance": "22-year-old woman with long, straight red hair pulled back with stray strands escaping, pale skin with light freckles, pale blue eyes, and a wide, kind smile. Wears reading glasses and simple, sturdy dark grey Chantry apprentice robes."
-    }
+    },
+    "coreCampaign": "The Notton Adventure"
   },
   {
     "slug": "hal",
@@ -1742,7 +1755,8 @@
       "Headband of Intellect",
       "Amulet of Health",
       "Ring of Free Action"
-    ]
+    ],
+    "coreCampaign": "The Notton Adventure"
   },
   {
     "slug": "wyman",
@@ -1829,7 +1843,8 @@
       "ideals": "Generosity: My talents were given to me so that I could use them to benefit the world. Independence: I am a free spirit—no one tells me what to do.",
       "bonds": "I need to be noticed... If I'm not laughing with other folks, what's the point?",
       "flaws": "I'll say anything to avoid having to do extra work."
-    }
+    },
+    "coreCampaign": "The Notton Adventure"
   },
   {
     "slug": "tharkos",
@@ -1899,7 +1914,8 @@
       "Praying to Kordon for clarity—and wondering whether the ruined city was the lost dragonborn stronghold of Thaumdural—Tharkos set out against the wishes of his political uncle Artanis Ironhide (mayor of Khenwood), who still feared a repeat of kinsman Fenix Ironhide's reckless departure. Along the way, Tharkos resolved to seek out the legendary silver dragon Vorazuun (Old Silverhands) to learn the truth of his people's fall.",
       "In 1150 PC, Tharkos forged a new greatsword infused with floatstone (the Blade of Tharkos) and fought beside Aelira Nyrellis and Gro'huitzi through the Adventure of Ven Menagium—becoming a Warden of the League of Blue Steel and confronting threats from Crystallia's under-caverns to Calcimony and the Unseely Fey."
     ],
-    "notableEvents": []
+    "notableEvents": [],
+    "coreCampaign": "The Adventure of Ven Menagium"
   },
   {
     "slug": "grohuitzi",
@@ -1973,7 +1989,8 @@
         "title": "Irvang's Living Tattoo & Yuan-Ti Calling",
         "text": "After receiving a magic tattoo inside Irvang's smoke-billowing purple tent in Crystallia, Gro'huitzi discovered the ink shifted to reflect his adventures—depicting drowning figures and beholders while granting rotating spells such as Thunderous Smite, Ice Knife, Lightning Bolt, and Cacophonic Shield. Soon after, Hierophant Eyes-that-Cut and a band of Yuan-Ti awakened his sense of direction toward a massive forest ziggurat."
       }
-    ]
+    ],
+    "coreCampaign": "The Adventure of Ven Menagium"
   },
   {
     "slug": "aelira",
@@ -2057,7 +2074,8 @@
         "title": "The Calcimony Doppelganger & the Night Mistress",
         "text": "Traveling via the Astral Highway from Crystallia to Calcimony before New Year's, Aelira used her Mask/Blindfold of Truth to uncover a driftwood-and-vine construct ferry captain, reconnected with Merris Duskwood, transformed into a bat to scout the university greenhouse, and disrupted the Night Mistress's portal-plant abduction ritual."
       }
-    ]
+    ],
+    "coreCampaign": "The Adventure of Ven Menagium"
   },
   {
     "slug": "demiurge",
@@ -2087,10 +2105,6 @@
       }
     ],
     "campaigns": [
-      {
-        "label": "The Capable Crew",
-        "href": "capable_crew_summary.html"
-      },
       {
         "label": "The Heroes of Harmstead",
         "href": "heroes_of_harmstead_summary.html"
@@ -2721,10 +2735,6 @@
       }
     ],
     "campaigns": [
-      {
-        "label": "The Capable Crew",
-        "href": "capable_crew_summary.html"
-      },
       {
         "label": "The Heroes of Harmstead",
         "href": "heroes_of_harmstead_summary.html"
@@ -3361,16 +3371,7 @@
         "href": "ikesh.html#section-New-Uryopolis"
       }
     ],
-    "campaigns": [
-      {
-        "label": "The Greymoore Gang",
-        "href": "greymoore_gang_summary.html"
-      },
-      {
-        "label": "The Notton Adventure",
-        "href": "notton_adventure_summary.html"
-      }
-    ],
+    "campaigns": [],
     "stats": {},
     "artwork": [],
     "summary": "Uryon the First is the legendary progenitor and namesake of the Uryon (Warforged) people and the Uryon Confederation.",

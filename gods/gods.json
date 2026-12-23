@@ -456,5 +456,19 @@
     "description": [
       "Tarragog is an evil deity associated with untamed monstrous power and primal devastation across Athendria's mythic cosmology."
     ]
+  },
+  {
+    "slug": "drow-exemplars",
+    "imageFolder": "drow-exemplars",
+    "name": "The Drow Exemplars",
+    "shortName": "Drow Exemplars",
+    "pantheon": "The Neutral Deities",
+    "domain": "Bladecraft, Drow Heritage & Mastery",
+    "subdomains": "Duality, Martial Prowess, Discipline",
+    "artwork": [],
+    "summary": "Twin divine paragons of drow martial mastery, grace, and heritage revered within Athendria's pantheon.",
+    "description": [
+      "The Drow Exemplars are twin divine paragons—depicted as silver-haired dark elven blade-masters wielding paired silver and gold-hilted swords—representing the pinnacle of martial grace, duality, and drow heritage across Athendria."
+    ]
   }
 ]
