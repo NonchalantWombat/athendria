@@ -2034,28 +2034,34 @@ def build_home_page(counts: dict):
         <h2 id="the-multiverse">The Multiverse &amp; Celestial Spheres</h2>
         <div class="celestial-grid">
           <div class="celestial-card sun">
-            <div class="celestial-orb orb-sun" aria-hidden="true"></div>
+            <div class="celestial-art"><img src="assets/planets/Sol.webp" alt="Du, the yellow sun" loading="lazy"></div>
             <h4>Du</h4>
             <span class="celestial-tag">Yellow Sun</span>
             <p>The radiant heart of the system, source of warmth and life, revered alongside the gods of light and growth.</p>
           </div>
-          <div class="celestial-card moon-onia">
-            <div class="celestial-orb orb-onia" aria-hidden="true"></div>
-            <h4>Onia</h4>
-            <span class="celestial-tag">Primary Moon &bull; 44-Day Cycle</span>
-            <p>Completes a precise lunar cycle every 44 days—exactly <strong>7 full lunar cycles</strong> across the 308-day Velkian year.</p>
+          <div class="celestial-card planet-niri">
+            <div class="celestial-art"><img src="assets/planets/Niri.webp" alt="Niri, inner rocky planet" loading="lazy"></div>
+            <h4>Niri</h4>
+            <span class="celestial-tag">1st Planet &bull; Inner Rocky World</span>
+            <p>A small, cratered world orbiting close to Du—so diminutive that it is scarcely noticed in Athendria's night sky.</p>
           </div>
-          <div class="celestial-card moon-marius">
-            <div class="celestial-orb orb-marius" aria-hidden="true"></div>
-            <h4>Marius</h4>
-            <span class="celestial-tag">Secondary Red Moon</span>
-            <p>A dim, reddish companion moon sharing a similar orbit, fainter in the night sky yet ever watchful.</p>
+          <div class="celestial-card planet-athendria">
+            <div class="celestial-art"><img src="assets/planets/Athendria.webp" alt="Athendria" loading="lazy"></div>
+            <h4>Athendria</h4>
+            <span class="celestial-tag">2nd Planet &bull; The Realm</span>
+            <p>A thriving world of oceans and three great continents situated in the sweet spot for life, orbited by two moons: blue Onia (44-day cycle) and dim orange Marius.</p>
           </div>
           <div class="celestial-card giant-yoria">
-            <div class="celestial-orb orb-yoria" aria-hidden="true"></div>
+            <div class="celestial-art"><img src="assets/planets/Yoria.webp" alt="Yoria, purple gas giant" loading="lazy"></div>
             <h4>Yoria</h4>
-            <span class="celestial-tag">Blue Gas Giant</span>
-            <p>Visible half the year and looming larger than Onia at peak periapsis—driving fierce tides and storms linked to ocean gods.</p>
+            <span class="celestial-tag">3rd Planet &bull; Purple Gas Giant</span>
+            <p>Visible half the year and looming larger than Onia at peak periapsis—driving fierce tides and storms, and tied to ancient ocean gods and the Blood Queen.</p>
+          </div>
+          <div class="celestial-card giant-xophus">
+            <div class="celestial-art"><img src="assets/planets/Xophus.webp" alt="Xophus, ringed outer planet" loading="lazy"></div>
+            <h4>Xophus</h4>
+            <span class="celestial-tag">4th Planet &bull; Ringed Outer Giant</span>
+            <p>A distant, banded gas giant encircled by pale-green rings, drifting so far from Du that it resembles only a faint star to the naked eye.</p>
           </div>
         </div>
         <p>In this D&amp;D-inspired fantasy setting, Athendria is but one planet in a sea of stars, situated in the sweet spot for life between the yellow sun <strong>Du</strong> and the third planet from its light, <strong>Yoria</strong>. Distant <strong>Xophus</strong> resembles only a faint star to the naked eye, and diminutive <strong>Niri</strong> is scarcely noticed in the night sky.</p>

@@ -2716,7 +2716,7 @@ body[class*="theme-"] .filter-chip.active {
 
 .celestial-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(168px, 1fr));
   gap: 12px;
   margin: 14px 0 18px;
 }
@@ -2727,37 +2727,40 @@ body[class*="theme-"] .filter-chip.active {
   border-top: 3px solid var(--accent);
   border-radius: var(--radius-md);
   padding: 14px;
+  display: flex;
+  flex-direction: column;
 }
 
 .celestial-card.sun { border-top-color: #eab308; }
-.celestial-card.moon-onia { border-top-color: #94a3b8; }
-.celestial-card.moon-marius { border-top-color: #dc2626; }
-.celestial-card.giant-yoria { border-top-color: #3b82f6; }
+.celestial-card.planet-niri { border-top-color: #9a5b32; }
+.celestial-card.planet-athendria { border-top-color: #10b981; }
+.celestial-card.giant-yoria { border-top-color: #9333ea; }
+.celestial-card.giant-xophus { border-top-color: #84cc16; }
 
-.celestial-orb {
-  width: 22px;
-  height: 22px;
-  border-radius: 50%;
+.celestial-art {
+  height: 82px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   margin-bottom: 10px;
-  box-shadow: inset -3px -3px 6px rgba(0, 0, 0, 0.28);
 }
 
-.celestial-orb.orb-sun {
-  background: radial-gradient(circle at 35% 35%, #fef08a, #eab308 65%, #ca8a04);
-  box-shadow: 0 0 12px rgba(234, 179, 8, 0.45);
+.celestial-art img {
+  max-width: 100%;
+  max-height: 78px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.3));
 }
 
-.celestial-orb.orb-onia {
-  background: radial-gradient(circle at 35% 35%, #f8fafc, #cbd5e1 65%, #64748b);
+.celestial-card.planet-niri .celestial-art img {
+  max-height: 54px;
 }
 
-.celestial-orb.orb-marius {
-  background: radial-gradient(circle at 35% 35%, #fca5a5, #dc2626 65%, #7f1d1d);
-}
-
-.celestial-orb.orb-yoria {
-  background: radial-gradient(circle at 35% 35%, #93c5fd, #2563eb 65%, #1e3a8a);
-  box-shadow: 0 0 0 2px rgba(96, 165, 250, 0.35);
+.celestial-card.planet-athendria .celestial-art img {
+  max-height: 68px;
 }
 
 .celestial-card h4 {
