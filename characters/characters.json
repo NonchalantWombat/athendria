@@ -1832,6 +1832,234 @@
     }
   },
   {
+    "slug": "tharkos",
+    "imageFolder": "tharkos",
+    "name": "Tharkos Ironhide",
+    "shortName": "Tharkos",
+    "aliases": [
+      "Tharkos Ironhide",
+      "Tharkos"
+    ],
+    "epithet": "War Domain Cleric of Kordon • Champion of the Ironhide Clan",
+    "titles": [
+      "War Cleric of Kordon",
+      "Warden of the League of Blue Steel"
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid",
+    "race": "Dragonborn",
+    "classBuild": "Cleric 12 (War Domain)",
+    "background": "Farmer",
+    "alignment": "",
+    "deity": "Kordon, The Harbinger",
+    "affiliation": "Ironhide Clan / The Adventure of Ven Menagium / League of Blue Steel",
+    "home": [
+      {
+        "label": "Crystallia (Ebrea)",
+        "href": "ebrea.html#section-crystallia"
+      },
+      {
+        "label": "Khenwood (Kamuin — Uncle Artanis)",
+        "href": "kamuin.html#section-khenwood"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
+    "abilities": {
+      "STR": 18,
+      "DEX": 14,
+      "CON": 16,
+      "INT": 14,
+      "WIS": 18,
+      "CHA": 10
+    },
+    "stats": {
+      "Class & Level": "Cleric 12 (War Domain)",
+      "Max Hit Points": "123",
+      "Background": "Farmer"
+    },
+    "notableItems": [
+      "Blade of Tharkos (Floatstone Greatsword)",
+      "Ring of Evasion",
+      "Sandals of the Winding Path"
+    ],
+    "profile": {
+      "appearance": "Bears prominent facial scars left by scorpions, lending him an intimidating presence (Advantage on Intimidation, Disadvantage on Persuasion).",
+      "ideals": "Forge himself in the fire of combat to earn an audience with Kordon, bring honor to the Ironhide clan, and uncover the truth behind the fall of Thaumdural.",
+      "bonds": "Uncle Artanis Ironhide (risk-averse mayor of Khenwood), missing kinsman Fenix Ironhide, and his quest to find Old Silverhands (whom he knows in legend as Vorazuun)."
+    },
+    "artwork": [],
+    "summary": "Tharkos Ironhide is a Dragonborn War Domain Cleric of Kordon (Level 12) raised as a farmer on Ebrea who left his clan after a thunderous vision of a ruined dragonborn city—wielding a floatstone greatsword alongside Aelira Nyrellis and Gro'huitzi in the Adventure of Ven Menagium.",
+    "backstory": [
+      "Raised a farmer in a dragonborn clan on Ebrea under the creed 'Clan before gods,' Tharkos Ironhide was shaken out of quiet agricultural life when a sudden vision struck him in the fields: a distant land, a raging lightning storm, a ruined city, and the towering figure of Kordon in the sky.",
+      "Praying to Kordon for clarity—and wondering whether the ruined city was the lost dragonborn stronghold of Thaumdural—Tharkos set out against the wishes of his political uncle Artanis Ironhide (mayor of Khenwood), who still feared a repeat of kinsman Fenix Ironhide's reckless departure. Along the way, Tharkos resolved to seek out the legendary silver dragon Vorazuun (Old Silverhands) to learn the truth of his people's fall.",
+      "In 1150 PC, Tharkos forged a new greatsword infused with floatstone (the Blade of Tharkos) and fought beside Aelira Nyrellis and Gro'huitzi through the Adventure of Ven Menagium—becoming a Warden of the League of Blue Steel and confronting threats from Crystallia's under-caverns to Calcimony and the Unseely Fey."
+    ],
+    "notableEvents": []
+  },
+  {
+    "slug": "grohuitzi",
+    "imageFolder": "grohuitzi",
+    "name": "Gro'huitzi",
+    "shortName": "Gro'huitzi",
+    "aliases": [
+      "Gro'huitzi",
+      "Grohuitzi",
+      "Gro'Huitzi"
+    ],
+    "epithet": "Eldritch Knight • Chronicler of Ven Menagium",
+    "titles": [
+      "Chronicler of Ven Menagium",
+      "Warden of the League of Blue Steel",
+      "Former Bouncer of La Pistache"
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid",
+    "race": "Orc (Yuan-Ti Lineage)",
+    "classBuild": "Fighter 12 (Eldritch Knight)",
+    "background": "Merchant",
+    "alignment": "",
+    "deity": "",
+    "affiliation": "The Adventure of Ven Menagium / League of Blue Steel",
+    "home": [
+      {
+        "label": "Crystallia (Ebrea)",
+        "href": "ebrea.html#section-crystallia"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
+    "abilities": {
+      "STR": 20,
+      "DEX": 12,
+      "CON": 14,
+      "INT": 16,
+      "WIS": 10,
+      "CHA": 10
+    },
+    "stats": {
+      "Class & Level": "Fighter 12 (Eldritch Knight)",
+      "Max Hit Points": "112",
+      "Background": "Merchant"
+    },
+    "notableItems": [
+      "Leaded Strike",
+      "Bulette Buckler",
+      "Boots of Excessive Mass",
+      "Irvang's Magic Tattoo (Lvl 11)",
+      "Cloak of Protection"
+    ],
+    "profile": {
+      "ideals": "Find belonging in a far-away land and carve out a name for himself outside his father's shadow.",
+      "bonds": "His father Gulrath (Gorath), an orcish glassmaking merchant; his unknown Yuan-Ti mother; and Margot, the Crystallia tavern owner and gambling hall proprietor whom he holds a deep crush on."
+    },
+    "artwork": [],
+    "summary": "Gro'huitzi is an Orc Eldritch Knight Fighter (Level 12), former bouncer at La Pistache in Crystallia, and the firsthand chronicler of the Adventure of Ven Menagium—wielding lightning-infused magic and an evolving arcane tattoo from Irvang.",
+    "backstory": [
+      "Raised by Gulrath (Gorath), a respected orc merchant from a family of fire-wielding arcane glassmakers, Gro'huitzi was delivered as an infant by an unknown Yuan-Ti woman. Though his father raised him, Gro'huitzi's innate arcane gift manifested as lightning rather than fire—shattering glass instead of shaping it—and he was quietly pushed out of the family trade.",
+      "Restless and eager to escape his hometown, Gro'huitzi signed on with a passing caravan as a replacement mercenary and eventually landed a job as a bouncer at La Pistache in Crystallia, growing smitten with Margot, who always knew how to make him feel like more than just the bouncer.",
+      "Throughout 1150 PC, Gro'huitzi kept the firsthand journal chronicling the Adventure of Ven Menagium alongside Aelira Nyrellis and Tharkos Ironhide—receiving a living, spell-shifting magic tattoo from Irvang (Ingvar), commissioning a Bulette Buckler, encountering Yuan-Ti emissaries led by Hierophant Eyes-that-Cut calling him toward a distant jungle ziggurat, and surviving the ghoul-infested caverns beneath Crystallia."
+    ],
+    "notableEvents": [
+      {
+        "title": "Irvang's Living Tattoo & Yuan-Ti Calling",
+        "text": "After receiving a magic tattoo inside Irvang's smoke-billowing purple tent in Crystallia, Gro'huitzi discovered the ink shifted to reflect his adventures—depicting drowning figures and beholders while granting rotating spells such as Thunderous Smite, Ice Knife, Lightning Bolt, and Cacophonic Shield. Soon after, Hierophant Eyes-that-Cut and a band of Yuan-Ti awakened his sense of direction toward a massive forest ziggurat."
+      }
+    ]
+  },
+  {
+    "slug": "aelira",
+    "imageFolder": "aelira",
+    "name": "Aelira Nyrellis",
+    "shortName": "Aelira",
+    "aliases": [
+      "Aelira Nyrellis",
+      "Aelira"
+    ],
+    "epithet": "Circle of the Stars Druid • Warden of the League of Blue Steel",
+    "titles": [
+      "Scholar of Capramorphus",
+      "Warden of the League of Blue Steel"
+    ],
+    "archetype": "Player Character",
+    "creatureType": "Humanoid",
+    "race": "Elf",
+    "classBuild": "Druid 12 (Circle of the Stars)",
+    "background": "Sage",
+    "alignment": "",
+    "deity": "",
+    "affiliation": "The Adventure of Ven Menagium / League of Blue Steel",
+    "home": [
+      {
+        "label": "The Furled Isles (Ikesh)",
+        "href": "ikesh.html#section-Furled-Isles"
+      },
+      {
+        "label": "Calcimony (Ikesh)",
+        "href": "ikesh.html#section-Calcimony"
+      },
+      {
+        "label": "Crystallia (Ebrea)",
+        "href": "ebrea.html#section-crystallia"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Adventure of Ven Menagium",
+        "href": "ven_menagium_summary.html"
+      }
+    ],
+    "abilities": {
+      "STR": 11,
+      "DEX": 11,
+      "CON": 12,
+      "INT": 14,
+      "WIS": 20,
+      "CHA": 14
+    },
+    "stats": {
+      "Class & Level": "Druid 12 (Circle of the Stars)",
+      "Max Hit Points": "101",
+      "Background": "Sage"
+    },
+    "notableItems": [
+      "The Staff of Mycorrhizal Mimicry",
+      "Staff of the Adder",
+      "Blindfold of Truth",
+      "Necklace of Adaptation",
+      "Cloak of Protection",
+      "Pink Sparkle Weapon Bag (Floatstone Caltrops)",
+      "Floatstone Shard",
+      "Pressed Purple Hibiscus Notebook (gift from Lirael)"
+    ],
+    "profile": {
+      "appearance": "When channeling her star magic, constellations glow across her skin while the surrounding air grows darker and colder as if she is drawing in the light. Accompanied by a small winged otter familiar.",
+      "traits": "Independent, observant, quiet yet not shy; intelligent and gifted with star magic, a bit naive and socially awkward, deeply kind and loyal. Enjoys glassblowing and floating in calm seas watching the constellations.",
+      "bonds": "Two fathers—Orendis Nyrellis (architect) and Aestrael Nyrellis (star-mage weather watcher)—and her younger sister Lirael Nyrellis on the Furled Isles; best friend Merris Duskwood at Capramorphus in Calcimony."
+    },
+    "artwork": [],
+    "summary": "Aelira Nyrellis is an Elven Circle of the Stars Druid (Level 12) from the Furled Isles and scholar of Capramorphus in Calcimony whose star magic caught the personal eye of Archmage Stroboghast before she joined Gro'huitzi and Tharkos Ironhide in the Adventure of Ven Menagium.",
+    "backstory": [
+      "Born on the Furled Isles to two supportive fathers—Orendis Nyrellis, an architect skilled in building ocean-weathering structures, and Aestrael Nyrellis, a star-mage who reads weather patterns—Aelira helped raise her much younger sister, Lirael. Whenever baby Lirael cried, Aelira enchanted a deep purple hibiscus flower to glow, and when Aelira left for school, Lirael gifted her a notebook with that dried flower pressed inside.",
+      "Studying enchantment and star magic at Capramorphus in Calcimony, Aelira forged a lifelong bond with her best friend Merris Duskwood—a necromancy student shunned by her own family. Aelira's extraordinary aptitude drew extra assignments from her professors, one of whom let slip that Archmage Stroboghast had taken a personal interest in her.",
+      "During the Adventure of Ven Menagium (1150 PC), Aelira became a Warden of the League of Blue Steel alongside Gro'huitzi and Tharkos Ironhide—investigating the Eye of Adino beneath Crystallia, slaying a Mummy Lord with Moonbeam, and traveling the Astral Highway back to Calcimony to expose an identity-stealing doppelganger tied to the Night Mistress and the Unseely Fey."
+    ],
+    "notableEvents": [
+      {
+        "title": "The Calcimony Doppelganger & the Night Mistress",
+        "text": "Traveling via the Astral Highway from Crystallia to Calcimony before New Year's, Aelira used her Mask/Blindfold of Truth to uncover a driftwood-and-vine construct ferry captain, reconnected with Merris Duskwood, transformed into a bat to scout the university greenhouse, and disrupted the Night Mistress's portal-plant abduction ritual."
+      }
+    ]
+  },
+  {
     "slug": "demiurge",
     "name": "Demiurge",
     "shortName": "Demiurge",
