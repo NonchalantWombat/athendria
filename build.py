@@ -194,7 +194,7 @@ def render_header(active_page: str, root_prefix: str = "") -> str:
     return f"""<header class="site-header">
   <div class="header-inner">
     <a class="brand" href="{root_prefix}index.html">
-      <span class="brand-mark">A</span>
+      <span class="brand-mark"><img src="{root_prefix}assets/athendria-globe.webp" alt="" width="34" height="34"></span>
       <span>Athendria</span>
     </a>
     <button id="navToggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
@@ -1644,6 +1644,18 @@ def sync_navigation_and_home():
         if filename in FROZEN_FILES:
             continue
         soup = BeautifulSoup(html_path.read_text(encoding="utf-8", errors="replace"), "html.parser")
+
+        brand_mark = soup.find("span", class_="brand-mark")
+        if brand_mark:
+            brand_mark.clear()
+            brand_img = soup.new_tag(
+                "img",
+                src="assets/athendria-globe.webp",
+                alt="",
+                width="34",
+                height="34",
+            )
+            brand_mark.append(brand_img)
 
         nav = soup.find("nav", id="siteNav")
         if nav:
