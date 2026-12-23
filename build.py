@@ -1622,12 +1622,13 @@ def sync_locale_and_faction_galleries():
             slides = discover_grouped_images("Factions", base_slug, [], root_prefix="")
             if not slides:
                 continue
-            for old_c in li.find_all("div", class_="locale-carousel", recursive=False):
+            for old_c in li.find_all("div", class_="locale-carousel"):
                 old_c.decompose()
             for old_img in li.find_all("img", recursive=False):
                 old_img.decompose()
             wrapper_html = f'<div class="locale-carousel faction-emblem-carousel">{render_carousel(slides, h2.get_text(" ", strip=True))}</div>'
-            h2.insert_after(BeautifulSoup(wrapper_html, "html.parser").div)
+            anchor = li.find("div", class_="org-card-head", recursive=False) or h2
+            anchor.insert_after(BeautifulSoup(wrapper_html, "html.parser").div)
             updated_factions += 1
             changed = True
         if changed:

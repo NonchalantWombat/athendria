@@ -479,18 +479,42 @@
     });
 
     document.querySelectorAll("[data-filter-target]").forEach((input) => {
-      const targetIds = input.getAttribute("data-filter-target").split(",");
-      input.addEventListener("input", () => {
+      const targetIds = input.getAttribute("data-filter-target").split(",").map((s) => s.trim());
+      const catBtns = Array.from(document.querySelectorAll(`[data-list-category-target="${targetIds[0]}"]`));
+      const countEl = document.getElementById("listCountLabel");
+      let activeCat = "";
+
+      function applyListFilter() {
         const q = input.value.trim().toLowerCase();
+        let shown = 0;
+        let total = 0;
         targetIds.forEach((id) => {
-          const list = document.getElementById(id.trim());
+          const list = document.getElementById(id);
           if (!list) return;
           Array.from(list.children).forEach((item) => {
-            const match = !q || item.textContent.toLowerCase().includes(q);
-            item.style.display = match ? "" : "none";
+            total++;
+            const itemCat = (item.getAttribute("data-org-type") || "").toLowerCase();
+            const matchText = !q || item.textContent.toLowerCase().includes(q);
+            const matchCat = !activeCat || itemCat === activeCat;
+            const ok = matchText && matchCat;
+            item.style.display = ok ? "" : "none";
+            if (ok) shown++;
           });
         });
+        if (countEl) {
+          countEl.textContent = `Showing ${shown} of ${total} organizations`;
+        }
+      }
+
+      input.addEventListener("input", applyListFilter);
+      catBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeCat = (btn.getAttribute("data-list-category-filter") || "").toLowerCase();
+          catBtns.forEach((b) => b.classList.toggle("active", b === btn));
+          applyListFilter();
+        });
       });
+      if (catBtns.length || countEl) applyListFilter();
     });
   }
 

@@ -318,61 +318,6 @@
     "imageFolder": "tabor-of-rhu-darok"
   },
   {
-    "slug": "atlas-of-endless-horizons",
-    "name": "Atlas of Endless Horizons",
-    "aliases": [
-      "Atlas of Endless Horizons"
-    ],
-    "itemType": "Wondrous Item (Spellbook)",
-    "rarity": "Very Rare",
-    "attunement": "Required (Wizard)",
-    "wielders": [
-      {
-        "label": "Zephyr Cy",
-        "href": "characters/zephyr.html"
-      }
-    ],
-    "campaigns": [
-      {
-        "label": "The Greymoore Gang",
-        "href": "greymoore_gang_summary.html"
-      }
-    ],
-    "artwork": [],
-    "summary": "An ancient Ascendant spellbook shaped like a floating Möbius strip of engraved metal, packed with powerful conjuration and teleportation magic and claimed by Zephyr Cy in the Isles Gravitaas.",
-    "description": [
-      "Hidden inside an ornate flower-sculpture fountain deep within the Ascendant ruins beneath the Isles Gravitaas, the Atlas of Endless Horizons unlocked only when multiple distinct schools of magic were channeled into its basin.",
-      "Claimed immediately by Zephyr Cy, the floating metallic Möbius strip granted her access to advanced planar and teleportation spells."
-    ]
-  },
-  {
-    "slug": "siphon-glaive",
-    "name": "Siphon Glaive",
-    "aliases": [
-      "Siphon Glaive"
-    ],
-    "itemType": "Weapon (Glaive — Cursed)",
-    "rarity": "Very Rare",
-    "attunement": "Required",
-    "wielders": [
-      {
-        "label": "Dhamiria Goldfeather",
-        "href": "characters/dhamiria.html"
-      }
-    ],
-    "campaigns": [
-      {
-        "label": "The Greymoore Gang",
-        "href": "greymoore_gang_summary.html"
-      }
-    ],
-    "artwork": [],
-    "summary": "An enchanted glaive gifted to Dhamiria Goldfeather by Duchess Daetoris in Kellanora as a supposed wedding gift—secretly laced with divination and mind-control curses.",
-    "description": [
-      "Presented to Dhamiria in the armory of House Daetoris, the Siphon Glaive allowed Duchess Daetoris to spy on the Greymoore Gang and even enabled Indra Daetoris to trigger a command phrase during the battle for Nyumbani, briefly turning Dhamiria against her own allies before Kazbiel rattled her free."
-    ]
-  },
-  {
     "slug": "chronohedron",
     "name": "The Chronohedron",
     "aliases": [
@@ -914,10 +859,9 @@
     "name": "The Barbed Coronet of Nehtrix",
     "aliases": [
       "Coronet of Nehtrix",
-      "Coronet of Nehtrix",
-      "Coronet of Nehtrix",
       "Barbed Coronet of Nehtrix"
     ],
+    "imageFolder": "barbed-coronet",
     "rarity": "Artifact",
     "type": "Wondrous Item (Crown / Relic)",
     "attunement": "Unknown",
