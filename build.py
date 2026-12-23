@@ -1608,6 +1608,10 @@ def sync_locale_and_faction_galleries():
         if changed:
             p.write_text(str(soup), encoding="utf-8")
 
+    faction_slug_overrides = {
+        "order-of-the-humble-palm": "humble-palm",
+        "the-sovereign-nation-of-bulghraz": "bulghraz",
+    }
     updated_factions = 0
     gp = OUT_DIR / "guilds_of_athendria.html"
     if gp.exists():
@@ -1619,7 +1623,8 @@ def sync_locale_and_faction_galleries():
                 continue
             raw_id = (h2.get("id") or "").lower()
             base_slug = raw_id[len("guild-"):] if raw_id.startswith("guild-") else slugify(h2.get_text(" "))
-            slides = discover_grouped_images("Factions", base_slug, [], root_prefix="")
+            folder_slug = faction_slug_overrides.get(base_slug, base_slug)
+            slides = discover_grouped_images("Factions", folder_slug, [], root_prefix="")
             if not slides:
                 continue
             for old_c in li.find_all("div", class_="locale-carousel"):
