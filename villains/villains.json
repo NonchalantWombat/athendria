@@ -931,7 +931,12 @@
       }
     ],
     "stats": {},
-    "artwork": [],
+    "artwork": [
+      {
+        "src": "Images/Artwork/Capable_Crew/Kracken_Battle.webp",
+        "caption": "Battle with the Kraken"
+      }
+    ],
     "summary": "One of the Four Major Threats once sealed away by Emperor Birru with the Lapis Arcanum, fought at the heart of a raging oceanic storm by the Capable Crew aboard Captain Wyatt Bentham's ship, the Felicidade.",
     "backstory": [
       "Alongside Hemdorak, a Phoenix, and an unnamed ooze abomination, the Kraken was one of the Four Major Threats sealed away centuries ago by Emperor Birru using the Lapis Arcanum. As Birru's planar seals waned, the Kraken broke free and conjured a raging thunderstorm between the islands.",
@@ -1156,7 +1161,12 @@
       }
     ],
     "stats": {},
-    "artwork": [],
+    "artwork": [
+      {
+        "src": "Images/Artwork/Heroes_of_Harmstead/TheBroodMother.webp",
+        "caption": "The Aboleth Queen (Blood Queen of Yoria)"
+      }
+    ],
     "summary": "The terrifying CR 30 sovereign behind the Aboleth Invasion of Athendria, defeated in a climactic underwater battle in Yoria by the Gateholders alongside sharks, aboleths, sea spawn, and a Kraken.",
     "backstory": [
       "Ruling over the ancient aboleth empire of Yoria that once forced Aegir's people to flee Athendria ages ago, the Aboleth Queen—known in the final confrontation as the Blood Queen—orchestrated the devastating Aboleth Invasion whose psionic shockwaves echoed across the world for decades (even triggering the Mind Flayer ambush of Moorvuna).",
@@ -1201,6 +1211,7 @@
   },
   {
     "slug": "olonida-daetoris",
+    "imageFolder": "olonida",
     "name": "Duchess Olonida Daetoris",
     "shortName": "Duchess Olonida Daetoris",
     "aliases": [
@@ -1239,5 +1250,75 @@
       "Years later, when Kazbiel returned famous alongside Dhamiria Goldfeather, Olonida offered him the post of Reznor Ambassador and secretly revealed that she too was a Warlock of the Fiend, claiming she had banished him only to force his maturation. When Kazbiel rejected her, she sent assassins after them and used a divination-and-charm curse hidden inside the Siphon Glaive she had gifted Dhamiria to spy on the Greymoore Gang and dispatch Indra, Yuminar, and draegloths to attack Nyumbani."
     ],
     "notableEvents": []
+  },
+  {
+    "slug": "pik",
+    "name": "Pik, the Revenant Goblin",
+    "shortName": "Pik",
+    "aliases": [
+      "Pik, the Revenant Goblin",
+      "Pik the Revenant Goblin",
+      "Kip the Goblin",
+      "Pik"
+    ],
+    "epithet": "Vengeful Revenant of Kip the Goblin • Servant of Orcus",
+    "titles": [
+      "The Revenant Goblin",
+      "Formerly Kip the Goblin",
+      "Servant of Orcus"
+    ],
+    "archetype": "Villain",
+    "creatureType": "Undead",
+    "race": "Goblin (Revenant)",
+    "classBuild": "",
+    "deity": "Orcus, Demon Lord of Undeath",
+    "affiliation": "Orcus / The Undying",
+    "home": [
+      {
+        "label": "Frostford (Kamuin — Site of Death)",
+        "href": "kamuin.html#section-frostford"
+      },
+      {
+        "label": "113th Layer of the Abyss (Exiled)",
+        "href": ""
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "The vengeful undead resurrection of Kip the Goblin—fueled by pure hatred and the dark power of Orcus—who relentlessly hunted the Capable Crew across Kamuin by possessing corpses until he was chained inside the Cathedral of Loreus and incinerated by focused midday sunlight.",
+    "backstory": [
+      "In life, Pik was Kip, the last surviving goblin of a raid who was captured in a small barrel by Kestrel and carried along on the Capable Crew's journey. When Vicmorn had no use for the captive, Kestrel released Kip into the woods—but unwilling to let him walk free, Seamorc and Janos slew Kip while the rest of the party was distracted and buried him beneath a tree outside Frostford without a second thought.",
+      "Fueled by burning resentment and empowered by Orcus, Demon Lord of Undeath, Kip rose again as Pik—a relentless revenant bound to hunt his killers forever. Stalking the Capable Crew back to downtown Frostford, Pik ambushed them from the shadows by hurling barrels when they burned his calling tokens. Even after the party incinerated his body to dust, Sheila Shlongmeister warned them that Pik's vengeful soul would endlessly hijack nearby corpses to resume the hunt.",
+      "Pik struck again soon after, possessing the corpse of a recently deceased pastry lady to ambush Janos before fleeing wizards obliterated that host at the University. Determined to end the cycle permanently, the Capable Crew secured the corpse of an executed criminal, waited for Pik's spirit to inhabit it, blasted off the host's limbs as the torso still thrashed and snapped at them, and teleported him via trees directly into the Cathedral of Loreus. Chained to the sanctuary floor beneath the cathedral's magnifying ceiling, Pik was eradicated from Athendria by focused midday Holy Light—a deed that earned the Crew the lasting gratitude of Bishop Winmar.",
+      "Exorcised from the Material Plane, Pik's spirit was cast into the 113th layer of the Abyss. Wandering among demons and dying over and over, the spiteful goblin steadily grew in malice and strength until he earned the favor of Orcus himself, taking his place among the ranks of the Undying as a dangerous instrument of the Demon Lord's machinations."
+    ],
+    "notableEvents": [
+      {
+        "title": "Death of Kip the Goblin",
+        "detail": "Captured in a barrel by Kestrel, released outside Frostford, and killed and buried beneath a tree by Seamorc and Janos."
+      },
+      {
+        "title": "The Barrel Ambush in Frostford",
+        "detail": "Rose as Pik the Revenant Goblin through hatred and the power of Orcus, hurling barrels from the shadows when the Capable Crew burned his calling tokens."
+      },
+      {
+        "title": "The Pastry Lady Attack",
+        "detail": "Possessed the corpse of a recently deceased pastry lady to ambush Janos before offended Academy wizards obliterated the host."
+      },
+      {
+        "title": "Exorcism in the Cathedral of Loreus",
+        "detail": "Lured into the corpse of an executed criminal, dismembered, chained to the cathedral floor, and incinerated by focused midday Holy Light."
+      },
+      {
+        "title": "Ascent in the 113th Layer of the Abyss",
+        "detail": "Cast into the Abyss after his exorcism, where he died repeatedly among demons until earning Orcus's favor and joining the ranks of the Undying."
+      }
+    ]
   }
 ]
