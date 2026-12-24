@@ -669,9 +669,31 @@ mark {
   font-weight: 600;
 }
 
+.toc-list .toc-section-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  padding: 10px 8px 4px;
+  margin-top: 6px;
+  border-top: 1px solid var(--border);
+}
+
+.toc-list .toc-section-label:first-child {
+  margin-top: 0;
+  padding-top: 2px;
+  border-top: none;
+}
+
 .toc-list .toc-sub {
   padding-left: 18px;
   font-size: 0.8rem;
+}
+
+.toc-list .toc-sub-2 {
+  padding-left: 30px;
+  font-size: 0.77rem;
 }
 
 /* ---------- Main Content ---------- */
@@ -958,6 +980,34 @@ img.illustration {
   border: 1px solid var(--border);
   box-shadow: var(--shadow-sm);
   cursor: zoom-in;
+}
+
+.content-card img.illustration.illustration-float-right {
+  float: right;
+  clear: right;
+  margin: 6px 0 18px 24px;
+  max-width: 48%;
+}
+
+body.theme-campaign .content-card::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+body.theme-campaign .content-card h1,
+body.theme-campaign .content-card h2,
+body.theme-campaign .content-card .descriptive-box {
+  clear: both;
+}
+
+@media (max-width: 720px) {
+  .content-card img.illustration.illustration-float-right {
+    float: none;
+    clear: both;
+    margin: 22px auto;
+    max-width: 100%;
+  }
 }
 
 .entry-card ul,

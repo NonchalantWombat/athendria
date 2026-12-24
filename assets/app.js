@@ -1042,6 +1042,66 @@
     });
   }
 
+  /* ---------- Campaign Summary Narrow Illustration Float-Right ---------- */
+  function initCampaignIllustrationWrap() {
+    if (!document.body.classList.contains("theme-campaign")) return;
+    const imgs = Array.from(document.querySelectorAll(".content-card img.illustration"));
+    if (!imgs.length) return;
+
+    function unwrapSoleImgParagraph(img) {
+      const parent = img.parentElement;
+      if (!parent || parent.tagName !== "P") return;
+      const hasOtherContent = Array.from(parent.childNodes).some((node) => {
+        if (node === img) return false;
+        if (node.nodeType === Node.TEXT_NODE) return node.textContent.trim().length > 0;
+        return node.nodeType === Node.ELEMENT_NODE;
+      });
+      if (!hasOtherContent && parent.parentNode) {
+        parent.parentNode.insertBefore(img, parent);
+        parent.remove();
+      }
+    }
+
+    function evaluateImage(img) {
+      if (!img.complete || !img.naturalWidth || !img.naturalHeight) return;
+      const card = img.closest(".content-card");
+      if (!card) return;
+      const cs = window.getComputedStyle(card);
+      const padL = parseFloat(cs.paddingLeft) || 0;
+      const padR = parseFloat(cs.paddingRight) || 0;
+      const containerW = card.clientWidth - padL - padR;
+      if (containerW < 520) {
+        img.classList.remove("illustration-float-right");
+        return;
+      }
+      const maxH = 520;
+      const scale = Math.min(1, maxH / img.naturalHeight, containerW / img.naturalWidth);
+      const renderedW = img.naturalWidth * scale;
+      if (renderedW < containerW * 0.5) {
+        unwrapSoleImgParagraph(img);
+        img.classList.add("illustration-float-right");
+      } else {
+        img.classList.remove("illustration-float-right");
+      }
+    }
+
+    imgs.forEach((img) => {
+      if (img.complete && img.naturalWidth > 0) {
+        evaluateImage(img);
+      } else {
+        img.addEventListener("load", () => evaluateImage(img), { once: true });
+      }
+    });
+
+    let resizeTimer = null;
+    window.addEventListener("resize", () => {
+      if (resizeTimer) clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        imgs.forEach(evaluateImage);
+      }, 150);
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initThemeToggle();
     initNavDropdowns();
@@ -1055,6 +1115,7 @@
     initHomeSpotlight();
     initSeasonCalendar();
     initCharacterDirectory();
+    initCampaignIllustrationWrap();
     initHashHighlight();
     initBackToTop();
   });
