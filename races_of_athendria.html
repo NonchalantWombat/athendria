@@ -59,7 +59,7 @@
 </nav>
 <section class="page-hero">
 <div class="page-kicker">Lore • Peoples of the Realm</div>
-<h1>Athendria's Magical Races</h1>
+<h1>Athendria's Magical Ancestries</h1>
 <p class="page-subtitle">Ancestries, evolutionary lineages, demographics, and cultures across Kamuin, Ebrea, and Ikesh.</p>
 </section>
 <section class="content-card" id="phylogeny-analysis">
@@ -92,10 +92,10 @@
 <script defer="" src="assets/phylogeny.js"></script>
 </section>
 <div class="list-controls">
-<input aria-label="Filter races" class="filter-input" id="charFilterInput" placeholder="Search races and subraces…" type="search"/>
+<input aria-label="Filter ancestries" class="filter-input" id="charFilterInput" placeholder="Search ancestries and lineages…" type="search"/>
 <span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
 </div>
-<div class="char-grid" data-noun="race" id="characterGrid">
+<div class="char-grid" data-noun="ancestry" id="characterGrid">
 <a class="char-card" href="races/humans.html">
 <div class="char-card-media">
 <img alt="Humans" loading="lazy" src="Images/Races/humans/Humans.webp"/>
@@ -107,8 +107,8 @@
 </div>
 </a>
 <a class="char-card" href="races/elves.html">
-<div class="char-card-media">
-<img alt="Elves" loading="lazy" src="Images/Races/elves/Dark_Elves.webp"/>
+<div class="char-card-media has-cycle" data-cycle-interval="3000">
+<img alt="Dark Elves" class="cycle-img active" loading="lazy" src="Images/Races/elves/Dark_Elves.webp"/><img alt="Elves" class="cycle-img" loading="lazy" src="Images/Races/elves/Elves.webp"/>
 <div class="char-badges"><span class="char-role-badge">2 Art</span></div>
 </div>
 <div class="char-card-body">
@@ -137,13 +137,13 @@
 </div>
 </a>
 <a class="char-card" href="races/goblinoids.html">
-<div class="char-card-media">
-<img alt="Goblinoids" loading="lazy" src="Images/Races/goblinoids/Goblins.webp"/>
+<div class="char-card-media has-cycle" data-cycle-interval="3000">
+<img alt="Goblins" class="cycle-img active" loading="lazy" src="Images/Races/goblinoids/Goblins.webp"/><img alt="Hobgoblins And Bugbears" class="cycle-img" loading="lazy" src="Images/Races/goblinoids/Hobgoblins_and_Bugbears.webp"/>
 <div class="char-badges"><span class="char-role-badge">2 Art</span></div>
 </div>
 <div class="char-card-body">
 <h3>Goblinoids</h3>
-<p class="char-card-meta">Bluebrows, Cinderskins, and Shrubbin Goblins.</p>
+<p class="char-card-meta">Includes Goblins (Bluebrows, Cinderskins, and Forestfolk), Hobgoblins, and Bugbears.</p>
 </div>
 </a>
 <a class="char-card" href="races/stoutlings.html">
@@ -167,8 +167,8 @@
 </div>
 </a>
 <a class="char-card" href="races/dragonborn.html">
-<div class="char-card-media">
-<img alt="Dragonborn" loading="lazy" src="Images/Races/dragonborn/Dragonborn_Chromatic.webp"/>
+<div class="char-card-media has-cycle" data-cycle-interval="3000">
+<img alt="Dragonborn Chromatic" class="cycle-img active" loading="lazy" src="Images/Races/dragonborn/Dragonborn_Chromatic.webp"/><img alt="Dragonborn Gemstone" class="cycle-img" loading="lazy" src="Images/Races/dragonborn/Dragonborn_Gemstone.webp"/><img alt="Dragonborn Metallic" class="cycle-img" loading="lazy" src="Images/Races/dragonborn/Dragonborn_Metallic.webp"/>
 <div class="char-badges"><span class="char-role-badge">3 Art</span></div>
 </div>
 <div class="char-card-body">
@@ -177,8 +177,8 @@
 </div>
 </a>
 <a class="char-card" href="races/giantfolk.html">
-<div class="char-card-media">
-<img alt="Giantfolk" loading="lazy" src="Images/Races/giantfolk/Firbolgs.webp"/>
+<div class="char-card-media has-cycle" data-cycle-interval="3000">
+<img alt="Firbolgs" class="cycle-img active" loading="lazy" src="Images/Races/giantfolk/Firbolgs.webp"/><img alt="Giantfolk" class="cycle-img" loading="lazy" src="Images/Races/giantfolk/Giantfolk.webp"/><img alt="Oxenfolk" class="cycle-img" loading="lazy" src="Images/Races/giantfolk/Oxenfolk.webp"/>
 <div class="char-badges"><span class="char-role-badge">3 Art</span></div>
 </div>
 <div class="char-card-body">
@@ -218,11 +218,11 @@
 </a>
 <a class="char-card" href="races/yuan-ti.html">
 <div class="char-card-media">
-<img alt="Yuan=Ti" loading="lazy" src="Images/Races/yuan-ti/Yuan_Ti.webp"/>
+<img alt="Yuan-Ti" loading="lazy" src="Images/Races/yuan-ti/Yuan_Ti.webp"/>
 <div class="char-badges"><span class="char-role-badge">1 Art</span></div>
 </div>
 <div class="char-card-body">
-<h3>Yuan=Ti</h3>
+<h3>Yuan-Ti</h3>
 <p class="char-card-meta">Snake-like abominations, or lithe, stealthy purebloods.</p>
 </div>
 </a>
@@ -263,7 +263,7 @@
 </div>
 <div class="char-card-body">
 <h3>Ascendants</h3>
-<p class="char-card-meta">A progenitor race to many of Athendria's races.</p>
+<p class="char-card-meta">A progenitor ancestry to many of Athendria's ancestries.</p>
 </div>
 </a>
 <a class="char-card" href="races/half-breeds.html">
@@ -273,17 +273,17 @@
 </div>
 <div class="char-card-body">
 <h3>Half-Breeds</h3>
-<p class="char-card-meta">Hybrid races formed from pairings of various races.</p>
+<p class="char-card-meta">Hybrid ancestries formed from pairings of various ancestries.</p>
 </div>
 </a>
 <a class="char-card" href="races/plane-touched.html">
-<div class="char-card-media">
-<img alt="Plane-touched" loading="lazy" src="Images/Races/plane-touched/Celestialblood.webp"/>
+<div class="char-card-media has-cycle" data-cycle-interval="3000">
+<img alt="Celestialblood" class="cycle-img active" loading="lazy" src="Images/Races/plane-touched/Celestialblood.webp"/><img alt="Elementara" class="cycle-img" loading="lazy" src="Images/Races/plane-touched/Elementara.webp"/><img alt="Hellbloods" class="cycle-img" loading="lazy" src="Images/Races/plane-touched/Hellbloods.webp"/>
 <div class="char-badges"><span class="char-role-badge">3 Art</span></div>
 </div>
 <div class="char-card-body">
 <h3>Plane-touched</h3>
-<p class="char-card-meta">Races with extraplanar influences, including Blightbloods (Infernal and Demonic Bloodlines).</p>
+<p class="char-card-meta">Ancestries with extraplanar influences, including Celestialblood (Angelborn), Elementara (Elemental Lineages), and Hellbloods (Blightbloods).</p>
 </div>
 </a>
 </div>

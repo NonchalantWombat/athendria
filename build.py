@@ -486,6 +486,16 @@ def load_json_list(path: Path) -> list:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
+def normalize_tags(val, default: str = "Humanoid") -> list:
+    if isinstance(val, list):
+        out = [str(x).strip() for x in val if str(x).strip()]
+        return out or [default]
+    if isinstance(val, str) and val.strip():
+        out = [p.strip() for p in val.split(",") if p.strip()]
+        return out or [default]
+    return [default]
+
+
 def build_character_subpage(
     char: dict,
     output_filename: str = None,
@@ -499,9 +509,11 @@ def build_character_subpage(
     name = char["name"]
     epithet = char.get("epithet", "")
     titles = char.get("titles", [])
-    archetype = char.get("archetype", "Player Character")
-    creature_type = char.get("creatureType", "Humanoid")
-    is_pc = archetype.strip().lower() == "player character"
+    archetypes = normalize_tags(char.get("archetype"), "Player Character")
+    creature_types = normalize_tags(char.get("creatureType"), "Humanoid")
+    archetype = ", ".join(archetypes)
+    creature_type = ", ".join(creature_types)
+    is_pc = any(a.lower() == "player character" for a in archetypes)
     race = char.get("race", "Unknown")
     class_build = char.get("classBuild", "")
     alignment = char.get("alignment", "")
@@ -843,7 +855,7 @@ def build_key_characters_hub(characters: list, villains: list = None):
     villains = villains or []
     combined = characters + villains
     all_campaigns = sorted({c["label"] for ch in combined for c in ch.get("campaigns", [])})
-    all_creatures = sorted({ch.get("creatureType", "Humanoid") for ch in combined})
+    all_creatures = sorted({ct for ch in combined for ct in normalize_tags(ch.get("creatureType"), "Humanoid")})
 
     camp_chips = ['<button type="button" class="filter-chip active" data-campaign-filter="">All Campaigns</button>']
     for camp in all_campaigns:
@@ -863,16 +875,17 @@ def build_key_characters_hub(characters: list, villains: list = None):
         slug = ch["slug"]
         artwork = discover_grouped_images("Characters", ch.get("imageFolder") or slug, ch.get("artwork", []), root_prefix="")
         portrait = artwork[0]["src"] if artwork else ""
-        archetype = ch.get("archetype", "Player Character")
-        creature_type = ch.get("creatureType", "Humanoid")
+        archetypes = normalize_tags(ch.get("archetype"), "Player Character")
+        creature_types = normalize_tags(ch.get("creatureType"), "Humanoid")
+        is_pc = any(a.lower() == "player character" for a in archetypes)
         camps = [c["label"] for c in ch.get("campaigns", [])]
-        core_camp = ch.get("coreCampaign") or (camps[0] if archetype.strip().lower() == "player character" and camps else "")
+        core_camp = ch.get("coreCampaign") or (camps[0] if is_pc and camps else "")
         homes = ", ".join(h["label"] for h in ch.get("home", [])[:1])
         tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
-        badges_html = f'{render_archetype_badge(archetype)}{render_creature_badge(creature_type)}'
-        card_theme = "theme-pc" if archetype.strip().lower() == "player character" else "theme-npc"
+        badges_html = "".join(render_archetype_badge(a) for a in archetypes) + "".join(render_creature_badge(ct) for ct in creature_types)
+        card_theme = "theme-pc" if is_pc else "theme-npc"
         cards_html.append(f"""
-          <a class="char-card {card_theme}" href="characters/{slug}.html" data-orig-index="{idx}" data-role="{html.escape(archetype, quote=True)}" data-core-campaign="{html.escape(core_camp, quote=True)}" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+          <a class="char-card {card_theme}" href="characters/{slug}.html" data-orig-index="{idx}" data-role="{html.escape('|'.join(archetypes), quote=True)}" data-core-campaign="{html.escape(core_camp, quote=True)}" data-labels="{html.escape('|'.join(creature_types), quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
             <div class="char-card-media">
               {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(ch["name"], quote=True)}" loading="lazy">' if portrait else ''}
               <div class="char-badges">{badges_html}</div>
@@ -892,14 +905,15 @@ def build_key_characters_hub(characters: list, villains: list = None):
         slug = v["slug"]
         artwork = discover_grouped_images("Villains", v.get("imageFolder") or slug, v.get("artwork", []), root_prefix="")
         portrait = artwork[0]["src"] if artwork else ""
-        creature_type = v.get("creatureType", "Humanoid")
+        creature_types = normalize_tags(v.get("creatureType"), "Humanoid")
+        creature_type = ", ".join(creature_types)
         camps = [c["label"] for c in v.get("campaigns", [])]
         homes = ", ".join(h["label"] for h in v.get("home", [])[:1])
         tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
         god_badge = '<span class="char-label-badge god">God</span>' if v.get("isGod") else ""
-        badges_html = f'{render_archetype_badge("Villain")}{god_badge}{render_creature_badge(creature_type)}'
+        badges_html = f'{render_archetype_badge("Villain")}{god_badge}' + "".join(render_creature_badge(ct) for ct in creature_types)
         cards_html.append(f"""
-          <a class="char-card theme-villain" href="villains/{slug}.html" data-orig-index="{idx}" data-role="Villain" data-core-campaign="" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+          <a class="char-card theme-villain" href="villains/{slug}.html" data-orig-index="{idx}" data-role="Villain" data-core-campaign="" data-labels="{html.escape('|'.join(creature_types), quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
             <div class="char-card-media">
               {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(v["name"], quote=True)}" loading="lazy">' if portrait else ''}
               <div class="char-badges">{badges_html}</div>
@@ -988,7 +1002,7 @@ def build_villains_section() -> list:
         )
 
     all_campaigns = sorted({c["label"] for v in villains for c in v.get("campaigns", [])})
-    all_creatures = sorted({v.get("creatureType", "Humanoid") for v in villains})
+    all_creatures = sorted({ct for v in villains for ct in normalize_tags(v.get("creatureType"), "Humanoid")})
 
     camp_chips = ['<button type="button" class="filter-chip active" data-campaign-filter="">All Campaigns</button>']
     for camp in all_campaigns:
@@ -1007,14 +1021,15 @@ def build_villains_section() -> list:
         slug = v["slug"]
         artwork = discover_grouped_images("Villains", v.get("imageFolder") or slug, v.get("artwork", []), root_prefix="")
         portrait = artwork[0]["src"] if artwork else ""
-        creature_type = v.get("creatureType", "Humanoid")
+        creature_types = normalize_tags(v.get("creatureType"), "Humanoid")
+        creature_type = ", ".join(creature_types)
         camps = [c["label"] for c in v.get("campaigns", [])]
         homes = ", ".join(h["label"] for h in v.get("home", [])[:1])
         tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
         god_badge = '<span class="char-label-badge god">God</span>' if v.get("isGod") else ""
-        badges_html = f'{render_archetype_badge("Villain")}{god_badge}{render_creature_badge(creature_type)}'
+        badges_html = f'{render_archetype_badge("Villain")}{god_badge}' + "".join(render_creature_badge(ct) for ct in creature_types)
         cards_html.append(f"""
-          <a class="char-card theme-villain" href="villains/{slug}.html" data-role="Villain" data-labels="{html.escape(creature_type, quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+          <a class="char-card theme-villain" href="villains/{slug}.html" data-role="Villain" data-labels="{html.escape('|'.join(creature_types), quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
             <div class="char-card-media">
               {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(v["name"], quote=True)}" loading="lazy">' if portrait else ''}
               <div class="char-badges">{badges_html}</div>
@@ -1298,7 +1313,7 @@ def build_races_section() -> list:
         elif len(artwork) > 1:
             sections_html.append(f"""
               <section id="overview" class="content-card">
-                <h2>Overview &amp; Subraces</h2>
+                <h2>Overview &amp; Lineages</h2>
                 {desc_html}
               </section>
             """)
@@ -1325,7 +1340,7 @@ def build_races_section() -> list:
                 """
             sections_html.append(f"""
               <section id="overview" class="content-card">
-                <h2>Overview &amp; Subraces</h2>
+                <h2>Overview &amp; Lineages</h2>
                 {banner_html}
                 {desc_html}
               </section>
@@ -1354,11 +1369,20 @@ def build_races_section() -> list:
     cards_html = []
     for r in races:
         artwork = discover_grouped_images("Races", r["slug"], r.get("artwork", []), root_prefix="")
-        portrait = artwork[0]["src"] if artwork else ""
+        if len(artwork) > 1:
+            imgs_html = "".join(
+                f'<img class="cycle-img{" active" if idx == 0 else ""}" src="{html.escape(art["src"], quote=True)}" alt="{html.escape(art.get("caption") or r["name"], quote=True)}" loading="lazy">'
+                for idx, art in enumerate(artwork)
+            )
+            media_cls = 'char-card-media has-cycle" data-cycle-interval="3000'
+        else:
+            portrait = artwork[0]["src"] if artwork else ""
+            imgs_html = f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(r["name"], quote=True)}" loading="lazy">' if portrait else ""
+            media_cls = "char-card-media"
         cards_html.append(f"""
           <a class="char-card" href="races/{r['slug']}.html">
-            <div class="char-card-media">
-              {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(r["name"], quote=True)}" loading="lazy">' if portrait else ''}
+            <div class="{media_cls}">
+              {imgs_html}
               <div class="char-badges"><span class="char-role-badge">{len(artwork)} Art</span></div>
             </div>
             <div class="char-card-body">
@@ -1378,7 +1402,7 @@ def build_races_section() -> list:
       </nav>
       <section class="page-hero">
         <div class="page-kicker">Lore &bull; Peoples of the Realm</div>
-        <h1>Athendria's Magical Races</h1>
+        <h1>Athendria's Magical Ancestries</h1>
         <p class="page-subtitle">Ancestries, evolutionary lineages, demographics, and cultures across Kamuin, Ebrea, and Ikesh.</p>
       </section>
 
@@ -1413,10 +1437,10 @@ def build_races_section() -> list:
       </section>
 
       <div class="list-controls">
-        <input id="charFilterInput" class="filter-input" type="search" placeholder="Search races and subraces…" aria-label="Filter races">
+        <input id="charFilterInput" class="filter-input" type="search" placeholder="Search ancestries and lineages…" aria-label="Filter ancestries">
         <span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>
       </div>
-      <div id="characterGrid" class="char-grid" data-noun="race">
+      <div id="characterGrid" class="char-grid" data-noun="ancestry">
         {''.join(cards_html)}
       </div>
     """
@@ -1830,8 +1854,8 @@ def build_featured_spotlight_data(characters: list, villains: list, gods: list, 
         art = discover_grouped_images("Characters", ch.get("imageFolder") or slug, [], root_prefix="")
         if not art:
             continue
-        arch = ch.get("archetype", "NPC")
-        is_pc = arch.strip().lower() == "player character"
+        archs = normalize_tags(ch.get("archetype"), "NPC")
+        is_pc = any(a.lower() == "player character" for a in archs)
         featured.append({
             "title": ch["name"],
             "subtitle": ch.get("epithet") or ch.get("race", ""),
@@ -1848,10 +1872,11 @@ def build_featured_spotlight_data(characters: list, villains: list, gods: list, 
         art = discover_grouped_images("Villains", v.get("imageFolder") or slug, [], root_prefix="")
         if not art:
             continue
+        ct_disp = ", ".join(normalize_tags(v.get("creatureType"), "Threat"))
         featured.append({
             "title": v["name"],
-            "subtitle": v.get("epithet") or v.get("creatureType", "Villain"),
-            "category": f"Villain • {v.get('creatureType', 'Threat')}",
+            "subtitle": v.get("epithet") or ct_disp,
+            "category": f"Villain • {ct_disp}",
             "theme": "theme-villain",
             "href": f"villains/{slug}.html",
             "image": art[0]["src"],

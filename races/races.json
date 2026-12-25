@@ -106,7 +106,7 @@
         "caption": "Hobgoblins and Bugbears"
       }
     ],
-    "summary": "Bluebrows, Cinderskins, and Shrubbin Goblins.",
+    "summary": "Includes Goblins (Bluebrows, Cinderskins, and Forestfolk), Hobgoblins, and Bugbears.",
     "description": [
       "Bluebrows, Cinderskins, and Shrubbin Goblins.",
       "Hobgoblins and Bugbears.",
@@ -322,7 +322,7 @@
   },
   {
     "slug": "yuan-ti",
-    "name": "Yuan=Ti",
+    "name": "Yuan-Ti",
     "artwork": [
       {
         "src": "https://i.postimg.cc/PrkvwJs9/Yuan-Ti.webp",
@@ -385,7 +385,7 @@
         "caption": "Ascendants"
       }
     ],
-    "summary": "A progenitor race to many of Athendria's races.",
+    "summary": "A progenitor ancestry to many of Athendria's ancestries.",
     "description": [
       "A progenitor race to many of Athendria's races."
     ]
@@ -399,7 +399,7 @@
         "caption": "Half-Breeds"
       }
     ],
-    "summary": "Hybrid races formed from pairings of various races.",
+    "summary": "Hybrid ancestries formed from pairings of various ancestries.",
     "description": [
       "Hybrid races formed from pairings of various races.",
       "Many of the races of Athendria are descended from a progenitor race, the Ascendants . Due to this shared ancestry, pairings and offspring occur (uncommonly) between the various races (human, elven, dwarven, half-giant, smallfolk, and goblinoids.) For a half-breed race, take traits from both the parent races to develop a hybrid.",
@@ -424,7 +424,7 @@
         "caption": "Elemental Lineages"
       }
     ],
-    "summary": "Races with extraplanar influences, including Blightbloods (Infernal and Demonic Bloodlines).",
+    "summary": "Ancestries with extraplanar influences, including Celestialblood (Angelborn), Elementara (Elemental Lineages), and Hellbloods (Blightbloods).",
     "description": [
       "Races with extraplanar influences, including Blightbloods (Infernal and Demonic Bloodlines).",
       "Angelborn (Protector, Fallen, Scourge)",

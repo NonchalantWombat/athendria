@@ -724,8 +724,8 @@
         const idxB = Number(b.getAttribute("data-orig-index") || 0);
         if (!activeCampaign) return idxA - idxB;
 
-        const roleA = (a.getAttribute("data-role") || "").toLowerCase();
-        const roleB = (b.getAttribute("data-role") || "").toLowerCase();
+        const rolesA = (a.getAttribute("data-role") || "").toLowerCase().split("|").filter(Boolean);
+        const rolesB = (b.getAttribute("data-role") || "").toLowerCase().split("|").filter(Boolean);
         const coreA = (a.getAttribute("data-core-campaign") || "").toLowerCase();
         const coreB = (b.getAttribute("data-core-campaign") || "").toLowerCase();
 
@@ -733,28 +733,28 @@
         // Tier 1: Returning PC appearing as NPC in the selected campaign
         // Tier 2: Regular NPC of the selected campaign
         // Tier 3: Villain of the selected campaign
-        const tierOf = (role, core) => {
-          if (role === "player character") return core === activeCampaign ? 0 : 1;
-          if (role === "villain") return 3;
+        const tierOf = (roles, core) => {
+          if (roles.includes("player character")) return core === activeCampaign ? 0 : 1;
+          if (roles.includes("villain")) return 3;
           return 2;
         };
-        const tierA = tierOf(roleA, coreA);
-        const tierB = tierOf(roleB, coreB);
+        const tierA = tierOf(rolesA, coreA);
+        const tierB = tierOf(rolesB, coreB);
         if (tierA !== tierB) return tierA - tierB;
         return idxA - idxB;
       });
 
       ordered.forEach((card) => {
         grid.appendChild(card);
-        const role = (card.getAttribute("data-role") || "").toLowerCase();
+        const roles = (card.getAttribute("data-role") || "").toLowerCase().split("|").filter(Boolean);
         const core = (card.getAttribute("data-core-campaign") || "").toLowerCase();
-        const labels = (card.getAttribute("data-labels") || "").toLowerCase();
-        const camps = (card.getAttribute("data-campaigns") || "").toLowerCase();
+        const labels = (card.getAttribute("data-labels") || "").toLowerCase().split("|").filter(Boolean);
+        const camps = (card.getAttribute("data-campaigns") || "").toLowerCase().split("|").filter(Boolean);
         const cat = (card.getAttribute("data-category") || "").toLowerCase();
         const text = card.textContent.toLowerCase();
         const ok =
           (!q || text.includes(q)) &&
-          (!activeRole || role === activeRole) &&
+          (!activeRole || roles.includes(activeRole)) &&
           (!activeLabel || labels.includes(activeLabel)) &&
           (!activeCampaign || camps.includes(activeCampaign)) &&
           (!activeCategory || cat === activeCategory);
@@ -1103,6 +1103,25 @@
     });
   }
 
+  /* ---------- Multi-Image Card Auto-Cycle (Races Directory) ---------- */
+  function initCardImageCycling() {
+    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      return;
+    }
+    const containers = Array.from(document.querySelectorAll(".char-card-media[data-cycle-interval]"));
+    containers.forEach((box) => {
+      const imgs = Array.from(box.querySelectorAll(".cycle-img"));
+      if (imgs.length < 2) return;
+      const ms = parseInt(box.getAttribute("data-cycle-interval"), 10) || 3000;
+      let idx = 0;
+      setInterval(() => {
+        imgs[idx].classList.remove("active");
+        idx = (idx + 1) % imgs.length;
+        imgs[idx].classList.add("active");
+      }, ms);
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", () => {
     initThemeToggle();
     initNavDropdowns();
@@ -1116,6 +1135,7 @@
     initHomeSpotlight();
     initSeasonCalendar();
     initCharacterDirectory();
+    initCardImageCycling();
     initCampaignIllustrationWrap();
     initHashHighlight();
     initBackToTop();

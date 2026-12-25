@@ -1829,6 +1829,22 @@ tr:last-child td {
   cursor: zoom-in;
 }
 
+.char-card-media.has-cycle .cycle-img {
+  opacity: 0;
+  transition: opacity 0.55s ease;
+}
+
+.char-card-media.has-cycle .cycle-img:not(:first-child) {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.char-card-media.has-cycle .cycle-img.active {
+  opacity: 1;
+}
+
 .org-card-head {
   display: flex;
   align-items: center;

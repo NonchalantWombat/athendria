@@ -2098,8 +2098,14 @@
       "Infernal Advocate",
       "Master of Planar Trade at Mount Strohlcairn"
     ],
-    "archetype": "NPC",
-    "creatureType": "Fiend",
+    "archetype": [
+      "NPC",
+      "Player Character"
+    ],
+    "creatureType": [
+      "Fiend",
+      "Humanoid"
+    ],
     "race": "Tiefling",
     "classBuild": "Sorcerer 20 (Draconic Bloodline)",
     "deity": "",
@@ -2824,7 +2830,10 @@
     "epithet": "Enigmatic Figure of Athendria",
     "titles": [],
     "archetype": "NPC",
-    "creatureType": "Humanoid",
+    "creatureType": [
+      "Humanoid",
+      "God"
+    ],
     "race": "Humanoid",
     "classBuild": "",
     "deity": "",
@@ -2960,7 +2969,10 @@
       "King"
     ],
     "archetype": "NPC",
-    "creatureType": "Humanoid",
+    "creatureType": [
+      "Humanoid",
+      "Aberration"
+    ],
     "race": "Humanoid",
     "classBuild": "",
     "deity": "",
@@ -2996,7 +3008,10 @@
       "Chad Broheart's Sentient Blade & Protégé"
     ],
     "archetype": "NPC",
-    "creatureType": "Aberration",
+    "creatureType": [
+      "Aberration",
+      "Humanoid"
+    ],
     "race": "Shapeshifting Flesh Abomination (Guise: Muscular Halfling)",
     "classBuild": "Bard (Lute & Wordplay)",
     "deity": "Heironeous (Blessed by)",
@@ -3069,7 +3084,10 @@
     "epithet": "Notable Figure of Athendria",
     "titles": [],
     "archetype": "NPC",
-    "creatureType": "Fiend",
+    "creatureType": [
+      "Fiend",
+      "Humanoid"
+    ],
     "race": "Fiend / Humanoid",
     "classBuild": "",
     "deity": "",
@@ -3135,7 +3153,10 @@
       "Noonwolf"
     ],
     "archetype": "NPC",
-    "creatureType": "Humanoid",
+    "creatureType": [
+      "Humanoid",
+      "Beast"
+    ],
     "race": "Humanoid / Lycanthrope",
     "classBuild": "",
     "deity": "",
@@ -3163,7 +3184,10 @@
       "The Legendary Dwarf Wanderer"
     ],
     "archetype": "NPC",
-    "creatureType": "Dragon",
+    "creatureType": [
+      "Dragon",
+      "Humanoid"
+    ],
     "race": "Dragon (Ancient Silver)",
     "classBuild": "",
     "deity": "",
@@ -3244,7 +3268,10 @@
       "Archdruid"
     ],
     "archetype": "NPC",
-    "creatureType": "Humanoid",
+    "creatureType": [
+      "Humanoid",
+      "Beast"
+    ],
     "race": "Tabaxi",
     "classBuild": "",
     "deity": "",
@@ -3494,7 +3521,9 @@
       "Steed of Dhamiria Goldfeather"
     ],
     "archetype": "NPC",
-    "creatureType": "Monstrosity",
+    "creatureType": [
+      "Beast"
+    ],
     "race": "Moorbounder (Awakened)",
     "classBuild": "",
     "deity": "",
@@ -3589,7 +3618,9 @@
       "Leader of the Rustbuckets"
     ],
     "archetype": "NPC",
-    "creatureType": "Humanoid",
+    "creatureType": [
+      "Construct"
+    ],
     "race": "Humanoid",
     "classBuild": "",
     "deity": "",
@@ -3824,7 +3855,9 @@
       "The Vitrumancer"
     ],
     "archetype": "NPC",
-    "creatureType": "Humanoid",
+    "creatureType": [
+      "Elemental"
+    ],
     "race": "Humanoid",
     "classBuild": "",
     "deity": "",
@@ -3852,7 +3885,9 @@
       "Glassblower"
     ],
     "archetype": "NPC",
-    "creatureType": "Humanoid",
+    "creatureType": [
+      "Construct"
+    ],
     "race": "Humanoid",
     "classBuild": "",
     "deity": "",

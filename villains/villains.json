@@ -41,7 +41,10 @@
     ],
     "notableEvents": [],
     "archetype": "Villain",
-    "creatureType": "Dragon"
+    "creatureType": [
+      "Dragon",
+      "Titan"
+    ]
   },
   {
     "slug": "syvleth",
@@ -85,7 +88,10 @@
     ],
     "notableEvents": [],
     "archetype": "Villain",
-    "creatureType": "Dragon"
+    "creatureType": [
+      "Dragon",
+      "Aberration"
+    ]
   },
   {
     "slug": "gellureth",
@@ -177,7 +183,10 @@
     ],
     "notableEvents": [],
     "archetype": "Villain",
-    "creatureType": "Dragon"
+    "creatureType": [
+      "Dragon",
+      "Undead"
+    ]
   },
   {
     "slug": "byvorus",
@@ -265,7 +274,10 @@
     ],
     "notableEvents": [],
     "archetype": "Villain",
-    "creatureType": "Dragon"
+    "creatureType": [
+      "Dragon",
+      "Aberration"
+    ]
   },
   {
     "slug": "atrexalon",
@@ -347,7 +359,10 @@
       "The Devourer"
     ],
     "archetype": "Villain",
-    "creatureType": "Monstrosity",
+    "creatureType": [
+      "Dragon",
+      "Aberration"
+    ],
     "race": "Ancient Monstrosity",
     "classBuild": "",
     "deity": "",
@@ -375,7 +390,9 @@
       "Lord"
     ],
     "archetype": "Villain",
-    "creatureType": "Humanoid",
+    "creatureType": [
+      "Undead"
+    ],
     "race": "Humanoid",
     "classBuild": "",
     "deity": "",
@@ -841,7 +858,9 @@
       "Master of the Velkian Dissidents"
     ],
     "archetype": "Villain",
-    "creatureType": "Celestial",
+    "creatureType": [
+      "Humanoid"
+    ],
     "race": "Primordial / Ascendant",
     "classBuild": "",
     "deity": "",
@@ -918,7 +937,10 @@
       "One of Birru's Four Major Threats"
     ],
     "archetype": "Villain",
-    "creatureType": "Monstrosity",
+    "creatureType": [
+      "Monstrosity",
+      "Titan"
+    ],
     "race": "Kraken (Titan)",
     "classBuild": "",
     "deity": "",
@@ -1148,7 +1170,10 @@
       "Blood Queen of Yoria"
     ],
     "archetype": "Villain",
-    "creatureType": "Aberration",
+    "creatureType": [
+      "Aberration",
+      "Titan"
+    ],
     "race": "Elder Aboleth Sovereign",
     "classBuild": "",
     "deity": "",
@@ -1268,7 +1293,10 @@
       "Servant of Orcus"
     ],
     "archetype": "Villain",
-    "creatureType": "Undead",
+    "creatureType": [
+      "Undead",
+      "Humanoid"
+    ],
     "race": "Goblin (Revenant)",
     "classBuild": "",
     "deity": "Orcus, Demon Lord of Undeath",
