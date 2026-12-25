@@ -1330,8 +1330,39 @@ def build_races_section() -> list:
       <section class="page-hero">
         <div class="page-kicker">Lore &bull; Peoples of the Realm</div>
         <h1>Athendria's Magical Races</h1>
-        <p class="page-subtitle">Ancestries, subraces, and cultures across Kamuin, Ebrea, and Ikesh. Select any ancestry to view its gallery and wiki page.</p>
+        <p class="page-subtitle">Ancestries, evolutionary lineages, demographics, and cultures across Kamuin, Ebrea, and Ikesh.</p>
       </section>
+
+      <section class="content-card" id="phylogeny-analysis">
+        <div class="phylo-header">
+          <div>
+            <h2 style="margin:0 0 4px;">Evolutionary Phylogeny of Athendria</h2>
+            <p class="chapter-subtitle" style="margin:0;">Hover any lineage or branch to trace its ancestry; click any linked ancestry to open its wiki page.</p>
+          </div>
+          <div class="phylo-mode-toggle" role="group" aria-label="Phylogeny layout">
+            <button type="button" class="phylo-mode-btn active" data-phylo-mode="radial">Radial Cladogram</button>
+            <button type="button" class="phylo-mode-btn" data-phylo-mode="horizontal">Horizontal Tree</button>
+          </div>
+        </div>
+        <p>Scholars of Athendria classify the mortal peoples of the realm into two overarching phylogenetic trees:</p>
+        <ul>
+          <li><strong>Ascendant Lineage:</strong> Descended from the ancient <em>Ascendants</em> reshaped during the Cataclysm—branching first into <strong>Elves</strong>, then <strong>Humans</strong>, and subsequently splitting into the <strong>Dwarves &amp; Stoutlings</strong> clade and the <strong>Orcs &rarr; Hobgoblins &rarr; Bugbears &amp; Goblins</strong> goblinoid clade.</li>
+          <li><strong>Extraplanar Lineage:</strong> Beastfolk and aquatic ancestries radiating into four major branches—<strong>Avian</strong> (<em>Winged &amp; Wingless Birdfolk</em>), <strong>Reptilia &amp; Amphibians</strong> (<em>Froglin</em> sister to <em>Lizardfolk, Yuan-Ti, and Tortles</em>), <strong>Mammalian Beastfolk</strong> (<em>Catfolk, Gnolls, Oxenfolk</em>), and <strong>Aquaan</strong> (<em>Tritons, Merfolk, Octarians</em>).</li>
+        </ul>
+        <div id="racesPhylogenyStage" class="phylogeny-grid">
+          <div id="phyloAscendant" class="phylo-card"></div>
+          <div id="phyloExtraplanar" class="phylo-card"></div>
+        </div>
+        <div id="phyloInfoBar" class="phylo-info-bar" aria-live="polite">
+          <div class="phylo-info-copy">
+            <div class="phylo-info-kicker">Interactive Phylogeny Explorer</div>
+            <div class="phylo-info-title">Hover or click any node in either tree</div>
+            <p class="phylo-info-note">Trace evolutionary paths back to the Ascendant or Extraplanar root and jump straight to any ancestry's dossier.</p>
+          </div>
+        </div>
+        <script src="assets/phylogeny.js" defer></script>
+      </section>
+
       <div class="list-controls">
         <input id="charFilterInput" class="filter-input" type="search" placeholder="Search races and subraces…" aria-label="Filter races">
         <span id="charCountLabel" style="font-size:0.86rem;color:var(--text-muted);font-weight:600;"></span>

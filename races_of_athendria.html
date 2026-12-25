@@ -60,7 +60,36 @@
 <section class="page-hero">
 <div class="page-kicker">Lore • Peoples of the Realm</div>
 <h1>Athendria's Magical Races</h1>
-<p class="page-subtitle">Ancestries, subraces, and cultures across Kamuin, Ebrea, and Ikesh. Select any ancestry to view its gallery and wiki page.</p>
+<p class="page-subtitle">Ancestries, evolutionary lineages, demographics, and cultures across Kamuin, Ebrea, and Ikesh.</p>
+</section>
+<section class="content-card" id="phylogeny-analysis">
+<div class="phylo-header">
+<div>
+<h2 style="margin:0 0 4px;">Evolutionary Phylogeny of Athendria</h2>
+<p class="chapter-subtitle" style="margin:0;">Hover any lineage or branch to trace its ancestry; click any linked ancestry to open its wiki page.</p>
+</div>
+<div aria-label="Phylogeny layout" class="phylo-mode-toggle" role="group">
+<button class="phylo-mode-btn active" data-phylo-mode="radial" type="button">Radial Cladogram</button>
+<button class="phylo-mode-btn" data-phylo-mode="horizontal" type="button">Horizontal Tree</button>
+</div>
+</div>
+<p>Scholars of Athendria classify the mortal peoples of the realm into two overarching phylogenetic trees:</p>
+<ul>
+<li><strong>Ascendant Lineage:</strong> Descended from the ancient <em>Ascendants</em> reshaped during the Cataclysm—branching first into <strong>Elves</strong>, then <strong>Humans</strong>, and subsequently splitting into the <strong>Dwarves &amp; Stoutlings</strong> clade and the <strong>Orcs → Hobgoblins → Bugbears &amp; Goblins</strong> goblinoid clade.</li>
+<li><strong>Extraplanar Lineage:</strong> Beastfolk and aquatic ancestries radiating into four major branches—<strong>Avian</strong> (<em>Winged &amp; Wingless Birdfolk</em>), <strong>Reptilia &amp; Amphibians</strong> (<em>Froglin</em> sister to <em>Lizardfolk, Yuan-Ti, and Tortles</em>), <strong>Mammalian Beastfolk</strong> (<em>Catfolk, Gnolls, Oxenfolk</em>), and <strong>Aquaan</strong> (<em>Tritons, Merfolk, Octarians</em>).</li>
+</ul>
+<div class="phylogeny-grid" id="racesPhylogenyStage">
+<div class="phylo-card" id="phyloAscendant"></div>
+<div class="phylo-card" id="phyloExtraplanar"></div>
+</div>
+<div aria-live="polite" class="phylo-info-bar" id="phyloInfoBar">
+<div class="phylo-info-copy">
+<div class="phylo-info-kicker">Interactive Phylogeny Explorer</div>
+<div class="phylo-info-title">Hover or click any node in either tree</div>
+<p class="phylo-info-note">Trace evolutionary paths back to the Ascendant or Extraplanar root and jump straight to any ancestry's dossier.</p>
+</div>
+</div>
+<script defer="" src="assets/phylogeny.js"></script>
 </section>
 <div class="list-controls">
 <input aria-label="Filter races" class="filter-input" id="charFilterInput" placeholder="Search races and subraces…" type="search"/>
