@@ -1808,6 +1808,27 @@ tr:last-child td {
   white-space: nowrap;
 }
 
+.race-banner {
+  margin: 12px 0 18px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface-alt);
+  box-shadow: var(--shadow-sm);
+}
+
+.race-banner img {
+  display: block;
+  width: 100% !important;
+  max-width: 100%;
+  max-height: none;
+  height: auto;
+  margin: 0;
+  border: none;
+  border-radius: 0;
+  cursor: zoom-in;
+}
+
 .org-card-head {
   display: flex;
   align-items: center;

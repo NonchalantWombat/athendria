@@ -1256,25 +1256,81 @@ def build_races_section() -> list:
         slug = r["slug"]
         name = r["name"]
         artwork = discover_grouped_images("Races", slug, r.get("artwork", []), root_prefix="../")
-        carousel_html = render_carousel(artwork, name)
-
-        infobox_html = f"""
-          <aside class="wiki-infobox" aria-label="{html.escape(name)} quick facts">
-            <div class="infobox-header">
-              <h2>{html.escape(name)}</h2>
-              <p>Playable Race &amp; Ancestry</p>
-            </div>
-            {carousel_html}
-            <table class="infobox-table">
-              <tbody>
-                <tr><th>Category</th><td>Ancestry / Lineage</td></tr>
-                <tr><th>Artwork Slides</th><td>{len(artwork)}</td></tr>
-              </tbody>
-            </table>
-          </aside>
-        """
-
+        subentries = r.get("subentries", [])
         desc_html = "".join(f"<p>{html.escape(p)}</p>" for p in r.get("description", []))
+
+        toc_items = [("overview", "Overview", False)]
+        sections_html = []
+
+        if subentries:
+            # Overview card first (summary + any general intro not duplicated in subentries)
+            overview_text = f"<p>{html.escape(r.get('summary', ''))}</p>"
+            if slug == "dragonborn" and len(r.get("description", [])) > 1:
+                overview_text += f"<p>{html.escape(r['description'][1])}</p>"
+            sections_html.append(f"""
+              <section id="overview" class="content-card">
+                <h2>Overview</h2>
+                {overview_text}
+              </section>
+            """)
+            art_by_name = {Path(a["src"]).name.lower(): a for a in artwork}
+            for sub in subentries:
+                sub_id = sub.get("id") or slugify(sub["title"])
+                sub_title = sub["title"]
+                toc_items.append((sub_id, sub_title, False))
+                img_key = (sub.get("image") or "").lower()
+                art_item = art_by_name.get(img_key)
+                img_html = ""
+                if art_item:
+                    img_html = f"""
+                      <figure class="race-banner">
+                        <img src="{html.escape(art_item['src'], quote=True)}" alt="{html.escape(sub_title, quote=True)}" loading="lazy">
+                      </figure>
+                    """
+                sub_desc = "".join(f"<p>{html.escape(p)}</p>" for p in sub.get("description", []))
+                sections_html.append(f"""
+                  <section id="{html.escape(sub_id, quote=True)}" class="content-card race-subentry">
+                    <h2>{html.escape(sub_title)}</h2>
+                    {img_html}
+                    {sub_desc}
+                  </section>
+                """)
+        elif len(artwork) > 1:
+            sections_html.append(f"""
+              <section id="overview" class="content-card">
+                <h2>Overview &amp; Subraces</h2>
+                {desc_html}
+              </section>
+            """)
+            for idx, art_item in enumerate(artwork, 1):
+                sub_title = art_item.get("caption") or f"{name} ({idx})"
+                sub_id = f"lineage-{slugify(sub_title)}"
+                toc_items.append((sub_id, sub_title, False))
+                sections_html.append(f"""
+                  <section id="{html.escape(sub_id, quote=True)}" class="content-card race-subentry">
+                    <h2>{html.escape(sub_title)}</h2>
+                    <figure class="race-banner">
+                      <img src="{html.escape(art_item['src'], quote=True)}" alt="{html.escape(sub_title, quote=True)}" loading="lazy">
+                    </figure>
+                  </section>
+                """)
+        else:
+            banner_html = ""
+            if artwork:
+                art_item = artwork[0]
+                banner_html = f"""
+                  <figure class="race-banner">
+                    <img src="{html.escape(art_item['src'], quote=True)}" alt="{html.escape(name, quote=True)}" loading="lazy">
+                  </figure>
+                """
+            sections_html.append(f"""
+              <section id="overview" class="content-card">
+                <h2>Overview &amp; Subraces</h2>
+                {banner_html}
+                {desc_html}
+              </section>
+            """)
+
         body_html = f"""
           <nav class="breadcrumb" aria-label="Breadcrumb">
             <a href="../index.html">Home</a>
@@ -1285,21 +1341,14 @@ def build_races_section() -> list:
             <span aria-hidden="true">/</span>
             <span>{html.escape(name)}</span>
           </nav>
-          <div class="wiki-layout">
-            <div class="wiki-article">
-              <section id="overview" class="page-hero">
-                <div class="page-kicker">Lore &bull; Ancestry</div>
-                <h1>{html.escape(name)}</h1>
-              </section>
-              <section id="lore" class="content-card">
-                <h2>Overview &amp; Subraces</h2>
-                {desc_html}
-              </section>
-            </div>
-            {infobox_html}
-          </div>
+          <section class="page-hero">
+            <div class="page-kicker">Lore &bull; Ancestry</div>
+            <h1>{html.escape(name)}</h1>
+            <p class="page-subtitle">{html.escape(r.get("summary", ""))}</p>
+          </section>
+          {''.join(sections_html)}
         """
-        out = render_page("races_of_athendria.html", name, body_html, [("lore", "Overview & Subraces", False)], root_prefix="../", body_class="theme-race")
+        out = render_page("races_of_athendria.html", name, body_html, toc_items, root_prefix="../", body_class="theme-race")
         (RACES_DIR / f"{slug}.html").write_text(out, encoding="utf-8")
 
     cards_html = []
