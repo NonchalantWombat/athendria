@@ -51,6 +51,7 @@ NAV_GROUPS = [
             ("ikesh.html", "Ikesh", "ikesh"),
             ("kamuin.html", "Kamuin", "kamuin"),
             ("ebrea.html", "Ebrea", "ebrea"),
+            ("extraplanar.html", "Extraplanar", "extraplanar"),
         ],
     },
     {
@@ -87,6 +88,7 @@ PAGE_TITLES = {
     "ikesh.html": "Ikesh",
     "kamuin.html": "Kamuin",
     "ebrea.html": "Ebrea",
+    "extraplanar.html": "Extraplanar Realms",
     "races_of_athendria.html": "Races & Ancestries",
     "history_of_athendria.html": "Recorded History",
     "gods_of_athendria.html": "Gods & Deities",
@@ -386,6 +388,10 @@ def build_section_hubs():
         <a class="quick-card ikesh" href="ikesh.html">
           <h3>Ikesh (The South)</h3>
           <p>Dreary southern seas, the Reznor Dominion of Kellanora, Drakkengrad, Graymoore, and the Olmothian Deepwoods.</p>
+        </a>
+        <a class="quick-card extraplanar" href="extraplanar.html">
+          <h3>Extraplanar Realms</h3>
+          <p>Outer and elemental planes beyond Athendria—Fire, Water (including the Citadel of Ten Thousand Pearls), Earth, Air, the Feywild, the Shadowfell, and the Empty Realm.</p>
         </a>
       </section>
       {world_atlas_html}
@@ -1674,6 +1680,7 @@ def sync_navigation_and_home():
             "ikesh.html": "theme-ikesh",
             "kamuin.html": "theme-kamuin",
             "ebrea.html": "theme-ebrea",
+            "extraplanar.html": "theme-extraplanar",
             "capable_crew_summary.html": "theme-campaign",
             "heroes_of_harmstead_summary.html": "theme-campaign",
             "greymoore_gang_summary.html": "theme-campaign",
@@ -1957,10 +1964,10 @@ def build_home_page(counts: dict):
     body_html = f"""
       <section class="home-hero">
         <div class="home-hero-copy">
-          <div class="page-kicker">Homebrew D&amp;D Setting Compendium &bull; 1095+ PC</div>
+          <div class="page-kicker">An Exhaustive Guide to Athendria &bull; 1095+ PC</div>
           <h1>Welcome to Athendria</h1>
-          <p class="home-hero-lead">Enter the mythic realm of Athendria—where heroes and villains clash, ancient dragon gods awaken, and forgotten Ascendant relics sleep beneath three sprawling continents.</p>
-          <p class="home-hero-note">This compendium chronicles the continents, characters, deities, artifacts, and campaign histories of Athendria for players, readers, and future storytelling.</p>
+          <p class="home-hero-lead">This is a document crafted with love by me, Nicholas Bira, during the past few years while I pursue a Ph.D. in Robotics at Oregon State University. It is the result of many creative choices made by myself, as well as by many of my friends and peers whom I've had the honor of being a Game Master for. Please immerse yourself in the following, and enjoy what we have crafted together.</p>
+          <p class="home-hero-note">Enter the mythic realm of Athendria—where heroes and villains clash, ancient dragon gods awaken, and forgotten Ascendant relics sleep beneath three sprawling continents and the planes beyond.</p>
           <div class="home-hero-actions">
             <a class="btn btn-primary" href="#discover-athendria">Explore Random Pages &darr;</a>
             <button type="button" class="btn" id="heroSurpriseBtn">Take Me Somewhere Random</button>
@@ -2008,6 +2015,7 @@ def build_home_page(counts: dict):
             <a class="hub-pill" href="kamuin.html">Kamuin</a>
             <a class="hub-pill" href="ebrea.html">Ebrea</a>
             <a class="hub-pill" href="ikesh.html">Ikesh</a>
+            <a class="hub-pill" href="extraplanar.html">Extraplanar</a>
           </div>
         </div>
         <div class="quick-card theme-pc">
@@ -2994,8 +3002,120 @@ def build_interactive_continent_maps():
     return total_pins
 
 
+def build_extraplanar_page():
+    """Generate extraplanar.html covering the Elemental Planes, Feywild, Shadowfell, and Empty Realm."""
+    fire_slides = []
+    seen_fire = set()
+    for folder, prefix in (("plane-of-fire", "Vista"), ("city-of-brass", "City of Brass")):
+        for item in discover_grouped_images("Locales", folder, [], root_prefix=""):
+            if item["src"] not in seen_fire:
+                fire_slides.append({"src": item["src"], "caption": f"{prefix} — {item['caption']}"})
+                seen_fire.add(item["src"])
+
+    pearl_slides = []
+    seen_pearl = set()
+    for cat, prefix in (("Locales", "Vista"), ("Maps", "Map")):
+        for item in discover_grouped_images(cat, "citadel-of-1000-pearls", [], root_prefix=""):
+            if item["src"] not in seen_pearl:
+                pearl_slides.append({"src": item["src"], "caption": f"{prefix} — {item['caption']}"})
+                seen_pearl.add(item["src"])
+
+    fire_gallery = (
+        f'<div class="locale-carousel">{render_carousel(fire_slides, "The Elemental Plane of Fire")}</div>'
+        if fire_slides else ""
+    )
+    pearl_gallery = (
+        f'<div class="locale-carousel">{render_carousel(pearl_slides, "The Citadel of Ten Thousand Pearls")}</div>'
+        if pearl_slides else ""
+    )
+
+    toc = [
+        ("section-plane-of-fire", "The Plane of Fire", False),
+        ("section-plane-of-water", "The Plane of Water", False),
+        ("section-citadel-of-10000-pearls", "The Citadel of Ten Thousand Pearls", True),
+        ("section-plane-of-earth", "The Plane of Earth", False),
+        ("section-plane-of-air", "The Plane of Air", False),
+        ("section-feywild", "The Feywild", False),
+        ("section-shadowfell", "The Shadowfell", False),
+        ("section-empty-realm", "The Empty Realm", False),
+    ]
+
+    body_html = f"""
+      <section class="page-hero theme-extraplanar">
+        <div class="page-kicker">Beyond the Material Plane</div>
+        <h1>Extraplanar Realms</h1>
+        <p class="page-subtitle">Elemental planes, mirror dimensions, and demiplanes beyond Athendria—reopened as Emperor Birru's Mass Sealing and the Lapis Arcanum waned.</p>
+      </section>
+
+      <section class="content-card">
+        <p>Exploration beyond the realm of Athendria leads to alien worlds and alternate dimensions. Birru's meddling in the natural order of the universe during the Mass Sealing has only recently come undone with the waning power of the <em>Lapis Arcanum</em>. With the reopening of portals and other connections between the planes of existence, ancient entities and unexpected encounters await.</p>
+      </section>
+
+      <div class="list-controls">
+        <input aria-label="Filter extraplanar realms" class="filter-input" data-filter-target="locationList" placeholder="Filter planes and realms…" type="search"/>
+      </div>
+
+      <ul class="entry-list" id="locationList">
+        <li class="entry-card">
+          <h2 id="section-plane-of-fire">The Plane of Fire</h2>
+          {fire_gallery}
+          <p>A blazing elemental expanse of magma seas, cinder plains, and scorching brass citadels—most famously the fabled <strong>City of Brass</strong>, a sprawling planar trade hub visited by the Gateholders during the Heroes of Harmstead campaign.</p>
+          <p>Centuries ago, Emperor Birru used the <em>Lapis Arcanum</em> to banish the ancient red dragon Hemdorak the Merciless to the Plane of Fire. When Birru's planar seals finally failed in 1075 PC, a burning portal tore open atop Mount Strohlcairn in the Ruins of Thaumdural—allowing Hemdorak's return and leaving an active rift near the City of Brass that entrepreneurial devils and planar powers have since exploited.</p>
+        </li>
+
+        <li class="entry-card">
+          <h2 id="section-plane-of-water">The Plane of Water</h2>
+          <p>A boundless oceanic realm of sunlit shallows, crushing abyssal trenches, and endless currents. Ages ago, after Aegir led the aquatic races in an uprising that banished the Aboleths and their Blood Queen to Yoria, the losses were so immense that Aegir and their followers fled Athendria to take refuge within the Plane of Water.</p>
+          <p>The plane also harbors perilous islands and sunken strongholds, including the <strong>Isle of Dread</strong>—where the Capable Crew journeyed to recover the legendary dragon-slaying blade Dragonsbane—and the shimmering undersea metropolis of the Citadel of Ten Thousand Pearls.</p>
+          <hr/>
+          <h3 id="section-citadel-of-10000-pearls">The Citadel of Ten Thousand Pearls</h3>
+          {pearl_gallery}
+          <p>Located in the heart of the <strong>Great Oswa Reef</strong> within the Plane of Water, this luminous underwater city is home to the Marids, Tritons, and Merfolk united as the <strong>Vapos Coalition</strong>. Aegir directed Galaxea Elsinor to seek out the Citadel when warning her of the impending return of the Aboleths, and the Gateholders traveled here for answers and guidance before the Yorian Invasion.</p>
+        </li>
+
+        <li class="entry-card">
+          <h2 id="section-plane-of-earth">The Plane of Earth</h2>
+          <p>A vast, labyrinthine plane of living stone, glittering gemstone caverns, and crushing tectonic vaults ruled by the genie nobility of the Dao. Among its natives is <strong>Crayg</strong>, a Dao who fell in love with Ruby and fathered Duchess Spinel before eventually reuniting with Ruby on Kamuin.</p>
+          <p>During the Greymoore Gang campaign, the devil Demiurge hired the party to venture into the Elemental Plane of Earth and recover a prized Iron Jar from a Dao's stronghold.</p>
+        </li>
+
+        <li class="entry-card">
+          <h2 id="section-plane-of-air">The Plane of Air</h2>
+          <p>An endless expanse of open skies, towering thunderheads, drifting cloud-isles, and raging tempest currents. Home to djinn, wind elementals, and sky-borne creatures, its elemental energies are often invoked by storm clerics, aeromancers, and airship artificers across Athendria.</p>
+        </li>
+
+        <li class="entry-card">
+          <h2 id="section-feywild">The Feywild</h2>
+          <p>A vibrant, twilight-drenched mirror of the Material Plane filled with towering purple forests, shifting time, and capricious archfey. Deep within its gargantuan woods sits the <strong>Seelie Court</strong>, ruled by Queen Titania and attended by nobles such as Prince Fenthrir, where Thuzzal once fought in a gladiatorial display and rescued the Queen's giant cricket at Ragnadod's urging.</p>
+          <p>The Feywild also sheltered the ancient tabaxi druid Renchax after the Mass Sealing, holds ties to the moon goddess Selûne, and was postulated by Horrister the Wise as one of the planes to which Awyn's missing Tablet was banished.</p>
+        </li>
+
+        <li class="entry-card">
+          <h2 id="section-shadowfell">The Shadowfell</h2>
+          <p>A bleak, ash-choked reflection of Athendria bathed in perpetual overcast gloom, where melancholy saps the will of travelers and undead legions—including Death Giants, Sorrowsworn, and Skull Lords—roam the wastes outside the ruined city of <strong>Evernight</strong> and its Shadar-Kai enclaves.</p>
+          <p>It is the domain of Shar, Goddess of Night and Shadow, whose gargantuan <strong>Obsidian Palace</strong> shifts unpredictably across the desolate horizon. Both Abdiel Lutair (Nameless)—who awakened here stripped of his memories—and the Capable Crew braved the Shadowfell, alongside Clearwater Academy's Shadowfell expert Professor Pergolor.</p>
+        </li>
+
+        <li class="entry-card">
+          <h2 id="section-empty-realm">The Empty Realm</h2>
+          <p>An expanse of mist and distant flitting lights with no substance save an ever-changing battle arena where champions across the eons gather to fight and prove their worth. This demiplane is constructed by the mysterious forgotten deity Bialis Archon to provide himself with endless entertainment—summoning heroes and villains into mortal combat and rewarding victors with wealth or good fortune upon returning to Athendria—and serves as his secluded observatory of other worlds.</p>
+        </li>
+      </ul>
+    """
+
+    html_out = render_page(
+        "extraplanar.html",
+        "Extraplanar Realms",
+        body_html,
+        toc,
+        body_class="theme-extraplanar",
+    )
+    (OUT_DIR / "extraplanar.html").write_text(html_out, encoding="utf-8")
+
+
 def main():
     build_section_hubs()
+    build_extraplanar_page()
     build_ven_menagium_page()
     build_greymoore_journal_pages()
     map_pins = build_interactive_continent_maps()

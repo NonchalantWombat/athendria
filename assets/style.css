@@ -242,6 +242,7 @@ img {
 .nav-dot.ikesh { background: #747ec2; }
 .nav-dot.kamuin { background: #dc5b5d; }
 .nav-dot.ebrea { background: #5cc458; }
+.nav-dot.extraplanar { background: #8b5cf6; }
 
 /* ---------- Dropdown Navigation ---------- */
 
@@ -715,6 +716,7 @@ mark {
 .page-hero.theme-ikesh { border-top-color: var(--ikesh); }
 .page-hero.theme-kamuin { border-top-color: var(--kamuin); }
 .page-hero.theme-ebrea { border-top-color: var(--ebrea); }
+.page-hero.theme-extraplanar { border-top-color: #8b5cf6; }
 
 .page-kicker {
   font-size: 0.78rem;
@@ -728,6 +730,7 @@ mark {
 .page-hero.theme-ikesh .page-kicker { color: #5b65a6; }
 .page-hero.theme-kamuin .page-kicker { color: #b84244; }
 .page-hero.theme-ebrea .page-kicker { color: #3c8639; }
+.page-hero.theme-extraplanar .page-kicker { color: #7c3aed; }
 
 .page-subtitle {
   font-size: 1.05rem;
@@ -776,6 +779,7 @@ mark {
 .quick-card.ikesh { border-top-color: var(--ikesh); }
 .quick-card.kamuin { border-top-color: var(--kamuin); }
 .quick-card.ebrea { border-top-color: var(--ebrea); }
+.quick-card.extraplanar { border-top-color: #8b5cf6; }
 
 .quick-card h3 {
   margin: 0 0 6px;
@@ -2372,6 +2376,7 @@ body.theme-campaign { --page-accent: var(--theme-campaign); }
 body.theme-ikesh { --page-accent: var(--ikesh); }
 body.theme-kamuin { --page-accent: var(--kamuin); }
 body.theme-ebrea { --page-accent: var(--ebrea); }
+body.theme-extraplanar { --page-accent: #8b5cf6; }
 
 body[class*="theme-"] .page-hero {
   border-top-color: var(--page-accent);
@@ -2418,6 +2423,7 @@ body[class*="theme-"] .filter-chip.active {
 .quick-card.ikesh:hover { border-color: var(--ikesh); }
 .quick-card.kamuin:hover { border-color: var(--kamuin); }
 .quick-card.ebrea:hover { border-color: var(--ebrea); }
+.quick-card.extraplanar:hover { border-color: #8b5cf6; }
 
 /* Directory cards (Characters, Villains, Gods, Races, Items) */
 .char-card {
