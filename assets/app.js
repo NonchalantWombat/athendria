@@ -774,7 +774,8 @@
         if (ok) shown++;
       });
       if (countEl) {
-        countEl.textContent = `Showing ${shown} of ${cards.length} ${noun}${cards.length === 1 ? "" : "s"}`;
+        const plural = noun.endsWith("y") && !/[aeiou]y$/i.test(noun) ? `${noun.slice(0, -1)}ies` : `${noun}s`;
+        countEl.textContent = `Showing ${shown} of ${cards.length} ${cards.length === 1 ? noun : plural}`;
       }
     }
 
