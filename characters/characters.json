@@ -4009,5 +4009,52 @@
       "Tebib is a character of note within the lore and adventures of Athendria."
     ],
     "notableEvents": []
+  },
+  {
+    "slug": "geos",
+    "name": "Geos",
+    "shortName": "Geos",
+    "aliases": [
+      "Geos"
+    ],
+    "epithet": "The Last Zaratan — Ancient Titan of the Plane of Earth",
+    "titles": [
+      "The Last Zaratan",
+      "Earth Titan"
+    ],
+    "archetype": "NPC",
+    "creatureType": [
+      "Titan",
+      "Elemental"
+    ],
+    "race": "Zaratan (Earth Titan)",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "The Plane of Earth",
+    "home": [
+      {
+        "label": "The Plane of Earth",
+        "href": "extraplanar.html#section-plane-of-earth"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Geos is a colossal, castle-sized stone turtle titan—an ancient zaratan and the last of his kind—roaming the Great Dismal Delve of the Plane of Earth.",
+    "backstory": [
+      "Towering as high as a hill and larger than a castle, Geos is an ancient zaratan—the last surviving titan of his kind on the Elemental Plane of Earth. Ordinarily a peaceful wanderer of the Great Dismal Delve, his footsteps shake the subterranean caverns like rolling earthquakes.",
+      "Unbeknownst to the Dao of the Sevenfold Mazework, the city's stolen ceremonial crystal—the Grand Zirconium—had somehow ended up lodged deep inside Geos's gut, causing him agonizing digestive pain and driving him into a panicked rampage toward the city's walls."
+    ],
+    "notableEvents": [
+      {
+        "title": "Healing at the Sevenfold Mazework",
+        "text": "After Duchess Spinel traveled through a planar junction to the Plane of Earth and reunited with her banished Dao father Crayg Iolite, she received a vision from Melora revealing Geos's agony and guiding her to heal him. When Geos breached the outer wall of the Sevenfold Mazework, the Grand Council granted Spinel and Crayg a chance to intervene. Casting Speak with Animals, Spinel realized the titan was suffering from a severe blockage and allowed Geos to swallow her whole. Braving his cavernous bowels, she defeated a dozen burrowing thoqquas with Ice Storm and slew two Xorn digging through debris before discovering a choke point clogged with earth, sand, and the dimly glowing Grand Zirconium. Blasting the crystal loose with Thunderwave, Spinel was swept back out into the open air alongside the lost relic. Relieved of his pain, Geos roared in gratitude and gently touched Spinel's head, imbuing her with a measure of his earthen power—redeeming Crayg before the Dao Council and sparing the Sevenfold Mazework from destruction."
+      }
+    ]
   }
 ]

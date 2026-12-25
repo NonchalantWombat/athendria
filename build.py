@@ -391,7 +391,7 @@ def build_section_hubs():
         </a>
         <a class="quick-card extraplanar" href="extraplanar.html">
           <h3>Extraplanar Realms</h3>
-          <p>Outer and elemental planes beyond Athendria—Fire, Water (including the Citadel of Ten Thousand Pearls), Earth, Air, the Feywild, the Shadowfell, the Empty Realm, and Nangshi Monastery in the Astral Sea.</p>
+          <p>Outer and elemental planes beyond Athendria—Fire, Water, Earth, Air, the Feywild, the Shadowfell, the Nine Hells, Ysgard, Limbo, the Astral Sea, and the Empty Realm.</p>
         </a>
       </section>
       {world_atlas_html}
@@ -3117,11 +3117,17 @@ def build_extraplanar_page():
     """Generate extraplanar.html covering the Elemental Planes, Feywild, Shadowfell, and Empty Realm."""
     fire_slides = []
     seen_fire = set()
-    for folder, prefix in (("plane-of-fire", "Vista"), ("city-of-brass", "City of Brass")):
-        for item in discover_grouped_images("Locales", folder, [], root_prefix=""):
-            if item["src"] not in seen_fire:
-                fire_slides.append({"src": item["src"], "caption": f"{prefix} — {item['caption']}"})
-                seen_fire.add(item["src"])
+    for item in discover_grouped_images("Locales", "plane-of-fire", [], root_prefix=""):
+        if item["src"] not in seen_fire:
+            fire_slides.append({"src": item["src"], "caption": f"Vista — {item['caption']}"})
+            seen_fire.add(item["src"])
+
+    brass_slides = []
+    seen_brass = set()
+    for item in discover_grouped_images("Locales", "city-of-brass", [], root_prefix=""):
+        if item["src"] not in seen_brass:
+            brass_slides.append({"src": item["src"], "caption": f"Vista — {item['caption']}"})
+            seen_brass.add(item["src"])
 
     pearl_slides = []
     seen_pearl = set()
@@ -3139,14 +3145,37 @@ def build_extraplanar_page():
                 nangshi_slides.append({"src": item["src"], "caption": f"{prefix} — {item['caption']}"})
                 seen_nangshi.add(item["src"])
 
+    def plane_gallery(slug: str, label: str) -> str:
+        slides = []
+        seen = set()
+        for item in discover_grouped_images("Planes", slug, [], root_prefix=""):
+            if item["src"] not in seen:
+                slides.append({"src": item["src"], "caption": f"{label} — {item['caption']}"})
+                seen.add(item["src"])
+        return (
+            f'<div class="locale-carousel">{render_carousel(slides, label)}</div>'
+            if slides else ""
+        )
+
     fire_gallery = (
         f'<div class="locale-carousel">{render_carousel(fire_slides, "The Elemental Plane of Fire")}</div>'
         if fire_slides else ""
+    )
+    brass_gallery = (
+        f'<div class="locale-carousel">{render_carousel(brass_slides, "The City of Brass")}</div>'
+        if brass_slides else ""
     )
     pearl_gallery = (
         f'<div class="locale-carousel">{render_carousel(pearl_slides, "The Citadel of Ten Thousand Pearls")}</div>'
         if pearl_slides else ""
     )
+    water_gallery = plane_gallery("plane-of-water", "The Plane of Water")
+    earth_gallery = plane_gallery("plane-of-earth", "The Plane of Earth")
+    air_gallery = plane_gallery("plane-of-air", "The Plane of Air")
+    shadowfell_gallery = plane_gallery("shadowfell", "The Shadowfell")
+    hells_gallery = plane_gallery("hells", "Minauros & Mammon's Archives")
+    ysgard_gallery = plane_gallery("ysgard", "Ysgard")
+    limbo_gallery = plane_gallery("limbo", "Limbo")
     nangshi_gallery = (
         f'<div class="locale-carousel">{render_carousel(nangshi_slides, "Nangshi Monastery")}</div>'
         if nangshi_slides else ""
@@ -3154,14 +3183,20 @@ def build_extraplanar_page():
 
     toc = [
         ("section-plane-of-fire", "The Plane of Fire", False),
+        ("section-city-of-brass", "The City of Brass", True),
         ("section-plane-of-water", "The Plane of Water", False),
         ("section-citadel-of-10000-pearls", "The Citadel of Ten Thousand Pearls", True),
         ("section-plane-of-earth", "The Plane of Earth", False),
         ("section-plane-of-air", "The Plane of Air", False),
         ("section-feywild", "The Feywild", False),
         ("section-shadowfell", "The Shadowfell", False),
+        ("section-nine-hells", "The Nine Hells (Baator)", False),
+        ("section-minauros", "Minauros & Mammon's Archives", True),
+        ("section-ysgard", "Ysgard", False),
+        ("section-limbo", "Limbo", False),
+        ("section-astral-sea", "The Astral Sea", False),
+        ("section-nangshi-monastery", "Nangshi Monastery", True),
         ("section-empty-realm", "The Empty Realm", False),
-        ("section-nangshi-monastery", "Nangshi Monastery (Astral Sea)", False),
     ]
 
     body_html = f"""
@@ -3183,12 +3218,16 @@ def build_extraplanar_page():
         <li class="entry-card">
           <h2 id="section-plane-of-fire">The Plane of Fire</h2>
           {fire_gallery}
-          <p>A blazing elemental expanse of magma seas, cinder plains, and scorching brass citadels—most famously the fabled <strong>City of Brass</strong>, a sprawling planar trade hub visited by the Gateholders during the Heroes of Harmstead campaign.</p>
-          <p>Centuries ago, Emperor Birru used the <em>Lapis Arcanum</em> to banish the ancient red dragon Hemdorak the Merciless to the Plane of Fire. When Birru's planar seals finally failed in 1075 PC, a burning portal tore open atop Mount Strohlcairn in the Ruins of Thaumdural—allowing Hemdorak's return and leaving an active rift near the City of Brass that entrepreneurial devils and planar powers have since exploited.</p>
+          <p>A blazing elemental expanse of magma seas, cinder plains, and searing obsidian horizons. Centuries ago, Emperor Birru used the <em>Lapis Arcanum</em> to banish the ancient red dragon Hemdorak the Merciless to the Plane of Fire. When Birru's planar seals finally failed in 1075 PC, a burning portal tore open atop Mount Strohlcairn in the Ruins of Thaumdural—allowing Hemdorak's return and leaving an active rift between Athendria and the elemental realm.</p>
+          <hr/>
+          <h3 id="section-city-of-brass">The City of Brass</h3>
+          {brass_gallery}
+          <p>A sprawling, scorching brass metropolis rising above the magma seas of the Elemental Plane of Fire, renowned across the multiverse as a grand planar trade hub. Visited by the Gateholders during the Heroes of Harmstead campaign, the City of Brass also sits near the unstable rift opened by Hemdorak's return—a breach that entrepreneurial devils and planar powers have since sought to exploit.</p>
         </li>
 
         <li class="entry-card">
           <h2 id="section-plane-of-water">The Plane of Water</h2>
+          {water_gallery}
           <p>A boundless oceanic realm of sunlit shallows, crushing abyssal trenches, and endless currents. Ages ago, after Aegir led the aquatic races in an uprising that banished the Aboleths and their Blood Queen to Yoria, the losses were so immense that Aegir and their followers fled Athendria to take refuge within the Plane of Water.</p>
           <p>The plane also harbors perilous islands and sunken strongholds, including the <strong>Isle of Dread</strong>—where the Capable Crew journeyed to recover the legendary dragon-slaying blade Dragonsbane—and the shimmering undersea metropolis of the Citadel of Ten Thousand Pearls.</p>
           <hr/>
@@ -3199,13 +3238,16 @@ def build_extraplanar_page():
 
         <li class="entry-card">
           <h2 id="section-plane-of-earth">The Plane of Earth</h2>
-          <p>A vast, labyrinthine plane of living stone, glittering gemstone caverns, and crushing tectonic vaults ruled by the genie nobility of the Dao. Among its natives is <strong>Crayg</strong>, a Dao who fell in love with Ruby and fathered Duchess Spinel before eventually reuniting with Ruby on Kamuin.</p>
-          <p>During the Greymoore Gang campaign, the devil Demiurge hired the party to venture into the Elemental Plane of Earth and recover a prized Iron Jar from a Dao's stronghold.</p>
+          {earth_gallery}
+          <p>A vast, subterranean expanse of living stone, glittering gemstone caverns, boulder rivers, and crushing tectonic vaults ruled by the genie nobility of the Dao. Its sprawling network of canyons and tunnels—known as the <strong>Great Dismal Delve</strong>—leads to the illuminated ziggurat metropolis of the <strong>Sevenfold Mazework</strong>, governed by the Grand Council of the noble houses of Chromium, Fermium, Tantalum, and Nobelium, as well as the mushroom-lit outpost of the <strong>Ceaseless Delve</strong>.</p>
+          <p>During the Capable Crew campaign, Duchess Spinel dove through a planar junction near Lubdin into the Plane of Earth, reuniting with her banished Dao father <strong>Crayg Iolite</strong> and journeying to the Sevenfold Mazework to heal the ancient zaratan titan Geos—dislodging the stolen <strong>Grand Zirconium</strong> from his gut to save the city and redeem her father. Years later during the Greymoore Gang campaign, the devil Demiurge hired the party to venture past magma bulette pits outside the Ceaseless Delve and win an Iron Jar from the eccentric Dao hermit known as The Collector in his arena.</p>
         </li>
 
         <li class="entry-card">
           <h2 id="section-plane-of-air">The Plane of Air</h2>
-          <p>An endless expanse of open skies, towering thunderheads, drifting cloud-isles, and raging tempest currents. Home to djinn, wind elementals, and sky-borne creatures, its elemental energies are often invoked by storm clerics, aeromancers, and airship artificers across Athendria.</p>
+          {air_gallery}
+          <p>An endless expanse of open skies, towering thunderheads, drifting cloud-isles, and raging tempest currents. Home to djinn, wind elementals, and sky-borne creatures, its elemental energies are invoked by storm clerics, aeromancers, and airship artificers across Athendria.</p>
+          <p>During the Greymoore Gang campaign, the party uncovered a blue, lightning-crackling <strong>Quintessahedron</strong> (the Levitation Core supporting the Isles Gravitaas) deep within an Ascendant vault beneath Aeracrest. Recognizing that it was attuned to the Elemental Plane of Air, Zephyr Cy and Archmage Vexyll identified the Plane of Air as a potential source to recharge the waning artifact.</p>
         </li>
 
         <li class="entry-card">
@@ -3216,20 +3258,48 @@ def build_extraplanar_page():
 
         <li class="entry-card">
           <h2 id="section-shadowfell">The Shadowfell</h2>
+          {shadowfell_gallery}
           <p>A bleak, ash-choked reflection of Athendria bathed in perpetual overcast gloom, where melancholy saps the will of travelers and undead legions—including Death Giants, Sorrowsworn, and Skull Lords—roam the wastes outside the ruined city of <strong>Evernight</strong> and its Shadar-Kai enclaves.</p>
           <p>It is the domain of Shar, Goddess of Night and Shadow, whose gargantuan <strong>Obsidian Palace</strong> shifts unpredictably across the desolate horizon. Both Abdiel Lutair (Nameless)—who awakened here stripped of his memories—and the Capable Crew braved the Shadowfell, alongside Clearwater Academy's Shadowfell expert Professor Pergolor.</p>
         </li>
 
         <li class="entry-card">
-          <h2 id="section-empty-realm">The Empty Realm</h2>
-          <p>An expanse of mist and distant flitting lights with no substance save an ever-changing battle arena where champions across the eons gather to fight and prove their worth. This demiplane is constructed by the mysterious forgotten deity Bialis Archon to provide himself with endless entertainment—summoning heroes and villains into mortal combat and rewarding victors with wealth or good fortune upon returning to Athendria—and serves as his secluded observatory of other worlds.</p>
+          <h2 id="section-nine-hells">The Nine Hells (Baator)</h2>
+          <p>A rigid, nine-layered hierarchy of infernal tyranny, soul contracts, and eternal war against the Abyss. Its uppermost layer, <strong>Avernus</strong>, is a war-torn wasteland traversed by the Greymoore Gang—where Zephyr Cy studied infernal war machines such as the Mighty Servant and the Spawn Grinder—while charismatic devils like Demiurge broker high-stakes contracts with mortal adventurers.</p>
+          <hr/>
+          <h3 id="section-minauros">Minauros &amp; Mammon's Archives</h3>
+          {hells_gallery}
+          <p>The Third Layer of Baator, ruled by <strong>Mammon</strong>, Archdevil of Greed, and patrolled by the armies of his general Commander Bael. A stinking bog of burning steam and piercing hail known as the <strong>Great Mire</strong> surrounds the <strong>Sinking City of Minauros</strong>, above which <strong>Jangling Hiter</strong> (the City of Chains) hangs suspended in the clouds while lemures and fallen souls—including Racknar—toil in the labor camps below.</p>
+          <p>During the Capable Crew campaign, Duke Janos Dragonslayer planeshifted to Minauros to confront his infernal pact. Striking a deal with the cambion <strong>Jara'din</strong>, Janos infiltrated the tiered pit of <strong>Mammon's Archives</strong> beneath the Halls of Avarice—slipping past wandering Spectators, Minotaurs, and a sleeping Manticore to steal the <em>Stalwart Beacon</em>—before filing 800 pages of infernal bureaucracy to challenge Commander Bael directly in three trials.</p>
         </li>
 
         <li class="entry-card">
-          <h2 id="section-nangshi-monastery">Nangshi Monastery (The Astral Sea)</h2>
+          <h2 id="section-ysgard">Ysgard</h2>
+          {ysgard_gallery}
+          <p>A tempestuous outer plane of heroic combat, endless rolling grasslands, and drifting continents—known as the <strong>Floating Lands</strong> of earthburgs—suspended above storm-wracked volcanic strata. On the <strong>Glory Fields</strong>, armies of warriors clash daily in exhilarating battle, only to be restored in triumph inside the <strong>Valiant Halls</strong> to feast and celebrate their valor.</p>
+          <p>Beneath Ysgard's floating earthburgs lies <strong>Muspelheim</strong>, home to the colossal wrought-iron and lava-fed <strong>Forge of Kordon</strong>, guarded by iron golems and tended by Kordon's fire-giant assistant <strong>Shuloc</strong>. Farther still below the storm clouds winds the fiery, serpent-like chasm of <strong>Nifelheim</strong>, where oceans of boiling lava expose the onyx bones of an ancient celestial being—<strong>Primordial Ossein</strong>, the hardest material in the multiverse. During the Capable Crew campaign, King Knotrick the Brave fought on the Glory Fields, met Kordon at his Forge, braved Nifelheim's salamanders to mine a shard of Primordial Ossein, and earned Kordon's blessing to complete his legendary greatsword <em>Thunderfury</em>.</p>
+        </li>
+
+        <li class="entry-card">
+          <h2 id="section-limbo">Limbo</h2>
+          {limbo_gallery}
+          <p>A churning, gravity-less expanse of raw elemental chaos—the <strong>Chaos Wastes</strong>—where lightning arcs through the void, fire spirals freely, and only sheer force of will can shape drifting stone into stable ground. Inhabited by frog-like Slaadi and isolated floating githyanki cities, Limbo's shifting tides also distort the passage of time relative to Athendria.</p>
+          <p>During the Capable Crew campaign, the party pursued the Velkian Dissidents into Limbo, shaping a rock platform by willpower to reach the <strong>Dissidents' Refuge</strong>—a floating mountain fortress powered by a Cubic Gate—where they rescued Gowron, claimed Umbrix Harnesses, shattered clone vats, and slew Sable le Rogue. Decades later during the Greymoore Gang campaign, the party and an allied gathering of mages lured the awakened dragon god Atrexalon to the Stonefields of southern Ikesh and banished him forever into Limbo.</p>
+        </li>
+
+        <li class="entry-card">
+          <h2 id="section-astral-sea">The Astral Sea</h2>
+          <p>An endless, starry void of drifting silver mists and timeless expanses bridging the Material Plane and the Outer Planes. Following his blinding, binding, and banishment by the Archmages of Ikesh and the Greymoore Gang, the gemstone dragon god Atrexalon (the Sightless) was cast out to wander the Astral Sea and Limbo, while secret sanctuaries such as Nangshi Monastery float suspended amid its starlit depths.</p>
+          <hr/>
+          <h3 id="section-nangshi-monastery">Nangshi Monastery</h3>
           {nangshi_gallery}
-          <p>Reached through the mist-shrouded <strong>Isle of Mists</strong> off the western edge of Ebrea, Nangshi Monastery is a towering Mughal-style sanctuary of domes and spires resting upon a manicured lawn that drops away into an endless expanse of stars and grey mist within the <strong>Astral Sea</strong>.</p>
+          <p>Reached through the mist-shrouded <strong>Isle of Mists</strong> off the western edge of Ebrea, Nangshi Monastery is a towering Mughal-style sanctuary of domes and spires resting upon a manicured lawn that drops away into an endless expanse of stars and grey mist within the Astral Sea.</p>
           <p>Led by a fire-wreathed Grandmaster and tended by clerics, paladins, and monks drawn from all the major faiths, the monastery serves as a planar vault dedicated to containing artifacts too dangerous for the Material Plane. During the Heroes of Harmstead campaign, Chad Broheart and the Gateholders used Nangshi Monastery as their planar refuge and sealed all six Fists of Hexamanus within its Inner Sanctum.</p>
+        </li>
+
+        <li class="entry-card">
+          <h2 id="section-empty-realm">The Empty Realm</h2>
+          <p>An expanse of mist and distant flitting lights with no substance save an ever-changing battle arena where champions across the eons gather to fight and prove their worth. This demiplane is constructed by the mysterious forgotten deity Bialis Archon to provide himself with endless entertainment—summoning heroes and villains into mortal combat and rewarding victors with wealth or good fortune upon returning to Athendria—and serves as his secluded observatory of other worlds.</p>
         </li>
       </ul>
     """
