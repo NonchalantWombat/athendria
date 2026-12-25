@@ -658,7 +658,7 @@
     ],
     "itemType": "Weapon (Glaive / Feather Scythe)",
     "rarity": "Artifact",
-    "attunement": "Required (Follower of the Raven Queen; 1 day practice)",
+    "attunement": "Required (Follower of Voidera (the Shepardess); 1 day practice)",
     "wielders": [
       {
         "label": "Dhamiria Goldfeather",
@@ -672,7 +672,7 @@
       }
     ],
     "artwork": [],
-    "summary": "Dhamiria Goldfeather's sacred +3 Raven Queen glaive that transforms on command into a +5 scythe of flowing feathers with black raven wings and devastating Hit-Dice-fueled radiant or necrotic strikes.",
+    "summary": "Dhamiria Goldfeather's sacred +3 Voidera (the Shepardess) glaive that transforms on command into a +5 scythe of flowing feathers with black raven wings and devastating Hit-Dice-fueled radiant or necrotic strikes.",
     "description": [
       "Dark Feather is a notable magical relic from the realm of Athendria."
     ],
@@ -972,7 +972,7 @@
     "attunement": "Unknown",
     "wielders": [
       {
-        "label": "Guarded by the Kubiri / Delivered to the Raven Queen",
+        "label": "Guarded by the Kubiri / Delivered to Voidera (the Shepardess)",
         "href": ""
       }
     ],
@@ -983,10 +983,10 @@
       }
     ],
     "artwork": [],
-    "summary": "An ancient evil artifact of the Spider Queen entrusted for generations to the secretive Kubiri people of Nyumbani until Dhamiria Goldfeather and the Greymoore Gang recovered it and delivered it safely into the hands of the Raven Queen.",
+    "summary": "An ancient evil artifact of the Spider Queen entrusted for generations to the secretive Kubiri people of Nyumbani until Dhamiria Goldfeather and the Greymoore Gang recovered it and delivered it safely into the hands of Voidera (the Shepardess).",
     "description": [
       "The Barbed Coronet of Nehtrix is an ancient, malevolent relic tied to the Spider Queen that the Kubiri tribe of Nyumbani swore for generations to keep hidden from the outside world.",
-      "Warned in a vision by the Raven Queen that Aunt Baraka and the Coronet were in grave danger, Dhamiria Goldfeather led the Greymoore Gang through the Underdark prison of Rezbazon—overcoming the High Weaver and thwarting Duchess Olonida Daetoris's mind-controlled theft attempt at the Raven's Wing Sepulchre—to place the Coronet safely into the Raven Queen's custody, fulfilling the Kubiri's ancestral duty and allowing them to open their borders to Athendria."
+      "Warned in a vision by Voidera (the Shepardess) that Aunt Baraka and the Coronet were in grave danger, Dhamiria Goldfeather led the Greymoore Gang through the Underdark prison of Rezbazon—overcoming the High Weaver and thwarting Duchess Olonida Daetoris's mind-controlled theft attempt at the Raven's Wing Sepulchre—to place the Coronet safely into Voidera's custody, fulfilling the Kubiri's ancestral duty and allowing them to open their borders to Athendria."
     ]
   },
   {

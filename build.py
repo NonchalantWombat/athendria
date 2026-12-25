@@ -391,7 +391,7 @@ def build_section_hubs():
         </a>
         <a class="quick-card extraplanar" href="extraplanar.html">
           <h3>Extraplanar Realms</h3>
-          <p>Outer and elemental planes beyond Athendria—Fire, Water (including the Citadel of Ten Thousand Pearls), Earth, Air, the Feywild, the Shadowfell, and the Empty Realm.</p>
+          <p>Outer and elemental planes beyond Athendria—Fire, Water (including the Citadel of Ten Thousand Pearls), Earth, Air, the Feywild, the Shadowfell, the Empty Realm, and Nangshi Monastery in the Astral Sea.</p>
         </a>
       </section>
       {world_atlas_html}
@@ -1679,41 +1679,42 @@ def sync_locale_and_faction_galleries():
         soup = BeautifulSoup(p.read_text(encoding="utf-8", errors="replace"), "html.parser")
         changed = False
         for li in soup.select("li.entry-card"):
-            h2 = li.find("h2")
-            if not h2:
-                continue
-            raw_id = (h2.get("id") or "").lower()
-            base_slug = raw_id[len("section-"):] if raw_id.startswith("section-") else slugify(h2.get_text(" "))
-            folder_slug = LOCALE_SLUG_OVERRIDES.get(base_slug, base_slug)
+            headings = [h for h in li.find_all(["h2", "h3"], recursive=False) if h.name == "h2" or h.get("id")]
+            for heading in headings:
+                raw_id = (heading.get("id") or "").lower()
+                base_slug = raw_id[len("section-"):] if raw_id.startswith("section-") else slugify(heading.get_text(" "))
+                folder_slug = LOCALE_SLUG_OVERRIDES.get(base_slug, base_slug)
 
-            # Try both folder_slug and normalized heading slug
-            candidates = list(dict.fromkeys([folder_slug, base_slug, slugify(h2.get_text(" ").split("(")[0])]))
-            slides = []
-            seen_src = set()
-            for cand in candidates:
-                for item in discover_grouped_images("Locales", cand, [], root_prefix=""):
-                    if item["src"] not in seen_src:
-                        slides.append({"src": item["src"], "caption": f"Vista — {item['caption']}"})
-                        seen_src.add(item["src"])
-            for cand in candidates:
-                for item in discover_grouped_images("Maps", cand, [], root_prefix=""):
-                    if item["src"] not in seen_src:
-                        slides.append({"src": item["src"], "caption": f"Map — {item['caption']}"})
-                        seen_src.add(item["src"])
+                # Try both folder_slug and normalized heading slug
+                candidates = list(dict.fromkeys([folder_slug, base_slug, slugify(heading.get_text(" ").split("(")[0])]))
+                slides = []
+                seen_src = set()
+                for cand in candidates:
+                    for item in discover_grouped_images("Locales", cand, [], root_prefix=""):
+                        if item["src"] not in seen_src:
+                            slides.append({"src": item["src"], "caption": f"Vista — {item['caption']}"})
+                            seen_src.add(item["src"])
+                for cand in candidates:
+                    for item in discover_grouped_images("Maps", cand, [], root_prefix=""):
+                        if item["src"] not in seen_src:
+                            slides.append({"src": item["src"], "caption": f"Map — {item['caption']}"})
+                            seen_src.add(item["src"])
 
-            if not slides:
-                continue
+                if not slides:
+                    continue
 
-            # Remove previous injected carousel or direct fallback <img> children under li
-            for old_c in li.find_all("div", class_="locale-carousel", recursive=False):
-                old_c.decompose()
-            for old_img in li.find_all("img", recursive=False):
-                old_img.decompose()
+                # Remove previous injected carousel immediately following this heading
+                nxt = heading.find_next_sibling()
+                if nxt and nxt.name == "div" and "locale-carousel" in (nxt.get("class") or []):
+                    nxt.decompose()
+                if heading.name == "h2":
+                    for old_img in li.find_all("img", recursive=False):
+                        old_img.decompose()
 
-            wrapper_html = f'<div class="locale-carousel">{render_carousel(slides, h2.get_text(" ", strip=True))}</div>'
-            h2.insert_after(BeautifulSoup(wrapper_html, "html.parser").div)
-            updated_locales += 1
-            changed = True
+                wrapper_html = f'<div class="locale-carousel">{render_carousel(slides, heading.get_text(" ", strip=True))}</div>'
+                heading.insert_after(BeautifulSoup(wrapper_html, "html.parser").div)
+                updated_locales += 1
+                changed = True
 
         if changed:
             p.write_text(str(soup), encoding="utf-8")
@@ -2880,6 +2881,7 @@ def build_interactive_continent_maps():
     PIN_ALIASES = {
         "ikesh": {
             "greatalder": "section-Alder-Conclave",
+            "burstpotvalley": "section-Burstpot",
             "mistweald": "section-Mist-Wilds",
             "olmothianwoods": "section-Olmoth-Woods",
             "twilightarchipelago": "section-Twilight-Archipelligo",
@@ -2908,10 +2910,14 @@ def build_interactive_continent_maps():
             "iowanasoasis": "section-iouns-oasis",
             "iounsoasis": "section-iouns-oasis",
             "tropicsofarabangan": "section-tropics",
+            "arabangancoasts": "section-arabangan-coasts",
+            "ventureslanding": "section-ventures-landing",
             "blackstoneobelisk": "section-blackstone",
             "islesgravitaas": "section-isles-gravitaas",
             "islesgravitas": "section-isles-gravitaas",
             "astralarcaneum": "ikesh.html#section-Astral-Arcaneum",
+            "nangshimonastery": "extraplanar.html#section-nangshi-monastery",
+            "isleofmists": "extraplanar.html#section-nangshi-monastery",
             "highdriftherd": "section-highdrift",
             "sway": "section-sway",
         },
@@ -3125,6 +3131,14 @@ def build_extraplanar_page():
                 pearl_slides.append({"src": item["src"], "caption": f"{prefix} — {item['caption']}"})
                 seen_pearl.add(item["src"])
 
+    nangshi_slides = []
+    seen_nangshi = set()
+    for cat, prefix in (("Locales", "Vista"), ("Maps", "Map")):
+        for item in discover_grouped_images(cat, "nangshi-monastery", [], root_prefix=""):
+            if item["src"] not in seen_nangshi:
+                nangshi_slides.append({"src": item["src"], "caption": f"{prefix} — {item['caption']}"})
+                seen_nangshi.add(item["src"])
+
     fire_gallery = (
         f'<div class="locale-carousel">{render_carousel(fire_slides, "The Elemental Plane of Fire")}</div>'
         if fire_slides else ""
@@ -3132,6 +3146,10 @@ def build_extraplanar_page():
     pearl_gallery = (
         f'<div class="locale-carousel">{render_carousel(pearl_slides, "The Citadel of Ten Thousand Pearls")}</div>'
         if pearl_slides else ""
+    )
+    nangshi_gallery = (
+        f'<div class="locale-carousel">{render_carousel(nangshi_slides, "Nangshi Monastery")}</div>'
+        if nangshi_slides else ""
     )
 
     toc = [
@@ -3143,6 +3161,7 @@ def build_extraplanar_page():
         ("section-feywild", "The Feywild", False),
         ("section-shadowfell", "The Shadowfell", False),
         ("section-empty-realm", "The Empty Realm", False),
+        ("section-nangshi-monastery", "Nangshi Monastery (Astral Sea)", False),
     ]
 
     body_html = f"""
@@ -3204,6 +3223,13 @@ def build_extraplanar_page():
         <li class="entry-card">
           <h2 id="section-empty-realm">The Empty Realm</h2>
           <p>An expanse of mist and distant flitting lights with no substance save an ever-changing battle arena where champions across the eons gather to fight and prove their worth. This demiplane is constructed by the mysterious forgotten deity Bialis Archon to provide himself with endless entertainment—summoning heroes and villains into mortal combat and rewarding victors with wealth or good fortune upon returning to Athendria—and serves as his secluded observatory of other worlds.</p>
+        </li>
+
+        <li class="entry-card">
+          <h2 id="section-nangshi-monastery">Nangshi Monastery (The Astral Sea)</h2>
+          {nangshi_gallery}
+          <p>Reached through the mist-shrouded <strong>Isle of Mists</strong> off the western edge of Ebrea, Nangshi Monastery is a towering Mughal-style sanctuary of domes and spires resting upon a manicured lawn that drops away into an endless expanse of stars and grey mist within the <strong>Astral Sea</strong>.</p>
+          <p>Led by a fire-wreathed Grandmaster and tended by clerics, paladins, and monks drawn from all the major faiths, the monastery serves as a planar vault dedicated to containing artifacts too dangerous for the Material Plane. During the Heroes of Harmstead campaign, Chad Broheart and the Gateholders used Nangshi Monastery as their planar refuge and sealed all six Fists of Hexamanus within its Inner Sanctum.</p>
         </li>
       </ul>
     """

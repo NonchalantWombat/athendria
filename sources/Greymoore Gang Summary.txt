@@ -858,8 +858,8 @@ style='position:absolute;bottom:200px;left:-5px;width:826px'/>
 * The team shares all their insights with him. He in turn shares his knowledge of the Ox's plans, which likely involve an assault on Drakkengrad in several weeks time. After much deliberation, the Gang agrees with him that they should strike preemptively, stopping the Ox before he can reach the civilians to do whatever terrifying power he has to the innocents.
 * Beckuss suggests, and the gang agrees, to an assault on *Hillfar*, where the Ox is currently residing. While he and the other allied Drakelords lead an assault, the Gang will be allowed to sneak in behind enemy lines and deal with the Ox.
 * He promises the team an advance sum in thanks for their help. They leave the palace and go shopping, purchasing potions and enjoying some downtime before this assault is formally organized.
-* Dhamiria visits the *Sepulchre of the Raven Queen*, a large structure dedicated to her goddess. There, she is greeted by the Deaconess, who mistakes her for her **aunt, Barraka**. Confused, and after some discussion, the Deaconess bids Dhamiria to enter into a private chamber and submerge herself in a red pool to seek guidance from the **Raven Queen**.
-* There she has a vision of the Raven Queen, who tells her that her Aunt is (or will be) in danger, and that the **Coronet of Lloth**, an ancient artifact entrusted to the Kubiri people, is at risk of falling into the hands of evildoers.
+* Dhamiria visits the *Sepulchre of Voidera (the Shepardess)*, a large structure dedicated to her goddess. There, she is greeted by the Deaconess, who mistakes her for her **aunt, Barraka**. Confused, and after some discussion, the Deaconess bids Dhamiria to enter into a private chamber and submerge herself in a red pool to seek guidance from the **Voidera (the Shepardess)**.
+* There she has a vision of Voidera (the Shepardess), who tells her that her Aunt is (or will be) in danger, and that the **Coronet of Lloth**, an ancient artifact entrusted to the Kubiri people, is at risk of falling into the hands of evildoers.
 
 \columnbreak
 
@@ -1041,7 +1041,7 @@ style='position:absolute;bottom:-10px;left:-10px;width:430px' />
 
 ### 17th of Sevana (2 Months, 24 days):
 
-* Dhamiria visits the Raven Queen's temple, and recieves a vision of her Aunt Baraka, captured and held in a jail cell in a dark cave. The Raven Queen informs her of the Barbed Coronet of Lolth, an ancient evil artifact her Aunt was charged with protecting. 
+* Dhamiria visits Voidera's temple, and recieves a vision of her Aunt Baraka, captured and held in a jail cell in a dark cave. Voidera (the Shepardess) informs her of the Barbed Coronet of Lolth, an ancient evil artifact her Aunt was charged with protecting. 
 * With this nebulous vision, and unsure if it has happened yet or will happen soon, Dhamiria suggests the party travel to her home village of Nyumbani to rescue her Aunt.
 * Zephyr buys a magic +1 Hablberd off of the Crimson Riders guard captain for Dhamiria. Ser performs some new songs at the Vintner's Guild, describing the adventures of the Graymoore Gang and spreading his influence.
 
@@ -1167,7 +1167,7 @@ style='position:absolute;bottom:-100px;left:-10px;width:430px' />
 - Since the raven was sent ahead, the team is greeted by **Safiri**, Dhamiria's mother. They tearfully reunite, after Dhamiria's months traveling beyond the boundaries of her home where she was raised.
 - The Kubiri people are generally suspicious of the others, and all outsiders in general. Dhamiria's Uncle, a stout drow named **Uso**, welcomes them in and declares a feast must be held.
 - The Kubiri warm up towards the team as they enjoy a meal together around a raging bonfire. Dhamiria brings her family up to speed on all the travels her and the team have undergone together.
-- After the feast, as the party and their mounts are housed and put to rest, Dhamiria goes away with her mother and uncle to talk of more serious matters. She learns that her Aunt, **Barraka**, the leader of their tribe, undergoes a yearly pilgrimage into the mountains to renew a pact with the **Raven Queen** at a spring of red liquid in a cave. This renewall is a vow to reinforce the Kubiri's resolve and emphasize their departure from the evils of the Crawling Queen, **Lolth**, and the Underdark.
+- After the feast, as the party and their mounts are housed and put to rest, Dhamiria goes away with her mother and uncle to talk of more serious matters. She learns that her Aunt, **Barraka**, the leader of their tribe, undergoes a yearly pilgrimage into the mountains to renew a pact with the **Voidera (the Shepardess)** at a spring of red liquid in a cave. This renewall is a vow to reinforce the Kubiri's resolve and emphasize their departure from the evils of the Crawling Queen, **Lolth**, and the Underdark.
 - The most important act of this ritual is bathing an ancient relic in the red pool, protected by the leader of the Kubiri. This relic is known as **The Coronet of Lolth**.
 
 <div class='footnote'>Chapter 6 | Across Athendria</div>
@@ -1233,7 +1233,7 @@ style='position:absolute;bottom:270px;left:-30px;width:900px'/>
 
 ### 8th of Navar (4 Months, 15 days):
 
-- Awakening to the still and cold cave, the team investigates the chamber. Dhamiria, recalling her earlier experience in the Sepulchre of the Raven Queen, decides to wade into the red liquid pool. She does, feeling the same surreal loss of sensation as the liquid meets her skin, but it doesn't grant any visions. Instead, she feels a wave of exhaustion, and barely pulls herself back out, feeling horribly drained.
+- Awakening to the still and cold cave, the team investigates the chamber. Dhamiria, recalling her earlier experience in the Sepulchre of Voidera (the Shepardess), decides to wade into the red liquid pool. She does, feeling the same surreal loss of sensation as the liquid meets her skin, but it doesn't grant any visions. Instead, she feels a wave of exhaustion, and barely pulls herself back out, feeling horribly drained.
 - Distracted by her ordeal, Kaz barely notices strange spider-like eel creatures emerging from the large hole in the back of the cave. After a tense moment of confusion, they attack! The party leaps into action, hacking and slashing at a small swarm of the monsters. Kaz is overwhelmed by a bunch of the small ones, while Ser summons some magic goats to stampede them. The largest monster appears to be a spellcaster, and Zephyr finds herself being counterspelled by it. Ser is commanded magically to walk into the ravine, which he does immediately. Zephyr manages to feather fall him as he drops, while Dhamiria finishes off the larger monsters with her glaive.
 - Zephyr follows Ser down into the ravine, and they investigate its depths. It drops some 800 feet or so, before arriving at a small cave littered with the bones of creatures that fell into it. They find a path that goes deeper underground, with a roughly carved signpost written in Undercommon, which Dhamiria knows. It reads "135 miles to Silh Unarith" and "215 miles to Gaelgaroth."
 - The monsters are identified as *Neogi*, evil creatures that wander the Underdark enslaving all beasts they find. Reflecting on what they know and what they overheard from the Neogi leader, the team agrees that Dhamiria's Aunt must have come to perform the ritual but been abducted by a group of Neogi at the last second, pulling her into the Underdark.
