@@ -967,6 +967,111 @@
     "notableEvents": []
   },
   {
+    "slug": "phoenix",
+    "name": "The Ionfyre Phoenix",
+    "shortName": "The Phoenix",
+    "aliases": [
+      "The Ionfyre Phoenix",
+      "Ionfyre Phoenix",
+      "The Phoenix",
+      "Phoenix"
+    ],
+    "epithet": "Elemental Fire Titan • One of Birru's Four Horrors",
+    "titles": [
+      "The Ionfyre Phoenix",
+      "One of the Four Major Threats"
+    ],
+    "archetype": "Villain",
+    "creatureType": [
+      "Elemental",
+      "Titan"
+    ],
+    "race": "Elder Elemental Titan (Phoenix)",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Elemental Plane of Fire / Birru's Four Horrors",
+    "home": [
+      {
+        "label": "The Plane of Fire",
+        "href": "extraplanar.html#section-plane-of-fire"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [
+      {
+        "src": "Images/Monsters/phoenix/phoenix_titan.webp",
+        "caption": "The Ionfyre Phoenix"
+      }
+    ],
+    "summary": "A cataclysmic CR 23 elemental fire titan and the last of Emperor Birru's Four Major Threats—responsible for scorching a quarter of Modouli before being defeated in the desert by the Capable Crew and Kestrel and banished as a cinder egg to the Elemental Plane of Ooze.",
+    "backstory": [
+      "Alongside Hemdorak the Merciless, the Kraken, and the Elder Ooblex, the Ionfyre Phoenix was one of the Four Major Threats sealed away centuries ago by Emperor Birru using the Lapis Arcanum. When Birru's planar seals finally failed in 1075 PC, the titanic firebird broke free and blazed across a quarter of the desert city of Modouli, leaving a fifty-mile trail of blackened sand and melted glass stretching into the wastes.",
+      "Unbeknownst to Modouli's survivors, the Phoenix's rampage was accompanied by strange, ebbing music—the handiwork of Luther Noxis of the Velkian Dissidents, who had been observing and manipulating the creature over a silvery platinum bowl harness in its desert crater."
+    ],
+    "notableEvents": [
+      {
+        "title": "The Desert Reckoning Outside Modouli",
+        "text": "On the 2nd of Nimbus, the Capable Crew tracked the Phoenix fifty miles into the scorched desert outside Modouli, finding it smoldering like a bonfire inside a crater surrounded by glass-like fire elementals. Joined unexpectedly by their ally Kestrel, the Crew endured unbearable heat and a devastating psychic chord struck by an invisible Luther Noxis before Kestrel landed the finishing blow with her Ring of the Ram. When the defeated titan exploded into an indestructible cinder-like egg, Abdiel Lutair (Nameless) banished the egg to the Elemental Plane of Ooze—as far from the Plane of Fire as possible—earning the party a 32,000 gp reward from Grand Baroness Kaleerah Bekshan."
+      }
+    ]
+  },
+  {
+    "slug": "elder-ooblex",
+    "name": "The Elder Ooblex",
+    "shortName": "Elder Ooblex",
+    "aliases": [
+      "The Elder Ooblex",
+      "Elder Ooblex",
+      "Elder Oblex",
+      "Ooblex"
+    ],
+    "epithet": "Ooze Abomination Titan • One of Birru's Four Horrors",
+    "titles": [
+      "The Elder Ooblex",
+      "One of the Four Major Threats"
+    ],
+    "archetype": "Villain",
+    "creatureType": [
+      "Ooze",
+      "Titan"
+    ],
+    "race": "Elder Oblex (Ooze Titan)",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Birru's Four Horrors",
+    "home": [],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [
+      {
+        "src": "Images/Monsters/elder-ooblex/Elder_Ooblex.webp",
+        "caption": "The Elder Ooblex"
+      }
+    ],
+    "summary": "A horrific shape-shifting ooze titan and one of Emperor Birru's Four Major Threats—capable of impersonating an entire anachronistic village and its inhabitants on the edge of Cuvel's Slough before being slain by the Capable Crew.",
+    "backstory": [
+      "One of the Four Major Threats sealed away by Emperor Birru with the Lapis Arcanum centuries ago (alongside Hemdorak, the Kraken, and the Ionfyre Phoenix), the Elder Ooblex returned to the Prime Material Plane after millennia in exile as Birru's planar seals waned.",
+      "Manifesting overnight on the outskirts of Cuvel's Slough near Lubdin, the colossal ooze mimicked an entire settlement of random, anachronistic buildings populated by aimless townsfolk and animals—every structure and villager a tethered simulacrum of the same monstrous hive-body."
+    ],
+    "notableEvents": [
+      {
+        "title": "The False Village of Cuvel's Slough",
+        "text": "Alerted by Duchess Spinel's mother Ruby to a suspicious village that had appeared overnight near Lubdin, the Capable Crew investigated the edge of Cuvel's Slough. When Duke Janos Dragonslayer attacked one of the odd denizens and his hand squelched straight through its head, the entire village revealed itself as the Elder Ooblex. After a fierce struggle, the Crew slew the abomination, jarred samples of its strange goo, and later delivered the ooblex residue to Gowron the Eruditious in Lutetia for study."
+      }
+    ]
+  },
+  {
     "slug": "bezilak",
     "name": "Bezilak (The Glabrezu of Brooksburg)",
     "shortName": "Bezilak",

@@ -1082,5 +1082,70 @@
         "Vulnerability to Divine & Primordial Siphoning: Can only be weakened and breached through extraordinary planar counters, such as draining its power into the Lapis Arcanum and striking it with a divine relic like Kordon's Pick of Durior."
       ]
     }
+  },
+  {
+    "slug": "tanc",
+    "name": "T.A.N.C. (Tactical Armored Nautical Crustacean)",
+    "aliases": [
+      "T.A.N.C.",
+      "TANC",
+      "Tactical Armored Nautical Crustacean",
+      "Tactical Armored Nautical Crab",
+      "Crab Apparatus"
+    ],
+    "itemType": "Wondrous Item (Amphibious Vehicle)",
+    "rarity": "Very Rare",
+    "attunement": "None",
+    "wielders": [
+      {
+        "label": "The Capable Crew (Duke Janos Dragonslayer & Party)",
+        "href": "characters/janos.html"
+      },
+      {
+        "label": "Zephyr Cy (The Greymoore Gang)",
+        "href": "characters/zephyr.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      },
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "artwork": [],
+    "summary": "An amphibious, crab-like iron submersible (Athendria's Apparatus of Kwalish) piloted by the Capable Crew across the Balmere Plateau and into the Plane of Water—later immortalized as House Dragonslayer's coat of arms and carried by Zephyr Cy of the Greymoore Gang.",
+    "description": [
+      "Disguised at rest as a sealed 500-pound iron barrel, the T.A.N.C. (Tactical Armored Nautical Crustacean—originally dubbed the Tactical Armored Nautical Crab) unfolds into a heavily armored, amphibious crustacean walker and submersible operated from within by a bank of ten unmarked levers.",
+      "During the Capable Crew campaign, the party piloted the T.A.N.C. across the Balmere Plateau and Golden Crossroads to Kordon's Respite in Brightshore amid torrential storms. After slaying the Kraken off the coast, they towed the T.A.N.C. behind Captain Dullblade's ship, dove down past the Kraken's seafloor corpse, and piloted the craft straight through an underwater planar rift into the Plane of Water—navigating from the Citadel of Ten Thousand Pearls to the Isle of Dread to recover Dragonsbane before surfacing back at Brightshore and parking it outside Daedrin Maximilian's estate. Years later, Duke Janos Dragonslayer's descendants adopted the symbol of the T.A.N.C. as their family coat of arms.",
+      "Decades afterward during the Greymoore Gang campaign, the T.A.N.C. resurfaced in the inventory of Zephyr Cy alongside her Breathing Bubble and the ignition key for the Perilous Peryton."
+    ],
+    "mechanics": {
+      "bonus": "AC 20, 200 HP (Large Object)",
+      "damage": "2d6 bludgeoning per extended claw (+8 to hit, reach 5 ft.) or Grapple (escape DC 15)",
+      "properties": [
+        "Weight: 500 lbs (sealed iron barrel when retracted)",
+        "Capacity: Up to 2 Medium or smaller creatures",
+        "Speed: 30 ft., swim 30 ft. (0 ft. when legs and tail are retracted)",
+        "Damage Immunities: Poison, Psychic",
+        "Air Supply & Depth: Watertight and airtight (10 hours of air for 1 creature, 5 hours for 2); safe down to 900 feet (takes 2d6 bludgeoning damage per minute beyond 900 ft.)"
+      ],
+      "features": [
+        "Hidden Entry: A concealed catch opens a hatch at one end of the barrel, allowing up to two Medium or smaller creatures to crawl inside. A creature inside can use an action to move up to two of the ten levers Up or Down; after each use, a lever snaps back to neutral.",
+        "Lever 1 (Legs & Tail): Up extends the legs and tail (enabling walking and swimming); Down retracts them (speed becomes 0 and cannot benefit from speed bonuses).",
+        "Lever 2 (Forward Window): Up opens the forward window shutter; Down closes it.",
+        "Lever 3 (Side Windows): Up opens the side window shutters (two per side); Down closes them.",
+        "Lever 4 (Claws): Up extends two mechanical claws from the front sides; Down retracts them.",
+        "Lever 5 (Claw Attack / Grapple): Up causes each extended claw to make a melee weapon attack (+8 to hit, reach 5 ft., 2d6 bludgeoning damage); Down causes each extended claw to attempt a grapple (+8 to hit, escape DC 15).",
+        "Lever 6 (Propulsion): Up walks or swims forward; Down walks or swims backward.",
+        "Lever 7 (Steering): Up turns the apparatus 90 degrees left; Down turns it 90 degrees right.",
+        "Lever 8 (Headlamps): Up activates eyelike fixtures emitting bright light in a 30-foot radius and dim light for an additional 30 feet; Down turns the lights off.",
+        "Lever 9 (Depth Control): Up sinks the apparatus up to 20 feet in liquid; Down rises up to 20 feet in liquid.",
+        "Lever 10 (Hatch Seal): Up unseals and opens the rear hatch; Down closes and seals the rear hatch watertight."
+      ]
+    }
   }
 ]
