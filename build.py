@@ -1454,9 +1454,17 @@ def build_races_section() -> list:
 def build_magic_items_section() -> list:
     ITEMS_DIR.mkdir(parents=True, exist_ok=True)
     items = load_json_list(ITEMS_DIR / "items.json")
-    rarities = list(dict.fromkeys(it.get("rarity", "Rare") for it in items))
+    rarity_order = ["Common", "Uncommon", "Rare", "Very Rare", "Legendary"]
+    rarities = sorted(
+        {it.get("rarity", "Rare") for it in items},
+        key=lambda r: (rarity_order.index(r) if r in rarity_order else 99, r),
+    )
     all_campaigns = sorted({c["label"] for it in items for c in it.get("campaigns", [])})
-    all_tags = list(dict.fromkeys(tg for it in items for tg in it.get("tags", []) if tg))
+    tag_order = ["Weapon", "Armor", "Vehicle", "Wondrous Item", "Consumable", "Artifact"]
+    all_tags = sorted(
+        {tg for it in items for tg in it.get("tags", []) if tg},
+        key=lambda tg: (tag_order.index(tg) if tg in tag_order else 99, tg),
+    )
 
     for it in items:
         slug = it["slug"]

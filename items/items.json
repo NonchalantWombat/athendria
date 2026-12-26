@@ -46,7 +46,10 @@
         "Electrify (Bonus Action): Energize the blade with crackling lightning, dealing an extra 1d8 lightning damage on every hit.",
         "Razor Sharp: Spend 1 minute sharpening the blade; the next hit dealt after sharpening deals maximum slashing damage."
       ]
-    }
+    },
+    "tags": [
+      "Weapon"
+    ]
   },
   {
     "slug": "dragonsbane",
@@ -56,7 +59,7 @@
       "Dragonsbane"
     ],
     "itemType": "Weapon (Sentient Greatsword / Dual Longswords)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "Required (1 full day & night practicing + convincing Fostimogus)",
     "wielders": [
       {
@@ -104,7 +107,11 @@
         "Prismatic Split (Action): Split the greatsword into two longswords (1d6 each when dual-wielded), dividing the absorbed elemental damage types between the two halves as you choose.",
         "Sentient Spirit — Fostimogus the Vengeful Smith: Lawful Neutral (INT 14, WIS 16, CHA 17). Demands the death of all dragons and cooperation from its wielder; acting contrary to its desires can upset it and carry consequences."
       ]
-    }
+    },
+    "tags": [
+      "Weapon",
+      "Artifact"
+    ]
   },
   {
     "slug": "vermillion-staff",
@@ -115,7 +122,7 @@
       "Vermillion Vengeance"
     ],
     "itemType": "Weapon / Staff (Exalted Quarterstaff)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "Required (Druid)",
     "wielders": [
       {
@@ -156,7 +163,11 @@
         "Divine Intervention: Call upon the Nature Goddess as an action (percentile roll <= total level; succeeds automatically at Level 20; 7-day cooldown on success or long rest on failure).",
         "Tree Form (1 charge, Action): Plant one end in fertile earth to transform the staff into a healthy 60-foot-tall tree with a 5-foot trunk and 20-foot canopy; touch and speak the command word as an action to revert it."
       ]
-    }
+    },
+    "tags": [
+      "Weapon",
+      "Artifact"
+    ]
   },
   {
     "slug": "fists-of-hextor",
@@ -168,7 +179,7 @@
       "Fist of Hexamanus"
     ],
     "itemType": "Wondrous Relic Set (6 Relics)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "Required (Cursed / Corrupting)",
     "wielders": [
       {
@@ -192,7 +203,11 @@
       "Imbued with tyrannical necrotic power and a malign will of their own, the Six Fists of Hexamanus were capable of whispering dark compulsions to nearby mortals and even resurrecting slain wielders in monstrous undead form.",
       "The 5th Fist was recovered by Chad Broheart in New Uryopolis from tiefling historian Zerissa after nearly corrupting Little Bro. The 6th and deadliest Fist was held by the Ancient Black Dragon Umbralax in the Abyss—resurrecting him mid-battle with extra arms and necrotic fury before the Gateholders and Duke Janos extracted it and sealed it permanently inside Nangshi Monastery."
     ],
-    "imageFolder": "fistofhexamanus"
+    "imageFolder": "fistofhexamanus",
+    "tags": [
+      "Wondrous Item",
+      "Artifact"
+    ]
   },
   {
     "slug": "trident-of-aegir",
@@ -203,7 +218,7 @@
       "Trident of Aegir"
     ],
     "itemType": "Weapon (Exalted Trident)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "Required (Chosen follower of Aegir; 1 day practice)",
     "wielders": [
       {
@@ -244,7 +259,11 @@
         "Underwater Surge: When hitting a creature underwater, deals an extra 3d8 lightning damage.",
         "Tempest Follow-Up: Shocking Grasp, Forked Lightning, Lightning Bolt, or Chain Lightning may be cast as a bonus action immediately after hitting a creature with a melee attack."
       ]
-    }
+    },
+    "tags": [
+      "Weapon",
+      "Artifact"
+    ]
   },
   {
     "slug": "crimson-talon",
@@ -292,7 +311,10 @@
         "Max HP Reduction: Hit points lost to Crimson Talon's damage can only be regained through a short or long rest—not by magic, regeneration, or any other means (constructs unaffected).",
         "Wounding Strike: Once per turn on a hit against a non-construct, inflict a bleeding wound. At the start of each of the target's turns, it takes 1d6 necrotic damage per wound stack until it succeeds on a DC 17 Constitution saving throw or a creature within 5 feet uses an action to succeed on a DC 17 Wisdom (Medicine) check."
       ]
-    }
+    },
+    "tags": [
+      "Weapon"
+    ]
   },
   {
     "slug": "tabor-of-rhudarok",
@@ -302,7 +324,7 @@
       "Tabor of Rhu'Darok"
     ],
     "itemType": "Wondrous Item (Mythical Drum)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "Required (1 full day meditating on the secrets of the Tabor)",
     "wielders": [
       {
@@ -341,7 +363,11 @@
         "Latent Resonance: Each time a spell is cast by playing a beat on the Tabor, it resonates with ancient Ascendant energy."
       ]
     },
-    "imageFolder": "tabor-of-rhu-darok"
+    "imageFolder": "tabor-of-rhu-darok",
+    "tags": [
+      "Wondrous Item",
+      "Artifact"
+    ]
   },
   {
     "slug": "chronohedron",
@@ -350,7 +376,7 @@
       "Chronohedron"
     ],
     "itemType": "Wondrous Artifact (Temporal Engine)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "None (Site-Bound / Planar)",
     "wielders": [
       {
@@ -377,6 +403,10 @@
     "description": [
       "Powered by a subterranean Time Battery and resonant Time Shards, the Chronohedron severed Notton inside a magical dome and reset the day of the Garglemaw Festival repeatedly.",
       "After Hal Darunia, Wyman, and Ruby McKinnley broke out of the loop and defeated Yoblanna outside of time, the depleted Chronohedron was transported to the Astral Observatory in orbit to keep it safely out of dangerous hands."
+    ],
+    "tags": [
+      "Wondrous Item",
+      "Artifact"
     ]
   },
   {
@@ -389,7 +419,7 @@
       "Hilt of Hieroneus"
     ],
     "itemType": "Weapon (Radiant Greatsword Hilt)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "Required (Paladin of Good Alignment; 30 minutes practice)",
     "wielders": [
       {
@@ -429,7 +459,11 @@
         "Symbol of Goodness: Neutral creatures take 6d6 radiant damage upon willingly touching or ending their turn holding the hilt; evil creatures take 8d6 radiant damage.",
         "Burn the Unholy: Deals an extra 2d20 radiant damage whenever it hits a fiend or undead."
       ]
-    }
+    },
+    "tags": [
+      "Weapon",
+      "Artifact"
+    ]
   },
   {
     "slug": "chainsofkovek",
@@ -474,7 +508,10 @@
         "Living Anchor: On a hit, the chains can stick and anchor to the target (allowing distant melee attacks against them) or to any solid object Large or smaller.",
         "Binding Maneuvers (on hit vs. creature up to one size larger): Choose one — contested Strength check to Grapple; contested Strength check to Restrain an already grappled target; contested Strength check to knock Prone; or DC 15 Strength check to pull yourself within 5 ft of the anchor (up to 120 ft away, ignoring size limits)."
       ]
-    }
+    },
+    "tags": [
+      "Weapon"
+    ]
   },
   {
     "slug": "aspiration-and-dominion",
@@ -485,7 +522,7 @@
       "Aspiration and Dominion"
     ],
     "itemType": "Weapon (Magical Quarterstaff)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "Required (1 hour of practice)",
     "wielders": [
       {
@@ -522,7 +559,11 @@
       "features": [
         "Dual Sight: Grants Truesight out to a range of 60 feet while attuned."
       ]
-    }
+    },
+    "tags": [
+      "Weapon",
+      "Artifact"
+    ]
   },
   {
     "slug": "astromancy-archive",
@@ -532,7 +573,7 @@
       "Astromancy Archive"
     ],
     "itemType": "Wondrous Item (Arcane Spellbook)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "Required (Wizard)",
     "wielders": [
       {
@@ -567,7 +608,11 @@
         "Subtle Astromancy (1 charge): Cast a wizard spell without verbal, somatic, or material components up to 100 gp.",
         "Twist of Fate (1 charge, Reaction): When a creature within 30 ft makes an attack roll, ability check, or saving throw, force it to add or subtract 1d6 after seeing the roll."
       ]
-    }
+    },
+    "tags": [
+      "Wondrous Item",
+      "Artifact"
+    ]
   },
   {
     "slug": "blade-of-tharkos",
@@ -617,7 +662,10 @@
         "Alarm & Supernatural Readiness (30 ft Aura): While this weapon is within your reach and you are attuned, you and allies within 30 feet are magically awakened from natural sleep when combat begins and gain Advantage on Initiative rolls.",
         "Floatstone Scythe (Action, 1/Long Rest): Unleash a 40-foot-long, 7-foot-wide slashing wave; creatures in the line make a Dexterity saving throw (spellcasting DC), taking 2d6 + 6 slashing damage on a failed save or half as much on a success."
       ]
-    }
+    },
+    "tags": [
+      "Weapon"
+    ]
   },
   {
     "slug": "cowl-of-the-winds",
@@ -647,7 +695,10 @@
         "Wind-Cloaked Agility: While wearing this cloak, you have advantage on Stealth checks, +1 to Dexterity saving throws, and +3 to Dexterity-based ability checks.",
         "Activate Wind Step (Action, 1/Long Rest): Unfurl the flaps of the cloak so they float around you, granting a flying speed of 50 feet for 1 minute. Recharges after a long rest."
       ]
-    }
+    },
+    "tags": [
+      "Armor"
+    ]
   },
   {
     "slug": "dark-feather",
@@ -657,7 +708,7 @@
       "Dark Feather"
     ],
     "itemType": "Weapon (Glaive / Feather Scythe)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "Required (Follower of Voidera (the Shepardess); 1 day practice)",
     "wielders": [
       {
@@ -693,7 +744,11 @@
         "Unleashed Scythe (Bonus Action): Transform Dark Feather into a +5 scythe of flowing feathers and sprout black raven wings granting a 60 ft fly speed until the start of your next turn.",
         "Blood of the Veil: On a hit while transformed, expend up to 8 available Hit Dice, roll them, add your Constitution modifier, and deal that total as bonus radiant or necrotic damage."
       ]
-    }
+    },
+    "tags": [
+      "Weapon",
+      "Artifact"
+    ]
   },
   {
     "slug": "fatesworn-dragonbone-bow",
@@ -743,7 +798,10 @@
         "Swear Oath: Designate a Sworn Enemy to gain advantage on attack rolls and deal an extra 3d6 piercing damage on hits.",
         "Dragonbone Blades: Can be used in melee to strike with the attached 1d6 dragonbone blades."
       ]
-    }
+    },
+    "tags": [
+      "Weapon"
+    ]
   },
   {
     "slug": "helm-of-hieroneus",
@@ -760,6 +818,9 @@
     "summary": "Helm of Hieroneous is a legendary wondrous item (helm) of Athendria.",
     "description": [
       "Helm of Hieroneous is a notable magical relic from the realm of Athendria."
+    ],
+    "tags": [
+      "Armor"
     ]
   },
   {
@@ -806,7 +867,10 @@
       "features": [
         "Astral Key: Activates the Astral Gateway inside the Ascendant Complex beneath Stjarnaheim (usable only by the sword's designated Sorcerer-Magus)."
       ]
-    }
+    },
+    "tags": [
+      "Weapon"
+    ]
   },
   {
     "slug": "staff-of-mycorrhizal-mimicry",
@@ -842,7 +906,10 @@
       "features": [
         "Mycorrhizal Strike: Wielded as a +1 magical quarterstaff using your spellcasting ability modifier, dealing 5d6 poison damage on a hit."
       ]
-    }
+    },
+    "tags": [
+      "Weapon"
+    ]
   },
   {
     "slug": "staff-of-withering",
@@ -873,7 +940,10 @@
       "features": [
         "Withering Strike (1 charge, on hit): Deal an extra 2d10 necrotic damage and force the target to make a DC 15 Constitution saving throw. On a failed save, the target has Disadvantage for 1 hour on any ability check or saving throw that uses Strength or Constitution."
       ]
-    }
+    },
+    "tags": [
+      "Weapon"
+    ]
   },
   {
     "slug": "thoughts-and-prayers",
@@ -907,7 +977,10 @@
       "features": [
         "Scales with the wielder's Monk Martial Arts die, infusing unarmed strikes with bludgeoning/force impact and bonus 1d4 radiant or necrotic damage."
       ]
-    }
+    },
+    "tags": [
+      "Weapon"
+    ]
   },
   {
     "slug": "ambition",
@@ -916,7 +989,7 @@
       "Ambition"
     ],
     "itemType": "Weapon (Infernal Longsword)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "Required (Warlock affiliated with Devils)",
     "wielders": [
       {
@@ -957,7 +1030,11 @@
         "Infernal Ignition: Bonus action to speak the command word and erupt the blade in flame, shedding 15 ft bright light and 15 ft dim light and dealing an extra 5d6 fire damage on every hit until dismissed, dropped, or sheathed.",
         "Awakened Eye: A singular golden eye in the hilt occasionally opens to watch the wielder and combat."
       ]
-    }
+    },
+    "tags": [
+      "Weapon",
+      "Artifact"
+    ]
   },
   {
     "slug": "coronet-of-lolth",
@@ -967,7 +1044,7 @@
       "Barbed Coronet of Nehtrix"
     ],
     "imageFolder": "barbed-coronet",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "type": "Wondrous Item (Crown / Relic)",
     "attunement": "Unknown",
     "wielders": [
@@ -987,6 +1064,10 @@
     "description": [
       "The Barbed Coronet of Nehtrix is an ancient, malevolent relic tied to the Spider Queen that the Kubiri tribe of Nyumbani swore for generations to keep hidden from the outside world.",
       "Warned in a vision by Voidera (the Shepardess) that Aunt Baraka and the Coronet were in grave danger, Dhamiria Goldfeather led the Greymoore Gang through the Underdark prison of Rezbazon—overcoming the High Weaver and thwarting Duchess Olonida Daetoris's mind-controlled theft attempt at the Raven's Wing Sepulchre—to place the Coronet safely into Voidera's custody, fulfilling the Kubiri's ancestral duty and allowing them to open their borders to Athendria."
+    ],
+    "tags": [
+      "Wondrous Item",
+      "Artifact"
     ]
   },
   {
@@ -997,7 +1078,7 @@
       "Lapis Arcanum"
     ],
     "itemType": "Wondrous Artifact (Primordial Crystal / Arcane Engine)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "Required (Arcane / Velkian Mastery)",
     "wielders": [
       {
@@ -1036,7 +1117,11 @@
         "Bottomless Arcane Reservoir (Historically Depleted): Powered the Velki Enclave's magitech, sustained Emperor Birru's longevity for centuries, and held planar rifts across Athendria sealed shut until 1075 PC.",
         "Energy & Soul Extraction: Even when cracked and darkened, serves as a vessel for Extraction magic—capable of siphoning divine force fields (such as the Stalwart Beacon), absorbing Luxorim shards, and binding harvested souls within the crystal."
       ]
-    }
+    },
+    "tags": [
+      "Wondrous Item",
+      "Artifact"
+    ]
   },
   {
     "slug": "stalwart-beacon",
@@ -1046,7 +1131,7 @@
       "Stalwart Beacon"
     ],
     "itemType": "Wondrous Artifact (Divine Dodecahedron / Barrier Generator)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "attunement": "None (Activated / Placed)",
     "wielders": [
       {
@@ -1081,7 +1166,11 @@
         "Aegis of Arborea: Projects a vast, shimmering dome of protective force around its placement site, capable of withstanding sustained assaults—including high-level magic such as Storm of Vengeance—while shielding ritualists within.",
         "Vulnerability to Divine & Primordial Siphoning: Can only be weakened and breached through extraordinary planar counters, such as draining its power into the Lapis Arcanum and striking it with a divine relic like Kordon's Pick of Durior."
       ]
-    }
+    },
+    "tags": [
+      "Wondrous Item",
+      "Artifact"
+    ]
   },
   {
     "slug": "tanc",
@@ -1211,9 +1300,10 @@
       "Mighty Servant"
     ],
     "itemType": "Wondrous Vehicle (Celestial Construct / Artifact)",
-    "rarity": "Artifact",
+    "rarity": "Legendary",
     "tags": [
-      "Vehicle"
+      "Vehicle",
+      "Artifact"
     ],
     "attunement": "Required (Up to 2 Medium creatures; 2 hours inside)",
     "wielders": [
@@ -1313,6 +1403,161 @@
         "Soul Storage & Arcane Fuel: Each glowing purplish-pink shard condenses the essence of petrified or harvested mortal souls into a stable crystalline reservoir capable of fueling high-level rituals, ascension engines, and artificial planar artifacts.",
         "Essence Absorption: Can be drained directly by attuned conduits—such as Gowron the Eruditious's staff or the cracked Lapis Arcanum using Extraction magic—causing the crystal to shrink and collapse as its stored energy is consumed.",
         "Reversal via Resonance: Massive Luxorim vessels holding living populations' souls can be safely ruptured inside an arcane circle fueled by precious gemstones using the Gong of Umber, returning the freed souls to their original bodies."
+      ]
+    },
+    "tags": [
+      "Wondrous Item",
+      "Consumable"
+    ]
+  },
+  {
+    "slug": "cardium",
+    "name": "Cardium",
+    "aliases": [
+      "Cardium",
+      "Red Cardium"
+    ],
+    "itemType": "Wondrous Material (Draconic Metallic Ore)",
+    "rarity": "Very Rare",
+    "tags": [
+      "Wondrous Item",
+      "Consumable"
+    ],
+    "attunement": "None (Crafting Reagent / Extracted Ore)",
+    "wielders": [
+      {
+        "label": "King Knotrick the Brave (Harvester & Smith)",
+        "href": "characters/knotrick.html"
+      },
+      {
+        "label": "Emperor Birru / Fevagore (Extractor)",
+        "href": ""
+      },
+      {
+        "label": "Abdiel Lutair (Nameless)",
+        "href": "characters/abdiel.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
+    "artwork": [],
+    "summary": "A rare, exotic metallic ore infused within the hearts of dragons and extracted through specialized arcane magic—most famously Red Cardium, harvested from the heart of the Ancient Red Dragon Hemdorak the Merciless and forged into Thunderfury.",
+    "description": [
+      "Cardium is an extraordinary metallic ore found infused directly inside the hearts of dragons. Because it cannot be mined from ordinary stone, harvesting Cardium requires both slaying a dragon to recover its heart and performing a specialized arcane extraction ritual—a spell known to Emperor Birru (Fevagore), who later taught his Extraction magic to Abdiel Lutair (Nameless).",
+      "Following the Capable Crew's climactic battle atop volcanic Mount Strohlcairn on the 4th of Nanook, 1075 PC, King Knotrick the Brave cut and burrowed directly into the still-scalding chest of the fallen Ancient Red Dragon Hemdorak the Merciless using his Sword of Sharpness to carve out its enormous heart. The next morning in Lutetia, Emperor Birru cast his extraction spell upon the organ to pull forth a vast quantity of Red Cardium.",
+      "Combined with high-quality kordite, dragon bones, teeth, claws, and blink wolf fur at the Godsforge inside the Temple of Kordon, that Red Cardium was forged by King Knotrick and Master Coldren into the legendary greatsword Thunderfury—demonstrating Cardium's unmatched value as a reagent for masterwork weapons and artifacts."
+    ],
+    "mechanics": {
+      "properties": [
+        "Draconic Heart Ore",
+        "Rare Metallurgical Reagent",
+        "Extracted via Arcane Spell"
+      ],
+      "features": [
+        "Dragon-Heart Extraction: Cannot be gathered through mundane smelting; requires a specialized extraction spell (such as Emperor Birru's Extraction magic) to draw the metallic ore from a dragon's heart.",
+        "Legendary Forging Reagent: Variants correspond to the dragon's lineage (such as Red Cardium from an Ancient Red Dragon) and can be alloyed with rare metals like kordite to forge legendary arms such as Thunderfury."
+      ]
+    }
+  },
+  {
+    "slug": "kordite",
+    "name": "Kordite",
+    "aliases": [
+      "Kordite",
+      "Pure Kordite"
+    ],
+    "itemType": "Wondrous Material (Divine Storm-Touched Metal)",
+    "rarity": "Legendary",
+    "tags": [
+      "Wondrous Item",
+      "Consumable"
+    ],
+    "attunement": "None (Crafting Reagent / Divine Metal)",
+    "wielders": [
+      {
+        "label": "King Knotrick the Brave (Smith)",
+        "href": "characters/knotrick.html"
+      },
+      {
+        "label": "Kordon, The Harbinger (Patron Deity)",
+        "href": "gods/kordon.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
+    "artwork": [],
+    "summary": "A legendary metal touched by Kordon's pure lightning—produced by Master Coldren and the smiths of the Temple of Kordon, and most famously used alongside Red Cardium to forge King Knotrick the Brave's greatsword Thunderfury.",
+    "description": [
+      "Kordite is a rare, storm-touched alloy forged in the smithy attached to the Temple of Kordon in Lutetia by master smiths such as Master Coldren, an aasimar artisan with lightning-blue eyes. Infused with the divine resonance of Kordon's pure lightning, Kordite is prized by disciples of the Harbinger for crafting sacred arms—such as Hitrumi Mudback's ornate kordite glaive.",
+      "Its rarest manifestation, Pure Kordite, was unearthed by Duchess Spinel and King Knotrick in the mountains on the 4th of Eben, 1075 PC as a glowing blob of blue metal that shocked Notrick with lightning the moment he lifted it. When delivered to the Archmandrite of the Temple of Kordon, a divine vision revealed that the Pure Kordite was in fact a shard of Kordon's original hammer shattered ages ago—leading the temple smiths to immediately begin reforging it into a sacred hammer and anvil.",
+      "Following his trial in Muspelheim and Nifelheim, King Knotrick worked alongside Master Coldren at the Godsforge inside the Temple of Kordon using high-quality Kordite, Red Cardium from Hemdorak's heart, dragon bones, teeth, and claws, and blink wolf fur to complete the legendary greatsword Thunderfury on the 18th of Eben."
+    ],
+    "mechanics": {
+      "properties": [
+        "Divine Lightning-Touched Metal",
+        "Legendary Smithing Reagent",
+        "Pure Kordite Variant"
+      ],
+      "features": [
+        "Pure Kordite Shards: Raw divine fragments of Kordon's shattered original hammer glow faintly blue and discharge lightning damage upon mundane handling.",
+        "Legendary Forging Reagent: High-quality Kordite can be worked alongside rare reagents such as Red Cardium at the Godsforge to create storm-imbued legendary weapons like Thunderfury."
+      ]
+    }
+  },
+  {
+    "slug": "soul-lantern",
+    "name": "The Soul Lantern",
+    "aliases": [
+      "The Soul Lantern",
+      "Soul Lantern"
+    ],
+    "itemType": "Wondrous Item (Iron Soul Vessel)",
+    "rarity": "Legendary",
+    "tags": [
+      "Wondrous Item",
+      "Artifact"
+    ],
+    "attunement": "None (Bound to Bearer / Avigario's Demiplane)",
+    "wielders": [
+      {
+        "label": "Thuzzal",
+        "href": "characters/thuzzal.html"
+      },
+      {
+        "label": "Avigario the Arch-Lich (Creator / Merchant)",
+        "href": "villains/avigario.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Heroes of Harmstead",
+        "href": "heroes_of_harmstead_summary.html"
+      }
+    ],
+    "artwork": [],
+    "summary": "A sinister iron lantern bound to Avigario the Arch-Lich's extradimensional shop—carried by Thuzzal to harvest souls in exchange for magic items before its trail led the Gateholders north to Blackstone Obelisk and a confrontation with Avigario himself.",
+    "description": [
+      "The Soul Lantern came into Thuzzal's possession after he solved a mysterious puzzle cylinder while drinking with Chad Broheart at the Melon Bar. The puzzle unfolded into a pumpkin-sized dodecahedron and drew Thuzzal into a demiplane overseen by a floating flaming skull named Avigario, where Thuzzal claimed the iron lantern as a vessel to absorb souls in exchange for magical items.",
+      "For much of the Heroes of Harmstead campaign, Thuzzal carried the lantern at his waist, gathering souls as payment for Avigario's wares. Yet the bargain carried a steep price: while inhaling Ingvar's purple smoke during a shoreline nightmare, a warning figure told Thuzzal that to undo his wrongdoings he had to journey to the northern shores—because Avigario sought not only payment, but Thuzzal's own soul.",
+      "Following the trail north to the dark tower of Blackstone Obelisk, Thuzzal discovered a massive, unlit iron lantern atop the tallest tower mirroring the one at his waist—realizing at last that the mysterious merchant was in fact Avigario the Arch-Lich. Confronting him alongside Chad Broheart, Porkchop, and the Gateholders, Thuzzal attempted to trap Avigario's soul inside the lantern as Chad beheaded the arch-lich; the vessel failed to hold him, and Avigario crumbled to dust muttering \"Imbeciles...\" as his power dispersed into the chamber walls."
+    ],
+    "mechanics": {
+      "properties": [
+        "Soul-Harvesting Vessel",
+        "Linked to Avigario's Demiplane",
+        "Extradimensional Barter"
+      ],
+      "features": [
+        "Soul Absorption: Captures departing souls from slain creatures to serve as currency with Avigario's extradimensional shop in exchange for magical items.",
+        "Arch-Lich's Tether: Tied directly to Avigario's power within Blackstone Obelisk; proved incapable of trapping the arch-lich's own soul when Thuzzal attempted to use it against him upon his defeat."
       ]
     }
   }
