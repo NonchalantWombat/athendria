@@ -1456,6 +1456,7 @@ def build_magic_items_section() -> list:
     items = load_json_list(ITEMS_DIR / "items.json")
     rarities = list(dict.fromkeys(it.get("rarity", "Rare") for it in items))
     all_campaigns = sorted({c["label"] for it in items for c in it.get("campaigns", [])})
+    all_tags = list(dict.fromkeys(tg for it in items for tg in it.get("tags", []) if tg))
 
     for it in items:
         slug = it["slug"]
@@ -1474,6 +1475,8 @@ def build_magic_items_section() -> list:
             ("Rarity", html.escape(it.get("rarity", "Rare"))),
             ("Attunement", html.escape(it.get("attunement", "None"))),
         ]
+        if it.get("tags"):
+            info_rows.append(("Tags", html.escape(", ".join(it["tags"]))))
         mech = it.get("mechanics") or {}
         if mech.get("bonus"):
             info_rows.append(("Magic Bonus", html.escape(mech["bonus"])))
@@ -1575,21 +1578,30 @@ def build_magic_items_section() -> list:
         camp_chips.append(
             f'<button type="button" class="filter-chip" data-campaign-filter="{html.escape(c, quote=True)}">{html.escape(c)}</button>'
         )
+    tag_chips = []
+    if all_tags:
+        tag_chips.append('<button type="button" class="filter-chip active" data-label-filter="">All Categories</button>')
+        for tg in all_tags:
+            tag_chips.append(
+                f'<button type="button" class="filter-chip" data-label-filter="{html.escape(tg, quote=True)}">{html.escape(tg)}</button>'
+            )
 
     cards_html = []
     for it in items:
         artwork = discover_grouped_images("Items", it.get("imageFolder") or it["slug"], it.get("artwork", []), root_prefix="")
         portrait = artwork[0]["src"] if artwork else ""
         camps = [c["label"] for c in it.get("campaigns", [])]
-        tags_html = "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
+        item_tags = it.get("tags", [])
+        tags_html = "".join(f'<span class="char-tag">{html.escape(tg)}</span>' for tg in item_tags) + "".join(f'<span class="char-tag">{html.escape(c)}</span>' for c in camps)
+        extra_badges = "".join(f'<span class="char-label-badge">{html.escape(tg)}</span>' for tg in item_tags)
         media_block = f"""
             <div class="char-card-media" style="height:170px;">
               {f'<img src="{html.escape(portrait, quote=True)}" alt="{html.escape(it["name"], quote=True)}" loading="lazy">' if portrait else ''}
-              <div class="char-badges"><span class="char-role-badge">{html.escape(it.get("rarity", "Magic"))}</span></div>
+              <div class="char-badges"><span class="char-role-badge">{html.escape(it.get("rarity", "Magic"))}</span>{extra_badges}</div>
             </div>
         """ if portrait else ""
         cards_html.append(f"""
-          <a class="char-card" href="items/{it['slug']}.html" data-category="{html.escape(it.get('rarity', ''), quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
+          <a class="char-card" href="items/{it['slug']}.html" data-category="{html.escape(it.get('rarity', ''), quote=True)}" data-labels="{html.escape('|'.join(item_tags), quote=True)}" data-campaigns="{html.escape('|'.join(camps), quote=True)}">
             {media_block}
             <div class="char-card-body">
               <h3>{html.escape(it["name"])}</h3>
@@ -1599,6 +1611,11 @@ def build_magic_items_section() -> list:
             </div>
           </a>
         """)
+
+    tag_filter_row = (
+        f'<div class="search-filters" aria-label="Filter by category">{"".join(tag_chips)}</div>'
+        if tag_chips else ""
+    )
 
     hub_body = f"""
       <nav class="breadcrumb" aria-label="Breadcrumb">
@@ -1611,7 +1628,7 @@ def build_magic_items_section() -> list:
       <section class="page-hero">
         <div class="page-kicker">Lore &bull; Relics &amp; Artifacts</div>
         <h1>Magic Items of Athendria</h1>
-        <p class="page-subtitle">Legendary weapons, cursed relics, and Ascendant artifacts wielded across the campaigns of Athendria.</p>
+        <p class="page-subtitle">Legendary weapons, wondrous vehicles, cursed relics, and Ascendant artifacts wielded across the campaigns of Athendria.</p>
       </section>
       <div class="list-controls">
         <input id="charFilterInput" class="filter-input" type="search" placeholder="Search magic items by name, type, or wielder…" aria-label="Filter magic items">
@@ -1620,6 +1637,7 @@ def build_magic_items_section() -> list:
       <div class="search-filters" aria-label="Filter by rarity">
         {''.join(rarity_chips)}
       </div>
+      {tag_filter_row}
       <div class="search-filters" aria-label="Filter by campaign">
         {''.join(camp_chips)}
       </div>

@@ -1095,6 +1095,9 @@
     ],
     "itemType": "Wondrous Item (Amphibious Vehicle)",
     "rarity": "Very Rare",
+    "tags": [
+      "Vehicle"
+    ],
     "attunement": "None",
     "wielders": [
       {
@@ -1145,6 +1148,58 @@
         "Lever 8 (Headlamps): Up activates eyelike fixtures emitting bright light in a 30-foot radius and dim light for an additional 30 feet; Down turns the lights off.",
         "Lever 9 (Depth Control): Up sinks the apparatus up to 20 feet in liquid; Down rises up to 20 feet in liquid.",
         "Lever 10 (Hatch Seal): Up unseals and opens the rear hatch; Down closes and seals the rear hatch watertight."
+      ]
+    }
+  },
+  {
+    "slug": "perilous-peryton",
+    "name": "The Perilous Peryton",
+    "aliases": [
+      "The Perilous Peryton",
+      "Perilous Peryton",
+      "The Peryton"
+    ],
+    "itemType": "Wondrous Vehicle (Yacht-Class Airship / Astral Vessel)",
+    "rarity": "Legendary",
+    "tags": [
+      "Vehicle"
+    ],
+    "attunement": "None (Requires Ignition Key & Pilot/Crew)",
+    "wielders": [
+      {
+        "label": "Zephyr Cy (Captain & Archmage)",
+        "href": "characters/zephyr.html"
+      },
+      {
+        "label": "The Greymoore Gang & Kobold Crew",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "artwork": [],
+    "summary": "A salvaged yacht-class floatstone airship discovered snagged in the mountains of Ebrea, christened after a slain Dire Peryton, crewed by loyal kobolds, and piloted by the Greymoore Gang through the Ceaseless Squall, down Vexyll's Pit into Avernus, and eventually across the Astral Sea.",
+    "description": [
+      "The Perilous Peryton began its second life during the Greymoore Gang's salvage expedition aboard the Rapacious Raptor in the mountains of Ebrea. After the party fought off a swarm of perytons—with Dhamiria Goldfeather beheading a ferocious Dire Peryton whose preserved head Zephyr Cy kept as a trophy—the expedition discovered a derelict yacht-class airship snagged in the branches of a mountain tree with an intact floatstone crystal. Claiming the wreck as their bounty, the Gang worked alongside the Raptor's engineer to repair the hull and christened their new vessel the Perilous Peryton.",
+      "The ship was proudly crewed by a loyal band of kobolds from Ebrea—beginning with Ulrich, a winged kobold pirate whom Zephyr Cy recruited after a foggy night skirmish. Under Zephyr's command (and occasionally alongside Sir Mittens when the party teleported ahead), the kobold crew handled rigging, repairs, navigation, and monthly birthday celebrations aboard deck. In the years following the campaign, the kobolds helped Zephyr construct her orbiting Astral Arcanium before retiring to lives of fame and honor in their isolated Ebrean village.",
+      "Over the course of the Greymoore Gang's adventures, the Perilous Peryton survived astonishing trials: braving the raging lightning of the Ceaseless Squall in the Twilight Archipelago alongside Archmage Typhon's Uthorim fleet; having its fractured main mast fused with living wood by Elder Hammond and Ser Primus's family in Oakheart; sailing into the floating sky-islands of the Isles Gravitaas and Aeracrest as its floatstone crystal dimmed; and even plunging straight down through Vexyll's Pit into Avernus, the First Layer of the Nine Hells. Decades later, Zephyr outfitted the Peryton with a one-of-a-kind Astral Drive—turning the beloved skyship into an interplanar vessel launching from Stjarnaheim's Astral Arcanium."
+    ],
+    "mechanics": {
+      "properties": [
+        "Yacht-Class Floatstone Airship (Multi-Deck Layout)",
+        "Crewed by Loyal Ebrean Kobolds",
+        "Requires the Ignition Key for the Perilous Peryton",
+        "Later Refitted with Zephyr Cy's One-of-a-Kind Astral Drive"
+      ],
+      "features": [
+        "Floatstone Levitation Core: Buoyed by an intact gravitas/floatstone crystal harvested from the Isles Gravitaas, granting sustained overland, oceanic, and high-altitude flight.",
+        "Living-Wood Reinforced Mast: After sustaining severe storm damage, its fractured main mast was mended and fused with living wood by the druids of Oakheart.",
+        "Planar-Resilient Hull: Proven capable of enduring extreme environments, from the eternal tempests of the Ceaseless Squall to descending directly through Vexyll's Pit into Avernus.",
+        "Astral Engine (Post-Campaign Upgrade): Retrofitted by Archmage Zephyr Cy with a unique Astral Drive capable of launching planar voyages directly from the Tetrahedral Gate at Stjarnaheim's Astral Arcanium."
       ]
     }
   }
