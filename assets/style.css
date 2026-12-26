@@ -1056,6 +1056,7 @@ body.theme-campaign .content-card .descriptive-box {
 }
 
 .level-up-banner {
+  clear: both;
   text-align: center;
   margin: 22px 0;
   padding: 10px 16px;
