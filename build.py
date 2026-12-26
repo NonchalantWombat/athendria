@@ -3194,6 +3194,7 @@ def build_extraplanar_page():
     hells_gallery = plane_gallery("hells", "Minauros & Mammon's Archives")
     ysgard_gallery = plane_gallery("ysgard", "Ysgard")
     limbo_gallery = plane_gallery("limbo", "Limbo")
+    river_styxx_gallery = plane_gallery("river-styxx", "The River Styxx")
     nangshi_gallery = (
         f'<div class="locale-carousel">{render_carousel(nangshi_slides, "Nangshi Monastery")}</div>'
         if nangshi_slides else ""
@@ -3214,6 +3215,7 @@ def build_extraplanar_page():
         ("section-limbo", "Limbo", False),
         ("section-astral-sea", "The Astral Sea", False),
         ("section-nangshi-monastery", "Nangshi Monastery", True),
+        ("section-river-styxx", "The River Styxx", False),
         ("section-empty-realm", "The Empty Realm", False),
     ]
 
@@ -3313,6 +3315,13 @@ def build_extraplanar_page():
           {nangshi_gallery}
           <p>Reached through the mist-shrouded <strong>Isle of Mists</strong> off the western edge of Ebrea, Nangshi Monastery is a towering Mughal-style sanctuary of domes and spires resting upon a manicured lawn that drops away into an endless expanse of stars and grey mist within the Astral Sea.</p>
           <p>Led by a fire-wreathed Grandmaster and tended by clerics, paladins, and monks drawn from all the major faiths, the monastery serves as a planar vault dedicated to containing artifacts too dangerous for the Material Plane. During the Heroes of Harmstead campaign, Chad Broheart and the Gateholders used Nangshi Monastery as their planar refuge and sealed all six Fists of Hexamanus within its Inner Sanctum.</p>
+        </li>
+
+        <li class="entry-card">
+          <h2 id="section-river-styxx">The River Styxx</h2>
+          {river_styxx_gallery}
+          <p>A dark, timeless planar waterway that winds across all domains and planes of existence, linking mortal realms, outer wastes, and the afterlife along a single relentless current. Whatever drifts along its shores eventually reaches the river's terminus in the realm of <a class="char-link god-link" href="gods/voidera.html" title="View Voidera (the Shepardess) wiki">Voidera (the Shepardess)</a>, where departed souls and dangerous relics alike are received at the end of their passage.</p>
+          <p>During the Greymoore Gang campaign, the party sailed the treacherous currents of the River Styxx to deliver <a class="char-link item-link" href="items/coronet-of-lolth.html" title="View The Barbed Coronet of Nehtrix magic item wiki">The Barbed Coronet of Nehtrix</a> directly into Voidera's custody for safekeeping—fulfilling the generational vow of the Kubiri people of Nyumbani and ensuring the Spider Queen's artifact could never be claimed by mortals or fiends.</p>
         </li>
 
         <li class="entry-card">
