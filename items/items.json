@@ -1202,5 +1202,118 @@
         "Astral Engine (Post-Campaign Upgrade): Retrofitted by Archmage Zephyr Cy with a unique Astral Drive capable of launching planar voyages directly from the Tetrahedral Gate at Stjarnaheim's Astral Arcanium."
       ]
     }
+  },
+  {
+    "slug": "mighty-servant",
+    "name": "The Mighty Servant",
+    "aliases": [
+      "The Mighty Servant",
+      "Mighty Servant"
+    ],
+    "itemType": "Wondrous Vehicle (Celestial Construct / Artifact)",
+    "rarity": "Artifact",
+    "tags": [
+      "Vehicle"
+    ],
+    "attunement": "Required (Up to 2 Medium creatures; 2 hours inside)",
+    "wielders": [
+      {
+        "label": "The Greymoore Gang (Discoverers)",
+        "href": "greymoore_gang_summary.html"
+      },
+      {
+        "label": "Duke Janos Dragonslayer (Current Controller)",
+        "href": "characters/janos.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Greymoore Gang",
+        "href": "greymoore_gang_summary.html"
+      }
+    ],
+    "artwork": [],
+    "summary": "A towering, two-pilot celestial artifact vehicle sealed deep within a mountain temple on Avernus by angels millennia ago during the Blood War—uncovered and released by the Greymoore Gang, and later claimed by Duke Janos Dragonslayer's forces in the wake of Zariel's fall.",
+    "description": [
+      "The Mighty Servant is an ancient celestial war-construct and piloted artifact vehicle crafted to stand against the darkest horrors of the Blood War. Millennia ago, angels sealed the towering machine deep within a mountain temple on Avernus, locking away its devastating might beneath layers of rock and ward.",
+      "During their descent into the First Layer of the Nine Hells, the Greymoore Gang uncovered the hidden temple and released the Mighty Servant from its long slumber. Piloted by two attuned crew members from within its armored interior, the construct proved nearly unstoppable—fighting alongside the Spawn Grinder to tear through the demonic ranks of Avernus and account for roughly 150 demons slain during the campaign.",
+      "In the power vacuum left behind on Avernus following the loss of Zariel and the Blue Duke, Duke Janos Dragonslayer and his forces gained control of the Mighty Servant, propelling them into a commanding position in Avernus and enriching Mammon with the spoils of war and Zariel's abandoned assets. Back in the Material Plane, Archmage Zephyr Cy drew directly from her experiences with the Mighty Servant (alongside the Spawn Grinder and Archmage Thariune's Shield Project) as she began engineering an ultimate defender for Athendria at her orbiting Astral Arcanium."
+    ],
+    "mechanics": {
+      "bonus": "AC 22, 310 HP (Huge Construct, Speed 60 ft.)",
+      "damage": "+17 to hit; 4d12 + 10 force (reach 10 ft. / range 120 ft.)",
+      "extraDamage": "Triple damage to objects (Destructive Fist & Self-Destruct)",
+      "properties": [
+        "Ability Scores: STR 30 (+10), DEX 14 (+2), CON 20 (+5), INT 6 (-2), WIS 10 (+0), CHA 5 (-3)",
+        "Crew & Cargo: Up to 2 Medium pilots; 1 ton cargo capacity",
+        "Damage Immunities: Acid, Cold, Fire, Lightning, Necrotic, Poison, Psychic, Radiant, Thunder; Bludgeoning from nonmagical attacks",
+        "Damage Resistances: Piercing and Slashing from nonmagical attacks",
+        "Condition Immunities: Charmed, Exhaustion, Frightened, Paralyzed, Petrified, Poisoned, Stunned",
+        "Standing Leap: 50 ft. long jump / 25 ft. high jump (with or without a running start)"
+      ],
+      "features": [
+        "Dangerous Attunement & Operation: Up to two Medium creatures can attune to the servant at once, each spending 2 hours inside during a long rest (each time a creature attunes, anything outside within 50 ft. has a 25% chance of being attacked once by a Destructive Fist). While unoccupied or lacking attuned crew inside, it is an inert object; once occupied, an attuned pilot can use an action to command the servant to take actions from its stat block, and it takes no air, food, drink, or sleep.",
+        "Immutable Existence: Immune to any spell or effect that would alter its form or send it to another plane of existence.",
+        "Magic Resistant Construction: Advantage on saving throws against spells and other magical effects, and spell attacks made against the servant have disadvantage.",
+        "Regeneration: Regains 10 hit points at the start of its turn. If reduced to 0 HP, this trait stops functioning until an attuned creature spends 24 hours repairing it or subjects it to lightning damage.",
+        "Destructive Fist (Action): Melee or Ranged Weapon Attack, +17 to hit, reach 10 ft. or range 120 ft., one target. Hit: 36 (4d12 + 10) force damage; objects take triple damage.",
+        "Crushing Leap (Action / Movement): If the servant jumps at least 25 feet as part of its movement, it can land in a space containing other creatures. Each creature is pushed to an unoccupied space within 5 feet and must make a DC 25 Dexterity saving throw, taking 26 (4d12) bludgeoning damage and being knocked prone on a failure (half damage and not prone on a success).",
+        "Self-Destruct: Two attuned crew members inside can spend their actions on 3 consecutive rounds entering a hidden code of lever pulls and button presses. On the end of the third round, the servant detonates in a 100-foot-radius sphere—every creature inside must make a DC 25 Dexterity saving throw, taking 87 (25d6) force, 87 (25d6) lightning, and 87 (25d6) thunder damage on a failure (half on a success), while objects and structures take triple damage. Crew members still inside are slain instantly, leaving no remains. Detonation leaves the artifact's components scattered rather than permanently destroying it."
+      ]
+    }
+  },
+  {
+    "slug": "soul-crystal",
+    "imageFolder": "soul_crystal",
+    "name": "Soul Crystal (Luxorim)",
+    "aliases": [
+      "Soul Crystal",
+      "Soul Crystals",
+      "Luxorim",
+      "Luxorim Shard",
+      "Luxorim Shards"
+    ],
+    "itemType": "Wondrous Material (Arcane / Soul Vessel)",
+    "rarity": "Very Rare",
+    "attunement": "None (Consumed / Channeled via Arcane Apparatus)",
+    "wielders": [
+      {
+        "label": "Gowron the Eruditious (Researcher)",
+        "href": "characters/gowron.html"
+      },
+      {
+        "label": "The Velkian Dissidents (Zeano & Luther Noxis)",
+        "href": "villains/zeano.html"
+      },
+      {
+        "label": "Abdiel Lutair (Nameless)",
+        "href": "characters/abdiel.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
+    "artwork": [],
+    "summary": "Glowing, purplish-pink crystalline shards—later refined into massive samples known as Luxorim—forged from the harvested souls of petrified victims through Gowron the Eruditious's experiments and weaponized by the Velkian Dissidents on the Day of Reckoning.",
+    "description": [
+      "Soul Crystals—known in larger, refined forms as Luxorim—are faintly luminous purplish-pink crystals carrying a potent magical aura. During the Capable Crew campaign, the orcish necromancer Gowron the Eruditious inadvertently produced the first small Soul Crystals inside his hidden laboratory beneath Squalortown, funded and pressured by shady financiers who later proved to be the Velkian Dissidents.",
+      "When the Capable Crew excavated Gowron's collapsed chamber on the 20th of Eben, they uncovered half a dozen small glowing purplish-pink crystals alongside a massive silver, bismuth-like crystal and Gowron's discarded staff. Touching the staff to the bismuth crystal caused it to partially shrink as Gowron—trapped afar and unknowingly transformed into a lich after maxing out the experimental procedure on himself—savored its energy. The Crew deduced that the crystals were formed directly from the lost souls of the poor people petrified around Squalortown.",
+      "The Velkian Dissidents scaled this horrific process to harvest entire populations, forging massive Luxorim crystals from the frozen souls of Crystallia and Lutetia to power Zeano's ascension ritual and construct an artificial replacement for the Lapis Arcanum. After the Crew defeated Zeano on the 15th of Mistro and shattered the Dissidents' floating island, Abdiel Lutair (Nameless) recovered the two massive remaining Luxorim crystals from the rubble. The next morning, using Gowron's arcane circle, precious gemstones, and a strike against the Gong of Umber, the Crew blasted both crystals apart into light—releasing the trapped souls safely back into their bodies across both Lutetia and Crystallia."
+    ],
+    "mechanics": {
+      "properties": [
+        "Forged from Harvested Mortal Souls",
+        "Potent Magical Aura",
+        "Syphonable via Lich/Extraction Magic"
+      ],
+      "features": [
+        "Soul Storage & Arcane Fuel: Each glowing purplish-pink shard condenses the essence of petrified or harvested mortal souls into a stable crystalline reservoir capable of fueling high-level rituals, ascension engines, and artificial planar artifacts.",
+        "Essence Absorption: Can be drained directly by attuned conduits—such as Gowron the Eruditious's staff or the cracked Lapis Arcanum using Extraction magic—causing the crystal to shrink and collapse as its stored energy is consumed.",
+        "Reversal via Resonance: Massive Luxorim vessels holding living populations' souls can be safely ruptured inside an arcane circle fueled by precious gemstones using the Gong of Umber, returning the freed souls to their original bodies."
+      ]
+    }
   }
 ]

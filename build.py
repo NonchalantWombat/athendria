@@ -2338,7 +2338,7 @@ def auto_link_character_mentions(characters: list, villains: list = None):
             return 0
 
         for old_a in main_el.find_all("a", class_="char-link"):
-            if "item-link" not in (old_a.get("class") or []):
+            if not ({"item-link", "god-link"} & set(old_a.get("class") or [])):
                 old_a.unwrap()
 
         links_added = 0

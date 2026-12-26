@@ -4056,5 +4056,49 @@
         "text": "After Duchess Spinel traveled through a planar junction to the Plane of Earth and reunited with her banished Dao father Crayg Iolite, she received a vision from Melora revealing Geos's agony and guiding her to heal him. When Geos breached the outer wall of the Sevenfold Mazework, the Grand Council granted Spinel and Crayg a chance to intervene. Casting Speak with Animals, Spinel realized the titan was suffering from a severe blockage and allowed Geos to swallow her whole. Braving his cavernous bowels, she defeated a dozen burrowing thoqquas with Ice Storm and slew two Xorn digging through debris before discovering a choke point clogged with earth, sand, and the dimly glowing Grand Zirconium. Blasting the crystal loose with Thunderwave, Spinel was swept back out into the open air alongside the lost relic. Relieved of his pain, Geos roared in gratitude and gently touched Spinel's head, imbuing her with a measure of his earthen power—redeeming Crayg before the Dao Council and sparing the Sevenfold Mazework from destruction."
       }
     ]
+  },
+  {
+    "slug": "sekhemetra",
+    "name": "Sekhemetra",
+    "shortName": "Sekhemetra",
+    "aliases": [
+      "Sekhemetra"
+    ],
+    "epithet": "The Gynosphinx of the Desert Oasis",
+    "titles": [
+      "Guardian of the Desert Fountain",
+      "Riddle-Keeper"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Monstrosity",
+    "race": "Gynosphinx",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "Independent (Guarded by Lamia)",
+    "home": [
+      {
+        "label": "The Northern Desert Oasis (Kamuin)",
+        "href": "kamuin.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Sekhemetra is an enigmatic Gynosphinx presiding over a ruined sandstone oasis and an ancient, gear-inscribed fountain of Mechanus in the northern desert—guarded by lamia and testing travelers with riddles in exchange for forbidden knowledge.",
+    "backstory": [
+      "Dwelling amid a cluster of weathered sandstone ruins hidden behind a desert mirage, Sekhemetra keeps watch over a small, operational fountain whose stone basin is etched with turning gearlike symbols connected to a realm of perfect order and mechanistic balance.",
+      "Accompanied by lamia (half-human, half-lion guardians) who box intruders inside the ruins, Sekhemetra binds visitors to her trials: answer her riddles correctly to earn the right to drink from the fountain or claim answers to any question, or fail and never be permitted to leave."
+    ],
+    "notableEvents": [
+      {
+        "title": "The Riddle of the Fountain & Four Questions (23rd of Nanook)",
+        "text": "On the third day of trekking north through the desert with their kobold guide Gluk, the Capable Crew mistook Sekhemetra's oasis for a mirage and stepped into the ruins. Challenging them at the fountain, Sekhemetra first asked: \"You saw me where I never was and where I could not be. And yet within that very place, my face you often see. What am I?\" When Nameless answered \"Your reflection,\" she smiled and bade him drink—granting him a vision of turning cogs and a buddha-like being of absolute order, permanently increasing his Intelligence by 2. Pleased, she posed four more riddles; accepting their clever answers (fingerprints, charcoal, an onion, and age) even though she had other solutions in mind, Sekhemetra fulfilled her bargain by revealing: to Notrick, that the hardest material in the multiverse lies in the bones of an ancient celestial beneath the volcanic oceans of Ysgard; to Nameless, that the party already held the might to overwhelm Shar and reclaim what was stolen (though she could not pierce the secret of his past); to Janos, that Bael served as Mammon's high-ranking general in Minauros; and to Spinel, that her dao father Crayg Iolite wandered the Plane of Earth beside a bottomless chasm, casting rocks into its abyss."
+      }
+    ]
   }
 ]

@@ -986,11 +986,18 @@ img.illustration {
   cursor: zoom-in;
 }
 
-.content-card img.illustration.illustration-float-right {
+.content-card img.illustration.illustration-float-right,
+.content-card a.illustration-float-right {
   float: right;
   clear: right;
   margin: 6px 0 18px 24px;
   max-width: 48%;
+}
+
+.content-card a.illustration-float-right > img.illustration {
+  display: block;
+  margin: 0;
+  max-width: 100%;
 }
 
 body.theme-campaign .content-card::after {
@@ -1000,13 +1007,13 @@ body.theme-campaign .content-card::after {
 }
 
 body.theme-campaign .content-card h1,
-body.theme-campaign .content-card h2,
 body.theme-campaign .content-card .descriptive-box {
   clear: both;
 }
 
 @media (max-width: 720px) {
-  .content-card img.illustration.illustration-float-right {
+  .content-card img.illustration.illustration-float-right,
+  .content-card a.illustration-float-right {
     float: none;
     clear: both;
     margin: 22px auto;

@@ -1049,16 +1049,25 @@
     const imgs = Array.from(document.querySelectorAll(".content-card img.illustration"));
     if (!imgs.length) return;
 
-    function unwrapSoleImgParagraph(img) {
+    function getFloatTarget(img) {
       const parent = img.parentElement;
+      if (parent && parent.tagName === "A" && parent.childElementCount === 1) {
+        return parent;
+      }
+      return img;
+    }
+
+    function unwrapSoleImgParagraph(img) {
+      const target = getFloatTarget(img);
+      const parent = target.parentElement;
       if (!parent || parent.tagName !== "P") return;
       const hasOtherContent = Array.from(parent.childNodes).some((node) => {
-        if (node === img) return false;
+        if (node === target) return false;
         if (node.nodeType === Node.TEXT_NODE) return node.textContent.trim().length > 0;
         return node.nodeType === Node.ELEMENT_NODE;
       });
       if (!hasOtherContent && parent.parentNode) {
-        parent.parentNode.insertBefore(img, parent);
+        parent.parentNode.insertBefore(target, parent);
         parent.remove();
       }
     }
@@ -1071,18 +1080,20 @@
       const padL = parseFloat(cs.paddingLeft) || 0;
       const padR = parseFloat(cs.paddingRight) || 0;
       const containerW = card.clientWidth - padL - padR;
+      const target = getFloatTarget(img);
       if (containerW < 520) {
-        img.classList.remove("illustration-float-right");
+        target.classList.remove("illustration-float-right");
         return;
       }
-      const maxH = 520;
-      const scale = Math.min(1, maxH / img.naturalHeight, containerW / img.naturalWidth);
+      const styleMaxH = parseFloat(img.style.maxHeight) || 520;
+      const styleMaxW = parseFloat(img.style.maxWidth) || containerW;
+      const scale = Math.min(1, styleMaxH / img.naturalHeight, Math.min(styleMaxW, containerW) / img.naturalWidth);
       const renderedW = img.naturalWidth * scale;
-      if (renderedW < containerW * 0.5) {
+      if (img.classList.contains("illustration-float-right") || renderedW < containerW * 0.5) {
         unwrapSoleImgParagraph(img);
-        img.classList.add("illustration-float-right");
+        target.classList.add("illustration-float-right");
       } else {
-        img.classList.remove("illustration-float-right");
+        target.classList.remove("illustration-float-right");
       }
     }
 
