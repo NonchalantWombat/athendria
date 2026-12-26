@@ -3198,6 +3198,7 @@ def build_extraplanar_page():
     water_gallery = plane_gallery("plane-of-water", "The Plane of Water")
     earth_gallery = plane_gallery("plane-of-earth", "The Plane of Earth")
     air_gallery = plane_gallery("plane-of-air", "The Plane of Air")
+    feywild_gallery = plane_gallery("feywild", "The Feywild")
     shadowfell_gallery = plane_gallery("shadowfell", "The Shadowfell")
     hells_gallery = plane_gallery("hells", "Minauros & Mammon's Archives")
     ysgard_gallery = plane_gallery("ysgard", "Ysgard")
@@ -3280,6 +3281,7 @@ def build_extraplanar_page():
 
         <li class="entry-card">
           <h2 id="section-feywild">The Feywild</h2>
+          {feywild_gallery}
           <p>A vibrant, twilight-drenched mirror of the Material Plane filled with towering purple forests, shifting time, and capricious archfey. Deep within its gargantuan woods sits the <strong>Seelie Court</strong>, ruled by Queen Titania and attended by nobles such as Prince Fenthrir, where Thuzzal once fought in a gladiatorial display and rescued the Queen's giant cricket at Ragnadod's urging.</p>
           <p>The Feywild also sheltered the ancient tabaxi druid Renchax after the Mass Sealing, holds ties to the moon goddess Selûne, and was postulated by Horrister the Wise as one of the planes to which Awyn's missing Tablet was banished.</p>
         </li>

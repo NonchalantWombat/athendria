@@ -1560,5 +1560,104 @@
         "Arch-Lich's Tether: Tied directly to Avigario's power within Blackstone Obelisk; proved incapable of trapping the arch-lich's own soul when Thuzzal attempted to use it against him upon his defeat."
       ]
     }
+  },
+  {
+    "slug": "gneutralizer-suit",
+    "imageFolder": "gneutralizer-suit",
+    "name": "Gneutralizer Suit",
+    "aliases": [
+      "Gneutralizer Suit",
+      "Gneutrilizer Suit",
+      "Gneutralizer Mech Suit",
+      "Gnautilus Suit",
+      "Gnautilus Suits"
+    ],
+    "itemType": "Wondrous Vehicle (Gnomish Mech Armor)",
+    "rarity": "Very Rare",
+    "tags": [
+      "Vehicle",
+      "Armor"
+    ],
+    "attunement": "None (Gnomish Pilot / Crew Operation)",
+    "wielders": [
+      {
+        "label": "Brillin Corkas (Manufacturer / Pilot)",
+        "href": "characters/brillin-corkas.html"
+      },
+      {
+        "label": "The Gearbreakers (Patrol Pilots)",
+        "href": ""
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Heroes of Harmstead",
+        "href": "heroes_of_harmstead_summary.html"
+      },
+      {
+        "label": "The Capable Crew",
+        "href": "capable_crew_summary.html"
+      }
+    ],
+    "artwork": [],
+    "summary": "A towering, heavily armored gnomish mech suit manufactured by Corkas Industries in Gnomeopolis—fielded by the Gearbreakers to patrol the roads and Crast Hills, modified into underwater Gnautilus Suits, and famously piloted by Brillin Corkas in combat against the Gateholders.",
+    "description": [
+      "Engineered and mass-produced by Corkas Industries outside Gnomeopolis, the Gneutralizer Suit is a large bipedal gnomish mech suit granting small pilots tremendous strength, armor protection, and utility against monsters across Kamuin. Patrol units operated by the Gearbreakers regularly walk the roads around Gnomeopolis and the Crast Hills—clearing beasts such as Displacer Beasts and hauling away their carcasses.",
+      "During the Heroes of Harmstead campaign, Porkchop aided Albert and a crew of saboteurs in sneaking into a Corkas Industries warehouse to steal a brand-new Gneutralizer Suit, riding on its back as they slipped past security scanners. Later, when the Gateholders brought proof of Corkas Industries' pollution to Tinker Tower, the Duchess outfitted them with aquatic variants—Gnautilus Suits—to inspect the submerged runoff pipe beneath the Loch. In the end, Brillin Corkas himself took to battle inside a Gneutralizer Suit against the Gateholders."
+    ],
+    "mechanics": {
+      "properties": [
+        "Gnomish Bipedal Mech Suit",
+        "Overland Patrol & Combat Frame",
+        "Gnautilus Underwater Variant"
+      ],
+      "features": [
+        "Powered Exoskeleton: Encases a gnome-sized pilot inside reinforced plating, boosting mobility and combat power far beyond ordinary armor.",
+        "Gnautilus Adaptation: Specialized waterproofed variants deployed by Gnomeopolis's Tinker Tower allow deep underwater inspection and traversal beneath Attiwich Loch."
+      ]
+    }
+  },
+  {
+    "slug": "fates-grip",
+    "imageFolder": "fates-grip",
+    "name": "Fate's Grip",
+    "aliases": [
+      "Fate's Grip",
+      "Fates Grip"
+    ],
+    "itemType": "Weapon (Cursed Magic Dagger)",
+    "rarity": "Very Rare",
+    "tags": [
+      "Weapon"
+    ],
+    "attunement": "Required (Cursed — Cannot Be Willingly Parted With)",
+    "wielders": [
+      {
+        "label": "Thuzzal",
+        "href": "characters/thuzzal.html"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Heroes of Harmstead",
+        "href": "heroes_of_harmstead_summary.html"
+      }
+    ],
+    "artwork": [],
+    "summary": "A cursed magic dagger crafted by the hag Bertha Bertwhistle on the eastern side of Kamuin and discovered by Thuzzal inside a mysterious magic box alongside the Hangman's Rope.",
+    "description": [
+      "Thuzzal discovered Fate's Grip inside a strange magic box alongside the Hangman's Rope while the Gateholders traveled onward in search of Old Thrush.",
+      "Casting Legend Lore on the blade, Galaxea Elsinor uncovered its bitter origin: Fate's Grip was forged by the hag Bertha Bertwhistle on the eastern side of the continent as a cruel gift for a lovesick young man seeking to defeat the rival of his betrothed. Though the dagger served its purpose in battle, its curse disfigured him and bound him so tightly to the blade that he could never part with it—ultimately driving his beloved away and ruining his life."
+    ],
+    "mechanics": {
+      "properties": [
+        "Magical Dagger",
+        "Hag-Forged Curse (Bertha Bertwhistle)",
+        "Binds Wielder"
+      ],
+      "features": [
+        "Unbreakable Grip (Curse): Once bound to its wielder, the dagger resists being surrendered or discarded, gradually disfiguring and isolating the bearer much like its original owner."
+      ]
+    }
   }
 ]

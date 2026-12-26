@@ -4176,5 +4176,53 @@
       }
     ],
     "coreCampaign": "The Adventure of Ven Menagium"
+  },
+  {
+    "slug": "ragnadod",
+    "imageFolder": "ragnadod",
+    "name": "Ragnadod",
+    "shortName": "Ragnadod",
+    "aliases": [
+      "Ragnadod",
+      "Ragnadad",
+      "The Traveler"
+    ],
+    "epithet": "Capricious Archfey of the Feywild • Patron of Thuzzal",
+    "titles": [
+      "Ragnadod the Archfey",
+      "The Traveler",
+      "Creator of Changelings"
+    ],
+    "archetype": "NPC",
+    "creatureType": "Fey",
+    "race": "Archfey",
+    "classBuild": "",
+    "deity": "",
+    "affiliation": "The Feywild / Seelie Court (Reluctant)",
+    "home": [
+      {
+        "label": "The Feywild",
+        "href": "extraplanar.html#section-feywild"
+      }
+    ],
+    "campaigns": [
+      {
+        "label": "The Heroes of Harmstead",
+        "href": "heroes_of_harmstead_summary.html"
+      }
+    ],
+    "stats": {},
+    "artwork": [],
+    "summary": "Ragnadod is a mischievous, mercurial Archfey of the Feywild—also known as the Traveler, creator of changelings—who marked Thuzzal with a color-shifting metallic leaf tattoo, sent his silvery squirrel agent Zip to torment Edrik Gunderson, and pulled Thuzzal into the Seelie Court in pursuit of petty revenge against Queen Titania.",
+    "backstory": [
+      "A shape-shifting Archfey whose true appearance shifts between a blue-skinned, white-haired elf and a verdant green-haired fey crowned with blooming flowers, Ragnadod delights in chaos, theatrical bargains, and subtle manipulation. When the Gateholders encountered Esme and her blood-diamond relic forged from the first changeling, Ryn, the party realized Ragnadod is in fact the Traveler—the ancient entity responsible for creating changelings in the first place.",
+      "Operating across both the Material Plane and the Seelie Court of the Feywild, Ragnadod keeps a cadre of eccentric agents—most notably Zip, a silvery squirrel with comically long ears who charges steep gold fees to sabotage guards and lace meals with poison."
+    ],
+    "notableEvents": [
+      {
+        "title": "Patronage of Thuzzal & the Seelie Court",
+        "text": "Amused by the Gateholders' exploits, Ragnadod entered a shared dream with Thuzzal and Porkchop—marking Thuzzal's palm with a shimmering, color-shifting metallic leaf tattoo after Thuzzal accepted his gift (while Porkchop declined). He later appeared disguised as a hooded drow outside Thuzzal's window, asking for ideas to retaliate against Queen Titania of the Seelie Court for insulting his footwear, and dispatched Zip to terrorize Commander Edrik Gunderson. Eventually dragging Thuzzal through a bookcase portal into the purple forests of the Feywild, Ragnadod volunteered him for a gladiatorial display before Queen Titania—stepping in only to wipe out ambushing Redcaps and Darklings after Thuzzal fell unconscious."
+      }
+    ]
   }
 ]
