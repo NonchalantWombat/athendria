@@ -38,7 +38,8 @@ Always use these canonical names across all pages, JSONs, and map pins:
 
 | Deprecated / Old Name | Canonical Name |
 | :--- | :--- |
-| Lloth / Lolth | **Nehtrix** (the Crawling Queen) |
+| Lloth / Lolth | **Nethrix** (the Crawling Queen) |
+| Malune / Selûnar / Selunar | **Sélûnar** (the Moondancer) |
 | Hextor | **Hexamanus** |
 | Pelor / Soleus | **Loreus** |
 | Kord | **Kordon** |

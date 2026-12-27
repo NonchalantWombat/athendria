@@ -73,7 +73,7 @@
     "imageFolder": "soleus"
   },
   {
-    "slug": "iwana",
+    "slug": "iowana",
     "name": "Iowana, She Who Knows",
     "shortName": "Iowana",
     "pantheon": "The Seven (The Good Deities)",
@@ -183,22 +183,22 @@
     "imageFolder": "aegir"
   },
   {
-    "slug": "sel-nar",
-    "name": "Malune / Selûnar, The Moondancer",
-    "shortName": "Malune / Selûnar",
+    "slug": "selunar",
+    "name": "Sélûnar, The Moondancer",
+    "shortName": "Sélûnar",
     "pantheon": "The Neutral Deities",
     "domain": "Unknown",
     "subdomains": "",
     "artwork": [
       {
         "src": "https://i.postimg.cc/k436T3FG/Selunar.png",
-        "caption": "Selunar"
+        "caption": "Sélûnar"
       }
     ],
-    "summary": "The Moondancer—also worshipped as Malune by the lost Shifters of Arborea as a hybrid deity of Selûne and Malar, depicted as a shifter-like elven figure with a long tail.",
+    "summary": "The Moondancer—also worshipped as Sélûnar by the lost Shifters of Arborea as a hybrid deity of Selûne and Malar, depicted as a shifter-like elven figure with a long tail.",
     "description": [
-      "The Moondancer—also worshipped as Malune by the lost Shifters of Arborea as a hybrid deity of Selûne and Malar, depicted as a shifter-like elven figure with a long tail.",
-      "During the Heroes of Harmstead campaign, Malune appeared to Porkchop in a vision after she rescued the plague-stricken Shifter village from Arborea, thanking her for saving their followers and encouraging her in the trials ahead."
+      "The Moondancer—also worshipped as Sélûnar by the lost Shifters of Arborea as a hybrid deity of Selûne and Malar, depicted as a shifter-like elven figure with a long tail.",
+      "During the Heroes of Harmstead campaign, Sélûnar appeared to Porkchop in a vision after she rescued the plague-stricken Shifter village from Arborea, thanking her for saving their followers and encouraging her in the trials ahead."
     ],
     "imageFolder": "malune"
   },
@@ -325,8 +325,8 @@
   },
   {
     "slug": "nethrix",
-    "name": "Nehtrix, the Crawling Queen",
-    "shortName": "Nehtrix",
+    "name": "Nethrix, the Crawling Queen",
+    "shortName": "Nethrix",
     "pantheon": "The Evil Deities",
     "domain": "Unknown",
     "subdomains": "",
@@ -354,9 +354,9 @@
         "caption": "Sharr"
       }
     ],
-    "summary": "The dark sister to Selûnar. A once powerful goddess of shadow, this entity now resides in the Shadowfell in a ruined onyx palace, dealing with mortals to learn new knowledge, secrets, and twist their lives. She has a personal vendetta against Loreus from the conflicts of the past, and wants Nameless to bring her his archangel, Azazel. Shar resembles a woman with flowing back hair, but has a rudimentary face of shifting shadow that creates only rough black holes where eyes and a mouth should be. She resides in the Obsidian Palace, a mysterious castle that moves across the Shadowfell randomly.",
+    "summary": "The dark sister to Sélûnar. A once powerful goddess of shadow, this entity now resides in the Shadowfell in a ruined onyx palace, dealing with mortals to learn new knowledge, secrets, and twist their lives. She has a personal vendetta against Loreus from the conflicts of the past, and wants Nameless to bring her his archangel, Azazel. Shar resembles a woman with flowing back hair, but has a rudimentary face of shifting shadow that creates only rough black holes where eyes and a mouth should be. She resides in the Obsidian Palace, a mysterious castle that moves across the Shadowfell randomly.",
     "description": [
-      "The dark sister to Selûnar. A once powerful goddess of shadow, this entity now resides in the Shadowfell in a ruined onyx palace, dealing with mortals to learn new knowledge, secrets, and twist their lives. She has a personal vendetta against Loreus from the conflicts of the past, and wants Nameless to bring her his archangel, Azazel. Shar resembles a woman with flowing back hair, but has a rudimentary face of shifting shadow that creates only rough black holes where eyes and a mouth should be. She resides in the Obsidian Palace, a mysterious castle that moves across the Shadowfell randomly."
+      "The dark sister to Sélûnar. A once powerful goddess of shadow, this entity now resides in the Shadowfell in a ruined onyx palace, dealing with mortals to learn new knowledge, secrets, and twist their lives. She has a personal vendetta against Loreus from the conflicts of the past, and wants Nameless to bring her his archangel, Azazel. Shar resembles a woman with flowing back hair, but has a rudimentary face of shifting shadow that creates only rough black holes where eyes and a mouth should be. She resides in the Obsidian Palace, a mysterious castle that moves across the Shadowfell randomly."
     ]
   },
   {

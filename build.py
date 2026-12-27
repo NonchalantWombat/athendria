@@ -1119,7 +1119,7 @@ def build_villains_section() -> list:
               <li><a href="villains/archmage-thariune.html">Archmage Thariune</a></li>
               <li><a href="villains/byvorus.html">Byvorus the Gale-Eater</a></li>
               <li><a href="villains/high-weaver.html">The High Weaver</a></li>
-              <li><a href="items/coronet-of-lolth.html">The Coronet of Nehtrix</a></li>
+              <li><a href="items/coronet-of-lolth.html">The Coronet of Nethrix</a></li>
               <li><a href="villains/olonida-daetoris.html">Duchess Olonida Daetoris</a></li>
               <li><a href="villains/blue-duke.html">The Blue Duke</a></li>
               <li><a href="villains/atrexalon.html">Atrexalon the Awakened</a></li>
@@ -3200,7 +3200,31 @@ def build_extraplanar_page():
     air_gallery = plane_gallery("plane-of-air", "The Plane of Air")
     feywild_gallery = plane_gallery("feywild", "The Feywild")
     shadowfell_gallery = plane_gallery("shadowfell", "The Shadowfell")
-    hells_gallery = plane_gallery("hells", "Minauros & Mammon's Archives")
+    avernus_slides = [
+        {"src": item["src"], "caption": f"Map — {item['caption']}"}
+        for item in discover_grouped_images("Maps", "avernus", [], root_prefix="")
+    ]
+    avernus_gallery = (
+        f'<div class="locale-carousel">{render_carousel(avernus_slides, "Avernus")}</div>'
+        if avernus_slides else ""
+    )
+    all_hells_imgs = discover_grouped_images("Planes", "hells", [], root_prefix="")
+    minauros_slides = [
+        {"src": item["src"], "caption": f"Minauros — {item['caption']}"}
+        for item in all_hells_imgs if "stygia" not in item["src"].lower()
+    ]
+    stygia_slides = [
+        {"src": item["src"], "caption": f"Stygia — {item['caption']}"}
+        for item in all_hells_imgs if "stygia" in item["src"].lower()
+    ]
+    hells_gallery = (
+        f'<div class="locale-carousel">{render_carousel(minauros_slides, "Minauros & Mammon\'s Archives")}</div>'
+        if minauros_slides else ""
+    )
+    stygia_gallery = (
+        f'<div class="locale-carousel">{render_carousel(stygia_slides, "Stygia")}</div>'
+        if stygia_slides else ""
+    )
     ysgard_gallery = plane_gallery("ysgard", "Ysgard")
     limbo_gallery = plane_gallery("limbo", "Limbo")
     river_styxx_gallery = plane_gallery("river-styxx", "The River Styxx")
@@ -3219,7 +3243,15 @@ def build_extraplanar_page():
         ("section-feywild", "The Feywild", False),
         ("section-shadowfell", "The Shadowfell", False),
         ("section-nine-hells", "The Nine Hells (Baator)", False),
-        ("section-minauros", "Minauros & Mammon's Archives", True),
+        ("section-avernus", "1. Avernus", True),
+        ("section-dis", "2. Dis", True),
+        ("section-minauros", "3. Minauros", True),
+        ("section-phlegethos", "4. Phlegethos", True),
+        ("section-stygia", "5. Stygia", True),
+        ("section-malbolge", "6. Malbolge", True),
+        ("section-maladomini", "7. Maladomini", True),
+        ("section-cania", "8. Cania", True),
+        ("section-nessus", "9. Nessus", True),
         ("section-ysgard", "Ysgard", False),
         ("section-limbo", "Limbo", False),
         ("section-astral-sea", "The Astral Sea", False),
@@ -3295,12 +3327,58 @@ def build_extraplanar_page():
 
         <li class="entry-card">
           <h2 id="section-nine-hells">The Nine Hells (Baator)</h2>
-          <p>A rigid, nine-layered hierarchy of infernal tyranny, soul contracts, and eternal war against the Abyss. Its uppermost layer, <strong>Avernus</strong>, is a war-torn wasteland traversed by the Greymoore Gang—where Zephyr Cy studied infernal war machines such as the Mighty Servant and the Spawn Grinder—while charismatic devils like Demiurge broker high-stakes contracts with mortal adventurers.</p>
+          <p>A rigid, nine-layered hierarchy of infernal tyranny, soul contracts, and eternal war against the Abyss, ordered from the outermost battlefields down to the seat of ultimate power:</p>
+          <ol>
+            <li><strong><a href="#section-avernus">Avernus</a></strong> — The First Layer (Blood War battleground)</li>
+            <li><strong><a href="#section-dis">Dis</a></strong> — The Second Layer (domain of Zagum)</li>
+            <li><strong><a href="#section-minauros">Minauros</a></strong> — The Third Layer (domain of Mammon)</li>
+            <li><strong><a href="#section-phlegethos">Phlegethos</a></strong> — The Fourth Layer</li>
+            <li><strong><a href="#section-stygia">Stygia</a></strong> — The Fifth Layer (domain of Levistus)</li>
+            <li><strong><a href="#section-malbolge">Malbolge</a></strong> — The Sixth Layer</li>
+            <li><strong><a href="#section-maladomini">Maladomini</a></strong> — The Seventh Layer</li>
+            <li><strong><a href="#section-cania">Cania</a></strong> — The Eighth Layer</li>
+            <li><strong><a href="#section-nessus">Nessus</a></strong> — The Ninth Layer (domain of Asmodeus)</li>
+          </ol>
+
           <hr/>
-          <h3 id="section-minauros">Minauros &amp; Mammon's Archives</h3>
+          <h3 id="section-avernus">1. Avernus</h3>
+          {avernus_gallery}
+          <p>The First Layer of Baator—a scorched, war-torn wasteland serving as the primary front of the Blood War against invading demon hordes. Traversed by the Greymoore Gang during their descent down Vexyll's Pit, Avernus held the ancient mountain temple where angels sealed away the <em>Mighty Servant</em> millennia ago, alongside infernal war machines such as the Spawn Grinder. Following the fall of Zariel and the Blue Duke, Duke Janos Dragonslayer and his forces gained control of the Mighty Servant, propelling them into a commanding position in Avernus and enriching Mammon with the spoils of war.</p>
+
+          <hr/>
+          <h3 id="section-dis">2. Dis</h3>
+          <p>The Second Layer of Baator, ruled by the archdevil <strong>Zagum</strong>. Both Demiurge and his associate Rain operated out of the ruins of Thaumdural to advance Zagum's interests, later dispatching Rain across Athendria and the outer planes to research the Quintessahedrons.</p>
+
+          <hr/>
+          <h3 id="section-minauros">3. Minauros &amp; Mammon's Archives</h3>
           {hells_gallery}
           <p>The Third Layer of Baator, ruled by <strong>Mammon</strong>, Archdevil of Greed, and patrolled by the armies of his general Commander Bael. A stinking bog of burning steam and piercing hail known as the <strong>Great Mire</strong> surrounds the <strong>Sinking City of Minauros</strong>, above which <strong>Jangling Hiter</strong> (the City of Chains) hangs suspended in the clouds while lemures and fallen souls—including Racknar—toil in the labor camps below.</p>
           <p>During the Capable Crew campaign, Duke Janos Dragonslayer planeshifted to Minauros to confront his infernal pact. Striking a deal with the cambion <strong>Jara'din</strong>, Janos infiltrated the tiered pit of <strong>Mammon's Archives</strong> beneath the Halls of Avarice—slipping past wandering Spectators, Minotaurs, and a sleeping Manticore to steal the <em>Stalwart Beacon</em>—before filing 800 pages of infernal bureaucracy to challenge Commander Bael directly in three trials.</p>
+
+          <hr/>
+          <h3 id="section-phlegethos">4. Phlegethos</h3>
+          <p>The Fourth Layer of Baator. <em>Further details on Phlegethos have not yet been recorded in the archives of Athendria.</em></p>
+
+          <hr/>
+          <h3 id="section-stygia">5. Stygia</h3>
+          {stygia_gallery}
+          <p>The Fifth Layer of Baator—a frozen abyssal ocean of jagged icebergs and crushing glacial storms. Deep within its heart, the archdevil <strong>Levistus</strong> lies entombed inside a colossal glacier of solid ice, ruling through schemes, telepathy, and loyal servants from his frozen prison. Levistus served as the infernal patron of the pit fiend <a class="char-link" href="villains/goht-gumag.html" title="View Goht Du'mag wiki">Goht Dumag</a>.</p>
+
+          <hr/>
+          <h3 id="section-malbolge">6. Malbolge</h3>
+          <p>The Sixth Layer of Baator. <em>Further details on Malbolge have not yet been recorded in the archives of Athendria.</em></p>
+
+          <hr/>
+          <h3 id="section-maladomini">7. Maladomini</h3>
+          <p>The Seventh Layer of Baator. <em>Further details on Maladomini have not yet been recorded in the archives of Athendria.</em></p>
+
+          <hr/>
+          <h3 id="section-cania">8. Cania</h3>
+          <p>The Eighth Layer of Baator. <em>Further details on Cania have not yet been recorded in the archives of Athendria.</em></p>
+
+          <hr/>
+          <h3 id="section-nessus">9. Nessus</h3>
+          <p>The Ninth and deepest Layer of Baator, the seat of power of <strong>Asmodeus</strong>, supreme archdevil and ruler of the Nine Hells.</p>
         </li>
 
         <li class="entry-card">
@@ -3331,7 +3409,7 @@ def build_extraplanar_page():
           <h2 id="section-river-styxx">The River Styxx</h2>
           {river_styxx_gallery}
           <p>A dark, timeless planar waterway that winds across all domains and planes of existence, linking mortal realms, outer wastes, and the afterlife along a single relentless current. Whatever drifts along its shores eventually reaches the river's terminus in the realm of <a class="char-link god-link" href="gods/voidera.html" title="View Voidera (the Shepardess) wiki">Voidera (the Shepardess)</a>, where departed souls and dangerous relics alike are received at the end of their passage.</p>
-          <p>During the Greymoore Gang campaign, the party sailed the treacherous currents of the River Styxx to deliver <a class="char-link item-link" href="items/coronet-of-lolth.html" title="View The Barbed Coronet of Nehtrix magic item wiki">The Barbed Coronet of Nehtrix</a> directly into Voidera's custody for safekeeping—fulfilling the generational vow of the Kubiri people of Nyumbani and ensuring the Spider Queen's artifact could never be claimed by mortals or fiends.</p>
+          <p>During the Greymoore Gang campaign, the party sailed the treacherous currents of the River Styxx to deliver <a class="char-link item-link" href="items/coronet-of-lolth.html" title="View The Barbed Coronet of Nethrix magic item wiki">The Barbed Coronet of Nethrix</a> directly into Voidera's custody for safekeeping—fulfilling the generational vow of the Kubiri people of Nyumbani and ensuring the Spider Queen's artifact could never be claimed by mortals or fiends.</p>
         </li>
 
         <li class="entry-card">
