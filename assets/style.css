@@ -3516,3 +3516,64 @@ body[class*="theme-"] .filter-chip.active {
     grid-template-columns: 1fr;
   }
 }
+
+/* Divine Domains Alignment Wheel (inline SVG) */
+.divine-domains-wrap {
+  width: 100%;
+  margin: 18px auto 8px;
+  padding: 0;
+  background: transparent;
+}
+.divine-domains-wrap svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.divine-domains-wrap #axes line {
+  stroke: var(--border-strong);
+}
+.divine-domains-wrap #axis-labels text {
+  fill: var(--heading);
+}
+.divine-domains-wrap #rings circle {
+  stroke: var(--text-muted);
+}
+.divine-domains-wrap #legend text {
+  fill: var(--text);
+}
+[data-theme="dark"] .divine-domains-wrap #deities circle[fill="#fef9e7"] {
+  fill: #2d2412;
+  stroke: #f59e0b;
+}
+[data-theme="dark"] .divine-domains-wrap #deities text[fill="#78350f"] {
+  fill: #fde68a;
+}
+[data-theme="dark"] .divine-domains-wrap #deities circle[fill="#eef2ff"] {
+  fill: #1c2434;
+  stroke: #94a3b8;
+}
+[data-theme="dark"] .divine-domains-wrap #deities text[fill="#1e293b"] {
+  fill: #e2e8f0;
+}
+[data-theme="dark"] .divine-domains-wrap #deities circle[fill="#fef2f2"] {
+  fill: #31171a;
+  stroke: #ef4444;
+}
+[data-theme="dark"] .divine-domains-wrap #deities text[fill="#7f1d1d"] {
+  fill: #fecaca;
+}
+[data-theme="dark"] .divine-domains-wrap #deities text[fill="#475569"] {
+  fill: #cbd5e1;
+}
+[data-theme="dark"] .divine-domains-wrap #legend circle[fill="#fef9e7"] {
+  fill: #2d2412;
+  stroke: #f59e0b;
+}
+[data-theme="dark"] .divine-domains-wrap #legend circle[fill="#eef2ff"] {
+  fill: #1c2434;
+  stroke: #94a3b8;
+}
+[data-theme="dark"] .divine-domains-wrap #legend circle[fill="#fef2f2"] {
+  fill: #31171a;
+  stroke: #ef4444;
+}

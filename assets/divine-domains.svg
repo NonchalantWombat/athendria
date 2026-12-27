@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="256mm" height="252mm" viewBox="-28 -25 256 252" version="1.1">
+  <title>Athendria — Divine Domains Alignment Wheel (21 Deities)</title>
+
+  <!-- Subtle Axes -->
+  <g id="axes" stroke="#94a3b8" stroke-width="0.9" stroke-dasharray="3,3">
+    <line x1="100" y1="-4" x2="100" y2="204"/>
+    <line x1="-4" y1="100" x2="204" y2="100"/>
+  </g>
+
+  <!-- Axis Labels -->
+  <g id="axis-labels" font-family="Georgia, serif" font-weight="bold" font-size="6.2" fill="#1e293b" letter-spacing="1.4">
+    <text x="100" y="-12" text-anchor="middle">GOOD</text>
+    <text x="100" y="216" text-anchor="middle">EVIL</text>
+    <text x="-17" y="102" text-anchor="middle" transform="rotate(-90 -17 100)">LAWFUL</text>
+    <text x="217" y="102" text-anchor="middle" transform="rotate(90 217 100)">CHAOTIC</text>
+  </g>
+
+  <!-- Rings -->
+  <g id="rings" fill="none" stroke="#1e293b" stroke-opacity="0.75">
+    <circle cx="100" cy="100" r="73.86" stroke-width="2.4"/>
+    <circle cx="100" cy="100" r="40" stroke-width="1.6" stroke-dasharray="2.5,2.5" stroke-opacity="0.45"/>
+  </g>
+
+  <!-- 21 Deity Nodes -->
+  <g id="deities">
+    <g id="god-edyno">
+      <circle cx="100.00" cy="100.00" r="13.60" fill="#fef9e7" stroke="#b45309" stroke-width="2.2"/>
+      <text x="100.00" y="99.20" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#78350f">Edyno</text>
+      <text x="100.00" y="103.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">True Neutral</text>
+    </g>
+    <g id="god-iowana">
+      <circle cx="100.00" cy="60.00" r="14.20" fill="#fef9e7" stroke="#b45309" stroke-width="2.2"/>
+      <text x="100.00" y="59.20" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#78350f">Iowana</text>
+      <text x="100.00" y="63.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Neutral Good</text>
+    </g>
+    <g id="god-raina">
+      <circle cx="128.28" cy="71.72" r="14.20" fill="#fef9e7" stroke="#b45309" stroke-width="2.2"/>
+      <text x="128.28" y="70.92" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#78350f">Raina</text>
+      <text x="128.28" y="74.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Chaotic Good</text>
+    </g>
+    <g id="god-nivrag--ingvar">
+      <circle cx="140.00" cy="100.00" r="14.20" fill="#eef2ff" stroke="#334155" stroke-width="2.2"/>
+      <text x="140.00" y="99.20" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.2" fill="#1e293b">Nivrag / Ingvar</text>
+      <text x="140.00" y="103.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Chaotic Neutral</text>
+    </g>
+    <g id="god-orkhan">
+      <circle cx="128.28" cy="128.28" r="14.20" fill="#fef2f2" stroke="#991b1b" stroke-width="2.2"/>
+      <text x="128.28" y="127.48" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#7f1d1d">Orkhan</text>
+      <text x="128.28" y="131.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Chaotic Evil</text>
+    </g>
+    <g id="god-shar">
+      <circle cx="100.00" cy="140.00" r="14.20" fill="#fef2f2" stroke="#991b1b" stroke-width="2.2"/>
+      <text x="100.00" y="139.20" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#7f1d1d">Shar</text>
+      <text x="100.00" y="143.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Neutral Evil</text>
+    </g>
+    <g id="god-mammon">
+      <circle cx="71.72" cy="128.28" r="14.20" fill="#fef2f2" stroke="#991b1b" stroke-width="2.2"/>
+      <text x="71.72" y="127.48" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#7f1d1d">Mammon</text>
+      <text x="71.72" y="131.28" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Lawful Evil</text>
+    </g>
+    <g id="god-voidera">
+      <circle cx="60.00" cy="100.00" r="14.20" fill="#eef2ff" stroke="#334155" stroke-width="2.2"/>
+      <text x="60.00" y="99.20" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#1e293b">Voidera</text>
+      <text x="60.00" y="103.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Lawful Neutral</text>
+    </g>
+    <g id="god-baharda">
+      <circle cx="71.72" cy="71.72" r="14.20" fill="#fef9e7" stroke="#b45309" stroke-width="2.2"/>
+      <text x="71.72" y="70.92" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#78350f">Baharda</text>
+      <text x="71.72" y="74.72" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Lawful Good</text>
+    </g>
+    <g id="god-loreus">
+      <circle cx="100.00" cy="26.14" r="14.20" fill="#fef9e7" stroke="#b45309" stroke-width="2.2"/>
+      <text x="100.00" y="25.34" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#78350f">Loreus</text>
+      <text x="100.00" y="29.14" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Neutral Good</text>
+    </g>
+    <g id="god-kordon">
+      <circle cx="136.93" cy="36.04" r="14.20" fill="#fef9e7" stroke="#b45309" stroke-width="2.2"/>
+      <text x="136.93" y="35.24" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#78350f">Kordon</text>
+      <text x="136.93" y="39.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Chaotic Good</text>
+    </g>
+    <g id="god-sélûnar">
+      <circle cx="163.96" cy="63.07" r="14.20" fill="#eef2ff" stroke="#334155" stroke-width="2.2"/>
+      <text x="163.96" y="62.27" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#1e293b">Sélûnar</text>
+      <text x="163.96" y="66.07" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Chaotic Good</text>
+    </g>
+    <g id="god-atrexalon">
+      <circle cx="173.86" cy="100.00" r="14.20" fill="#eef2ff" stroke="#334155" stroke-width="2.2"/>
+      <text x="173.86" y="99.20" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#1e293b">Atrexalon</text>
+      <text x="173.86" y="103.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Chaotic Neutral</text>
+    </g>
+    <g id="god-tarragog">
+      <circle cx="163.96" cy="136.93" r="14.20" fill="#fef2f2" stroke="#991b1b" stroke-width="2.2"/>
+      <text x="163.96" y="136.13" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#7f1d1d">Tarragog</text>
+      <text x="163.96" y="139.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Chaotic Evil</text>
+    </g>
+    <g id="god-hexamanus">
+      <circle cx="136.93" cy="163.96" r="14.20" fill="#fef2f2" stroke="#991b1b" stroke-width="2.2"/>
+      <text x="136.93" y="163.16" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#7f1d1d">Hexamanus</text>
+      <text x="136.93" y="166.96" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Chaotic Evil</text>
+    </g>
+    <g id="god-ghor-vashar">
+      <circle cx="100.00" cy="173.86" r="14.20" fill="#fef2f2" stroke="#991b1b" stroke-width="2.2"/>
+      <text x="100.00" y="173.06" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.2" fill="#7f1d1d">Ghor-Vashar</text>
+      <text x="100.00" y="176.86" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Neutral Evil</text>
+    </g>
+    <g id="god-nethrix">
+      <circle cx="63.07" cy="163.96" r="14.20" fill="#fef2f2" stroke="#991b1b" stroke-width="2.2"/>
+      <text x="63.07" y="163.16" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#7f1d1d">Nethrix</text>
+      <text x="63.07" y="166.96" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Lawful Evil</text>
+    </g>
+    <g id="god-gromm">
+      <circle cx="36.04" cy="136.93" r="14.20" fill="#eef2ff" stroke="#334155" stroke-width="2.2"/>
+      <text x="36.04" y="136.13" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#1e293b">Gromm</text>
+      <text x="36.04" y="139.93" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Lawful Neutral</text>
+    </g>
+    <g id="god-aegir--aegira">
+      <circle cx="26.14" cy="100.00" r="14.20" fill="#eef2ff" stroke="#334155" stroke-width="2.2"/>
+      <text x="26.14" y="99.20" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.2" fill="#1e293b">Aegir / Aegira</text>
+      <text x="26.14" y="103.00" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Lawful Neutral</text>
+    </g>
+    <g id="god-mardolin">
+      <circle cx="36.04" cy="63.07" r="14.20" fill="#eef2ff" stroke="#334155" stroke-width="2.2"/>
+      <text x="36.04" y="62.27" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.6" fill="#1e293b">Mardolin</text>
+      <text x="36.04" y="66.07" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Chaotic Good</text>
+    </g>
+    <g id="god-heironeous">
+      <circle cx="63.07" cy="36.04" r="14.20" fill="#fef9e7" stroke="#b45309" stroke-width="2.2"/>
+      <text x="63.07" y="35.24" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="3.2" fill="#78350f">Heironeous</text>
+      <text x="63.07" y="39.04" text-anchor="middle" font-family="Arial, sans-serif" font-size="2.25" fill="#475569">Lawful Good</text>
+    </g>
+  </g>
+
+  <!-- Legend -->
+  <g id="legend" font-family="Arial, sans-serif" font-size="3.4" fill="#334155">
+    <circle cx="-12" cy="206" r="2.6" fill="#fef9e7" stroke="#b45309" stroke-width="1.0"/>
+    <text x="-7" y="207.2">The Seven</text>
+    <circle cx="-12" cy="214" r="2.6" fill="#eef2ff" stroke="#334155" stroke-width="1.0"/>
+    <text x="-7" y="215.2">Neutral Deities</text>
+    <circle cx="24" cy="214" r="2.6" fill="#fef2f2" stroke="#991b1b" stroke-width="1.0"/>
+    <text x="29" y="215.2">Evil Deities</text>
+  </g>
+</svg>

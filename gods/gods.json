@@ -5,7 +5,7 @@
     "shortName": "Baharda",
     "pantheon": "The Seven (The Good Deities)",
     "domain": "Justice",
-    "subdomains": "Just War, Strength, Curiosity",
+    "subdomains": "Law, Dragonborn, Honor, Leadership, Restitution",
     "artwork": [
       {
         "src": "https://i.postimg.cc/tJFgb2fF/Baharda-BG.png",
@@ -23,7 +23,7 @@
     "shortName": "Kordon",
     "pantheon": "The Seven (The Good Deities)",
     "domain": "Perseverance",
-    "subdomains": "Storms, Combat, Forging, New Beginnings",
+    "subdomains": "Combat, Forging, Strength, Competition, Heroism",
     "artwork": [
       {
         "src": "https://i.postimg.cc/pXZfyTQZ/Kord.png",
@@ -41,7 +41,7 @@
     "shortName": "Raina",
     "pantheon": "The Seven (The Good Deities)",
     "domain": "Nature",
-    "subdomains": "Birth, Farming, Weather, Healing",
+    "subdomains": "Fertility, Plants, Animals, Restoration, Healing",
     "artwork": [
       {
         "src": "https://i.postimg.cc/3Jdd9n3c/Melora2.png",
@@ -59,7 +59,7 @@
     "shortName": "Loreus",
     "pantheon": "The Seven (The Good Deities)",
     "domain": "Light",
-    "subdomains": "Kindness, Warmth, Altruism, Charity, Sunrise, Farming",
+    "subdomains": "Sun, Fire, Family, Redemption, Revelation",
     "artwork": [
       {
         "src": "https://i.postimg.cc/ZKB1PjVj/Loreus.png",
@@ -78,7 +78,7 @@
     "shortName": "Iowana",
     "pantheon": "The Seven (The Good Deities)",
     "domain": "Knowledge",
-    "subdomains": "Secrets, Education, Creativity, Intuition",
+    "subdomains": "Secrets, Education, Magic, Memory, History",
     "artwork": [
       {
         "src": "https://i.postimg.cc/zX5wJWhv/Iowana.png",
@@ -97,7 +97,7 @@
     "shortName": "Edyno",
     "pantheon": "The Seven (The Good Deities)",
     "domain": "Civilization",
-    "subdomains": "Motivation, Industry, Technology",
+    "subdomains": "Industry, Community, Commerce, Money, Government",
     "artwork": [
       {
         "src": "https://i.postimg.cc/vT7Wr8JG/Erathis.png",
@@ -114,8 +114,8 @@
     "name": "Heironeous, The Brother",
     "shortName": "Heironeous",
     "pantheon": "The Seven (The Good Deities)",
-    "domain": "Friendship, Camaraderie",
-    "subdomains": "Community, Healing, Mental and Physical Health, Purpose, Beauty, Fitness",
+    "domain": "Brotherhood",
+    "subdomains": "Chivalry, Self-Sacrifice, Generosity, Protection, Altruism",
     "artwork": [
       {
         "src": "https://i.postimg.cc/KzZYR4hX/Heironeus.png",
@@ -132,8 +132,8 @@
     "name": "Voidera, The Shepardess",
     "shortName": "Voidera",
     "pantheon": "The Neutral Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Death",
+    "subdomains": "Shepherds, Night, Void, Souls, Ancestors",
     "artwork": [
       {
         "src": "https://i.postimg.cc/Twdzr64W/Voidera.png",
@@ -150,8 +150,8 @@
     "name": "Mardolin, The Tinker",
     "shortName": "Mardolin",
     "pantheon": "The Neutral Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Artifice",
+    "subdomains": "Tinkering, Art, Alchemy, Imagination, Traps",
     "artwork": [
       {
         "src": "https://i.postimg.cc/SRGMXT9s/Mirrodin.png",
@@ -168,8 +168,8 @@
     "name": "Aegir/Aegira, The Deepwalker",
     "shortName": "Aegir/Aegira",
     "pantheon": "The Neutral Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Tempest",
+    "subdomains": "Oceans, Storms, Contemplation, Flow, Depth",
     "artwork": [
       {
         "src": "https://i.postimg.cc/1tnBqQRz/Aegir-the-Deepwalker.png",
@@ -187,8 +187,8 @@
     "name": "Sélûnar, The Moondancer",
     "shortName": "Sélûnar",
     "pantheon": "The Neutral Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Moons",
+    "subdomains": "Hunters, Werecreatures, Travel, Freedom, Ferocity",
     "artwork": [
       {
         "src": "https://i.postimg.cc/k436T3FG/Selunar.png",
@@ -207,8 +207,8 @@
     "name": "Gromm, The Orcsire",
     "shortName": "Gromm",
     "pantheon": "The Neutral Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Elders",
+    "subdomains": "Wisdom, Community, Isolationism, Tradition, Repetition",
     "artwork": [
       {
         "src": "https://i.postimg.cc/9MLvbn6g/Gromm.png",
@@ -223,8 +223,8 @@
     "name": "Nivrag/Ingvar the Transient, The Fickle Guide",
     "shortName": "Nivrag/Ingvar the Transient",
     "pantheon": "The Neutral Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Fate",
+    "subdomains": "Luck, Bargains, Tattoos, Inspiration, Chance",
     "artwork": [
       {
         "src": "https://i.postimg.cc/qMknfrfC/Nivrag-the-Transient.png",
@@ -254,8 +254,8 @@
     "name": "Atrexalon, the Forgotten (the Sightless)",
     "shortName": "Atrexalon",
     "pantheon": "The Neutral Deities",
-    "domain": "Gemstone Dragons & Psionics",
-    "subdomains": "Draconic Triad",
+    "domain": "Chaos",
+    "subdomains": "Gemstones, Selfishness, Power, Detachment, Philosophy",
     "artwork": [
       {
         "src": "https://i.postimg.cc/cHpJPVDs/Atrexalon-NB.png",
@@ -272,8 +272,8 @@
     "name": "Orkhan, The Undying",
     "shortName": "Orkhan",
     "pantheon": "The Evil Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Undeath",
+    "subdomains": "Punishment, Demons, Plague, Fear, Liches",
     "artwork": [
       {
         "src": "https://i.postimg.cc/wMPn8sTh/Orkhan.png",
@@ -290,8 +290,8 @@
     "name": "Mammon: The Lord of Greed",
     "shortName": "Mammon: The Lord of Greed",
     "pantheon": "The Evil Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Avarice",
+    "subdomains": "Wealth, Contracts, Trickery, Gold, Lawyers",
     "artwork": [
       {
         "src": "https://i.postimg.cc/wjBxd0Ny/Mammon.png",
@@ -309,8 +309,8 @@
     "name": "Hexamanus: The God of Strife",
     "shortName": "Hexamanus: The God of Strife",
     "pantheon": "The Evil Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Strife",
+    "subdomains": "War, Discord, Destruction, Rage, Wrath",
     "artwork": [
       {
         "src": "https://i.postimg.cc/8PBHWwGL/Hexamanus.webp",
@@ -328,8 +328,8 @@
     "name": "Nethrix, the Crawling Queen",
     "shortName": "Nethrix",
     "pantheon": "The Evil Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Domination",
+    "subdomains": "Tyrants, Vermin, Disease, Spiders, Deception",
     "artwork": [
       {
         "src": "https://i.postimg.cc/g2t3qTTL/Llolth.png",
@@ -346,8 +346,8 @@
     "name": "Shar, the Faceless",
     "shortName": "Shar",
     "pantheon": "The Evil Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Darkness",
+    "subdomains": "Secrets, Loss, Espionage, Madness, Isolation",
     "artwork": [
       {
         "src": "https://i.postimg.cc/RVn3xQpD/Sharr.png",
@@ -365,8 +365,8 @@
     "name": "Ghor-Vashar",
     "shortName": "Ghor-Vashar",
     "pantheon": "The Evil Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Catastrophe",
+    "subdomains": "Draconic Monsters, Desolation, Poison, Hubris, Hordes",
     "artwork": [
       {
         "src": "https://i.postimg.cc/T2jf6yrW/Tarmak5.png",
@@ -383,8 +383,8 @@
     "name": "Annam: Father to Giants",
     "shortName": "Annam: Father to Giants",
     "pantheon": "The Outsider Deities",
-    "domain": "Unknown",
-    "subdomains": "",
+    "domain": "Resilience",
+    "subdomains": "Heritage, Ancestral Worship, Runes, Earth, Strength",
     "artwork": [
       {
         "src": "https://i.postimg.cc/WpfBJx6h/Annam.png",
@@ -403,7 +403,7 @@
     "shortName": "Bialis Archon",
     "pantheon": "The Outsider Deities",
     "domain": "Unknown",
-    "subdomains": "",
+    "subdomains": "Entertainment, Glory, Arenas",
     "artwork": [
       {
         "src": "https://i.postimg.cc/RCtGC4bs/Bialis-Archon-the-Primogenitor.png",
@@ -433,8 +433,8 @@
     "name": "The Primogenitor",
     "shortName": "The Primogenitor",
     "pantheon": "The Outsider Deities",
-    "domain": "Creation & Primal Magic",
-    "subdomains": "Origin, Sentience, The Multiverse",
+    "domain": "Creation",
+    "subdomains": "Magic, Origins, Stars, Power",
     "artwork": [],
     "summary": "The omnipotent cosmic entity from beyond the stars who arrived on barren Athendria during the First Age, seeded the world with life and sentience, and departed leaving behind the residual magic that gave rise to the Ascendants and the gods.",
     "description": [
@@ -449,8 +449,8 @@
     "name": "Tarragog",
     "shortName": "Tarragog",
     "pantheon": "The Evil Deities",
-    "domain": "Destruction & Primal Chaos",
-    "subdomains": "Monstrosity, Rampage, Ruin",
+    "domain": "Horror",
+    "subdomains": "Aberrations, Illness, Decay, Corruption, Infirmity",
     "artwork": [],
     "summary": "A fearsome evil deity of primal destruction and monstrous wrath within the cosmology of Athendria.",
     "description": [
@@ -463,8 +463,8 @@
     "name": "The Drow Exemplars",
     "shortName": "Drow Exemplars",
     "pantheon": "The Neutral Deities",
-    "domain": "Bladecraft, Drow Heritage & Mastery",
-    "subdomains": "Duality, Martial Prowess, Discipline",
+    "domain": "Talent",
+    "subdomains": "Perfection, Rigidity, Performance, Birthright, Nobility",
     "artwork": [],
     "summary": "Twin divine paragons of drow martial mastery, grace, and heritage revered within Athendria's pantheon.",
     "description": [

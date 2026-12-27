@@ -1240,10 +1240,10 @@ def build_gods_section() -> list:
       <section id="pantheon-overview" class="page-hero">
         <div class="page-kicker">Lore &bull; Divine Pantheon</div>
         <h1>The Gods of Athendria</h1>
-        <p class="page-subtitle">There are many deities which receive worship within the realm of Athendria. Select any deity to open their wiki dossier.</p>
+        <p class="page-subtitle">Twenty-one core deities govern the moral and cosmological axes of Athendria—spanning Lawful to Chaotic and Good to Evil—from <strong>The Seven</strong> (Baharda, Kordon, Raina, Loreus, Iowana, Edyno, and Heironeous), to the <strong>Neutral Deities</strong> who balance nature, fate, oceans, and invention (Voidera, Sélûnar, Aegir/Aegira, Mardolin, Gromm, Nivrag/Ingvar, and Atrexalon), down to the <strong>Evil Deities</strong> of undeath, greed, strife, and ruin (Orkhan, Mammon, Hexamanus, Nethrix, Shar, Ghor-Vashar, and Tarragog). Beyond the wheel stand the <strong>Outsider Deities</strong>—Annam, Bialis Archon, and the Primogenitor—alongside the twin <strong>Drow Exemplars</strong>.</p>
       </section>
       <div class="content-card">
-        <img class="illustration" src="https://i.postimg.cc/g2mgBQsM/All-Gods.png" alt="The Gods of Athendria" loading="lazy">
+        <div class="divine-domains-wrap">{(OUT_DIR / "assets" / "divine-domains.svg").read_text(encoding="utf-8").split("?>", 1)[-1].strip()}</div>
       </div>
       <div class="list-controls">
         <input id="charFilterInput" class="filter-input" type="search" placeholder="Search deities by name, domain, or subdomain…" aria-label="Filter deities">
